@@ -4,28 +4,19 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_vilmos_bohm.dds"
+				small = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_vilmos_bohm_small.dds"
 			}
-			army = {
-				#small = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_bela_kun.dds" #TODO: Add advisor icon
-			}
-		}
-		country_leader = {
-			ideology = leninism
-			traits = {
-				retired_officer
-			} 
-			expire = "1935.1.1"
-			id = -1
 		}
 		advisor = {
-			slot = army_chief
+			slot = political_advisor
 			idea_token = HSR_vilmos_bohm
 			allowed = {
 				original_tag = HSR
 			}
 			traits = {
-				army_chief_organizational_2
+				war_industrialist
 			}
+			cost = 150
 			ai_will_do = {
 				factor = 1
 			}
@@ -39,10 +30,10 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = leninism 
+			ideology = leninism
 			traits = {
 				expert_unifier
-			} 
+			}
 			expire = "1935.1.1"
 			id = -1
 		}
@@ -55,12 +46,60 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = Socialism 
+			ideology = socialism
 			traits = {
 				editor
-			} 
+			}
 			expire = "1935.1.1"
 			id = -1
 		}
 	}
+	HSR_aurel_stromfeld = {
+		name = HSR_aurel_stromfeld
+		portraits = {
+			army = {
+				large = "gfx/hoi4tgw_portraits/HSR/generals/HSR_aurel_stromfeld.dds"
+				small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_aurel_stromfeld_small.dds"
+			}
+		}
+		field_marshal = {
+			traits = { defensive_doctrine organizer }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 5
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = HSR_aurel_stromfeld_army_chief
+			allowed = {
+				original_tag = HSR
+			}
+			traits = {
+				army_chief_organizational_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	HSR_jeno_landler = {
+	name = HSR_jeno_landler
+	portraits = {
+		army = {
+			large = "gfx/hoi4tgw_portraits/HSR/generals/HSR_jeno_landler.dds"
+			small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_jeno_landler_small.dds"
+		}
+	}
+	corps_commander = {
+		traits = { politically_connected offensive_doctrine }
+		skill = 3
+		attack_skill = 2
+		defense_skill = 1
+		planning_skill = 2
+		logistics_skill = 2
+	}
+}
 }
