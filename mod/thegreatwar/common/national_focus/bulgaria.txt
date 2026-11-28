@@ -215,6 +215,38 @@ focus_tree = {
 		}
 	}
 	focus = {
+		id = BUL_ww1_fund_higher_education
+		icon = GFX_focus_generic_university_1
+		cost = 10
+
+		prerequisite = {
+			focus = BUL_ww1_judicial_reforms
+		}
+		mutually_exclusive = {
+			focus = BUL_ww1_establish_rural_schools
+		}
+
+		x = 2
+		y = 1
+		relative_position_id = BUL_ww1_judicial_reforms
+
+		completion_reward = {
+			add_research_slot = 1
+			add_timed_idea = {
+				idea = BUL_ww1_university_grants_ns
+				days = 360
+			}
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+
+		search_filters = {
+			FOCUS_FILTER_HISTORICAL FOCUS_FILTER_RESEARCH
+		}
+	}
+	focus = {
 		id = BUL_ww1_make_bulgaria_healthy
 		icon = GFX_goal_FIN_promote_the_red_cross
 		cost = 5
@@ -223,8 +255,8 @@ focus_tree = {
 			focus = BUL_ww1_judicial_reforms
 		}
 
-		x = 2
-		y = 1
+		x = 1
+		y = 2
 		relative_position_id = BUL_ww1_judicial_reforms
 
 		completion_reward = {
@@ -360,7 +392,39 @@ focus_tree = {
 		}
 
 		search_filters = {
-			FOCUS_FILTER_HISTORICAL FOCUS_FILTER_STABILITY FOCUS_FILTER_POLITICAL
+			FOCUS_FILTER_STABILITY FOCUS_FILTER_POLITICAL
+		}
+	}
+	focus = {
+		id = BUL_ww1_establish_rural_schools
+		icon = GFX_goal_KTG_Educate_natives
+		cost = 10
+
+		prerequisite = {
+			focus = BUL_ww1_cut_the_red_tape
+		}
+		mutually_exclusive = {
+			focus = BUL_ww1_fund_higher_education
+		}
+
+		x = -2
+		y = 1
+		relative_position_id = BUL_ww1_cut_the_red_tape
+
+		completion_reward = {
+			add_research_slot = 1
+			add_timed_idea = {
+				idea = BUL_ww1_rural_school_initiative_ns
+				days = 720
+			}
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+
+		search_filters = {
+			FOCUS_FILTER_STABILITY FOCUS_FILTER_RESEARCH
 		}
 	}
 	###########################################################################################################################
