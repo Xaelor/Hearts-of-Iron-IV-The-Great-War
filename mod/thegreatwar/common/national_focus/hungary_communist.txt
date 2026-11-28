@@ -718,6 +718,9 @@ focus_tree = {
 					id = -1
 				}
 			}
+			remove_ideas = {
+				RUS_political_deadlock_3
+			}
 		}
 	}
 
@@ -742,7 +745,7 @@ focus_tree = {
 		}
 	}
 
-	focus = {
+		focus = {
 		id = HSR_disband_red_guard
 		icon = GFX_focus_spr_crush_the_revolution
 		relative_position_id = HSR_social_democracy
@@ -755,11 +758,20 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			add_stability = 0.15
+			add_stability = 0.10
+			add_war_support = 0.05
 			add_political_power = 150
+
+			if = {
+				limit = { has_character = HSR_jozsef_cserny }
+				retire_character = HSR_jozsef_cserny
+			}
+			if = {
+				limit = { has_character = HSR_tibor_szamuely }
+				retire_character = HSR_tibor_szamuely
+			}
 		}
 	}
-
 	focus = {
 		id = HSR_aid_from_sov
 		icon = GFX_focus_PRC_a_modern_army
@@ -809,6 +821,10 @@ focus_tree = {
 
 			HUN = {
 				add_political_power = 100
+				add_popularity = {
+				ideology = communism
+				popularity = 0.05
+			}
 			}
 
 			add_stability = -0.05

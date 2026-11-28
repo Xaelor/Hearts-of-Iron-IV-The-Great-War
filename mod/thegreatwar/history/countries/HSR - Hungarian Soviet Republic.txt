@@ -78,7 +78,8 @@ recruit_character = HSR_mihaly_karolyi
 recruit_character = HSR_aurel_stromfeld
 recruit_character = HSR_jeno_landler
 recruit_character = HSR_jozsef_cserny
-
+recruit_character = HSR_tibor_szamuely
+activate_advisor = HSR_tibor_szamuely
 
 1919.1.1 = {
 	# The Hungarian Republic supported by Romania is taking back the control over Hungarian Soviet Republic

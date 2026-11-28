@@ -89,7 +89,7 @@ fleet = {
 	
 	division= { 
 			name = "2. Brigazi Calarasi"
-			location = 3645 # Craiova
+			location = 3730 #east hungary
 			division_template="Cavalry Division"
 			start_experience_factor = 0.1
 			}

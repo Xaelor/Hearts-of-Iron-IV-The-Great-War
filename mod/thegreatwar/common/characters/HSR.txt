@@ -119,4 +119,21 @@ characters = {
 			logistics_skill = 2
 		}
 	}
+	HSR_tibor_szamuely = {
+		name = HSR_tibor_szamuely
+		portraits = {
+			civilian = {
+				small = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_tibor_szamuely_small.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = HSR_tibor_szamuely
+			traits = {
+				prince_of_terror
+			}
+			cost = 100
+			can_be_fired = no
+		}
+	}
 }
