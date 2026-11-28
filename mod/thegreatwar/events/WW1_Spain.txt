@@ -14,3 +14,23 @@ news_event = {
 		retire_character = SPR_basilio_augustin
 	}
 }
+
+# American Policy
+country_event = {
+	id = ww1_spain.2
+	title = ww1_spain.2.title
+	desc = ww1_spain.2.desc
+	picture = GFX_report_event_PLACEHOLDER
+
+	is_triggered_only = yes
+
+	option = {
+		name = ww1_spain.2.a
+		unlock_national_focus = SPR_ww1_
+	}
+
+	option = {
+		name = ww1_spain.2.b
+		unlock_national_focus = SPR_ww1_
+	}
+}

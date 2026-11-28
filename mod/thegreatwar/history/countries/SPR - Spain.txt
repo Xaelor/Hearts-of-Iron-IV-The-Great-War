@@ -126,6 +126,8 @@ set_convoys = 150
 		#SPR_ww1_idea_semanatragica
 	}
 
+	unlock_national_focus = SPR_ww1_our_place_in_the_world
+
 	add_dynamic_modifier = { modifier = SPR_ww1_the_spanish_economy_ns }
 	set_variable = { SPR_ww1_the_spanish_economy_consumer_goods_factor = 0.1 } # Plan Agricola / Regional Investments
 	set_variable = { SPR_ww1_the_spanish_economy_production_factory_max_efficiency_factor = -0.1 }

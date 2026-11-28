@@ -392,13 +392,208 @@ focus_tree = {
 			base = 10
 		}
 	}
+	#### DIPLOMACY ####
+	focus = {
+		id = SPR_ww1_our_place_in_the_world
+		icon = GFX_goal_foreign_diplomacy
+
+		cost = 0
+		x = 18
+		y = 0
+
+		completion_reward = {
+		}
+
+		search_filters = {
+			FOCUS_FILTER_HISTORICAL
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+	}
+	focus = {
+		id = SPR_ww1_american_policy
+		icon = GFX_focus_BRA_north_and_south_america
+
+		prerequisite = { focus = SPR_ww1_our_place_in_the_world }
+
+		cost = 5
+		x = -4
+		y = 1
+		relative_position_id = SPR_ww1_our_place_in_the_world
+
+		completion_reward = {
+			country_event = ww1_spain.2
+		}
+
+		search_filters = {
+			FOCUS_FILTER_HISTORICAL FOCUS_FILTER_DIPLOMATIC
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+	}
+	focus = {
+		id = SPR_ww1_reconciliation
+		icon = GFX_goal_generic_improve_relations
+
+		prerequisite = { focus = SPR_ww1_american_policy }
+		mutually_exclusive = { focus = SPR_ww1_revenge }
+
+		cost = 5
+		x = -2
+		y = 1
+		relative_position_id = SPR_ww1_american_policy
+
+		available = {
+			hidden_trigger = {
+				always = no
+			}
+		}
+
+		completion_reward = {
+		}
+
+		search_filters = {
+			FOCUS_FILTER_HISTORICAL FOCUS_FILTER_COMPLETED_BY_EVENT
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+	}
+	focus = {
+		id = SPR_ww1_heal_the_wounds
+		icon = GFX_focus_generic_diplomatic_treaty
+
+		prerequisite = { focus = SPR_ww1_reconciliation }
+
+		cost = 5
+		x = 0
+		y = 1
+		relative_position_id = SPR_ww1_reconciliation
+
+		completion_reward = {
+			add_opinion_modifier = {
+				target = MEX
+				modifier = lider.2
+			}
+			add_opinion_modifier = {
+				target = VEN
+				modifier = lider.2
+			}
+			add_opinion_modifier = {
+				target = HAI
+				modifier = lider.2
+			}
+			add_opinion_modifier = {
+				target = DOM
+				modifier = lider.2
+			}
+			add_opinion_modifier = {
+				target = HON
+				modifier = lider.2
+			}
+			add_opinion_modifier = {
+				target = GUA
+				modifier = lider.2
+			}
+			add_opinion_modifier = {
+				target = ELS
+				modifier = lider.2
+			}
+			add_opinion_modifier = {
+				target = NIC
+				modifier = lider.2
+			}
+			add_opinion_modifier = {
+				target = COS
+				modifier = lider.2
+			}
+			add_opinion_modifier = {
+				target = PAN
+				modifier = lider.2
+			}
+			add_opinion_modifier = {
+				target = COL
+				modifier = lider.2
+			}
+			add_opinion_modifier = {
+				target = PRU
+				modifier = lider.2
+			}
+			add_opinion_modifier = {
+				target = ECU
+				modifier = lider.2
+			}
+			add_opinion_modifier = {
+				target = URG
+				modifier = lider.2
+			}
+			add_opinion_modifier = {
+				target = PAR
+				modifier = lider.2
+			}
+			add_opinion_modifier = {
+				target = CHL
+				modifier = lider.2
+			}
+			add_opinion_modifier = {
+				target = BOL
+				modifier = lider.2
+			}
+			add_opinion_modifier = {
+				target = ARG
+				modifier = lider.2
+			}
+		}
+
+		search_filters = {
+			FOCUS_FILTER_HISTORICAL FOCUS_FILTER_DIPLOMATIC
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+	}
+	focus = {
+		id = SPR_ww1_revenge
+		icon = GFX_focus_por_recover_latin_america
+
+		prerequisite = { focus = SPR_ww1_american_policy }
+		mutually_exclusive = { focus = SPR_ww1_reconciliation }
+
+		cost = 5
+		x = 2
+		y = 1
+		relative_position_id = SPR_ww1_american_policy
+
+		available = {
+			hidden_trigger = {
+				always = no
+			}
+		}
+
+		completion_reward = {
+		}
+
+		search_filters = {
+			FOCUS_FILTER_COMPLETED_BY_EVENT
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+	}
 	#### ECONOMY ####
 	focus = {
 		id = SPR_ww1_plan_agricola
 		icon = GFX_focus_generic_modernizing_agriculture
 
 		cost = 10
-		x = 20
+		x = 33
 		y = 0
 
 		completion_reward = {
@@ -952,7 +1147,7 @@ focus_tree = {
 		}
 
 		search_filters = {
-			FOCUS_FILTER_HISTORICAL FOCUS_FILTER_COMPLETED_BY_EVENT
+			FOCUS_FILTER_COMPLETED_BY_EVENT
 		}
 
 		ai_will_do = {

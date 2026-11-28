@@ -32,6 +32,17 @@
  SPR_ww1_launch_the_revolution: "Launch the Revolution"
  SPR_ww1_launch_the_revolution_desc: ""
 
+ SPR_ww1_our_place_in_the_world: "Our Place in the World"
+ SPR_ww1_our_place_in_the_world_desc: ""
+ SPR_ww1_american_policy: "American Policy"
+ SPR_ww1_american_policy_desc: ""
+ SPR_ww1_reconciliation: "Reconciliation"
+ SPR_ww1_reconciliation_desc: ""
+ SPR_ww1_heal_the_wounds: "Heal the Wounds"
+ SPR_ww1_heal_the_wounds_desc: ""
+ SPR_ww1_revenge: "Revenge"
+ SPR_ww1_revenge_desc: ""
+
  SPR_ww1_plan_agricola: "Plan Agricola"
  SPR_ww1_plan_agricola_desc: "Very little has changed in the Spanish countryside since the Reconquista. Obsolete tools, obsolete practices, and land ownership laws that just make things even worse. Fortunately, Plan Agricola has been laid out which seeks to address all of these deficiencies, which will hopefully get our farmers on track to modern times."
  SPR_ww1_regional_investments: "Regional Investments"
@@ -69,6 +80,10 @@
  ww1_spain.1.title: "Death of $SPR_basilio_augustin$"
  ww1_spain.1.desc: ""
  ww1_spain.1.a: "Rest In Peace..."
+ ww1_spain.2.title: "Policy Towards Latin America"
+ ww1_spain.2.desc: ""
+ ww1_spain.2.a: "Reconciliation..."
+ ww1_spain.2.b: "Revenge..."
 #Flags
  SPR_communist_hflg: "Communist"
  SPR_ww1_tackle_the_unions_cflg: "Has completed focus §Y$SPR_ww1_tackle_the_unions$§!"

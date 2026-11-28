@@ -195,4 +195,9 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/kr_import/generic_purge_bureaucracy.png"
 	}
 
+	spriteType = {
+		name = "GFX_goal_foreign_diplomacy"
+		texturefile = "gfx/interface/goals/kr_import/foreign_diplomacy.png"
+	}
+
 }
