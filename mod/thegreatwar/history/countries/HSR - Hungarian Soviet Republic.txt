@@ -56,7 +56,6 @@ add_ideas = {
 	ww1_revolutionary_republic
 	HSR_economic_blockade_1
 	HSR_millitary_disaster_1
-
     HSR_banned_press
     HSR_banned_religion
     HSR_economy_1
@@ -76,6 +75,9 @@ add_timed_idea = {
 recruit_character = HSR_Bela_Kun
 recruit_character = HSR_vilmos_bohm
 recruit_character = HSR_mihaly_karolyi
+recruit_character = HSR_aurel_stromfeld
+recruit_character = HSR_jeno_landler
+recruit_character = HSR_jozsef_cserny
 
 
 1919.1.1 = {

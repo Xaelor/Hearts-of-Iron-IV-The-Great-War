@@ -102,4 +102,21 @@ characters = {
 		logistics_skill = 2
 	}
 }
+	HSR_jozsef_cserny = {
+		name = HSR_jozsef_cserny
+		portraits = {
+			army = {
+				large = "gfx/hoi4tgw_portraits/HSR/generals/HSR_jozsef_cserny.dds"
+				small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_jozsef_cserny_small.dds"
+			}
+		}
+		corps_commander = {
+			traits = { brave_soldier }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
 }

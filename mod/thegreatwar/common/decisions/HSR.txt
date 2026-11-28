@@ -246,18 +246,18 @@ HSR_nationalize_state_westbanat = {
 		base = 1
 	}
 }
-	HSR_hire_vilmos_bohm = {
-		icon = GFX_decision_generic_political_discourse
+HSR_hire_vilmos_bohm = {
+icon = GFX_decision_generic_political_discourse
 
 		allowed = {
 			original_tag = HSR
 		}
-
 		cost = 0
 		fire_only_once = yes
 
 		complete_effect = {
-			activate_advisor = HSR_vilmos_bohm_army_chief
+			recruit_character = HSR_vilmos_bohm
+			activate_advisor = HSR_vilmos_bohm
 
 			add_popularity = {
 				ideology = democratic
@@ -269,4 +269,3 @@ HSR_nationalize_state_westbanat = {
 			base = 1
 		}
 	}
-}
