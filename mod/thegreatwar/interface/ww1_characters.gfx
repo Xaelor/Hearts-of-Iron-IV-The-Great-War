@@ -4,8 +4,6 @@ spriteTypes = {
 	spriteType = { name = "GFX_Portrait_AFG_amanullah_khan" texturefile = "gfx/hoi4tgw_portraits/AFG/army_generals/AFG_amanullah_khan.dds" }
 	spriteType = { name = "GFX_Portrait_AFG_nadir_shah_mohamad" texturefile = "gfx/hoi4tgw_portraits/AFG/army_generals/AFG_nadir_khan.dds" }
 	spriteType = { name = "GFX_Portrait_AFG_muhammad_gul_mohmand" texturefile = "gfx/hoi4tgw_portraits/AFG/army_generals/AFG_muhammad_gul_mohmand.dds" }
-	spriteType = { name = "GFX_Portrait_AFG_ali_ahmad_khan" texturefile = "gfx/hoi4tgw_portraits/AFG/army_generals/AFG_ali_ahmad_khan.dds" }
-	spriteType = { name = "GFX_Portrait_AFG_kohandil_aziz" texturefile = "gfx/leaders/SAU/Portrait_Arabia_Generic_2.dds" }
 	# ALB
 	spriteType = { name = "GFX_Portrait_ALB_esat_toptani" texturefile = "gfx/hoi4tgw_portraits/ALB/country_leaders/ALB_esat_toptani.dds" }
 	spriteType = { name = "GFX_Portrait_ALB_ahmed_izzet" texturefile = "gfx/hoi4tgw_portraits/ALB/country_leaders/ALB_ahmed_izzet.dds" }
@@ -112,17 +110,20 @@ spriteTypes = {
 	# BUK
 	spriteType = { name = "GFX_Portrait_BUK_sayyid_alim_khan" texturefile = "gfx/hoi4tgw_portraits/BUK/country_leaders/BUK_sayyid_alim_khan.dds" }	
 	# BUL
-	spriteType = { name = "GFX_Portrait_BUL_rashko_serafimov" texturefile = "gfx/hoi4tgw_portraits/BUL/navy_admirals/BUL_serafimov.dds" }
+	spriteType = { name = "GFX_Portrait_BUL_ferdinand_i" texturefile = "gfx/hoi4tgw_portraits/BUL/country_leaders/BUL_ferdinand_i.dds" }
+	spriteType = { name = "GFX_Portrait_BUL_boris_iii" texturefile = "gfx/hoi4tgw_portraits/BUL/country_leaders/BUL_boris_iii.dds" }
+	spriteType = { name = "GFX_Portrait_BUL_rashko_serafimov" texturefile = "gfx/hoi4tgw_portraits/BUL/navy_admirals/BUL_rashko_serafimov.dds" }
 	spriteType = { name = "GFX_Portrait_BUL_aleksandar_stamboliyski" texturefile = "gfx/hoi4tgw_portraits/BUL/country_leaders/BUL_aleksandar_stamboliyski.dds" }
 	spriteType = { name = "GFX_Portrait_BUL_dimitar_blagoev" texturefile = "gfx/hoi4tgw_portraits/BUL/country_leaders/BUL_dimitar_blagoev.dds" }
-	spriteType = { name = "GFX_Portrait_BUL_ferdinand_i" texturefile = "gfx/hoi4tgw_portraits/BUL/country_leaders/BUL_ferdinand_i.dds" }
+	spriteType = { name = "GFX_Portrait_BUL_aleksandar_malinov" texturefile = "gfx/hoi4tgw_portraits/BUL/country_leaders/BUL_aleksandar_malinov.dds" }
+	spriteType = { name = "GFX_Portrait_BUL_ivan_evstratiev_geshov" texturefile = "gfx/hoi4tgw_portraits/BUL/country_leaders/BUL_ivan_evstratiev_geshov.dds" }
+	spriteType = { name = "GFX_Portrait_BUL_vasil_radoslavov" texturefile = "gfx/hoi4tgw_portraits/BUL/country_leaders/BUL_vasil_radoslavov.dds" }
 	spriteType = { name = "GFX_Portrait_BUL_vladimir_vazov" texturefile = "gfx/hoi4tgw_portraits/BUL/army_generals/BUL_Vladimir_Vazov.dds" }
-	spriteType = { name = "GFX_Portrait_BUL_Ivan_Lukov" texturefile = "gfx/hoi4tgw_portraits/BUL/army_generals/BUL_Ivan_Lukov.dds" }
-	spriteType = { name = "GFX_Portrait_BUL_Ivan_Kolev" texturefile = "gfx/hoi4tgw_portraits/BUL/army_generals/BUL_Ivan_Kolev.dds" }
-	spriteType = { name = "GFX_Portrait_BUL_fichev" texturefile = "gfx/hoi4tgw_portraits/BUL/army_generals/BUL_fichev.dds" }
-	spriteType = { name = "GFX_Portrait_BUL_dimitar_dobrev" texturefile = "gfx/hoi4tgw_portraits/BUL/navy_admirals/BUL_dobrev.dds" }
-	spriteType = { name = "GFX_Portrait_BUL_Nikola_Zhekov" texturefile = "gfx/hoi4tgw_portraits/BUL/army_generals/BUL_Nikola_Zhekov.dds" }
-	spriteType = { name = "GFX_Portrait_BUL_boris_iii" texturefile = "gfx/hoi4tgw_portraits/BUL/country_leaders/BUL_boris_iii.dds" }
+	spriteType = { name = "GFX_Portrait_BUL_ivan_lukov" texturefile = "gfx/hoi4tgw_portraits/BUL/army_generals/BUL_ivan_lukov.dds" }
+	spriteType = { name = "GFX_Portrait_BUL_ivan_kolev" texturefile = "gfx/hoi4tgw_portraits/BUL/army_generals/BUL_ivan_kolev.dds" }
+	spriteType = { name = "GFX_Portrait_BUL_ivan_fichev" texturefile = "gfx/hoi4tgw_portraits/BUL/army_generals/BUL_ivan_fichev.dds" }
+	spriteType = { name = "GFX_Portrait_BUL_dimitar_dobrev" texturefile = "gfx/hoi4tgw_portraits/BUL/navy_admirals/BUL_dimitar_dobrev.dds" }
+	spriteType = { name = "GFX_Portrait_BUL_nikola_zhekov" texturefile = "gfx/hoi4tgw_portraits/BUL/army_generals/BUL_nikola_zhekov.dds" }
 	# CAN
 	spriteType = { name = "GFX_Portrait_CAN_albert_grey" texturefile = "gfx/hoi4tgw_portraits/CAN/country_leaders/CAN_albert_grey.png" }
 	spriteType = { name = "GFX_Portrait_CAN_robert_borden" texturefile = "gfx/hoi4tgw_portraits/CAN/country_leaders/CAN_robert_borden.png" }
@@ -951,6 +952,8 @@ spriteTypes = {
 	spriteType = { name = "GFX_Portrait_SWI_von_wattenwyl" texturefile = "gfx/generals/SWI_von_wattenwyl.dds" }
 	spriteType = { name = "GFX_Portrait_SWI_weber" texturefile = "gfx/generals/SWI_weber.dds" }
 	spriteType = { name = "GFX_Portrait_SWI_wildbolz" texturefile = "gfx/generals/SWI_wildbolz.dds" }
+	# SYR
+	spriteType = { name = "GFX_Portrait_SYR_faisal_i" texturefile = "gfx/hoi4tgw_portraits/SYR/country_leaders/SYR_faisal_i.dds" }
 	# TIB
 	spriteType = { name = "GFX_Portrait_TIB_dalai_lama_thubten_gyatso" texturefile = "gfx/hoi4tgw_portraits/TIB/country_leaders/TIB_dalai_lama_thubten_gyatso.dds" }
 	spriteType = { name = "GFX_Portrait_TIB_tethong" texturefile = "gfx/hoi4tgw_portraits/TIB/army_generals/TIB_tethong.dds" }
@@ -977,7 +980,9 @@ spriteTypes = {
 	spriteType = { name = "GFX_Portrait_TUR_mehmed_vi" texturefile = "gfx/hoi4tgw_portraits/TUR/country_leaders/TUR_mehmed_vi.dds" }
 	spriteType = { name = "GFX_Portrait_TUR_mustafa_kemal" texturefile = "gfx/hoi4tgw_portraits/TUR/country_leaders/TUR_mustafa_kemal.dds" }
 	spriteType = { name = "GFX_Portrait_TUR_mehmed_v" texturefile = "gfx/hoi4tgw_portraits/TUR/country_leaders/TUR_mehmed_v.dds" }
+	spriteType = { name = "GFX_Portrait_TUR_abdulmejid_ii" texturefile = "gfx/hoi4tgw_portraits/TUR/country_leaders/TUR_Abdulmejid_II.dds" }
 	spriteType = { name = "GFX_Portrait_TUR_ibrahim_hakki_pasha" texturefile = "gfx/hoi4tgw_portraits/TUR/country_leaders/TUR_ibrahim_hakki_pasha.dds" }
+	spriteType = { name = "GFX_Portrait_TUR_refik_nevzat" texturefile = "gfx/hoi4tgw_portraits/TUR/country_leaders/TUR_Abdulmejid_II.dds" }
 	spriteType = { name = "GFX_Portrait_TUR_damat_ferid_pasha" texturefile = "gfx/hoi4tgw_portraits/TUR/country_leaders/TUR_damat_ferid_pasha.dds" }
 	spriteType = { name = "GFX_Portrait_TUR_Liman_von_Sanders" texturefile = "gfx/hoi4tgw_portraits/TUR/army_generals/GER_von_Snaders.dds" }
 	spriteType = { name = "GFX_Portrait_TUR_Enver" texturefile = "gfx/hoi4tgw_portraits/TUR/army_generals/TUR_Enver.dds" }
