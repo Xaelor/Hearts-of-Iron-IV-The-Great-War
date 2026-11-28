@@ -3967,7 +3967,6 @@ focus_tree = {
 		id = TUR_ww1_develop_ottoman_guns
 		icon = GFX_goal_generic_small_arms
 		prerequisite = { focus = TUR_ww1_promote_junior_officers }
-		mutually_exclusive = { focus = TUR_ww1_stick_to_western_guns }
 		completion_reward = {
 			add_tech_bonus = {
 				name = infantry_weapons_bonus
@@ -4473,7 +4472,9 @@ focus_tree = {
 		icon = GFX_focus_generic_refit_civilian_ships
 		prerequisite = { focus = TUR_ww1_naval_effort }
 		completion_reward = {
-			
+			ENG = {
+			    country_event = { id = ww1_ottoman.65 hours = 16 }
+			}
 		}
 		ai_will_do = {
 			factor = 0

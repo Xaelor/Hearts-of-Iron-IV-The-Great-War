@@ -1157,7 +1157,7 @@ country_event = {
 	}
 }
 
-#Ottomans Buys Germans Ships of Goben and Breslau
+#Ottomans Allow the Germans Ships of Goben and Breslau
 country_event = {
 	id = ww1_ottoman.51
 	title = ww1_ottoman.51.t
@@ -1180,7 +1180,10 @@ country_event = {
 		name = ww1_ottoman.51.a
 		ai_chance = { base = 100 }
 		set_global_flag = ottomans_bought_german_ships_gflg
-		#Needs two light cruisers named Yavuz and Midilli
+		custom_effect_tooltip = TUR_goben_and_breslau_tt
+		hidden_effect = {
+		    load_oob = TUR_goben_and_breslau
+		}
 	}
 	option =  {
 		name = ww1_ottoman.51.b
@@ -1511,5 +1514,117 @@ country_event = {
 			transfer_state = 855
 			transfer_state = 679
 		}
+	}
+}
+
+#Ordering Ships from Britain(to ENG)
+country_event = {
+	id = ww1_ottoman.65
+	title = ww1_ottoman.65.t
+	desc = ww1_ottoman.65.d
+	picture = GFX_report_event_tur_soviets
+
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option =  {
+		name = ww1_ottoman.65.a
+		ai_chance = { base = 100 }
+		TUR = {
+			country_event = { id = ww1_ottoman.66 hours = 16 }
+		}
+	}
+	
+	option =  {
+		name = ww1_ottoman.65.b
+		ai_chance = { base = 0 }
+		TUR = {
+			country_event = { id = ww1_ottoman.67 hours = 16 }
+		}
+	}
+}
+
+#Ordering Ships from Britain(Accepted)
+country_event = {
+	id = ww1_ottoman.66
+	title = ww1_ottoman.66.t
+	desc = ww1_ottoman.66.d
+	picture = GFX_report_event_tur_soviets
+
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option =  {
+		name = ww1_ottoman.66.a
+		ai_chance = { base = 100 }
+		unlock_decision_tooltip = TUR_british_ships_timer
+		set_country_flag = ordered_british_ships_cflg
+	}
+}
+
+#Ordering Ships from Britain(Rejected)
+country_event = {
+	id = ww1_ottoman.67
+	title = ww1_ottoman.67.t
+	desc = ww1_ottoman.67.d
+	picture = GFX_report_event_tur_soviets
+
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option =  {
+		name = ww1_ottoman.67.a
+		ai_chance = { base = 100 }
+	}
+}
+
+#Event Asking Britain if they want to seize the ships after they constructed it(to ENG)
+country_event = {
+	id = ww1_ottoman.68
+	title = ww1_ottoman.68.t
+	desc = ww1_ottoman.68.d
+	picture = GFX_report_event_tur_soviets
+
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option =  {
+		name = ww1_ottoman.68.a
+		ai_chance = { base = 100 }
+		TUR = {
+			country_event = { id = ww1_ottoman.69 hours = 24 }
+		}
+	}
+	
+	option =  {
+		name = ww1_ottoman.68.b
+		ai_chance = { base = 0 }
+		hidden_effect = {
+		    TUR = {
+		        load_oob = 
+		    }
+		}
+	}
+}
+
+#Britain Seizes the Ships
+country_event = {
+	id = ww1_ottoman.69
+	title = ww1_ottoman.69.t
+	desc = ww1_ottoman.69.d
+	picture = GFX_report_event_tur_soviets
+
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option =  {
+		name = ww1_ottoman.69.a
+		ai_chance = { base = 100 }
+		add_stability = -0.05
+		add_political_power = -50
+		add_opinion_modifier = {
+		    target = ENG
+		    modifier = HOI4TGW_Opinion_hostile_diplomatic_relations
+		}   
 	}
 }
