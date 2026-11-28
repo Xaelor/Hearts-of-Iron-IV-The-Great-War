@@ -232,6 +232,7 @@ focus_tree = {
 
 		completion_reward = {
 			add_research_slot = 1
+			custom_effect_tooltip = generic_skip_one_line_tt
 			add_timed_idea = {
 				idea = BUL_ww1_university_grants_ns
 				days = 360
@@ -413,6 +414,7 @@ focus_tree = {
 
 		completion_reward = {
 			add_research_slot = 1
+			custom_effect_tooltip = generic_skip_one_line_tt
 			add_timed_idea = {
 				idea = BUL_ww1_rural_school_initiative_ns
 				days = 720
