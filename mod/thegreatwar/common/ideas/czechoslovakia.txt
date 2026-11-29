@@ -1,0 +1,19 @@
+ideas = {
+
+	country = {
+
+		CZE_newbornarmy = {
+			picture = chi_army_corruption
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				army_defence_factor = -0.15
+			}
+		}
+
+	}
+
+}
