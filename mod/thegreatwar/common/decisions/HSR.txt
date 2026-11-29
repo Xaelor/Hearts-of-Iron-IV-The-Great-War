@@ -223,8 +223,8 @@ HSR_home_defense = {
 		}
 	}
 
-HSR_hire_vilmos_bohm = {
-icon = GFX_decision_generic_political_discourse
+	HSR_hire_vilmos_bohm = {
+		icon = GFX_decision_generic_political_discourse
 
 		allowed = {
 			original_tag = HSR
