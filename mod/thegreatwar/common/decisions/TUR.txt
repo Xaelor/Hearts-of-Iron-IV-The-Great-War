@@ -56,6 +56,73 @@ foreign_affairs = {
 			}
 		}
 	}
+	
+	TUR_british_ships_timer = {
+
+		icon = GFX_decision_generic_train
+
+		priority = 2
+
+		allowed = {
+			OR = {
+				original_tag = TUR
+				original_tag = GER
+			}
+		}
+
+		days_mission_timeout = 1440
+		is_good = no
+
+		visible = {
+			foreign_affairs_sick_man_of_europe_visible = yes
+		}
+
+		activation = {
+			has_country_flag = ordered_british_ships_cflg
+		}
+
+		fire_only_once = yes
+
+		available = {
+			always = no
+		}
+
+		ai_will_do = {
+		}
+
+		visible = {
+			has_country_flag = ordered_british_ships_cflg
+		}
+
+		cancel_trigger = {
+			has_war_with = ENG
+		}
+		
+		cancel_effect = {
+		    remove_ideas = {
+			    TUR_ship_purchase_ns
+			}
+		}
+		
+		complete_effect = {
+		    add_timed_idea = {
+			    idea = TUR_ship_purchase_ns
+				days = 100
+			}
+		}
+
+		timeout_effect = {
+		    remove_ideas = {
+			    TUR_ship_purchase_ns
+			}
+			custom_trigger_tooltip = TUR_british_ships_have_constructed_tt
+			hidden_effect = {
+			    ENG = {
+			        country_event = { id = ww1_ottoman.68 }
+		        }
+			}
+		}
+	}
 
 	TUR_build_support_for_the_sultan = {
 
