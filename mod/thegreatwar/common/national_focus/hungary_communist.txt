@@ -361,7 +361,7 @@ focus_tree = {
 
 		completion_reward = {
 			country_event = {
-				id = int_communist_hungary.3
+				id = int_communist_hungary.4
 			}
 
 			add_war_support = 0.05
@@ -381,7 +381,7 @@ focus_tree = {
 
 		completion_reward = {
 			country_event = {
-				id = hsr_event.south_problem
+				id = int_communist_hungary.7
 			}
 
 			add_war_support = 0.05

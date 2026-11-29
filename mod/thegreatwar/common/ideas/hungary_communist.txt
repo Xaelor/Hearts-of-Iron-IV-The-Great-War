@@ -329,19 +329,10 @@ CZE_newbornarmy = {
 			}
 		}
 	}
+HSR_front_collapse = {                
+	picture = generic_army_problems
 
-	army_chief = {
-		HSR_bohm_army_chief_idea = {
-			picture = generic_army_chief_organizational_1
-			allowed = {
-				original_tag = HSR
-			}
-			cost = 100
-			removal_cost = -1
-
-			traits = {
-				army_chief_organizational_1
-			}
-		}
+	modifier = {
+		army_org_factor = -0.80
 	}
 }

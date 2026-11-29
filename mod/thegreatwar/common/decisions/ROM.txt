@@ -64,12 +64,12 @@ foreign_affairs = {
 				}
 			}
 			HSR = {
-				country_event = { id = hsr_event.901 }
+				country_event = { id = hsr_event.11 }
 			}
 		}
 
 		ai_will_do = {
-			base = 0
+			base = 100
 		}
 	}
 }
