@@ -38,7 +38,7 @@ HSR_home_defense = {
 			}
 		}
 
-		cost = 1
+		cost = 10
 		fire_only_once = yes
 
 		complete_effect = {
@@ -223,10 +223,6 @@ HSR_home_defense = {
 		}
 	}
 
-	ai_will_do = {
-		base = 1
-	}
-}
 HSR_hire_vilmos_bohm = {
 icon = GFX_decision_generic_political_discourse
 
@@ -250,3 +246,4 @@ icon = GFX_decision_generic_political_discourse
 			base = 1
 		}
 	}
+}

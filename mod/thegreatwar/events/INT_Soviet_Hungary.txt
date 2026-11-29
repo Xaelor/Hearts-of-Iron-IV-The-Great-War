@@ -18,13 +18,15 @@ country_event = {
 		AUS = {
 			transfer_state = 975
 		}
+		ai_chance = {
+			base = 100
+		}
+		
 	}
 
 	option = {
 		name = int_communist_hungary.1.b
 		add_ideas = HSR_economic_blockade_0
-		name = int_communist_hungary.1.b
-		add_ideas = HSR_economic_blockade_1
 	}
 }
 

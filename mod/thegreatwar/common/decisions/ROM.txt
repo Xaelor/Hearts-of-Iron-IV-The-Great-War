@@ -36,4 +36,40 @@ foreign_affairs = {
 			}
 		}
 	}
+
+	ROM_sabotage_hsr_factory = {
+		icon = GFX_decision_generic_attack
+
+		allowed = {
+			original_tag = ROM
+		}
+
+		visible = {
+			date > 1919.1.1
+			HSR = { exists = yes }
+		}
+
+		available = {
+			43 = { is_owned_by = HSR }
+		}
+
+		cost = 25
+		days_re_enable = 50
+
+		complete_effect = {
+			43 = {
+				damage_building = {
+					type = arms_factory
+					damage = 2
+				}
+			}
+			HSR = {
+				country_event = { id = hsr_event.901 }
+			}
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+	}
 }

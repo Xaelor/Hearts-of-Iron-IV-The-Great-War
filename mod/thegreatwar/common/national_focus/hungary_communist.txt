@@ -17,7 +17,9 @@ focus_tree = {
 		cost = 1
 
 		completion_reward = {
-			country_event = int_communist_hungary.3
+			country_event = {
+				id = int_communist_hungary.3
+			}
 
 			add_war_support = 0.01
 			add_stability = 0.01
@@ -358,7 +360,9 @@ focus_tree = {
 	}
 
 		completion_reward = {
-			country_event = int_communist_hungary.4
+			country_event = {
+				id = int_communist_hungary.3
+			}
 
 			add_war_support = 0.05
 		}
@@ -376,7 +380,9 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			country_event = int_communist_hungary.7
+			country_event = {
+				id = hsr_event.south_problem
+			}
 
 			add_war_support = 0.05
 		}
@@ -530,7 +536,9 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			country_event = int_communist_hungary.2
+			country_event = {
+				id = int_communist_hungary.2
+			}
 		}
 	}
 
@@ -1102,7 +1110,7 @@ focus_tree = {
 			add_stability = 0.035
 		}
 	}
-	focus = {
+focus = {
 		id = HSR_how_the_turn_tables
 		icon = GFX_focus_generic_total_war
 		relative_position_id = HSR_backup
@@ -1117,246 +1125,255 @@ focus_tree = {
 			focus = HSR_alone_victor
 		}
 		available = {
-			is_neighbor_of = SOV
-		}
-		will_lead_to_war_with = CZE
-		will_lead_to_war_with = ROM
+    any_neighbor_country = {
+        tag = SOV
+    }
+	}
 		completion_reward = {
-			SOV = {
-				country_event = generic.2
-			}
+    join_faction = SOV
 
-			create_wargoal = {
-				target = CZE
-				type = annex_everything
-			}
+    declare_war_on = {
+        target = CZE
+        type = annex_everything
+    }
 
-			create_wargoal = {
-				target = ROM
-				type = annex_everything
+    declare_war_on = {
+        target = ROM
+        type = annex_everything
+    }
+	SOV = {
+		declare_war_on = {
+        target = CZE
+        type = annex_everything
+    }
+
+    declare_war_on = {
+        target = ROM
+        type = annex_everything
+    }
+}
+	}
+}
+
+focus = {
+	id = HSR_maintain_gov
+	icon = GFX_focus_generic_join_comintern
+	relative_position_id = HSR_backup
+	x = 2
+	y = 1
+	cost = 7.2
+
+	prerequisite = {
+		focus = HSR_backup
+	}
+
+	mutually_exclusive = {
+		focus = HSR_democratic_government
+	}
+
+	completion_reward = {
+		add_political_power = 100
+	}
+}
+
+focus = {
+	id = HSR_remilitarise_tisantul
+	icon = GFX_focus_HUN_kadars_hussars
+	relative_position_id = HSR_backup
+	x = 2
+	y = 2
+	cost = 7.2
+
+	prerequisite = {
+		focus = HSR_maintain_gov
+	}
+	available = {
+		has_army_manpower = {
+		size > 200000
+	}
+	}
+
+	completion_reward = {
+		add_political_power = 100
+		add_stability = 0.05
+		add_war_support = 0.10
+
+		154 = {
+			set_demilitarized_zone = no
+		}
+	}
+}
+
+focus = {
+	id = HSR_alone_victor
+	icon = GFX_focus_CZE_german_puppet
+	relative_position_id = HSR_backup
+	x = 2
+	y = 3
+	cost = 10
+
+	prerequisite = {
+		focus = HSR_remilitarise_tisantul
+	}
+
+	mutually_exclusive = {
+		focus = HSR_how_the_turn_tables
+	}
+
+	completion_reward = {
+		add_political_power = 250
+		add_stability = 0.15
+		add_war_support = 0.25
+
+		add_timed_idea = {
+			idea = HSR_total_war
+			days = 100
+		}
+
+		declare_war_on = {
+			target = ROM
+			type = annex_everything
+		}
+
+		declare_war_on = {
+			target = CZE
+			type = annex_everything
+		}
+	}
+}
+focus = {
+	id = HSR_alliance_with_soviet
+	icon = GFX_focus_generic_join_comintern
+	relative_position_id = hsr_event_south_problem
+	x = -2
+	y = 1
+	cost = 7.3
+
+	prerequisite = {
+		focus = hsr_event_south_problem
+		focus = HSR_alone_victor
+		focus = HSR_how_the_turn_tables
+	}
+
+	available = {
+		has_government = communism
+		has_civil_war = no
+
+		SOV = {
+			exists = yes
+			is_faction_leader = yes
+		}
+		NOT = { has_war_with = ROM }
+		NOT = { has_war_with = CZE }
+
+		OR = {
+			controls_state = 76
+			any_neighbor_country = {
+				original_tag = SOV
 			}
 		}
 	}
 
-	focus = {
-		id = HSR_maintain_gov
-		icon = GFX_focus_generic_join_comintern
-		relative_position_id = HSR_backup
-		x = 2
-		y = 1
-		cost = 7.2
-
-		prerequisite = {
-			focus = HSR_backup
+	completion_reward = {
+		SOV = {
+			add_to_faction = HSR
 		}
+		add_war_support = 0.05
+		add_stability = -0.025
+	}
+}
+focus = {
+	id = HSR_industrial_effort_1
+	icon = GFX_focus_generic_modernize_industry
+	relative_position_id = HSR_economic_stuff1
+	x = 8
+	y = 1
+	cost = 6.5
 
-		mutually_exclusive = {
-			focus = HSR_democratic_government
-		}
-
-		completion_reward = {
-			add_political_power = 100
-		}
+	prerequisite = {
+		focus = HSR_economic_stuff1
 	}
 
-	focus = {
-		id = HSR_remilitarise_tisantul
-		icon = GFX_focus_HUN_kadars_hussars
-		relative_position_id = HSR_backup
-		x = 2
-		y = 2
-		cost = 7.2
-
-		prerequisite = {
-			focus = HSR_maintain_gov
-		}
-		available = {
-			has_army_manpower = {
-				size > 200000
-			}
-		}
-
-		completion_reward = {
-			add_political_power = 100
-			add_stability = 0.05
-			add_war_support = 0.10
-
-			154 = {
-				set_demilitarized_zone = no
-			}
-		}
+	completion_reward = {
+	add_tech_bonus = {
+		name = HSR_industry_bonus
+		bonus = 0.5
+		uses = 3
+		category = industry
 	}
 
-	focus = {
-		id = HSR_alone_victor
-		icon = GFX_focus_CZE_german_puppet
-		relative_position_id = HSR_backup
-		x = 2
-		y = 3
-		cost = 10
-
-		prerequisite = {
-			focus = HSR_remilitarise_tisantul
-		}
-
-		mutually_exclusive = {
-			focus = HSR_how_the_turn_tables
-		}
-
-		completion_reward = {
-			add_political_power = 250
-			add_stability = 0.15
-			add_war_support = 0.25
-
-			add_timed_idea = {
-				idea = HSR_total_war
-				days = 100
-			}
-
-			declare_war_on = {
-				target = ROM
-				type = annex_everything
-			}
-
-			declare_war_on = {
-				target = CZE
-				type = annex_everything
-			}
+	974 = {
+		add_building_construction = {
+			type = fuel_silo
+			level = 1
+			instant_build = yes
 		}
 	}
-	focus = {
-		id = HSR_alliance_with_soviet
-		icon = GFX_focus_generic_join_comintern
-		relative_position_id = hsr_event_south_problem
-		x = -2
-		y = 1
-		cost = 7.3
+}
+}
+focus = {
+	id = HSR_further_invest_poor_regions
+	icon = GFX_focus_generic_industry_investment
+	relative_position_id = HSR_abolish_nationalisation
+	x = 0
+	y = 3
+	cost = 6.5
 
-		prerequisite = {
-			focus = hsr_event_south_problem
-			focus = HSR_alone_victor
-			focus = HSR_how_the_turn_tables
-		}
+	prerequisite = {
+		focus = HSR_motivatetheworkers
+	}
+	prerequisite = {
+		focus = HSR_invite_foreign_investors
+	}
 
-		available = {
-			has_government = communism
-			has_civil_war = no
+	completion_reward = {
+	add_tech_bonus = {
+		name = HSR_industry_bonus
+		bonus = 1
+		uses = 1
+		category = industry
+	}
 
-			SOV = {
-				exists = yes
-				is_faction_leader = yes
-			}
-			NOT = { has_war_with = ROM }
-			NOT = { has_war_with = CZE }
-
-			OR = {
-				controls_state = 76
-				any_neighbor_country = {
-					original_tag = SOV
-				}
-			}
-		}
-
-		completion_reward = {
-			SOV = {
-				add_to_faction = HSR
-			}
-			add_war_support = 0.05
-			add_stability = -0.025
+	974 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
 		}
 	}
-	focus = {
-		id = HSR_industrial_effort_1
-		icon = GFX_focus_generic_modernize_industry
-		relative_position_id = HSR_economic_stuff1
-		x = 8
-		y = 1
-		cost = 6.5
+	add_stability = 0.05
+	add_political_power = 50
+}
+}
+focus = {
+	id = HSR_industrial_effort_2
+	icon = GFX_focus_generic_industral_devlopment_bucket
+	relative_position_id = HSR_industrial_effort_1
+	x = 0
+	y = 1
+	cost = 6.5
 
-		prerequisite = {
-			focus = HSR_economic_stuff1
-		}
+	prerequisite = {
+		focus = HSR_industrial_effort_1
+	}
 
-		completion_reward = {
-			add_tech_bonus = {
-				name = HSR_industry_bonus
-				bonus = 0.5
-				uses = 3
-				category = industry
-			}
+	completion_reward = {
+	add_tech_bonus = {
+		name = HSR_industry_bonus
+		bonus = 0.25
+		uses = 1
+		category = industry
+	}
 
-			974 = {
-				add_building_construction = {
-					type = fuel_silo
-					level = 1
-					instant_build = yes
-				}
-			}
+	973 = {
+		add_building_construction = {
+			type = industrial_complex
+			level = 1
+			instant_build = yes
 		}
 	}
-	focus = {
-		id = HSR_further_invest_poor_regions
-		icon = GFX_focus_generic_industry_investment
-		relative_position_id = HSR_abolish_nationalisation
-		x = 0
-		y = 3
-		cost = 6.5
-
-		prerequisite = {
-			focus = HSR_motivatetheworkers
-		}
-		prerequisite = {
-			focus = HSR_invite_foreign_investors
-		}
-
-		completion_reward = {
-			add_tech_bonus = {
-				name = HSR_industry_bonus
-				bonus = 1
-				uses = 1
-				category = industry
-			}
-
-			974 = {
-				add_building_construction = {
-					type = infrastructure
-					level = 1
-					instant_build = yes
-				}
-			}
-			add_stability = 0.05
-			add_political_power = 50
-		}
-	}
-	focus = {
-		id = HSR_industrial_effort_2
-		icon = GFX_focus_generic_industral_devlopment_bucket
-		relative_position_id = HSR_industrial_effort_1
-		x = 0
-		y = 1
-		cost = 6.5
-
-		prerequisite = {
-			focus = HSR_industrial_effort_1
-		}
-
-		completion_reward = {
-			add_tech_bonus = {
-				name = HSR_industry_bonus
-				bonus = 0.25
-				uses = 1
-				category = industry
-			}
-
-			973 = {
-				add_building_construction = {
-					type = industrial_complex
-					level = 1
-					instant_build = yes
-				}
-			}
-			add_stability = 0.05
-			add_political_power = 50
-		}
-	}
+	add_stability = 0.05
+	add_political_power = 50
+}
+}
 }
