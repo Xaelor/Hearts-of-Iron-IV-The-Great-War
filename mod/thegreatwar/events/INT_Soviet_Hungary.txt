@@ -21,8 +21,7 @@ country_event = {
 	}
 
 	option = {
-
-		name = hsr_event.1.b
+		name = int_communist_hungary.1.b
 		add_ideas = HSR_economic_blockade_0
 		name = int_communist_hungary.1.b
 		add_ideas = HSR_economic_blockade_1

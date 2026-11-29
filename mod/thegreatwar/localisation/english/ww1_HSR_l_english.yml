@@ -142,3 +142,11 @@
  int_communist_hungary.10.t: "north transylvania nationalization"
  int_communist_hungary.10.d: "we can finaly nationalise north transylvania because we have 90% compliance."
  int_communist_hungary.10.a: "Cool"
+
+ hsr_event.15.t: "Entente's proposal"
+ hsr_event.15.d: "The entente powers have sent a proposal of exchange of territories: they want us to cede slovakia but in return Romanian troops assure us to leave tisantul.\n\nWe can't really trust them, but the deal seems fair for Magyarorszag."
+ hsr_event.15.a: "Of course!"
+ hsr_event.15.b: "we need firstly to romanian troops to retreat, then  we can talk."
+ hsr_event.13.t: "Romanian troops retreating"
+ hsr_event.13.d: "Not at all! The entete has tricked us to leave our positions in slovakia in exchange of.. nothing! How cowardice!"
+ hsr_event.13.a: "God damn it!"
