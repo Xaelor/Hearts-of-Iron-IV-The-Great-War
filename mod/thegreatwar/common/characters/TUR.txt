@@ -86,6 +86,35 @@ characters = {
 			id = -1
 		}
 	}
+	TUR_Shevket = {
+		name = TUR_Shevket
+		portraits = {
+			army = {
+				#small = ""
+				large = GFX_Portrait_TUR_Shevket
+			}
+			civilian = {
+				large = GFX_Portrait_TUR_Shevket
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1935.1.1.1"
+			traits = {
+			    TUR_ww1_grand_vizier
+				TUR_ww1_hero_of_the_action_army
+			}
+			id = -1
+		}
+		field_marshal = {
+			skill = 3
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = 90515
+		}
+	}
 	TUR_ismail_enver = {
 		name = TUR_ismail_enver
 		portraits = {
@@ -259,23 +288,6 @@ characters = {
 			planning_skill = 1
 			logistics_skill = 2
 			legacy_id = 90138
-		}
-	}
-	TUR_Shevket = {
-		name = TUR_Shevket
-		portraits = {
-			army = {
-				#small = ""
-				large = GFX_Portrait_TUR_Shevket
-			}
-		}
-		field_marshal = {
-			skill = 3
-			attack_skill = 3
-			defense_skill = 1
-			planning_skill = 2
-			logistics_skill = 2
-			legacy_id = 90515
 		}
 	}
 	TUR_Kolemen = {

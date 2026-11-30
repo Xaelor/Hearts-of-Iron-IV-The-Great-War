@@ -59,7 +59,7 @@ foreign_affairs = {
 	
 	TUR_british_ships_timer = {
 
-		icon = GFX_decision_generic_train
+		icon = GFX_decision_generic_merge_plant_ship
 
 		priority = 2
 
@@ -103,19 +103,12 @@ foreign_affairs = {
 			    TUR_ship_purchase_ns
 			}
 		}
-		
-		complete_effect = {
-		    add_timed_idea = {
-			    idea = TUR_ship_purchase_ns
-				days = 100
-			}
-		}
 
 		timeout_effect = {
 		    remove_ideas = {
 			    TUR_ship_purchase_ns
 			}
-			custom_trigger_tooltip = TUR_british_ships_have_constructed_tt
+			custom_effect_tooltip = TUR_british_ships_have_constructed_tt
 			hidden_effect = {
 			    ENG = {
 			        country_event = { id = ww1_ottoman.68 }

@@ -1,10 +1,16 @@
 ﻿l_english:
+ ww1_ottoman.1.t: "Albanian insurrection!"
+ ww1_ottoman.1.d: "The Albanians refused to submit to the our orders and now began a uprising Kosovo and the northern mountains. Our government we shall declare martial law and sent a military expedition to stop them further expanding."
+ ww1_ottoman.1.b: "We'll see how it goes."
+ 
  ww1_ottoman.2.a: "Okay"
  ww1_ottoman.2.d: "The German military had already operated in the Ottoman Empire for decades. The first German military mission was active from 1882 to 1895 to reorganize the Ottoman army. After that a military attaché office was established, but its influence was much less than that of the mission. Only the disastrous defeat in the First Balkan War in 1913 motivated the Ottoman army to request again German help for reforming the army. After months of negotiations, the second German military mission arrived in Constantinople in December 1913 under the leadership of Otto Liman von Sanders. Actually it was scheduled that the military mission would withdraw in case of war. With signing of the secret treaty between the German and the Ottoman Empire on 2nd August 1914 it was agreed that the mission should stay in Constantinople. It was promised that the mission would get a vast influence on the conduct of war of the Ottoman army. Many German officers would hold leadership positions. Numerous officers, specialists and troops were deployed during the war. It is estimated that approximately 25,000 men were in use for the military mission. The Ottoman army was supplied with weapons and aircrafts. Since the sea was locked, material and human support could only be sent overland to the Ottoman Empire. Since the German Empire was at war with Serbia, the supply could only be sent through neutral Romania, but this was not enough. However in mid-September 1914 Romania refused the transit permit and so the Ottoman Empire was cut off from support from the German Empire. Only with the occupation of Serbia, the Ottoman Empire was able to be supplied with war material again."
  ww1_ottoman.2.t: "Extend military mission in the Ottoman Empire"
+ 
  ww1_ottoman.3.a: "Excellent!"
  ww1_ottoman.3.d: "The German military had already operated in the Ottoman Empire for decades. The first German military mission was active from 1882 to 1895 to reorganize the Ottoman army. After that a military attaché office was established, but its influence was much less than that of the mission. Only the disastrous defeat in the First Balkan War in 1913 motivated the Ottoman army to request again German help for reforming the army. After months of negotiations, the second German military mission arrived in Constantinople in December 1913 under the leadership of Otto Liman von Sanders. Actually it was scheduled that the military mission would withdraw in case of war. With signing of the secret treaty between the German and the Ottoman Empire on 2nd August 1914 it was agreed that the mission should stay in Constantinople. It was promised that the mission would get a vast influence on the conduct of war of the Ottoman army. Many German officers would hold leadership positions. Numerous officers, specialists and troops were deployed during the war. It is estimated that approximately 25,000 men were in use for the military mission. The Ottoman army was supplied with weapons and aircrafts. Since the sea was locked, material and human support could only be sent overland to the Ottoman Empire. Since the German Empire was at war with Serbia, the supply could only be sent through neutral Romania, but this was not enough. However in mid-September 1914 Romania refused the transit permit and so the Ottoman Empire was cut off from support from the German Empire. Only with the occupation of Serbia, the Ottoman Empire was able to be supplied with war material again."
  ww1_ottoman.3.t: "Germany extends its military support"
+ 
  ww1_ottoman.4.a: "Okay"
  ww1_ottoman.4.d: "The 'Asienkorps' (Asia Corps) was a German expeditionary force in the Ottoman Empire. The first groups were stationed under the code name 'Pascha' on the Sinai front, where they arrived in March 1916. First commander was general Friedrich Kreß von Kressenstein.\nThe capture of Baghdad by the British on 11th March 1917 induced the German Empire to strengthen the 'Asienkorps'. The new groups (named 'Pascha II') reached the Ottoman Empire in August 1917. Colonel Werner von Frankenberg und Proschlitz was made commander of the 'Asienkorps'. In addition, in June 1917, the staff of the Ottoman Army Group F was completely replaced by German officers and renamed to 'Heeresgruppe Yildirim' (Army Group Thunderbolt). General Erich von Falkenhayn was made commander. To this army group there were assigned three Ottoman armies and the 'Asienkorps'.\nThe initial goal was the reconquest of Baghdad, which was abandoned in October 1917. The 'Asienkorps' was moved to Palestine to stabilize the front. In 1918, the 'Asienkorps' was strengthened again and achieved a strength of 16,000 men.\nTo the 'Asienkorps' also belonged 6 Fliegerabteilungen (flier detachements) and 1 Jagdstaffel (hunting squadron) with a total of about 70 aircrafts. Austria-Hungary was also involved with several artillery batteries.\nAfter the surrender of the Ottoman Empire in late October 1918, the troops of the 'Asienkorps' were interned in Constantinople and shipped home in January 1919."
  ww1_ottoman.4.t: "Prepare the Asienkorps"
@@ -216,7 +222,7 @@
  ww1_ottoman.64.a: "They are our puppets anyway."
  
  ww1_ottoman.65.t: "[TUR.GetName] Orders Ships"
- ww1_ottoman.65.d: "Today [TUR.GetName] Ordered the Dreadnoughts from us. What should we do?"
+ ww1_ottoman.65.d: "Today [TUR.GetName] ordered two dreadnoughts from us. What should we do?"
  ww1_ottoman.65.a: "We will build them."
  ww1_ottoman.65.b: "No"
  
@@ -225,7 +231,7 @@
  ww1_ottoman.66.a: "Great!"
  
  ww1_ottoman.67.t: "[ENG.GetName] has Rejected our Order"
- ww1_ottoman.67.d: "[ENG.GetName] has rejected our offer, claimin that they have to many orders and cant finish ours if they accept."
+ ww1_ottoman.67.d: "[ENG.GetName] has rejected our offer, claiming that they have to many orders and cant finish ours if they accept."
  ww1_ottoman.67.a: "Their loss..."
  
  ww1_ottoman.68.t: "Seizing the [TUR.GetNameADJ] Ships?"
