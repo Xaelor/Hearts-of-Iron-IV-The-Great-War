@@ -50,7 +50,7 @@ country_event = {
 			factor = 10
 			modifier = {
 				factor = 999
-				has_global_flag = UKR_sd_BR
+				UKR_historical_ai = yes
 			}
 		}
 	}
@@ -61,7 +61,7 @@ country_event = {
 			factor = 10
 			modifier = {
 				factor = 999
-				has_global_flag = UKR_anarchist_BR
+				UKR_anarchist_ai = yes
 			}
 		}
 	}
@@ -72,7 +72,7 @@ country_event = {
 			factor = 10
 			modifier = {
 				factor = 999
-				has_global_flag = UKR_nationalist_BR
+				UKR_nationalist_ai = yes
 			}
 		}
 	}

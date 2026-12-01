@@ -16,7 +16,7 @@ focus_tree = {
 
 	focus = {
 		id = UKR_go_hetamate
-		icon = GFX_focus_PLACEHOLDER
+		icon = GFX_focus_HUN_the_kingdom_of_ukraine
 		cost = 10
 		x = 2
 		y = 0
@@ -39,7 +39,7 @@ focus_tree = {
 	}
 	focus = {
 		id = UKR_go_white
-		icon = GFX_focus_PLACEHOLDER
+		icon = GFX_focus_generic_support_the_left_right
 		cost = 10
 		x = 8
 		y = 0
@@ -51,7 +51,7 @@ focus_tree = {
 				factor = 999
 				OR = {
 					has_global_flag = UKR_anarchist_BR
-					has_global_flag = UKR_sd_BR
+					UKR_historical_ai = yes
 					has_global_flag = UKR_nationalist_BR
 				}
 			}
@@ -160,7 +160,7 @@ focus_tree = {
 	}
 	focus = {
 		id = UKR_integrate_west
-		icon = GFX_focus_PLACEHOLDER
+		icon = GFX_goal_UKR_stabilise_west
 		prerequisite = { focus = UKR_proclaim_makhnovina_free_territory }
 		cost = 14.4
 		x = 0
@@ -230,7 +230,7 @@ focus_tree = {
 	}
 	focus = {
 		id = UKR_ambitions_RUS_civil_war
-		icon = GFX_focus_PLACEHOLDER
+		icon = GFX_goal_generic_territory_or_war
 		prerequisite = { focus = UKR_the_new_sd_gov }
 		cost = 10
 		x = 0
@@ -249,7 +249,7 @@ focus_tree = {
 	}
 	focus = {
 		id = UKR_investment_allied
-		icon = GFX_focus_PLACEHOLDER
+		icon = GFX_focus_generic_american_investments
 		prerequisite = { focus = UKR_ambitions_RUS_civil_war }
 		cost = 10
 		x = -1
@@ -285,7 +285,7 @@ focus_tree = {
 	}
 	focus = {
 		id = UKR_join_whites
-		icon = GFX_focus_PLACEHOLDER
+		icon = GFX_focus_russian_cooperation
 		prerequisite = { focus = UKR_leave_great_war }
 		prerequisite = { focus = UKR_ambitions_RUS_civil_war }
 		cost = 10
@@ -329,7 +329,7 @@ focus_tree = {
 
 	focus = {
 		id = UKR_dream_greater_ukraine
-		icon = GFX_focus_PLACEHOLDER
+		icon = GFX_goal_UKR_destiny_of_ukraine
 		prerequisite = { focus = UKR_ally_not_puppet }
 		cost = 10
 		x = 0
