@@ -26,17 +26,6 @@ if = {
 
 #-------------------------------------------------------
 
-#LEADERS
-recruit_character = TUR_mehmed_v
-recruit_character = TUR_mehmed_vi
-recruit_character = TUR_abdulhamid_ii
-recruit_character = TUR_abdulmejid_ii
-recruit_character = TUR_ibrahim_hakki_pasha
-recruit_character = TUR_damat_ferid_pasha
-recruit_character = TUR_mustafa_kemal
-recruit_character = TUR_ismail_enver
-recruit_character = TUR_refik_nevzat
-
 #Albanian States
 if = {
     limit = {
@@ -133,13 +122,25 @@ add_to_variable = { TUR_illitirate_population_research_speed_factor = -0.7 }
 
 set_variable = { var = TUR_opda_debt_var value = 130 }
 
+
+#LEADERS
+recruit_character = TUR_mehmed_v
+recruit_character = TUR_mehmed_vi
+recruit_character = TUR_abdulhamid_ii
+recruit_character = TUR_abdulmejid_ii
+recruit_character = TUR_ibrahim_hakki_pasha
+recruit_character = TUR_damat_ferid_pasha
+recruit_character = TUR_mustafa_kemal
+recruit_character = TUR_ismail_enver
+recruit_character = TUR_Shevket
+recruit_character = TUR_refik_nevzat
+
 #ARMY
 1914.1.1 = {
 	recruit_character = TUR_Liman_von_Sanders
 }
 recruit_character = TUR_Esad
 recruit_character = TUR_Hasan_Tahsin
-recruit_character = TUR_Shevket
 recruit_character = TUR_Kolemen
 recruit_character = TUR_Ali_Riza
 recruit_character = TUR_Muhtar

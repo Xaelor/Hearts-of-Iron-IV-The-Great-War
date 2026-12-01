@@ -279,7 +279,6 @@ country_event = {
 			TUR_Shevket = {
 				set_nationality = MAC
 			}
-			retire_character = TUR_ismail_enver
 		}
 	}
 }
@@ -337,6 +336,8 @@ country_event = {
 					state = 731
 				}
 				
+				kill_country_leader = yes
+				promote_character = TUR_Shevket
 				TUR_Shevket = {
 			        add_country_leader_role = {
 			          	promote_leader = yes
@@ -350,6 +351,11 @@ country_event = {
 		                }
 			        }
 		        }
+				remove_trait = {
+				    character = TUR_Shevket
+					ideology = despotism
+					trait = TUR_ww1_grand_vizier
+				}
 				
 				set_politics = {
 					ruling_party = neutrality
@@ -720,6 +726,7 @@ country_event = {
 		}
 		
 		hidden_effect = {
+		    kill_country_leader = yes
 			news_event = {
 				id = ww1_news.4
 				days = 1
