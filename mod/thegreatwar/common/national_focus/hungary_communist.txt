@@ -340,7 +340,7 @@ focus_tree = {
 		id = HSR_burgenland_question
 		icon = GFX_focus_HUN_stage_an_uprising_in_leitha
 		relative_position_id = HSR_continue_summer_offensive
-		x = -1
+		x = 0
 		y = 2
 		cost = 5
 
@@ -367,7 +367,7 @@ focus_tree = {
 		id = hsr_event_south_problem
 		icon = GFX_goal_generic_demand_territory
 		relative_position_id = HSR_continue_summer_offensive
-		x = -3
+		x = -2
 		y = 3
 		cost = 7.3
 
@@ -1520,5 +1520,30 @@ focus_tree = {
         }
     }
 }
+	
 	}
+	focus = {
+    id = HSR_accuse_of_war_crimes_rom
+    icon = GFX_focus_RAJ_burn_down_the_cellular_jail
+    x = 1
+    y = 1
+    relative_position_id = HSR_how_the_turn_tables
+	cost = 5
+
+    prerequisite = {
+        focus = HSR_continue_summer_offensive
+        focus = hsr_alone_victor
+        focus = hsr_how_the_turn_tables
+        focus = HSR_seek_peace_on_our_terms
+    }
+
+    completion_reward = {
+        ROM = {
+            add_ideas = ROM_minor_sanctions
+        }
+		add_war_support = 0.05 
+		add_political_power = 100
+
+    }
+}
 }
