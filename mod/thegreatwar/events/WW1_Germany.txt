@@ -847,7 +847,7 @@ country_event = {
 	}
 }
 
-# Berlin Baghdad Railway Line Germany Drops Out "To Ottomans"
+# Choosing the Governor of Mittelafrika
 country_event = {
 	id = ww1_germany.39
 	title = ww1_germany.39.t
@@ -877,7 +877,7 @@ country_event = {
 	}
 
 	option = {
-		name = ww1_germany.39.a
+		name = ww1_germany.39.b
 		ai_chance = {
 			base = 50
 			modifier = {
