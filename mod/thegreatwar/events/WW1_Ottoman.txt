@@ -15,6 +15,7 @@ country_event = {
 		ai_chance = { base = 100 }
 		
 		custom_effect_tooltip = TUR_dealing_with_albanians_tt
+		set_country_flag = TUR_albanian_revolt_cflg
 		hidden_effect = {
 		    if = {
 			    limit = {
@@ -365,6 +366,11 @@ country_event = {
 					ideology = neutrality
 					popularity = 0.7
 				}
+				set_party_name = {
+			        ideology = neutrality
+			        long_name = TUR_ITF
+			        name = TUR_ITF_long_name
+		        }
 				
 			}
 			set_cosmetic_tag = TUR_monarchist_path

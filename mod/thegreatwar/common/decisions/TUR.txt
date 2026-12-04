@@ -166,6 +166,80 @@ foreign_affairs = {
 			}
 		}
 	}
+	
+	TUR_albanian_revolt_dec = {
+
+		icon = GFX_decision_revolt
+
+		priority = 2
+
+		allowed = {
+			OR = {
+				original_tag = TUR
+			}
+		}
+
+		days_mission_timeout = 100
+		is_good = no
+
+		visible = {
+			foreign_affairs_sick_man_of_europe_visible = yes
+		}
+
+		activation = {
+			has_country_flag = TUR_albanian_revolt_cflg
+		}
+
+		fire_only_once = yes
+
+		available = {
+			always = no
+		}
+
+		ai_will_do = {
+		}
+
+		visible = {
+			has_country_flag = TUR_albanian_revolt_cflg
+		}
+
+		cancel_trigger = {
+			divisions_in_state = {
+                type = infantry
+                size > 1
+                state = 44
+            }
+			divisions_in_state = {
+                type = infantry
+                size > 1
+                state = 970
+            }
+		}
+		
+		cancel_effect = {
+		    add_stability = 0.1
+			add_political_power = 70
+		}
+
+		timeout_effect = {
+		    ALB = {
+			    transfer_state = 44
+				transfer_state = 934
+				transfer_state = 802
+				transfer_state = 970
+				transfer_state = 805
+				hidden_effect = {
+				    load_oob = "ALB_Revolt"
+				}
+			}
+			TUR = {
+			    declare_war_on = {
+					target = ALB
+					type = annex_country
+				}
+			}
+		}
+	}
 
 }
 

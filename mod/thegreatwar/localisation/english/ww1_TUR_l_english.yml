@@ -511,6 +511,7 @@
  TUR_paying_debt_cflg: "Paying Debt"
  OPDA_dissolved_cflg: "OPDA Dissolved"
  TUR_integrating_nation_cflg: "Integrating Another Nation"
+ TUR_albanian_revolt_dec: "Impending Albanian Revolt"
  #State Modifers
  TUR_agitated_population: "Rebellious Population"
  TUR_hejaz_autonomous_state: "Sharifate of Mecca (Autonomus Ottoman Vilayet)"
