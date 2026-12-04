@@ -60,7 +60,7 @@ foreign_affairs = {
 			43 = {
 				damage_building = {
 					type = arms_factory
-					damage = 2
+					damage = 0.5
 				}
 			}
 			HSR = {

@@ -491,7 +491,7 @@ focus_tree = {
 			focus = HSR_economic_stuff1
 		}
 		bypass = {
-    has_completed_focus = hsr_backup
+    has_completed_focus = HSR_backup
 }
 		completion_reward = {
 			remove_ideas = HSR_economic_blockade_1
@@ -512,7 +512,7 @@ focus_tree = {
 			focus = HSR_Open_new_routes_to_AUS
 		}
 		bypass = {
-    has_completed_focus = hsr_backup
+    has_completed_focus = HSR_backup
 }
 		completion_reward = {
 			remove_ideas = HSR_economic_blockade_2
@@ -533,7 +533,7 @@ focus_tree = {
 			focus = HSR_invest_in_soc_construction
 		}
 		bypass = {
-    has_completed_focus = hsr_backup
+    has_completed_focus = HSR_backup
 }
 		completion_reward = {
 			country_event = int_communist_hungary.2
@@ -1311,6 +1311,115 @@ focus_tree = {
 		}
 	}
 	focus = {
+		id = HSR_research_effort
+		icon = GFX_focus_CZE_military_research_institute
+		relative_position_id = HSR_industrial_effort_1
+		x = 1
+		y = 1
+		cost = 6.5
+
+		prerequisite = {
+			focus = HSR_industrial_effort_1
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = HSR_industry_bonus
+				bonus = 1
+				uses = 3
+				category = infantry_weapons
+			}
+		}
+	}
+	focus = {
+		id = HSR_research_effort_2
+		icon = GFX_focus_research
+		relative_position_id = HSR_industrial_effort_1
+		x = 2
+		y = 2
+		cost = 6.5
+
+		prerequisite = {
+			focus = HSR_research_effort
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = HSR_industry_bonus
+				bonus = 0.5
+				uses = 3
+				category = infantry_weapons
+			}
+			add_tech_bonus = {
+				name = HSR_industry_bonus
+				bonus = 0.35
+				uses = 3
+				category = artillery
+			}
+			add_tech_bonus = {
+				name = HSR_industry_bonus
+				bonus = 0.35
+				uses = 3
+				category = engineers_tech
+			}
+		}
+	}
+	focus = {
+		id = HSR_industrial_research_coop
+		icon = GFX_focus_generic_western_pacific_agreement
+		relative_position_id = HSR_industrial_effort_1
+		x = 0
+		y = 2
+		cost = 6.5
+
+		prerequisite = {
+			focus = HSR_industrial_effort_2
+			focus = HSR_research_effort
+
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = HSR_industry_bonus
+				bonus = 0.35
+				uses = 5
+				category = industry
+			}
+			973 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_stability = 0.10
+		}
+	}
+	focus = {
+		id = HSR_industrial_effort_3
+		icon = GFX_goal_generic_construct_civ_factory
+		relative_position_id = HSR_industrial_effort_1
+		x = -2
+		y = 2
+		cost = 6.5
+
+		prerequisite = {
+			focus = HSR_industrial_effort_2
+		}
+
+		completion_reward = {
+			add_political_power = 200
+			974 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
 		id = HSR_further_invest_poor_regions
 		icon = GFX_focus_generic_industry_investment
 		relative_position_id = HSR_abolish_nationalisation
@@ -1348,7 +1457,7 @@ focus_tree = {
 		id = HSR_industrial_effort_2
 		icon = GFX_focus_generic_industral_devlopment_bucket
 		relative_position_id = HSR_industrial_effort_1
-		x = 0
+		x = -1
 		y = 1
 		cost = 6.5
 
@@ -1374,5 +1483,42 @@ focus_tree = {
 			add_stability = 0.05
 			add_political_power = 50
 		}
+	}
+	focus = {
+		id = HSR_mobilization
+		icon = GFX_focus_generic_full_social_mobilization
+		relative_position_id = HSR_end
+		x = 6
+		y = 5
+		cost = 5
+		completion_reward = {
+    if = {
+        limit = {
+            has_idea = volunteer_only
+        }
+        swap_ideas = {
+            remove_idea = volunteer_only
+            add_idea = limited_conscription
+        }
+    }
+    else_if = {
+        limit = {
+            has_idea = limited_conscription
+        }
+        swap_ideas = {
+            remove_idea = limited_conscription
+            add_idea = extensive_conscription
+        }
+    }
+    else_if = {
+        limit = {
+            has_idea = extensive_conscription
+        }
+        swap_ideas = {
+            remove_idea = extensive_conscription
+            add_idea = service_by_requirement
+        }
+    }
+}
 	}
 }
