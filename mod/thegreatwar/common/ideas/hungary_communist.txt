@@ -418,5 +418,33 @@ ideas = {
 				army_org_factor = -0.80
 			}
 		}
+	HSR_workers_councils = {
+	picture = generic_agrarian_reform
+
+	modifier = {
+		production_factory_efficiency_gain_factor = 0.04
+		production_factory_max_efficiency_factor = 0.04
+		industrial_capacity_factory = 0.02
+		production_speed_buildings_factor = 0.03
+		consumer_goods_factor = -0.02
+		stability_factor = 0.10
+	}
+}
+HSR_lenin_boys = {
+	picture = socialist_science_focus
+
+	modifier = {
+		army_defence_factor = -0.10
+		army_org_factor = -0.15
+		land_reinforce_rate = -0.10
+		political_power_factor = -0.10
+		stability_factor = -0.10
+		war_support_factor = 0.05
+		consumer_goods_factor = 0.10
+		communism_drift = 0.02
+		democratic_drift = -0.02
+		conscription_factor = 0.10
+	}
+}
 	}
 }

@@ -490,7 +490,9 @@ focus_tree = {
 		prerequisite = {
 			focus = HSR_economic_stuff1
 		}
-
+		bypass = {
+    has_completed_focus = hsr_backup
+}
 		completion_reward = {
 			remove_ideas = HSR_economic_blockade_1
 			add_ideas = HSR_economic_blockade_2
@@ -509,7 +511,9 @@ focus_tree = {
 		prerequisite = {
 			focus = HSR_Open_new_routes_to_AUS
 		}
-
+		bypass = {
+    has_completed_focus = hsr_backup
+}
 		completion_reward = {
 			remove_ideas = HSR_economic_blockade_2
 			add_ideas = HSR_economic_blockade_3
@@ -528,7 +532,9 @@ focus_tree = {
 		prerequisite = {
 			focus = HSR_invest_in_soc_construction
 		}
-
+		bypass = {
+    has_completed_focus = hsr_backup
+}
 		completion_reward = {
 			country_event = int_communist_hungary.2
 		}
@@ -753,6 +759,9 @@ focus_tree = {
 			add_stability = 0.10
 			add_war_support = 0.05
 			add_political_power = 150
+			remove_ideas = {
+				HSR_lenin_boys
+			}
 
 			if = {
 				limit = { has_character = HSR_jozsef_cserny }
@@ -836,6 +845,9 @@ focus_tree = {
 		completion_reward = {
 			add_political_power = -100
 			add_stability = 0.10
+			add_ideas = {
+				HSR_workers_councils
+			}
 			HUN = {
 				add_popularity = {
 					ideology = communism
@@ -1068,13 +1080,17 @@ focus_tree = {
 		completion_reward = {
 			HUN = {
 				add_political_power = 100
+				add_popularity = {
+				ideology = communism
+				popularity = 0.15
+			}
 			}
 			add_popularity = {
 				ideology = communism
 				popularity = 0.25
 			}
-			add_stability = -0.20
-			add_war_support = -0.10
+			add_stability = -0.10
+			add_war_support = 0.10
 			add_political_power = 50
 		}
 	}
@@ -1082,13 +1098,13 @@ focus_tree = {
 	focus = {
 		id = HSR_first_airport
 		icon = GFX_goal_generic_air_fighter2
-		relative_position_id = HSR_economic_stuff1
-		x = 6
+		relative_position_id = HSR_further_invest_poor_regions
+		x = 0
 		y = 1
 		cost = 5.8
 
 		prerequisite = {
-			focus = HSR_economic_stuff1
+			focus = HSR_further_invest_poor_regions
 		}
 
 		completion_reward = {
