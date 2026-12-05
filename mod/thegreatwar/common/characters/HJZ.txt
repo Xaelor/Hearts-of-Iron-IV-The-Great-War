@@ -218,6 +218,9 @@ characters = {
 			planning_skill = 2
 			logistics_skill = 3
 			legacy_id = 38007
+			visible = {
+				original_tag = HJZ
+			}
 		}
 	}
 }

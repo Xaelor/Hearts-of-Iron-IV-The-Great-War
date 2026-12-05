@@ -192,8 +192,22 @@ characters = {
 		name = BUL_ivan_fichev
 		portraits = {
 			army = {
-				#small = ""
+				small = GFX_idea_BUL_ivan_fichev
 				large = GFX_Portrait_BUL_ivan_fichev
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = BUL_ivan_fichev
+			ledger = army
+			allowed = {
+				tag = BUL
+			}
+			traits = {
+				army_regrouping_1
+			}
+			ai_will_do = {
+				factor = 1
 			}
 		}
 		field_marshal = {
@@ -560,28 +574,6 @@ characters = {
 			}
 			traits = {
 				air_close_air_support_1
-			}
-			ai_will_do = {
-				factor = 1
-			}
-		}
-	}
-	BUL_ivan_fichev = {
-		name = BUL_ivan_fichev
-		portraits = {
-			army = {
-				small = GFX_idea_BUL_ivan_fichev
-			}
-		}
-		advisor = {
-			slot = high_command
-			idea_token = BUL_ivan_fichev
-			ledger = army
-			allowed = {
-				tag = BUL
-			}
-			traits = {
-				army_regrouping_1
 			}
 			ai_will_do = {
 				factor = 1

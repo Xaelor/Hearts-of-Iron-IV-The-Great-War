@@ -13,6 +13,42 @@ focus_tree = {
 
 	continuous_focus_position = { x = 50 y = 1500 }
 
+	shortcut = {
+		name = shortcut_economy_focus
+		target = TUR_ww1_continue_modernization
+		scroll_wheel_factor = 1.0
+	}
+	shortcut = {
+		name = shortcut_navy_focus
+		target = TUR_ww1_naval_effort
+		scroll_wheel_factor = 1.0
+	}
+	shortcut = {
+		name = shortcut_air_focus
+		target = TUR_ww1_aviation_effort
+		scroll_wheel_factor = 1.0
+	}
+	shortcut = {
+		name = shortcut_army_focus
+		target = TUR_ww1_army_effort
+		scroll_wheel_factor = 1.0
+	}
+	shortcut = {
+		name = shortcut_diplomatic_focus
+		target = TUR_ww1_healing_the_sick_man
+		scroll_wheel_factor = 0.9
+	}
+	shortcut = {
+		name = shortcut_political_focus
+		target = TUR_ww1_legacy_of_abdulhamid_ii
+		scroll_wheel_factor = 0.75
+	}
+	shortcut = {
+		name = shortcut_interwar_focus
+		target = TUR_interwar_ParisPeaceConference
+		scroll_wheel_factor = 1.0
+	}
+
 	###########################################################################################################################
 	# POLITICAL
 	###########################################################################################################################
@@ -22,19 +58,6 @@ focus_tree = {
 		completion_reward = {
 			add_political_power = 25
 			add_stability = 0.03
-		}
-		allow_branch = {
-			if = {
-				limit = {
-					has_game_rule = {
-						rule = obsolete_focus_branches_visibility
-						option = HIDE
-					}
-				}
-				NOT = {
-				    has_global_flag = kis_treaty_of_versailles
-				}
-			}
 		}
 		ai_will_do = {
 			factor = 10
@@ -2384,19 +2407,6 @@ focus_tree = {
 	focus = {
 		id = TUR_ww1_healing_the_sick_man
 		icon = GFX_goal_generic_improve_relations
-		allow_branch = {
-			if = {
-				limit = {
-					has_game_rule = {
-						rule = obsolete_focus_branches_visibility
-						option = HIDE
-					}
-				}
-				NOT = {
-				    has_global_flag = kis_treaty_of_versailles
-				}
-			}
-		}
 		completion_reward = {
 			add_political_power = 50
 		}
@@ -2419,7 +2429,7 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 5
-		x = -6
+		x = -4
 		y = 1
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_STABILITY }
@@ -2436,7 +2446,7 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 5
-		x = -8
+		x = -6
 		y = 2
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
@@ -2457,7 +2467,7 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 7
-		x = -9
+		x = -7
 		y = 3
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -2550,7 +2560,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = -8
+		x = -6
 		y = 4
 		relative_position_id = TUR_ww1_healing_the_sick_man
 	}
@@ -2573,7 +2583,7 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 0
-		x = -8
+		x = -6
 		y = 5
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_STABILITY FOCUS_FILTER_INDUSTRY }
@@ -2601,7 +2611,7 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 5
-		x = -8
+		x = -6
 		y = 6
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -2628,7 +2638,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 0
-		x = -6
+		x = -4
 		y = 5
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
@@ -2651,7 +2661,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = -6
+		x = -4
 		y = 6
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_MANPOWER }
@@ -2668,7 +2678,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 7
-		x = -5
+		x = -3
 		y = 2
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
@@ -2692,7 +2702,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 5
-		x = -4
+		x = -2
 		y = 3
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -2734,7 +2744,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 7
-		x = -4
+		x = -2
 		y = 4
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -2764,7 +2774,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = -4
+		x = -2
 		y = 5
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -2789,7 +2799,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 5
-		x = -6
+		x = -4
 		y = 3
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -2809,7 +2819,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = -6
+		x = -4
 		y = 4
 		relative_position_id = TUR_ww1_healing_the_sick_man
 	    search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY FOCUS_FILTER_POLITICAL }
@@ -2826,7 +2836,7 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 5
-		x = 2
+		x = 4
 		y = 1
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
@@ -2846,9 +2856,9 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 7
-		x = 5
-		y = 2
-		relative_position_id = TUR_ww1_healing_the_sick_man
+		x = 3
+		y = 1
+		relative_position_id = TUR_ww1_stop_ottoman_isolation
 		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
@@ -2864,7 +2874,7 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 10
-		x = 4
+		x = 6
 		y = 3
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_MILITARY_CHARACTER }
@@ -2922,7 +2932,7 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 10
-		x = 5
+		x = 7
 		y = 4
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -2942,7 +2952,7 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 10
-		x = 7
+		x = 9
 		y = 5
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
@@ -3014,7 +3024,7 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 7
-		x = 7
+		x = 9
 		y = 6
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_MANPOWER }
@@ -3039,7 +3049,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = 9
+		x = 11
 		y = 6
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_ANNEXATION}
@@ -3063,7 +3073,7 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 2
-		x = 5
+		x = 7
 		y = 5
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -3088,7 +3098,7 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 10
-		x = 5
+		x = 7
 		y = 6
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_MANPOWER }
@@ -3110,7 +3120,7 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 4
-		x = 2
+		x = 4
 		y = 7
 		relative_position_id = TUR_ww1_healing_the_sick_man
 	}
@@ -3135,7 +3145,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = 1
+		x = 3
 		y = 8
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -3161,7 +3171,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 5
-		x = 2
+		x = 4
 		y = 9
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -3181,7 +3191,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 7
-		x = 2
+		x = 4
 		y = 10
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -3203,7 +3213,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 7
-		x = 2
+		x = 4
 		y = 11
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -3224,7 +3234,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 7
-		x = 2
+		x = 4
 		y = 12
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -3249,7 +3259,7 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 4
-		x = 4
+		x = 6
 		y = 7
 		relative_position_id = TUR_ww1_healing_the_sick_man
 	}
@@ -3269,7 +3279,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 7
-		x = 4
+		x = 6
 		y = 8
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -3293,7 +3303,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 7
-		x = 4
+		x = 6
 		y = 9
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -3322,7 +3332,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 7
-		x = 4
+		x = 6
 		y = 10
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -3345,7 +3355,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = 4
+		x = 6
 		y = 11
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -3367,7 +3377,7 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 4
-		x = 7
+		x = 9
 		y = 7
 		relative_position_id = TUR_ww1_healing_the_sick_man
 	}
@@ -3390,7 +3400,7 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 10
-		x = 8
+		x = 10
 		y = 8
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ANNEXATION FOCUS_FILTER_MANPOWER }
@@ -3423,7 +3433,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = 8
+		x = 10
 		y = 9
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_MANPOWER }
@@ -3452,7 +3462,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 7
-		x = 6
+		x = 8
 		y = 8
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -3481,7 +3491,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = 6
+		x = 8
 		y = 9
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_MANPOWER }
@@ -3503,7 +3513,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 7
-		x = 6
+		x = 8
 		y = 10
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -3533,7 +3543,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = 7
+		x = 9
 		y = 11
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -3568,7 +3578,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = 6
+		x = 8
 		y = 12
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -3588,9 +3598,9 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 5
-		x = 0
-		y = 2
-		relative_position_id = TUR_ww1_healing_the_sick_man
+		x = -2
+		y = 1
+		relative_position_id = TUR_ww1_stop_ottoman_isolation
 		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
@@ -3609,7 +3619,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = 0
+		x = 2
 		y = 3
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_MANPOWER }
@@ -3636,7 +3646,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 5
-		x = 0
+		x = 2
 		y = 4
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -3661,7 +3671,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 4
-		x = -2
+		x = 0
 		y = 5
 		relative_position_id = TUR_ww1_healing_the_sick_man
 	}
@@ -3690,7 +3700,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = -3
+		x = -1
 		y = 6
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -3711,7 +3721,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = -4
+		x = -2
 		y = 7
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -3728,7 +3738,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = -2
+		x = 0
 		y = 7
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -3764,7 +3774,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 7
-		x = -1
+		x = 1
 		y = 6
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -3782,7 +3792,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = 0
+		x = 2
 		y = 5
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ANNEXATION }
@@ -3806,7 +3816,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = 2
+		x = 4
 		y = 5
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ANNEXATION }
@@ -3833,7 +3843,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = 3
+		x = 5
 		y = 6
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ANNEXATION }
@@ -3851,7 +3861,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = 1
+		x = 3
 		y = 6
 		relative_position_id = TUR_ww1_healing_the_sick_man
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ANNEXATION }
@@ -3860,19 +3870,6 @@ focus_tree = {
 	focus = {
 		id = TUR_ww1_army_effort
 		icon = GFX_hoi4tgw_sway_officers
-		allow_branch = {
-			if = {
-				limit = {
-					has_game_rule = {
-						rule = obsolete_focus_branches_visibility
-						option = HIDE
-					}
-				}
-				NOT = {
-				    has_global_flag = kis_treaty_of_versailles
-				}
-			}
-		}
 		completion_reward = {
 			army_experience = 15
 			add_doctrine_cost_reduction = {
@@ -3886,7 +3883,7 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 5
-		x = 53
+		x = 55
 		y = 0
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 	}
@@ -4186,19 +4183,6 @@ focus_tree = {
 	focus = {
 		id = TUR_ww1_aviation_effort
 		icon = GFX_hoi4tgw_tur_aviation_effort
-		allow_branch = {
-			if = {
-				limit = {
-					has_game_rule = {
-						rule = obsolete_focus_branches_visibility
-						option = HIDE
-					}
-				}
-				NOT = {
-				    has_global_flag = kis_treaty_of_versailles
-				}
-			}
-		}
 		completion_reward = {
 			air_experience = 25
 			if = {
@@ -4279,7 +4263,7 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 10
-		x = 57
+		x = 60
 		y = 0
 		search_filters = { FOCUS_FILTER_AIR_XP }
 	}
@@ -4479,19 +4463,6 @@ focus_tree = {
 				is_coastal = yes
 			}
 		}
-		allow_branch = {
-			if = {
-				limit = {
-					has_game_rule = {
-						rule = obsolete_focus_branches_visibility
-						option = HIDE
-					}
-				}
-				NOT = {
-				    has_global_flag = kis_treaty_of_versailles
-				}
-			}
-		}
 		completion_reward = {
 			navy_experience = 25
 			if = {
@@ -4608,7 +4579,7 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 10
-		x = 62
+		x = 66
 		y = 0
 		search_filters = { FOCUS_FILTER_NAVY_XP }
 	}
@@ -4795,19 +4766,6 @@ focus_tree = {
 	###########################################################################################################################
 	focus = {
 		id = TUR_ww1_continue_modernization
-		allow_branch = {
-			if = {
-				limit = {
-					has_game_rule = {
-						rule = obsolete_focus_branches_visibility
-						option = HIDE
-					}
-				}
-				NOT = {
-				    has_global_flag = kis_treaty_of_versailles
-				}
-			}
-		}
 		icon = GFX_focus_CHI_planned_economy
 		completion_reward = {
 			random_owned_controlled_state = {
@@ -4829,7 +4787,7 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 5
-		x = 69
+		x = 74
 		y = 0
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
@@ -5873,7 +5831,7 @@ focus_tree = {
 		}
 		cost = 10
 		x = 20
-		y = 0
+		y = 17
 		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY FOCUS_FILTER_POLITICAL }
 	}
 	focus = {

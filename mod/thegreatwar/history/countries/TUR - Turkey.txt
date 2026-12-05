@@ -357,7 +357,7 @@ set_technology = {
 	complete_national_focus = TUR_ww1_defeat_in_the_balkan_war
 	complete_national_focus = TUR_ww1_retake_edirne
 	complete_national_focus = TUR_ww1_stop_ottoman_isolation
-	complete_national_focus = TUR_ww1_european_policy
+	complete_national_focus = TUR_ww1_stop_ottoman_isolation
 	complete_national_focus = TUR_ww1_new_german_allies
 	complete_national_focus = TUR_ww1_berlin_baghdad_railway
 	complete_national_focus = TUR_ww1_secret_german_ottoman_alliance
@@ -487,12 +487,12 @@ set_technology = {
 	#-------------------------------------------------------
 	
 	#Army
-	complete_national_focus = TUR_ww1_equipment_effort
-	complete_national_focus = TUR_ww1_doctrine_effort
-	complete_national_focus = TUR_ww1_artillery_effort_1
-	complete_national_focus = TUR_ww1_artillery_effort_2
-	complete_national_focus = TUR_ww1_trenchwarfare
-	complete_national_focus = TUR_ww1_artillery_effort_3
+	complete_national_focus = TUR_ww1_standardize_army_uniforms
+	complete_national_focus = TUR_ww1_depoliticize_the_army
+	complete_national_focus = TUR_ww1_german_model_army
+	complete_national_focus = TUR_ww1_german_training
+	complete_national_focus = TUR_ww1_promote_junior_officers
+	complete_national_focus = TUR_ww1_develop_ottoman_guns
 	
 	# Industry
 	complete_national_focus = TUR_ww1_factory_construction
@@ -505,7 +505,7 @@ set_technology = {
 	complete_national_focus = TUR_ww1_embrace_pan_turkism
 	complete_national_focus = TUR_ww1_centralize_the_empire
 	complete_national_focus = TUR_ww1_ethnic_consolidation
-	complete_national_focus = TUR_ww1_secularization1
+	complete_national_focus = TUR_ww1_support_the_sharia_law
 	
 	#Diplomatic
 	complete_national_focus = TUR_ww1_healing_the_sick_man
@@ -516,12 +516,12 @@ set_technology = {
 	complete_national_focus = TUR_ww1_defeat_in_the_balkan_war
 	complete_national_focus = TUR_ww1_retake_edirne
 	complete_national_focus = TUR_ww1_stop_ottoman_isolation
-	complete_national_focus = TUR_ww1_european_policy
+	complete_national_focus = TUR_ww1_stop_ottoman_isolation
 	complete_national_focus = TUR_ww1_new_german_allies
 	complete_national_focus = TUR_ww1_berlin_baghdad_railway
 	complete_national_focus = TUR_ww1_secret_german_ottoman_alliance
 	complete_national_focus = TUR_ww1_secret_attack_on_russian_ports
-	complete_national_focus = TUR_ww1_declare_jihad
+	complete_national_focus = TUR_ww1_curtail_westernisation
 	complete_national_focus = TUR_ww1_sinai_campaign
 	complete_national_focus = TUR_ww1_ally_with_the_senussis
 	complete_national_focus = TUR_ww1_yemen_campaign

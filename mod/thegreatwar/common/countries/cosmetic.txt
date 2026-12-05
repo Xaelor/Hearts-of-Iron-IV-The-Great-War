@@ -714,3 +714,7 @@ TUR_monarchist_path = {
     color = rgb { 26 138 4 }
 	color_ui = rgb { 26 138 4 }
 }
+UKR_anarcho_russia = {
+	color = rgb { 25 25 25 }
+	color_ui = rgb { 25 25 25 }
+}

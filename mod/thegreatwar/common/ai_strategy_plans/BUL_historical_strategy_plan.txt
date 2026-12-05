@@ -6,20 +6,7 @@ BUL_historical_plan = {
 		original_tag = BUL
 	}
 	enable = {
-		OR = {
-			AND = {
-				is_historical_focus_on = yes
-				has_game_rule = {
-					rule = BUL_ai_behavior
-					option = DEFAULT
-				}
-			}
-			#has_country_flag = BUL_AI_RANDOM_HISTORICAL
-			has_game_rule = {
-				rule = BUL_ai_behavior
-				option = HISTORICAL
-			}
-		}
+		BUL_historical_ai = yes
 	}
 
 	ai_national_focuses = {

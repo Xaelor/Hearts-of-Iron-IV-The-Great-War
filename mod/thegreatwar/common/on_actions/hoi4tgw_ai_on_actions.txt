@@ -1,0 +1,26 @@
+on_actions = {
+
+	on_startup = {
+
+		effect = {
+			#### UKRAINE ####
+			UKR = {
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = UKR_ai_behavior
+							option = RANDOM
+						}
+					}
+					random_list = {
+						25 = { set_country_flag = UKR_AI_RANDOM_HISTORICAL }
+						25 = { set_country_flag = UKR_AI_RANDOM_HETAMATE }
+						25 = { set_country_flag = UKR_AI_RANDOM_ANARCHIST }
+						25 = { set_country_flag = UKR_AI_RANDOM_NATIONALIST }
+					}
+				}
+			}
+		}
+	}
+
+}

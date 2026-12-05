@@ -273,7 +273,9 @@ on_actions = {
 					}
 				}
 				TUR = {
-				    annex_country = MAC
+					annex_country = {
+						target = MAC
+					}
 					set_country_flag = TUR_beated_the_second_action_army_cflg
 				}
 			}
