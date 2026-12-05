@@ -111,7 +111,7 @@ characters = {
 			}
 		}
 		corps_commander = {
-			traits = { brave_soldier }
+			traits = {brave_soldier}
 			skill = 2
 			attack_skill = 2
 			defense_skill = 1
@@ -168,6 +168,39 @@ characters = {
 			traits = {silent_workhorse}
 			cost = 50
 			can_be_fired = yes
+		}
+	}
+		HSR_bela_vago = {
+		name = HSR_bela_vago
+		portraits = {
+			army = {
+				large = "gfx/hoi4tgw_portraits/HSR/generals/HSR_bela_vago.dds"
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected defensive_doctrine }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+		HSR_henrik_werth = {
+		name = HSR_henrik_werth
+		portraits = {
+			army = {
+				large = "gfx/hoi4tgw_portraits/HSR/generals/HSR_henrik_werth.dds"
+				
+			}
+		}
+		corps_commander = {
+			traits = {organizer}
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 2
 		}
 	}
 }

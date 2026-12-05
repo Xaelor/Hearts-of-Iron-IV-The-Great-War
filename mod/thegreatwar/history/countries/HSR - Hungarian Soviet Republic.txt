@@ -82,6 +82,8 @@ recruit_character = HSR_tibor_szamuely
 activate_advisor = HSR_tibor_szamuely
 recruit_character = HSR_sandor_garbai
 recruit_character = HSR_ferenc_szombathelyi
+recruit_character = HSR_bela_vago
+
 
 1919.1.1 = {
 	# The Hungarian Republic supported by Romania is taking back the control over Hungarian Soviet Republic
