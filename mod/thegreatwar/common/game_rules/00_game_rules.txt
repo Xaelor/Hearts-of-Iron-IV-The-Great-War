@@ -685,6 +685,44 @@ TUR_ai_behavior = {
 		desc = "RULE_OPTION_RANDOM_AI_DESC"
 	}
 }
+UKR_ai_behavior = {
+	name = "UKR_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = HISTORICAL
+		text = "RULE_OPTION_HISTORICAL"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = HETAMATE
+		text = "RULE_OPTION_UKR_HETAMATE"
+		desc = "RULE_OPTION_UKR_HETAMATE_AI_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = ANARCHIST
+		text = "RULE_OPTION_UKR_ANARCHIST"
+		desc = "RULE_OPTION_UKR_ANARCHIST_AI_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = NATIONALIST
+		text = "RULE_OPTION_UKR_NATIONALIST"
+		desc = "RULE_OPTION_UKR_NATIONALIST_AI_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = RANDOM
+		text = "RULE_OPTION_RANDOM"
+		desc = "RULE_OPTION_RANDOM_AI_DESC"
+	}
+}
 
  ##   ##  #   # ###      ## ### ### #  # ###  
 #    #  # ## ## #       #   #    #  #  # #  # 

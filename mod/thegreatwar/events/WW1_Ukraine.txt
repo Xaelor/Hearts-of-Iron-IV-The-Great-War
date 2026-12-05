@@ -1,0 +1,113 @@
+﻿###########################
+# Ukranian Events
+###########################
+
+add_namespace = ww1_ukraine
+
+# Ukraine Demands Annexation
+country_event = {
+	id = ww1_ukraine.2
+	title = ww1_ukraine.2.t
+	desc = ww1_ukraine.2.d
+	picture = GFX_report_event_hetmanate
+
+	is_triggered_only = yes
+
+	option = {
+		name = ww1_ukraine.2.a
+		UKR = {
+			annex_country = { target = MOL transfer_troops = yes }
+			add_state_core = 78
+			add_state_core = 865
+		}
+	}
+	option = {
+		name = ww1_ukraine.2.b
+		UKR = {
+			create_wargoal = {
+				type = annex_everything
+				target = MOL
+			}
+			add_state_claim = 78
+			add_state_claim = 865
+		}
+	}
+}
+
+# 1st Ukraine Elections
+country_event = {
+	id = ww1_ukraine.3
+	title = ww1_ukraine.3.t
+	desc = ww1_ukraine.3.d
+	picture = GFX_report_event_hetmanate
+
+	is_triggered_only = yes
+
+	option = {
+		name = ww1_ukraine.3.a
+		set_country_flag = UKR_socialists_won_first
+		ai_chance = {
+			factor = 10
+			modifier = {
+				factor = 999
+				UKR_historical_ai = yes
+			}
+		}
+	}
+	option = {
+		name = ww1_ukraine.3.b
+		set_country_flag = UKR_anarchists_won_first
+		ai_chance = {
+			factor = 10
+			modifier = {
+				factor = 999
+				UKR_anarchist_ai = yes
+			}
+		}
+	}
+	option = {
+		name = ww1_ukraine.3.c
+		set_country_flag = UKR_fascists_won_first
+		ai_chance = {
+			factor = 10
+			modifier = {
+				factor = 999
+				UKR_nationalist_ai = yes
+			}
+		}
+	}
+}
+
+#Germany has transferred Crimea to us!
+country_event = {
+	id = ww1_ukraine.5
+	title = ww1_ukraine.5.t
+	desc = ww1_ukraine.5.d
+	picture = GFX_report_event_crimeaoffensive1918
+
+	is_triggered_only = yes
+
+	option = { #It's all ours!
+		name =  ww1_ukraine.5.a
+		UKR = {
+			add_state_core = 137
+			add_state_core = 196
+			add_stability = 0.05
+			add_war_support = 0.05
+		}
+		ai_chance = { factor = 100 }
+	}
+	option = { #Release the Crimeans in Crimea
+		name = ww1_ukraine.5.b
+		UKR = {
+			puppet = CRI
+		}
+		CRI = {
+			add_state_core = 137
+			transfer_state = 137
+			add_stability = 0.1
+			add_war_support = 0.1
+		}
+		ai_chance = { factor = 0 }
+	}
+}

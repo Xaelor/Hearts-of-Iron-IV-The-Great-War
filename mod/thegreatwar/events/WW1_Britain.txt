@@ -35,27 +35,15 @@ news_event = {
 		set_global_flag = kis_king_death_george
 		hidden_effect = {
 			ENG = {
-				kill_country_leader = yes
-				recruit_character = ENG_george_v
-				promote_character = {
-					character = ENG_george_v
-					ideology = socialism
-				}
-				# create_country_leader = {
-				#     name = "George V"
-				#     desc = ENG_george_v_DESC
-				#     picture = "gfx/hoi4tgw_portraits/ENG/country_leaders/ENG_george_v.dds"
-				#     expire = "1935.1.1"
-				#     ideology = socialism
-				#     traits = {}
-				# }
+				retire_character = ENG_edward_vii
+				promote_character = ENG_george_v
 			}
 		}
 	}
 	option = {
 		name = ww1_england.100.b
 		ai_chance = {
-			factor = 100
+			base = 100
 		}
 		trigger = {
 			TAG = ENG
@@ -64,7 +52,7 @@ news_event = {
 	option = {
 		name = ww1_england.100.a
 		ai_chance = {
-			factor = 100
+			base = 100
 		}
 		trigger = {
 			NOT = {

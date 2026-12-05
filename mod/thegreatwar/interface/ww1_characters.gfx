@@ -899,7 +899,7 @@ spriteTypes = {
 	spriteType = { name = "GFX_Portrait_SPR_aznar_cabanas" texturefile = "gfx/hoi4tgw_portraits/SPR/navy_admirals/SPR_aznar_cabanas.dds" }
 	spriteType = { name = "GFX_Portrait_SPR_miranda_y_godoy" texturefile = "gfx/hoi4tgw_portraits/SPR/navy_admirals/SPR_miranda_y_godoy.dds" }
 	spriteType = { name = "GFX_Portrait_SPR_rodriguez" texturefile = "gfx/hoi4tgw_portraits/SPR/navy_admirals/SPR_rodriguez.dds" }
-	spriteType = { name = "GFX_Portrait_SPR_niceto_alcalá_zamora" texturefile = "gfx/hoi4tgw_portraits/SPR/country_leaders/SPR_niceto_alcala-zamora.dds" }
+	spriteType = { name = "GFX_Portrait_SPR_niceto_alcala_zamora" texturefile = "gfx/hoi4tgw_portraits/SPR/country_leaders/SPR_niceto_alcala-zamora.dds" }
 	# SWE
 	spriteType = { name = "GFX_Portrait_SWE_gustaf_v" texturefile = "gfx/hoi4tgw_portraits/SWE/country_leaders/SWE_gustaf_v.dds" }
 	spriteType = { name = "GFX_Portrait_SWE_zeth_hoglund" texturefile = "gfx/hoi4tgw_portraits/SWE/country_leaders/SWE_zeth_hoglund.dds" }

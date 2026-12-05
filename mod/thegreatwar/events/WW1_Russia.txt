@@ -733,7 +733,7 @@ news_event = {
 					}
 					MON = {
 						country_event = {
-							id = ww1_russia.36
+							id = ww1_russia.38
 							days = 3
 						}
 					}
@@ -1518,16 +1518,16 @@ country_event = {
 # Mongolia gets a choice whether to join the Russian White Movement or not. Not joining is unhistorical and comes with some detriments #
 #______________________________________________________________________________________________________________________________________#
 country_event = {
-	id = ww1_russia.36
-	title = ww1_russia.36.t
-	desc = ww1_russia.36.d
+	id = ww1_russia.38
+	title = ww1_russia.38.t
+	desc = ww1_russia.38.d
 	picture = EVENT_hoi4tgw_october_revolution
 	
 	fire_only_once = yes
 	is_triggered_only = yes
 	
 	option = {
-		name = ww1_russia.36.a ### Join the Russian White Movement
+		name = ww1_russia.38.a ### Join the Russian White Movement
 		ai_chance = {
 			base = 90
 		}
@@ -1537,14 +1537,14 @@ country_event = {
 		RUS = {
 			add_to_faction = ROOT
 			country_event = {
-				id = ww1_russia.37
+				id = ww1_russia.39
 				days = 3
 			}
 		}
 	}
 	
 	option = {
-		name = ww1_russia.36.b ### Don't join the Russian White Movement
+		name = ww1_russia.38.b ### Don't join the Russian White Movement
 		ai_chance = {
 			base = 10
 			modifier = {
@@ -1569,7 +1569,7 @@ country_event = {
 		
 		RUS = {
 			country_event = {
-				id = ww1_russia.38
+				id = ww1_russia.40
 				days = 3
 			}
 		}
@@ -1580,16 +1580,16 @@ country_event = {
 # Mongolia gets a choice whether to join the Russian White Movement or not. Not joining is unhistorical and comes with some detriments #
 #______________________________________________________________________________________________________________________________________#
 country_event = {
-	id = ww1_russia.37
-	title = ww1_russia.37.t
-	desc = ww1_russia.37.d
+	id = ww1_russia.39
+	title = ww1_russia.39.t
+	desc = ww1_russia.39.d
 	picture = EVENT_hoi4tgw_october_revolution
 	
 	fire_only_once = yes
 	is_triggered_only = yes
 	
 	option = {
-		name = ww1_russia.37.a ### Imperial Russia is informed of Mongolia joining
+		name = ww1_russia.39.a ### Imperial Russia is informed of Mongolia joining
 		ai_chance = {
 			base = 100
 		}
@@ -1600,16 +1600,16 @@ country_event = {
 # Mongolia gets a choice whether to join the Russian White Movement or not. Not joining is unhistorical and comes with some detriments #
 #______________________________________________________________________________________________________________________________________#
 country_event = {
-	id = ww1_russia.38
-	title = ww1_russia.38.t
-	desc = ww1_russia.38.d
+	id = ww1_russia.40
+	title = ww1_russia.40.t
+	desc = ww1_russia.40.d
 	picture = EVENT_hoi4tgw_october_revolution
 	
 	fire_only_once = yes
 	is_triggered_only = yes
 	
 	option = {
-		name = ww1_russia.38.a ### Imperial Russia is informed of Mongolia refusing to join forces with them
+		name = ww1_russia.40.a ### Imperial Russia is informed of Mongolia refusing to join forces with them
 		ai_chance = {
 			base = 100
 		}
