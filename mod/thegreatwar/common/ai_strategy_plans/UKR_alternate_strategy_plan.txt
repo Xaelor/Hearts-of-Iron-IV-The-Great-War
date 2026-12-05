@@ -1,0 +1,107 @@
+UKR_hetamate = {
+	name = "Ukraine Historical Plan"
+	desc = ""
+
+	allowed = {
+		original_tag = UKR
+	}
+	enable = {
+		UKR_hetamate_ai = yes
+	}
+
+	#ai_national_focuses = {
+	#}
+
+	focus_factors = {
+		UKR_go_hetamate = 1
+		UKR_go_white = 0
+	}
+
+	#research = {
+	#}
+
+	#ideas = {
+	#}
+
+	# Keep small, as it is used as a factor for some things (such as research needs)
+	# Recommended around 1.0. Useful for relation between plans
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+
+}
+
+UKR_anarchist_plan = {
+	name = "Ukraine Makhnoist Russia Plan"
+	desc = ""
+
+	allowed = {
+		original_tag = UKR
+	}
+	enable = {
+		UKR_anarchist_ai = yes
+	}
+
+	#ai_national_focuses = {
+	#}
+
+	focus_factors = {
+		UKR_go_hetamate = 0
+		UKR_go_white = 1
+	}
+
+	#research = {
+	#}
+
+	#ideas = {
+	#}
+
+	# Keep small, as it is used as a factor for some things (such as research needs)
+	# Recommended around 1.0. Useful for relation between plans
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+
+}
+
+UKR_nationalist_plan = {
+	name = "Ukraine Greater Ukraine Plan"
+	desc = ""
+
+	allowed = {
+		original_tag = UKR
+	}
+	enable = {
+		UKR_nationalist_ai = yes
+	}
+
+	#ai_national_focuses = {
+	#}
+
+	focus_factors = {
+		UKR_go_hetamate = 0
+		UKR_go_white = 1
+	}
+
+	#research = {
+	#}
+
+	#ideas = {
+	#}
+
+	# Keep small, as it is used as a factor for some things (such as research needs)
+	# Recommended around 1.0. Useful for relation between plans
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+
+}

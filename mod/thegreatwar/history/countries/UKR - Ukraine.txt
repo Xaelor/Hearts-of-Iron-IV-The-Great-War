@@ -37,6 +37,12 @@ set_popularities = {
     neutrality = 20
 }
 
+add_ideas = {
+	UKR_ruthenians_ukrainians
+	UKR_cossacks_1
+	UKR_crap_economy_1
+}
+
 1910.1.1 = {
 	oob = "UKR_1910"
 
@@ -122,15 +128,6 @@ set_popularities = {
 	complete_national_focus = industrial_effort
 	complete_national_focus = infrastructure_effort
 
-	#Political
-	complete_national_focus = political_effort
-
-	#Diplomatic
-	complete_national_focus = ww1_diplomatic_effort
-	complete_national_focus = neutrality_focus
-	complete_national_focus = ww1_military_reserve
-	
-
 	#-------------------------------------------------------
 
 	set_technology = {
@@ -200,6 +197,19 @@ set_popularities = {
 
 1919.7.1 = {
 	oob = "UKR_1919"
+
+	#-------------------------------------------------------
+	#							NF
+	#-------------------------------------------------------
+
+	#Political/Diplomatic
+	unlock_national_focus = UKR_go_white
+	unlock_national_focus = UKR_elections_getyear_1
+	complete_national_focus = UKR_the_new_sd_gov
+
+	set_country_flag = UKR_socialists_won_first
+
+	#-------------------------------------------------------
 
 	create_country_leader={ name=UKR_Symon_Petliura picture="gfx/hoi4tgw_portraits/UKR/country_leaders/UKR_Symon_Petliura.dds" expire="1935.1.1" ideology=socialism traits = { } }
 

@@ -808,3 +808,13 @@
  JAP_korea_desc:0 ""
  JAP_rcw_desc:0 ""
  USA_USVI_desc:0 ""
+#Focus Shortcuts
+ shortcut_army_focus: "Army"
+ shortcut_navy_focus: "Navy"
+ shortcut_air_focus: "Air"
+ shortcut_army_navy_air_focus: "Military"
+ shortcut_economy_focus: "Economy"
+ shortcut_political_focus: "Politics"
+ shortcut_diplomatic_focus: "Diplomacy"
+ shortcut_colonial_focus: "Colonies"
+ shortcut_interwar_focus: "Interwar"

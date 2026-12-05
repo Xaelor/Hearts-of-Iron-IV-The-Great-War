@@ -1,5 +1,50 @@
 ﻿add_namespace = ww1_ottoman
 
+#Albanian Revolt
+country_event = {
+	id = ww1_ottoman.1
+	title = ww1_ottoman.1.t
+	desc = ww1_ottoman.1.d
+	picture = ww1_ottoman_1
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = ww1_ottoman.1.b
+		ai_chance = { base = 100 }
+		
+		custom_effect_tooltip = TUR_dealing_with_albanians_tt
+		set_country_flag = TUR_albanian_revolt_cflg
+		hidden_effect = {
+		    if = {
+			    limit = {
+			    	TUR = {
+			    		controls_state = 802
+			    	}
+			    }
+			    802 = {
+			    	set_demilitarized_zone = yes
+			    }
+		    }
+		    if = {
+		    	limit = {
+		    		TUR = {
+		    			controls_state = 934
+		    		}
+		    	}
+		    	934 = {
+		    		set_demilitarized_zone = yes
+		    	}
+		    }
+			news_event = {
+				id = ww1_news.1
+				days = 1
+			}
+		}
+	}
+}
+
 #Asking Germany to Send a Military Mission
 country_event = {
 	id = ww1_ottoman.2
@@ -235,7 +280,6 @@ country_event = {
 			TUR_Shevket = {
 				set_nationality = MAC
 			}
-			retire_character = TUR_ismail_enver
 		}
 	}
 }
@@ -271,6 +315,8 @@ country_event = {
 				transfer_state = 341
 				transfer_state = 106
 				transfer_state = 1118
+				transfer_state = 1119
+				transfer_state = 1106
 
 				add_state_core = 731
 				add_state_core = 184
@@ -291,6 +337,27 @@ country_event = {
 					state = 731
 				}
 				
+				kill_country_leader = yes
+				promote_character = TUR_Shevket
+				TUR_Shevket = {
+			        add_country_leader_role = {
+			          	promote_leader = yes
+			          	country_leader = {
+			                ideology = despotism
+			                expire = "1935.1.1.1"
+			                traits = {
+			                    TUR_ww1_grand_vizier
+			                	TUR_ww1_hero_of_the_action_army
+			                }
+		                }
+			        }
+		        }
+				remove_trait = {
+				    character = TUR_Shevket
+					ideology = despotism
+					trait = TUR_ww1_grand_vizier
+				}
+				
 				set_politics = {
 					ruling_party = neutrality
 					elections_allowed = no
@@ -299,16 +366,11 @@ country_event = {
 					ideology = neutrality
 					popularity = 0.7
 				}
-				
-				create_country_leader = {
-					name = "Mahmud Shevket Pasha"
-					picture = "gfx/hoi4tgw_portraits/TUR/country_leaders/TUR_Shevket.dds"
-					expire = "1965.1.1"
-					ideology = centrism
-					traits = {
-						TUR_ww1_hero_of_the_action_army
-					}
-				}
+				set_party_name = {
+			        ideology = neutrality
+			        long_name = TUR_ITF
+			        name = TUR_ITF_long_name
+		        }
 				
 			}
 			set_cosmetic_tag = TUR_monarchist_path
@@ -339,92 +401,6 @@ country_event = {
 		name = ww1_ottoman.32.c
 		ai_chance = { base = 33 }
 		complete_national_focus = TUR_ww1_sultan_abdulmejid_ii
-	}
-}
-
-#Ottomans Demand Bosnia 
-country_event = {
-	id = ww1_ottoman.31
-	title = ww1_ottoman.31.t
-	desc = ww1_ottoman.31.d
-	picture = COUNTRY_hoi4tgw_report_austria_hungary
-	fire_only_once = yes
-	is_triggered_only = yes
-	# Refuse 
-	option = {
-		name = ww1_ottoman.31.a
-		ai_chance = {
-			base = 50
-		}
-		add_political_power = 50
-		add_war_support = 0.05
-		TUR = {
-			country_event = { id = ww1_ottoman.33 hours = 24 }
-		}
-	}
-	# Accept 
-	option = {
-		name = ww1_ottoman.31.b
-		ai_chance = {
-			base = 50
-		}
-		add_political_power = -50
-		add_war_support = -0.05
-		add_stability = -0.05
-		TUR = {
-			country_event = { id = ww1_ottoman.34 hours = 24 }
-		}
-	}
-}
-
-#Austria Rejects
-country_event = {
-	id = ww1_ottoman.33
-	title = ww1_ottoman.33.t
-	desc = ww1_ottoman.33.d
-	picture = GFX_report_event_tur_military_affair
-
-	fire_only_once = yes
-	is_triggered_only = yes
-
-	option = {
-		name = ww1_ottoman.33.a
-		ai_chance = { base = 50 }
-		add_political_power = -50
-		add_stability = -0.05
-		add_war_support = -0.05
-	}
-	option = {
-		name = ww1_ottoman.33.b
-		ai_chance = { base = 50 }
-		add_war_support = 0.05
-		create_wargoal = {
-			target = AUH
-			type = take_state
-			generator = {
-				104
-			}
-		}
-	}
-}
-
-#Austria Accepts
-country_event = {
-	id = ww1_ottoman.34
-	title = ww1_ottoman.34.t
-	desc = ww1_ottoman.34.d
-	picture = GFX_report_event_tur_military_affair
-
-	fire_only_once = yes
-	is_triggered_only = yes
-
-	option = {
-		name = ww1_ottoman.34.a
-		ai_chance = { base = 50 }
-		add_political_power = 50
-		add_stability = 0.05
-		add_war_support = 0.05
-		transfer_state = 104
 	}
 }
 
@@ -740,25 +716,31 @@ country_event = {
 		add_political_power = -50
 		add_stability = -0.03
 		add_war_support = -0.03
-		create_country_leader = {
-			name = "Mahmud Shevket Pasha"
-			picture = "gfx/hoi4tgw_portraits/TUR/country_leaders/TUR_Shevket_Pasha.dds"
-			expire = 1937.8.1
-			ideology = despotism
-			traits = {
-				TUR_ww1_grand_vizier
-				TUR_ww1_hero_of_the_action_army
+		
+		TUR_Shevket = {
+			add_country_leader_role = {
+			  	promote_leader = yes
+			  	country_leader = {
+			        ideology = despotism
+			        expire = "1935.1.1.1"
+			        traits = {
+			            TUR_ww1_grand_vizier
+			        	TUR_ww1_hero_of_the_action_army
+			        }
+		        }
 			}
 		}
-		set_country_flag = Succes_of_the_RSP
-		complete_national_focus = TUR_ww1_ITF_victorius
+		
 		hidden_effect = {
-			kill_country_leader = yes
+		    kill_country_leader = yes
 			news_event = {
 				id = ww1_news.4
 				days = 1
 			}
 		}
+		
+		set_country_flag = Succes_of_the_RSP
+		complete_national_focus = TUR_ww1_ITF_victorius
 	}
 	
 	option = {
@@ -1157,7 +1139,7 @@ country_event = {
 	}
 }
 
-#Ottomans Buys Germans Ships of Goben and Breslau
+#Ottomans Allow the Germans Ships of Goben and Breslau
 country_event = {
 	id = ww1_ottoman.51
 	title = ww1_ottoman.51.t
@@ -1180,7 +1162,10 @@ country_event = {
 		name = ww1_ottoman.51.a
 		ai_chance = { base = 100 }
 		set_global_flag = ottomans_bought_german_ships_gflg
-		#Needs two light cruisers named Yavuz and Midilli
+		custom_effect_tooltip = TUR_goben_and_breslau_tt
+		hidden_effect = {
+		    load_oob = TUR_goben_and_breslau
+		}
 	}
 	option =  {
 		name = ww1_ottoman.51.b
@@ -1511,5 +1496,126 @@ country_event = {
 			transfer_state = 855
 			transfer_state = 679
 		}
+	}
+}
+
+#Ordering Ships from Britain(to ENG)
+country_event = {
+	id = ww1_ottoman.65
+	title = ww1_ottoman.65.t
+	desc = ww1_ottoman.65.d
+	picture = GFX_report_event_tur_soviets
+
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option =  {
+		name = ww1_ottoman.65.a
+		ai_chance = { base = 100 }
+		TUR = {
+			country_event = { id = ww1_ottoman.66 hours = 16 }
+		}
+	}
+	
+	option =  {
+		name = ww1_ottoman.65.b
+		ai_chance = { base = 0 }
+		TUR = {
+			country_event = { id = ww1_ottoman.67 hours = 16 }
+		}
+	}
+}
+
+#Ordering Ships from Britain(Accepted)
+country_event = {
+	id = ww1_ottoman.66
+	title = ww1_ottoman.66.t
+	desc = ww1_ottoman.66.d
+	picture = GFX_report_event_tur_soviets
+
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option =  {
+		name = ww1_ottoman.66.a
+		ai_chance = { base = 100 }
+		unlock_decision_tooltip = TUR_british_ships_timer
+		set_country_flag = ordered_british_ships_cflg
+		add_timed_idea = {
+			idea = TUR_ship_purchase_ns
+			days = 100
+		}
+	}
+}
+
+#Ordering Ships from Britain(Rejected)
+country_event = {
+	id = ww1_ottoman.67
+	title = ww1_ottoman.67.t
+	desc = ww1_ottoman.67.d
+	picture = GFX_report_event_tur_soviets
+
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option =  {
+		name = ww1_ottoman.67.a
+		ai_chance = { base = 100 }
+	}
+}
+
+#Event Asking Britain if they want to seize the ships after they constructed it(to ENG)
+country_event = {
+	id = ww1_ottoman.68
+	title = ww1_ottoman.68.t
+	desc = ww1_ottoman.68.d
+	picture = GFX_report_event_tur_soviets
+
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option =  {
+		name = ww1_ottoman.68.a
+		ai_chance = { base = 100 }
+		TUR = {
+			country_event = { id = ww1_ottoman.69 hours = 24 }
+		}
+		hidden_effect = {
+		    ENG = {
+		        load_oob = TUR_british_ships
+		    }
+		}
+	}
+	
+	option =  {
+		name = ww1_ottoman.68.b
+		ai_chance = { base = 0 }
+		hidden_effect = {
+		    TUR = {
+		        load_oob = TUR_british_ships
+		    }
+		}
+	}
+}
+
+#Britain Seizes the Ships
+country_event = {
+	id = ww1_ottoman.69
+	title = ww1_ottoman.69.t
+	desc = ww1_ottoman.69.d
+	picture = GFX_report_event_tur_soviets
+
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option =  {
+		name = ww1_ottoman.69.a
+		ai_chance = { base = 100 }
+		add_stability = -0.05
+		add_political_power = -50
+		add_opinion_modifier = {
+		    target = ENG
+		    modifier = HOI4TGW_Opinion_hostile_diplomatic_relations
+		}   
 	}
 }

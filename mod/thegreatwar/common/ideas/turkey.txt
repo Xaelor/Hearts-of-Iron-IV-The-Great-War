@@ -1220,6 +1220,29 @@ ideas = {
 				consumer_goods_factor =  -0.5
 			}
 		}
+		
+		TUR_ship_purchase_ns = {
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			picture = generic_foreign_capital
+
+			modifier = {
+			    consumer_goods_factor = 0.2
+			}
+
+			targeted_modifier = {
+				tag = ENG
+				consumer_goods_factor =  -0.2
+			}
+		}
 
 		TUR_great_purge_ns = {
 		    picture = generic_purge

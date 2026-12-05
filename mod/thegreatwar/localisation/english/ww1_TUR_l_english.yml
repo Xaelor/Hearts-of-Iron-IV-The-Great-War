@@ -34,7 +34,7 @@
  TUR_absolutism_ns: "Absolutism"
  TUR_renesaince_ns: "Ottoman Renaissance"
  TUR_lale_devri_ns: "Second Lale Devri"
- TUR_istimalet_policy_ns: "İstimalet Policy"
+ TUR_istimalet_policy_ns: "İstimalet Politikası"
  TUR_westernization_ns: "Continued Westernization Efforts"
  TUR_foreign_military_advisors_ns: "Foreign Military Advisors"
  TUR_great_purge_ns: "Great Purge"
@@ -65,6 +65,7 @@
  TUR_german_zeppelins_ns: "German Zeppelin Models"
  TUR_ottoman_zeppelins_ns: "Ottoman Zeppelin Models"
  TUR_ottoman_hegemony_in_the_mediterrean_ns: "Ottoman Hegemony in the Mediterranean"
+ TUR_ship_purchase_ns: "Purchasing Ships"
 #Industrial Concerns
  Ziraat_bank: "Sümer Bank"
 #Focuses
@@ -278,8 +279,6 @@
  TUR_ww1_defeat_in_the_balkan_war_desc: ""
  TUR_ww1_retake_edirne: "Retake Edirne"
  TUR_ww1_retake_edirne_desc: ""
- TUR_ww1_european_policy: "European Policy"
- TUR_ww1_european_policy_desc: ""
  TUR_ww1_new_german_allies: "German-Ottoman Friendship"
  TUR_ww1_new_german_allies_desc: ""
  TUR_ww1_extend_the_german_military_mission: "Extend the German Military Mission"
@@ -505,10 +504,12 @@
  TUR_integrate_turkic_nation_per: "Integrate Persia"
  TUR_integrate_turkic_nation_buk: "Integrate Bukhara"
  TUR_integrate_turkic_nation_khi: "Integrate Khiva"
+ TUR_british_ships_timer: "Purchasing Dreadnoughts From [ENG.GetName]"
  #Country Flags
  TUR_paying_debt_cflg: "Paying Debt"
  OPDA_dissolved_cflg: "OPDA Dissolved"
  TUR_integrating_nation_cflg: "Integrating Another Nation"
+ TUR_albanian_revolt_dec: "Impending Albanian Revolt"
  #State Modifers
  TUR_agitated_population: "Rebellious Population"
  TUR_hejaz_autonomous_state: "Sharifate of Mecca (Autonomus Ottoman Vilayet)"

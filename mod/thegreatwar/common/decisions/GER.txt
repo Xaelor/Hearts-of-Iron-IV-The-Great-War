@@ -416,7 +416,7 @@ foreign_affairs = {
 				state = 772
 				state = 1085
 				state = 1087
-				state = 660
+				state = 904
 				state = 773
 				state = 774
 				state = 558
@@ -441,6 +441,20 @@ foreign_affairs = {
 				state = 543
 				state = 708
 				state = 706
+				state = 888
+				state = 890
+				state = 889
+				state = 905
+				state = 903
+				state = 771
+				state = 770
+				state = 895
+				state = 894
+				state = 541
+				state = 893
+				state = 900
+				state = 901
+				state = 902
 			}
 		}
 
@@ -492,7 +506,7 @@ foreign_affairs = {
 				1087 = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
-				660 = {
+				904 = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
 				773 = {
@@ -531,11 +545,50 @@ foreign_affairs = {
 				706 = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
+				905 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				903 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				771 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				770 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				895 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				894 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				893 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				888 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				889 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				890 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				900 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				902 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				901 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
 			}
 		}
 
 		ai_will_do = {
-			factor = 1
+			factor = 10
 		}
 
 		fire_only_once = yes
@@ -546,7 +599,7 @@ foreign_affairs = {
 				transfer_state = 772
 				transfer_state = 1085
 				transfer_state = 1087
-				transfer_state = 660
+				transfer_state = 904
 				transfer_state = 773
 				transfer_state = 774
 				transfer_state = 558
@@ -571,6 +624,20 @@ foreign_affairs = {
 				transfer_state = 543
 				transfer_state = 708
 				transfer_state = 706
+				transfer_state = 888
+				transfer_state = 890
+				transfer_state = 889
+				transfer_state = 905
+				transfer_state = 903
+				transfer_state = 771
+				transfer_state = 770
+				transfer_state = 895
+				transfer_state = 894
+				transfer_state = 541
+				transfer_state = 893
+				transfer_state = 900
+				transfer_state = 901
+				transfer_state = 902
 			}
 			hidden_effect = {
 				set_country_flag = Mittelafrika_established
@@ -658,6 +725,19 @@ foreign_affairs = {
 				state = 286
 				state = 1066
 				state = 741
+				state = 1068
+				state = 1067
+				state = 1060
+				state = 1069
+				state = 1021
+				state = 1063
+				state = 1064
+				state = 1062
+				state = 1061
+				state = 1023
+				state = 1059
+				state = 1024
+				state = 1065
 			}
 		}
 
@@ -699,6 +779,42 @@ foreign_affairs = {
 				741 = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
+				1069 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				1067 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				1068 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				1064 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				1061 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				1062 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				1063 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				1060 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				1059 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				1024 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				1023 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				1065 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
 			}
 		}
 
@@ -722,6 +838,19 @@ foreign_affairs = {
 			    transfer_state = 286
 			    transfer_state = 1066
 				transfer_state = 741
+				transfer_state = 1068
+				transfer_state = 1067
+				transfer_state = 1060
+				transfer_state = 1069
+				transfer_state = 1021
+				transfer_state = 1063
+				transfer_state = 1064
+				transfer_state = 1062
+				transfer_state = 1061
+				transfer_state = 1023
+				transfer_state = 1059
+				transfer_state = 1024
+				transfer_state = 1065
 		    }
             hidden_effect = {
                 set_country_flag = Ostasien_established
@@ -759,6 +888,21 @@ foreign_affairs = {
 				state = 669
 				state = 668
 				state = 738
+				state = 1048
+				state = 1049
+				state = 1050
+				state = 1047
+				state = 1058
+				state = 1051
+				state = 1052
+				state = 1053
+				state = 1054
+				state = 1056
+				state = 668
+				state = 738
+				state = 1057
+				state = 1055
+				state = 1022
 			}
 		}
 
@@ -791,6 +935,45 @@ foreign_affairs = {
 				672 = {
 					is_controlled_by_ROOT_or_subject = yes
 				}
+				1048 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				1049 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				1050 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				1047 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				1058 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				1051 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				1022 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				1055 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				1052 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				1053 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				1054 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				1057 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
+				1056 = {
+					is_controlled_by_ROOT_or_subject = yes
+				}
 			}
 		}
 
@@ -810,6 +993,21 @@ foreign_affairs = {
 				transfer_state = 669
 				transfer_state = 668
 				transfer_state = 738
+				transfer_state = 1048
+				transfer_state = 1049
+				transfer_state = 1050
+				transfer_state = 1047
+				transfer_state = 1058
+				transfer_state = 1051
+				transfer_state = 1052
+				transfer_state = 1053
+				transfer_state = 1054
+				transfer_state = 1056
+				transfer_state = 668
+				transfer_state = 738
+				transfer_state = 1057
+				transfer_state = 1055
+				transfer_state = 1022
 		    }
 		}
 	}

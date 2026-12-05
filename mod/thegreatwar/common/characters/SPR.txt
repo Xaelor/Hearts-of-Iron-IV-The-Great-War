@@ -104,6 +104,22 @@ characters = {
 			id = -1
 		}
 	}
+	SPR_niceto_alcala_zamora = {
+		name = SPR_niceto_alcala_zamora
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_SPR_niceto_alcala_zamora
+			}
+		}
+		country_leader = {
+			desc = POLITICS_Niceto_DESC
+			ideology = marxism
+			traits = {
+			}
+			expire = "1965.1.1"
+			id = -1
+		}
+	}
 	SPR_alfonso_xiii = {
 		name = SPR_alfonso_xiii
 		portraits = {

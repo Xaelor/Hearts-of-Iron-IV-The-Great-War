@@ -14,3 +14,54 @@ BUL_historical_ai = {
 		}
 	}
 }
+
+###############
+### UKRAINE ###
+###############
+
+UKR_historical_ai = {
+	OR = {
+		AND = {
+			is_historical_focus_on = yes
+			has_game_rule = {
+				rule = UKR_ai_behavior
+				option = DEFAULT
+			}
+		}
+		has_country_flag = UKR_AI_RANDOM_HISTORICAL
+		has_game_rule = {
+			rule = UKR_ai_behavior
+			option = HISTORICAL
+		}
+	}
+}
+
+UKR_hetamate_ai = {
+	OR = {
+		has_country_flag = UKR_AI_RANDOM_HETAMATE
+		has_game_rule = {
+			rule = UKR_ai_behavior
+			option = HETAMATE
+		}
+	}
+}
+
+UKR_anarchist_ai = {
+	OR = {
+		has_country_flag = UKR_AI_RANDOM_ANARCHIST
+		has_game_rule = {
+			rule = UKR_ai_behavior
+			option = ANARCHIST
+		}
+	}
+}
+
+UKR_nationalist_ai = {
+	OR = {
+		has_country_flag = UKR_AI_RANDOM_NATIONALIST
+		has_game_rule = {
+			rule = UKR_ai_behavior
+			option = NATIONALIST
+		}
+	}
+}

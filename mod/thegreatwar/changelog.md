@@ -10,26 +10,27 @@
 ## Changes
 - Added the Foreign Affairs GUI
 - Reworked the Post-War Treaty System
+- Reworked the Balkan Wars
 ### New Focus Trees
-- Ottoman Empire
-- British Raj
-- Portugal
-- Brittany
-- Mittelafrika - Mini-tree
-- State of Slovenes, Croats and Serbs - Mini-tree
-- Great Qing - Economy tree
 - Balkan shared - Balkan diplomacy
     - Greece
     - Montenegro
     - Romania
     - Albania
-### Reworked Focus Trees
-- Russia
+- British Raj
+- Brittany
+- Great Qing - Economy tree
+- Mittelafrika - Mini-tree
+- Portugal
 - Ottoman Empire
+- State of Slovenes, Croats and Serbs - Mini-tree
+### Reworked Focus Trees
+- Bulgaria
+- Ottoman Empire
+- Russia
 ### Tweaked Focus Trees
-- Serbia - Added Balkan diplomatic branch
-- Bulgaria - Added Balkan diplomatic branch
 - Germany - Added Backstab diplomatic branch, expanded historical Interwar branch
+- Serbia - Added Balkan diplomatic branch
 ### GFX
 - New Portraits
     - Austria-Hungary: Franz Joseph I
@@ -71,7 +72,7 @@
 - Tweaked Advisor Portraits
     - Russia: Grigori Rasputin
 ### Mapping
-- Added all states, provinces, and strategic regions from Hearts of Iron IV 1.20.1
+- Reworked the map.
 ### Other Changes
 - Europe
     - German AI attacks through Belgium and into Northern France when it has enacted the Schlieffen Plan

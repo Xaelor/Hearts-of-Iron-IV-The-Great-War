@@ -1,0 +1,197 @@
+prestigious_projects = {
+
+	UKR_army_reform_1 = {
+
+		allowed = {
+			original_tag = UKR
+		}
+
+		available = {
+			has_idea = UKR_cossacks_1
+		}
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		visible = {
+			has_idea = UKR_cossacks_1
+		}
+
+		fire_only_once = yes
+
+		icon = GFX_decision_generic_army_support
+
+		custom_cost_text = decision_cost_ArmXP_75
+
+		custom_cost_trigger = {
+			has_army_experience > 74
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				army_experience = -75
+			}
+			swap_ideas = {
+				remove_idea = UKR_cossacks_1
+				add_idea = UKR_cossacks_2
+			}
+		}
+	}
+
+	UKR_army_reform_2 = {
+
+		allowed = {
+			original_tag = UKR
+		}
+
+		available = {
+			has_idea = UKR_cossacks_2
+		}
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		visible = {
+			has_idea = UKR_cossacks_2
+		}
+
+		fire_only_once = yes
+
+		icon = GFX_decision_generic_army_support
+
+		custom_cost_text = decision_cost_ArmXP_75
+
+		custom_cost_trigger = {
+			has_army_experience > 74
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				army_experience = -75
+			}
+			swap_ideas = {
+				remove_idea = UKR_cossacks_2
+				add_idea = UKR_cossacks_3
+			}
+		}
+	}
+
+	UKR_army_reform_3 = {
+
+		allowed = {
+			original_tag = UKR
+		}
+
+		available = {
+			has_idea = UKR_cossacks_3
+		}
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		visible = {
+			has_idea = UKR_cossacks_3
+		}
+
+		fire_only_once = yes
+
+		icon = GFX_decision_generic_army_support
+
+		custom_cost_text = decision_cost_ArmXP_75
+
+		custom_cost_trigger = {
+			has_army_experience > 74
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				army_experience = -75
+			}
+			swap_ideas = {
+				remove_idea = UKR_cossacks_3
+				add_idea = UKR_cossacks_4
+			}
+		}
+	}
+
+	UKR_army_reform_4 = {
+
+		allowed = {
+			original_tag = UKR
+		}
+
+		available = {
+			has_idea = UKR_cossacks_4
+		}
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		visible = {
+			has_idea = UKR_cossacks_4
+		}
+
+		fire_only_once = yes
+
+		icon = GFX_decision_generic_army_support
+
+		custom_cost_text = decision_cost_ArmXP_75
+
+		custom_cost_trigger = {
+			has_army_experience > 74
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				army_experience = -75
+			}
+			swap_ideas = {
+				remove_idea = UKR_cossacks_4
+				add_idea = UKR_cossacks_5
+			}
+		}
+	}
+
+	UKR_army_reform_5 = {
+
+		allowed = {
+			original_tag = UKR
+		}
+
+		available = {
+			has_idea = UKR_cossacks_5
+		}
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		visible = {
+			has_idea = UKR_cossacks_5
+		}
+
+		fire_only_once = yes
+
+		icon = GFX_decision_generic_army_support
+
+		custom_cost_text = decision_cost_ArmXP_75
+
+		custom_cost_trigger = {
+			has_army_experience > 74
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				army_experience = -75
+			}
+			swap_ideas = {
+				remove_idea = UKR_cossacks_5
+				add_idea = UKR_cossacks_6
+			}
+		}
+	}
+}
