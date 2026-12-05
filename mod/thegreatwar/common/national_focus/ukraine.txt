@@ -26,10 +26,7 @@ focus_tree = {
 			factor = 10
 			modifier = {
 				factor = 999
-				OR = {
-					has_global_flag = UKR_hetamate_BR
-					is_historical_focus_on = yes
-				}
+				UKR_hetamate_ai = yes
 			}
 		}
 		completion_reward = {
@@ -50,9 +47,9 @@ focus_tree = {
 			modifier = {
 				factor = 999
 				OR = {
-					has_global_flag = UKR_anarchist_BR
+					UKR_anarchist_ai = yes
 					UKR_historical_ai = yes
-					has_global_flag = UKR_nationalist_BR
+					UKR_nationalist_ai = yes
 				}
 			}
 		}
@@ -328,25 +325,6 @@ focus_tree = {
 	}
 
 	focus = {
-		id = UKR_dream_greater_ukraine
-		icon = GFX_goal_UKR_destiny_of_ukraine
-		prerequisite = { focus = UKR_ally_not_puppet }
-		cost = 10
-		x = 0
-		y = 1
-		relative_position_id = UKR_ally_not_puppet
-		available_if_capitulated = yes
-		ai_will_do = {
-			factor = 10
-		}
-		completion_reward = {
-			add_state_core = 73
-			add_state_core = 80
-			add_state_core = 137
-		}
-	}
-
-	focus = {
 		id = UKR_ally_not_puppet
 		icon = GFX_goal_COS_German_Bailout
 		prerequisite = { focus = UKR_ukrainian_nationalism }
@@ -366,6 +344,25 @@ focus_tree = {
 				}
 				add_to_faction = UKR
 			}
+		}
+	}
+
+	focus = {
+		id = UKR_dream_greater_ukraine
+		icon = GFX_goal_UKR_destiny_of_ukraine
+		prerequisite = { focus = UKR_ally_not_puppet }
+		cost = 10
+		x = 0
+		y = 1
+		relative_position_id = UKR_ally_not_puppet
+		available_if_capitulated = yes
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_state_core = 73
+			add_state_core = 80
+			add_state_core = 137
 		}
 	}
 

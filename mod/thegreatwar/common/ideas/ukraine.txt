@@ -51,7 +51,6 @@ ideas = {
 				production_speed_arms_factory_factor = -0.5
 				production_speed_industrial_complex_factor = -0.3
 				production_speed_synthetic_refinery_factor = -0.7
-				production_speed_grain_farms_factor = 0.1
 			}
 		}
 
@@ -72,7 +71,6 @@ ideas = {
 				production_speed_arms_factory_factor = -0.3
 				production_speed_industrial_complex_factor = -0.15
 				production_speed_synthetic_refinery_factor = -0.4
-				production_speed_grain_farms_factor = 0.2
 			}
 		}
 
@@ -93,7 +91,6 @@ ideas = {
 				production_speed_arms_factory_factor = -0.1
 				production_speed_industrial_complex_factor = -0
 				production_speed_synthetic_refinery_factor = -0
-				production_speed_grain_farms_factor = 0.3
 			}
 		}
 
@@ -112,7 +109,6 @@ ideas = {
 				production_speed_arms_factory_factor = 0.1
 				production_speed_industrial_complex_factor = 0.1
 				production_speed_synthetic_refinery_factor = 0.1
-				production_speed_grain_farms_factor = 0.5
 			}
 		}
 
@@ -131,7 +127,6 @@ ideas = {
 				production_speed_arms_factory_factor = 0.25
 				production_speed_industrial_complex_factor = 0.25
 				production_speed_synthetic_refinery_factor = 0.25
-				production_speed_grain_farms_factor = 0.5
 				stability_factor = 0.05
 			}
 		}
