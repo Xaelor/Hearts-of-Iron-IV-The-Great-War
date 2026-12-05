@@ -491,8 +491,8 @@ focus_tree = {
 			focus = HSR_economic_stuff1
 		}
 		bypass = {
-    has_completed_focus = HSR_backup
-}
+			has_completed_focus = HSR_backup
+		}
 		completion_reward = {
 			remove_ideas = HSR_economic_blockade_1
 			add_ideas = HSR_economic_blockade_2
@@ -512,8 +512,8 @@ focus_tree = {
 			focus = HSR_Open_new_routes_to_AUS
 		}
 		bypass = {
-    has_completed_focus = HSR_backup
-}
+			has_completed_focus = HSR_backup
+		}
 		completion_reward = {
 			remove_ideas = HSR_economic_blockade_2
 			add_ideas = HSR_economic_blockade_3
@@ -533,14 +533,14 @@ focus_tree = {
 			focus = HSR_invest_in_soc_construction
 		}
 		bypass = {
-    has_completed_focus = HSR_backup
-}
+			has_completed_focus = HSR_backup
+		}
 		completion_reward = {
 			country_event = int_communist_hungary.2
 		}
 	}
 
-   
+
 
 	focus = {
 		id = HSR_maintain_curse
@@ -743,7 +743,7 @@ focus_tree = {
 		}
 	}
 
-		focus = {
+	focus = {
 		id = HSR_disband_red_guard
 		icon = GFX_focus_spr_crush_the_revolution
 		relative_position_id = HSR_social_democracy
@@ -1492,108 +1492,108 @@ focus_tree = {
 		y = 5
 		cost = 5
 		completion_reward = {
-    if = {
-        limit = {
-            has_idea = volunteer_only
-        }
-        swap_ideas = {
-            remove_idea = volunteer_only
-            add_idea = limited_conscription
-        }
-    }
-    else_if = {
-        limit = {
-            has_idea = limited_conscription
-        }
-        swap_ideas = {
-            remove_idea = limited_conscription
-            add_idea = extensive_conscription
-        }
-    }
-    else_if = {
-        limit = {
-            has_idea = extensive_conscription
-        }
-        swap_ideas = {
-            remove_idea = extensive_conscription
-            add_idea = service_by_requirement
-        }
-    }
-}
-	
+			if = {
+				limit = {
+					has_idea = volunteer_only
+				}
+				swap_ideas = {
+					remove_idea = volunteer_only
+					add_idea = limited_conscription
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = limited_conscription
+				}
+				swap_ideas = {
+					remove_idea = limited_conscription
+					add_idea = extensive_conscription
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = extensive_conscription
+				}
+				swap_ideas = {
+					remove_idea = extensive_conscription
+					add_idea = service_by_requirement
+				}
+			}
+		}
 	}
 	focus = {
-    id = HSR_accuse_of_war_crimes_rom
-    icon = GFX_focus_RAJ_burn_down_the_cellular_jail
-    x = 1
-    y = 1
-    relative_position_id = HSR_how_the_turn_tables
-	cost = 5
+		id = HSR_accuse_of_war_crimes_rom
+		icon = GFX_focus_RAJ_burn_down_the_cellular_jail
+		x = 1
+		y = 1
+		relative_position_id = HSR_how_the_turn_tables
+		cost = 5
 
-    prerequisite = {
-        focus = HSR_continue_summer_offensive
-        focus = hsr_alone_victor
-        focus = hsr_how_the_turn_tables
-        focus = HSR_seek_peace_on_our_terms
-    }
+		prerequisite = {
+			focus = HSR_continue_summer_offensive
+			focus = hsr_alone_victor
+			focus = hsr_how_the_turn_tables
+			focus = HSR_seek_peace_on_our_terms
+		}
 
-    completion_reward = {
-        ROM = {
-            add_ideas = ROM_minor_sanctions
-        }
-		add_war_support = 0.05 
-		add_political_power = 100
+		completion_reward = {
+			ROM = {
+				add_ideas = ROM_minor_sanctions
+			}
+			add_war_support = 0.05 
+			add_political_power = 100
 
-    }
-}
+		}
+	}
 
 
-    focus = {
-    id = HSR_economic_mobilization
-    icon = GFX_focus_INS_economic_integration
-    relative_position_id = HSR_mobilization
-    x = 0
-    y = 1
-    cost = 5
-  prerequisite {
-	focus = HSR_mobilization
-  }
-    completion_reward = {
-        if = {
-            limit = {
-                has_idea = civilian_economy
-            }
-            swap_ideas = {
-                remove_idea = civilian_economy
-                add_idea = low_economic_mobilisation
-            }
-        }
-        else_if = {
-            limit = {
-                has_idea = low_economic_mobilisation
-            }
-            swap_ideas = {
-                remove_idea = low_economic_mobilisation
-                add_idea = partial_economic_mobilisation
-            }
-        }
-        else_if = {
-            limit = {
-                has_idea = partial_economic_mobilisation
-            }
-            swap_ideas = {
-                remove_idea = partial_economic_mobilisation
-                add_idea = war_economy
-            }
-        }
-        else_if = {
-            limit = {
-                has_idea = war_economy
-            }
-            swap_ideas = {
-                remove_idea = war_economy
-                add_idea = tot_economic_mobilisation
-            }
-        }
-    }
+	focus = {
+		id = HSR_economic_mobilization
+		icon = GFX_focus_INS_economic_integration
+		relative_position_id = HSR_mobilization
+		x = 0
+		y = 1
+		cost = 5
+		prerequisite = {
+			focus = HSR_mobilization
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = civilian_economy
+				}
+				swap_ideas = {
+					remove_idea = civilian_economy
+					add_idea = low_economic_mobilisation
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = low_economic_mobilisation
+				}
+				swap_ideas = {
+					remove_idea = low_economic_mobilisation
+					add_idea = partial_economic_mobilisation
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = partial_economic_mobilisation
+				}
+				swap_ideas = {
+					remove_idea = partial_economic_mobilisation
+					add_idea = war_economy
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = war_economy
+				}
+				swap_ideas = {
+					remove_idea = war_economy
+					add_idea = tot_economic_mobilisation
+				}
+			}
+		}
+	}
 }
