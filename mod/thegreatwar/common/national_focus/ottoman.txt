@@ -679,7 +679,7 @@ focus_tree = {
 	}
 	focus = {
 		id = TUR_ww1_army_reform
-		icon = GFX_focus_generic_treaty
+		icon = GFX_focus_CZE_army_reform
 		prerequisite = { focus = TUR_ww1_purge_ultra_nationalist_elements } 
 		completion_reward = {
 		    add_ideas = {
@@ -5831,7 +5831,7 @@ focus_tree = {
 		}
 		cost = 10
 		x = 20
-		y = 17
+		y = 16
 		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
