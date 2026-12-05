@@ -26,17 +26,6 @@ if = {
 
 #-------------------------------------------------------
 
-#LEADERS
-recruit_character = TUR_mehmed_v
-recruit_character = TUR_mehmed_vi
-recruit_character = TUR_abdulhamid_ii
-recruit_character = TUR_abdulmejid_ii
-recruit_character = TUR_ibrahim_hakki_pasha
-recruit_character = TUR_damat_ferid_pasha
-recruit_character = TUR_mustafa_kemal
-recruit_character = TUR_ismail_enver
-recruit_character = TUR_refik_nevzat
-
 #Albanian States
 if = {
     limit = {
@@ -94,6 +83,13 @@ if = {
     	add_dynamic_modifier = { modifier = TUR_albanian_revolt }
     }
 }
+
+if = {
+	limit = {
+		has_start_date < 1911.1.1
+	}
+	country_event = { id = ww1_ottoman.1 days = 36 } #Albanian Insurrection
+}
 #Autonomy of Hejaz
 if = {
 	limit = {
@@ -133,13 +129,24 @@ add_to_variable = { TUR_illitirate_population_research_speed_factor = -0.7 }
 
 set_variable = { var = TUR_opda_debt_var value = 130 }
 
+
+#LEADERS
+recruit_character = TUR_ibrahim_hakki_pasha
+promote_character = TUR_ibrahim_hakki_pasha
+
+recruit_character = TUR_mehmed_v
+recruit_character = TUR_mehmed_vi
+recruit_character = TUR_abdulhamid_ii
+recruit_character = TUR_abdulmejid_ii
+recruit_character = TUR_damat_ferid_pasha
+recruit_character = TUR_mustafa_kemal
+recruit_character = TUR_ismail_enver
+recruit_character = TUR_Shevket
+recruit_character = TUR_refik_nevzat
+
 #ARMY
-1914.1.1 = {
-	recruit_character = TUR_Liman_von_Sanders
-}
 recruit_character = TUR_Esad
 recruit_character = TUR_Hasan_Tahsin
-recruit_character = TUR_Shevket
 recruit_character = TUR_Kolemen
 recruit_character = TUR_Ali_Riza
 recruit_character = TUR_Muhtar
@@ -173,13 +180,6 @@ recruit_character = TUR_huseyin_rauf
 recruit_character = TUR_huseyin_hilmi
 recruit_character = TUR_ahmed_izzet
 recruit_character = TUR_mustafa_ismet
-
-if = {
-	limit = {
-		has_start_date < 1911.1.1
-	}
-	country_event = { id = ww1_albania.6 days = 36 } # Albanian Insurrection!
-}
 
 set_country_flag = foreign_affairs_sick_man_of_europe_button_enabled_cflg
 
@@ -229,18 +229,6 @@ set_technology = {
 
 1910.1.1 = {
 	oob = "TUR_1910"
-
-	#-------------------------------------------------------
-	#							NF
-	#-------------------------------------------------------
-	#Army
-	complete_national_focus = TUR_ww1_army_effort
-	complete_national_focus = TUR_ww1_industrial_effort
-	unlock_national_focus = TUR_ww1_naval_effort
-
-	#Diplomatic
-	complete_national_focus = TUR_ww1_diplomatic_effort
-	#-------------------------------------------------------
 
 	set_technology = {
 
@@ -296,8 +284,6 @@ set_technology = {
 	    communism = 1
 	    neutrality = 75
 	}
-
-	promote_character = TUR_ibrahim_hakki_pasha
 
 	create_equipment_variant={ name="Assari Tewfik Class" type=heavy_cruiser_1890 parent_version = 0 obsolete=yes upgrades={ ship_gun_upgrade=1 ship_armor_upgrade=4 ship_engine_upgrade=0 ship_reliability_upgrade=5           } }
 	create_equipment_variant={ name="Assari Shevket Class" type=heavy_cruiser_1890 parent_version = 1 obsolete=yes upgrades={ ship_gun_upgrade=0 ship_armor_upgrade=0 ship_engine_upgrade=0 ship_reliability_upgrade=0           } }
@@ -371,7 +357,7 @@ set_technology = {
 	complete_national_focus = TUR_ww1_defeat_in_the_balkan_war
 	complete_national_focus = TUR_ww1_retake_edirne
 	complete_national_focus = TUR_ww1_stop_ottoman_isolation
-	complete_national_focus = TUR_ww1_european_policy
+	complete_national_focus = TUR_ww1_stop_ottoman_isolation
 	complete_national_focus = TUR_ww1_new_german_allies
 	complete_national_focus = TUR_ww1_berlin_baghdad_railway
 	complete_national_focus = TUR_ww1_secret_german_ottoman_alliance
@@ -501,12 +487,12 @@ set_technology = {
 	#-------------------------------------------------------
 	
 	#Army
-	complete_national_focus = TUR_ww1_equipment_effort
-	complete_national_focus = TUR_ww1_doctrine_effort
-	complete_national_focus = TUR_ww1_artillery_effort_1
-	complete_national_focus = TUR_ww1_artillery_effort_2
-	complete_national_focus = TUR_ww1_trenchwarfare
-	complete_national_focus = TUR_ww1_artillery_effort_3
+	complete_national_focus = TUR_ww1_standardize_army_uniforms
+	complete_national_focus = TUR_ww1_depoliticize_the_army
+	complete_national_focus = TUR_ww1_german_model_army
+	complete_national_focus = TUR_ww1_german_training
+	complete_national_focus = TUR_ww1_promote_junior_officers
+	complete_national_focus = TUR_ww1_develop_ottoman_guns
 	
 	# Industry
 	complete_national_focus = TUR_ww1_factory_construction
@@ -519,7 +505,7 @@ set_technology = {
 	complete_national_focus = TUR_ww1_embrace_pan_turkism
 	complete_national_focus = TUR_ww1_centralize_the_empire
 	complete_national_focus = TUR_ww1_ethnic_consolidation
-	complete_national_focus = TUR_ww1_secularization1
+	complete_national_focus = TUR_ww1_support_the_sharia_law
 	
 	#Diplomatic
 	complete_national_focus = TUR_ww1_healing_the_sick_man
@@ -530,12 +516,12 @@ set_technology = {
 	complete_national_focus = TUR_ww1_defeat_in_the_balkan_war
 	complete_national_focus = TUR_ww1_retake_edirne
 	complete_national_focus = TUR_ww1_stop_ottoman_isolation
-	complete_national_focus = TUR_ww1_european_policy
+	complete_national_focus = TUR_ww1_stop_ottoman_isolation
 	complete_national_focus = TUR_ww1_new_german_allies
 	complete_national_focus = TUR_ww1_berlin_baghdad_railway
 	complete_national_focus = TUR_ww1_secret_german_ottoman_alliance
 	complete_national_focus = TUR_ww1_secret_attack_on_russian_ports
-	complete_national_focus = TUR_ww1_declare_jihad
+	complete_national_focus = TUR_ww1_curtail_westernisation
 	complete_national_focus = TUR_ww1_sinai_campaign
 	complete_national_focus = TUR_ww1_ally_with_the_senussis
 	complete_national_focus = TUR_ww1_yemen_campaign

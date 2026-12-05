@@ -977,28 +977,14 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			set_global_flag = te_lawrence
-			HJZ = {
-				recruit_character = HJZ_t_e_lawrence
-				# create_corps_commander = {
-				# 	name = "T. E. Lawrence"
-				# 	id = 38007
-				# 	portrait_path = "gfx/HJZ/army_generals/HJZ_Thomas_Edward_Lawrence.dds"
-				# 	traits = {
-				# 		trickster
-				# 	}
-				# 	skill = 4
-				# 	attack_skill = 2
-				# 	defense_skill = 3
-				# 	planning_skill = 2
-				# 	logistics_skill = 3
-				# }
+			HJZ_t_e_lawrence = {
+				set_nationality = HJZ
 			}
 		}
 		ai_will_do = {
 			factor = 1
 		}
-		cost = 10
+		cost = 5
 		x = 8
 		y = 8
 	}
@@ -2072,19 +2058,17 @@ focus_tree = {
 			focus = ENG_interwar_PromoteSocialism
 		}
 		completion_reward = {
-			recruit_character = ENG_george_v
-			promote_character = {
+			add_country_leader_role = {
 				character = ENG_george_v
-				ideology = marxism
+				promote_leader = yes
+				country_leader = {
+					ideology = marxism
+					traits = {
+					}
+					expire = "1935.1.1"
+					id = -1
+				}
 			}
-			# create_country_leader = {
-			# 	name = "George V"
-			# 	picture = "gfx/hoi4tgw_portraits/ENG/country_leaders/ENG_george_v.dds"
-			# 	expire = "1935.1.1"
-			# 	ideology = marxism
-			# 	traits = {
-			# 	}
-			# }
 			add_popularity = {
 				ideology = communism
 				popularity = 0.65

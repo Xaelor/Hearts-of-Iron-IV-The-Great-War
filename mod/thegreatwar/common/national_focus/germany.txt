@@ -1591,7 +1591,6 @@ focus_tree = {
 		}
 		icon = GFX_goal_generic_political_pressure
 		completion_reward = {
-			unlock_decision_tooltip = GER_reorganize_east_asian_territories
 			add_opinion_modifier = {
 				target = ENG
 				modifier = HOI4TGW_Opinion_anti_uk_policy_malus

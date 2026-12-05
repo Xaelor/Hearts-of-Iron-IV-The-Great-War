@@ -437,6 +437,7 @@ country_event = {
 	}
 }
 
+add_namespace = generic_purchase_ships_events
 
 #Purchase old ships generic decision events (Moved from BBA file)
 

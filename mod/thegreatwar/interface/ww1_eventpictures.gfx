@@ -148,9 +148,6 @@ spriteTypes = {
 		texturefile = "gfx/event_pictures/report_event_bunker_01.dds"
 	}
 
-
-	spriteType = { name = "GFX_ww1_report_event_ALB_insurrection" texturefile = "gfx/event_pictures/alb/report_event_ALB_insurrection.dds" }
-
 	spriteType = { name = "ww1_argentina_1" texturefile = "gfx/event_pictures/ww1_argentina/ww1_argentina_1.dds" }
 
 	spriteType = { name = "ww1_australia_1" texturefile = "gfx/event_pictures/ww1_australia/ww1_australia_1.dds" }

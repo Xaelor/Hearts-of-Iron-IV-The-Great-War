@@ -41,7 +41,7 @@ TUR_Elections = {
 	}
 }
 
-#Decision to Integrate other Turkish Naations
+#Decision to Integrate Other Turkish Nations
 TUR_Turkic_Integration = {
 	icon = GFX_decision_category_generic_political_actions
 	priority = 24

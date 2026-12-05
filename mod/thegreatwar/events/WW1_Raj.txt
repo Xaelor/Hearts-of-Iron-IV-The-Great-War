@@ -513,7 +513,7 @@ country_event = {
 		ai_chance = { base = 100 }
 		add_political_power = 25
 		remove_state_claim = 434
-		add_core_state = 434
+		add_state_core = 434
 		transfer_state = 434
 	}
 }

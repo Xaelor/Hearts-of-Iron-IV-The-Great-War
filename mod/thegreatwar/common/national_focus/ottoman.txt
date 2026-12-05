@@ -13,6 +13,42 @@ focus_tree = {
 
 	continuous_focus_position = { x = 50 y = 1500 }
 
+	shortcut = {
+		name = shortcut_economy_focus
+		target = TUR_ww1_continue_modernization
+		scroll_wheel_factor = 1.0
+	}
+	shortcut = {
+		name = shortcut_navy_focus
+		target = TUR_ww1_naval_effort
+		scroll_wheel_factor = 1.0
+	}
+	shortcut = {
+		name = shortcut_air_focus
+		target = TUR_ww1_aviation_effort
+		scroll_wheel_factor = 1.0
+	}
+	shortcut = {
+		name = shortcut_army_focus
+		target = TUR_ww1_army_effort
+		scroll_wheel_factor = 1.0
+	}
+	shortcut = {
+		name = shortcut_diplomatic_focus
+		target = TUR_ww1_healing_the_sick_man
+		scroll_wheel_factor = 0.9
+	}
+	shortcut = {
+		name = shortcut_political_focus
+		target = TUR_ww1_legacy_of_abdulhamid_ii
+		scroll_wheel_factor = 0.75
+	}
+	shortcut = {
+		name = shortcut_interwar_focus
+		target = TUR_interwar_ParisPeaceConference
+		scroll_wheel_factor = 1.0
+	}
+
 	###########################################################################################################################
 	# POLITICAL
 	###########################################################################################################################
@@ -23,25 +59,13 @@ focus_tree = {
 			add_political_power = 25
 			add_stability = 0.03
 		}
-		allow_branch = {
-			if = {
-				limit = {
-					has_game_rule = {
-						rule = obsolete_focus_branches_visibility
-						option = HIDE
-					}
-				}
-				NOT = {
-				    has_global_flag = kis_treaty_of_versailles
-				}
-			}
-		}
 		ai_will_do = {
 			factor = 10
 		}
 		cost = 4
 		x = 15
 		y = 0
+		search_filters = { FOCUS_FILTER_STABILITY }
 	}
 	#Young Turk Path
 	focus = {
@@ -60,6 +84,7 @@ focus_tree = {
 		x = 10
 		y = 1
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY }
 	}
 	focus = {
 		id = TUR_ww1_modernize_the_state
@@ -80,6 +105,7 @@ focus_tree = {
 		x = 7
 		y = 2
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_europineaze_the_empire
@@ -98,6 +124,7 @@ focus_tree = {
 		x = 7
 		y = 3
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_extend_central_governemnt_to_anatolia
@@ -114,6 +141,7 @@ focus_tree = {
 		x = 9
 		y = 2
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY }
 	}
 	focus = {
 		id = TUR_ww1_education_reform
@@ -130,6 +158,7 @@ focus_tree = {
 		x = 9
 		y = 3
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_RESEARCH }
 	}
 	focus = {
 		id = TUR_ww1_question_of_capitulations
@@ -159,6 +188,7 @@ focus_tree = {
 		x = 11
 		y = 2
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_agreement_with_the_europeans
@@ -191,6 +221,7 @@ focus_tree = {
 		x = 11
 		y = 3
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_lessons_of_the_picardie_manuvers
@@ -207,6 +238,7 @@ focus_tree = {
 		x = 13
 		y = 2
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_AIR_XP }
 	}
 	focus = {
 		id = TUR_ww1_foreign_military_experts
@@ -224,6 +256,7 @@ focus_tree = {
 		x = 13
 		y = 3
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_ARMY_XP }
 	}
 	#Nationalist Path
 	focus = {
@@ -248,6 +281,7 @@ focus_tree = {
 		x = 15
 		y = 4
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_POLITICAL_CHARACTER }
 	}
 	focus = {
 		id = TUR_ww1_three_pashas_governement
@@ -269,6 +303,7 @@ focus_tree = {
 		x = 15
 		y = 5
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_POLITICAL_CHARACTER FOCUS_FILTER_MILITARY_CHARACTER FOCUS_FILTER_RESEARCH  FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT }
 	}
 	focus = {
 		id = TUR_ww1_ban_other_parties
@@ -286,6 +321,7 @@ focus_tree = {
 		x = 15
 		y = 6
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT }
 	}
 	focus = {
 		id = TUR_ww1_talat_pasha_as_grand_vizier
@@ -308,6 +344,7 @@ focus_tree = {
 		x = 15
 		y = 7
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_POLITICAL_CHARACTER }
 	}
 	focus = {
 		id = TUR_ww1_embrace_pan_turkism
@@ -325,6 +362,7 @@ focus_tree = {
 		x = 14
 		y = 8
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_MANPOWER }
 	}
 	focus = {
 		id = TUR_ww1_ethnic_consolidation
@@ -342,6 +380,7 @@ focus_tree = {
 		x = 14
 		y = 9
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_MANPOWER }
 	}
 	focus = {
 		id = TUR_ww1_pan_turkic_schools
@@ -360,6 +399,7 @@ focus_tree = {
 		x = 14
 		y = 10
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_centralize_the_empire
@@ -377,6 +417,7 @@ focus_tree = {
 		x = 16
 		y = 8
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT }
 	}
 	focus = {
 		id = TUR_ww1_support_the_sharia_law
@@ -393,6 +434,7 @@ focus_tree = {
 		x = 16
 		y = 9
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT }
 	}
 	focus = {
 		id = TUR_ww1_curtail_westernisation
@@ -409,6 +451,7 @@ focus_tree = {
 		x = 16
 		y = 10
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT }
 	}
 	focus = {
 		id = TUR_ww1_enver_pashas_leadership
@@ -434,6 +477,7 @@ focus_tree = {
 		x = 15
 		y = 11
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_POLITICAL_CHARACTER }
 	}
 	focus = {
 		id = TUR_push_to_central_asia
@@ -516,6 +560,7 @@ focus_tree = {
 		x = 15
 		y = 12
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_ANNEXATION }
 	}
 	focus = {
 		id = TUR_ww1_unite_the_turks
@@ -583,6 +628,7 @@ focus_tree = {
 		x = 15
 		y = 13
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_ANNEXATION }
 	}
 	#Democratic Path
 	focus = {
@@ -607,6 +653,7 @@ focus_tree = {
 		x = 5
 		y = 4
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_POLITICAL_CHARACTER }
 	}
 	focus = {
 		id = TUR_ww1_purge_ultra_nationalist_elements
@@ -628,6 +675,7 @@ focus_tree = {
 		x = 5
 		y = 5
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_POLITICAL_CHARACTER FOCUS_FILTER_MILITARY_CHARACTER FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_ARMY_XP }
 	}
 	focus = {
 		id = TUR_ww1_army_reform
@@ -645,6 +693,7 @@ focus_tree = {
 		x = 4
 		y = 6
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_ARMY_XP }
 	}
 	focus = {
 		id = TUR_ww1_a_new_bureucracy
@@ -666,6 +715,7 @@ focus_tree = {
 		x = 6
 		y = 6
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_begin_calls_for_election
@@ -733,6 +783,7 @@ focus_tree = {
 		x = 3
 		y = 8
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_POLITICAL_CHARACTER }
 	}
 	focus = {
 		id = TUR_ww1_start_the_reform_age
@@ -750,6 +801,7 @@ focus_tree = {
 		x = 3
 		y = 9
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_INDUSTRY FOCUS_FILTER_WAR_SUPPORT }
 	}
 	focus = {
 		id = TUR_ww1_secularization
@@ -767,6 +819,7 @@ focus_tree = {
 		x = 2
 		y = 10
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
 	}
 	focus = {
 		id = TUR_ww1_millet_mektepleri
@@ -789,6 +842,7 @@ focus_tree = {
 		x = 2
 		y = 11
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_RESEARCH FOCUS_FILTER_WAR_SUPPORT }
 	}
 	focus = {
 		id = TUR_ww1_democratization
@@ -807,6 +861,7 @@ focus_tree = {
 		x = 4
 		y = 10
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT }
 	}
 	focus = {
 		id = TUR_ww1_liberalization
@@ -845,6 +900,7 @@ focus_tree = {
 		x = 4
 		y = 11
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_kemalist_constution
@@ -863,6 +919,7 @@ focus_tree = {
 		x = 3
 		y = 12
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_INDUSTRY FOCUS_FILTER_WAR_SUPPORT }
 	}
 	#Democratic side/Liberals
 	focus = {
@@ -909,6 +966,7 @@ focus_tree = {
 		x = 7
 		y = 8
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_POLITICAL_CHARACTER }
 	}
 	focus = {
 		id = TUR_ww1_give_more_local_autonomy
@@ -926,6 +984,7 @@ focus_tree = {
 		x = 6
 		y = 9
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT }
 	}
 	focus = {
 		id = TUR_ww1_seats_for_minorities_in_parliement
@@ -941,6 +1000,7 @@ focus_tree = {
 		x = 6
 		y = 10
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY }
 	}
 	focus = {
 		id = TUR_ww1_model_after_european_democracies
@@ -958,6 +1018,7 @@ focus_tree = {
 		x = 8
 		y = 9
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_INDUSTRY FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_RESEARCH }
 	}
 	focus = {
 		id = TUR_ww1_expand_bureacracy
@@ -974,6 +1035,7 @@ focus_tree = {
 		x = 8
 		y = 10
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_RESEARCH }
 	}
 	focus = {
 		id = TUR_ww1_empire_of_multi_nations
@@ -993,6 +1055,7 @@ focus_tree = {
 		x = 7
 		y = 11
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_POLITICAL FOCUS_FILTER_WAR_SUPPORT }
 	}
 	#Ottoman Integration Path for Young Turks
 	focus = {
@@ -1044,6 +1107,7 @@ focus_tree = {
 		x = 10
 		y = 9
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT }
 	}
 	focus = {
 		id = TUR_ww1_give_autonomy_to_armenia
@@ -1067,6 +1131,7 @@ focus_tree = {
 		x = 10
 		y = 10
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_INDUSTRY FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_MANPOWER }
 	}
 	focus = {
 		id = TUR_ww1_give_autonomy_to_kurds
@@ -1090,6 +1155,7 @@ focus_tree = {
 		x = 10
 		y = 11
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_INDUSTRY FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_MANPOWER }
 	}
 	focus = {
 		id = TUR_ww1_give_autonomy_to_arabs
@@ -1118,6 +1184,7 @@ focus_tree = {
 		x = 10
 		y = 12
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_INDUSTRY FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_MANPOWER }
 	}
 	focus = {
 		id = TUR_ww1_give_autonomy_to_greeks
@@ -1141,6 +1208,7 @@ focus_tree = {
 		x = 10
 		y = 13
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_MANPOWER }
 	}
 	focus = {
 		id = TUR_ww1_give_autonomy_to_slavs
@@ -1168,6 +1236,7 @@ focus_tree = {
 		x = 10
 		y = 14
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_MANPOWER }
 	}
 	focus = {
 		id = TUR_ww1_end_ademi_merkeziyetcilik
@@ -1196,6 +1265,7 @@ focus_tree = {
 		x = 12
 		y = 9
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT }
 	}
 	focus = {
 		id = TUR_ww1_armenian_deportation
@@ -1252,6 +1322,7 @@ focus_tree = {
 		x = 12
 		y = 10
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_INDUSTRY FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_MANPOWER }
 	}
 	focus = {
 		id = TUR_ww1_forceful_kurdish_integration
@@ -1284,6 +1355,7 @@ focus_tree = {
 		x = 12
 		y = 11
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_INDUSTRY FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_MANPOWER }
 	}
 	focus = {
 		id = TUR_ww1_forceful_arabic_integration
@@ -1328,6 +1400,7 @@ focus_tree = {
 		x = 12
 		y = 12
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_INDUSTRY FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_MANPOWER }
 	}
 	focus = {
 		id = TUR_ww1_forceful_greek_integration
@@ -1362,6 +1435,7 @@ focus_tree = {
 		x = 12
 		y = 13
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_INDUSTRY FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_MANPOWER }
 	}
 	focus = {
 		id = TUR_ww1_erase_balkan_slavic_identity
@@ -1405,6 +1479,7 @@ focus_tree = {
 		x = 12
 		y = 14
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_MANPOWER }
 	}
 	#Sultan Path
 	focus = {
@@ -1444,6 +1519,7 @@ focus_tree = {
 		x = -11
 		y = 2
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY }
 	}
 	focus = {
 		id = TUR_ww1_bribe_the_army
@@ -1467,6 +1543,7 @@ focus_tree = {
 		x = -11
 		y = 3
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_ARMY_XP }
 	}
 	focus = {
 		id = TUR_ww1_reform_the_education
@@ -1483,6 +1560,7 @@ focus_tree = {
 		x = -11
 		y = 4
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_RESEARCH }
 	}
 	focus = {
 		id = TUR_ww1_tour_the_empire_for_support
@@ -1556,6 +1634,7 @@ focus_tree = {
 		x = -9
 		y = 2
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_support_minority_rights
@@ -1578,6 +1657,7 @@ focus_tree = {
 		x = -9
 		y = 3
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY }
 	}
 	focus = {
 		id = TUR_ww1_use_muslim_support
@@ -1600,6 +1680,7 @@ focus_tree = {
 		x = -9
 		y = 4
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY }
 	}
 	focus = {
 		id = TUR_ww1_centralize_the_vilayets
@@ -1621,6 +1702,7 @@ focus_tree = {
 		x = -9
 		y = 5
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY }
 	}
 	focus = {
 		id = TUR_ww1_dismantle_the_parliement
@@ -1646,6 +1728,7 @@ focus_tree = {
 		x = -10
 		y = 6
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_question_for_the_new_sultan
@@ -1704,6 +1787,7 @@ focus_tree = {
 		x = -14
 		y = 8
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_POLITICAL_CHARACTER }
 	}
 	focus = {
 		id = TUR_ww1_produce_more_resat_gold
@@ -1734,6 +1818,7 @@ focus_tree = {
 		x = -15
 		y = 9
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_anatolian_economic_relief
@@ -1815,6 +1900,7 @@ focus_tree = {
 		x = -15
 		y = 10
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_reform_the_constution
@@ -1832,6 +1918,7 @@ focus_tree = {
 		x = -13
 		y = 9
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY }
 	}
 	focus = {
 		id = TUR_ww1_new_ottoman_parliement
@@ -1849,6 +1936,7 @@ focus_tree = {
 		x = -13
 		y = 10
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY }
 	}
 	#Abdulhamid Path
 	focus = {
@@ -1887,6 +1975,7 @@ focus_tree = {
 		x = -10
 		y = 8
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_POLITICAL_CHARACTER }
 	}
 	focus = {
 		id = TUR_ww1_increase_security
@@ -1904,6 +1993,7 @@ focus_tree = {
 		x = -11
 		y = 9
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY }
 	}
 	focus = {
 		id = TUR_ww1_create_agency
@@ -1938,6 +2028,7 @@ focus_tree = {
 		x = -9
 		y = 9
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY }
 	}
 	focus = {
 		id = TUR_ww1_return_to_absolutism
@@ -1955,6 +2046,7 @@ focus_tree = {
 		x = -9
 		y = 10
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY }
 	}
 	#Abdulmejid Path
 	focus = {
@@ -1993,6 +2085,7 @@ focus_tree = {
 		x = -6
 		y = 8
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_POLITICAL_CHARACTER }
 	}
 	focus = {
 		id = TUR_ww1_sultan_of_arts
@@ -2011,6 +2104,7 @@ focus_tree = {
 		x = -7
 		y = 9
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY FOCUS_FILTER_RESEARCH }
 	}
 	focus = {
 		id = TUR_ww1_reform_the_empire
@@ -2047,6 +2141,7 @@ focus_tree = {
 		x = -7
 		y = 11
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY FOCUS_FILTER_RESEARCH FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_create_the_istanbul_pact
@@ -2069,6 +2164,7 @@ focus_tree = {
 		x = -7
 		y = 12
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_strenght_the_sharia_law
@@ -2084,6 +2180,7 @@ focus_tree = {
 		x = -5
 		y = 9
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_STABILITY }
 	}
 	focus = {
 		id = TUR_ww1_crackdown_on_monopolies
@@ -2162,6 +2259,7 @@ focus_tree = {
 		x = -5
 		y = 10
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	#Integration Policy for the Monarchist Path
 	focus = {
@@ -2199,6 +2297,7 @@ focus_tree = {
 		x = -2
 		y = 9
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY }
 	}
 	focus = {
 		id = TUR_ww1_autonmy_for_armenians
@@ -2222,6 +2321,7 @@ focus_tree = {
 		x = -2
 		y = 10
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY FOCUS_FILTER_INDUSTRY FOCUS_FILTER_MANPOWER }
 	}
 	focus = {
 		id = TUR_ww1_autonmy_for_kurds
@@ -2245,6 +2345,7 @@ focus_tree = {
 		x = -2
 		y = 11
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY FOCUS_FILTER_INDUSTRY FOCUS_FILTER_MANPOWER }
 	}
 	focus = {
 		id = TUR_ww1_autonmy_for_slavs
@@ -2273,6 +2374,7 @@ focus_tree = {
 		x = -2
 		y = 12
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY FOCUS_FILTER_INDUSTRY FOCUS_FILTER_MANPOWER }
 	}
 	focus = {
 		id = TUR_ww1_autonmy_for_greeks
@@ -2295,6 +2397,7 @@ focus_tree = {
 		x = -2
 		y = 13
 		relative_position_id = TUR_ww1_legacy_of_abdulhamid_ii
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY FOCUS_FILTER_MANPOWER }
 	}
 	
 	
@@ -2304,19 +2407,6 @@ focus_tree = {
 	focus = {
 		id = TUR_ww1_healing_the_sick_man
 		icon = GFX_goal_generic_improve_relations
-		allow_branch = {
-			if = {
-				limit = {
-					has_game_rule = {
-						rule = obsolete_focus_branches_visibility
-						option = HIDE
-					}
-				}
-				NOT = {
-				    has_global_flag = kis_treaty_of_versailles
-				}
-			}
-		}
 		completion_reward = {
 			add_political_power = 50
 		}
@@ -2339,9 +2429,10 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 5
-		x = -6
+		x = -4
 		y = 1
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_STABILITY }
 	}
 	focus = {
 		id = TUR_ww1_balkan_policy
@@ -2355,9 +2446,10 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 5
-		x = -8
+		x = -6
 		y = 2
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
 	}
 	focus = {
 		id = TUR_ww1_question_of_albania
@@ -2375,9 +2467,10 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 7
-		x = -9
+		x = -7
 		y = 3
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_prepare_defence_lines
@@ -2467,7 +2560,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = -8
+		x = -6
 		y = 4
 		relative_position_id = TUR_ww1_healing_the_sick_man
 	}
@@ -2490,9 +2583,10 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 0
-		x = -8
+		x = -6
 		y = 5
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_STABILITY FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_retake_edirne
@@ -2517,9 +2611,10 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 5
-		x = -8
+		x = -6
 		y = 6
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_ANNEXATION }
 	}
 	focus = {
 		id = TUR_ww1_victory_in_the_balkan_war
@@ -2543,9 +2638,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 0
-		x = -6
+		x = -4
 		y = 5
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
 	}
 	focus = {
 		id = TUR_ww1_reunite_the_rumelia
@@ -2565,9 +2661,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = -6
+		x = -4
 		y = 6
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_MANPOWER }
 	}
 	focus = {
 		id = TUR_ww1_arabian_policy
@@ -2581,9 +2678,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 7
-		x = -5
+		x = -3
 		y = 2
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
 	}
 	focus = {
 		id = TUR_ww1_help_the_rashids
@@ -2604,9 +2702,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 5
-		x = -4
+		x = -2
 		y = 3
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_destroy_the_saudi_state
@@ -2645,9 +2744,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 7
-		x = -4
+		x = -2
 		y = 4
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_ANNEXATION }
 	}
 	focus = {
 		id = TUR_ww1_treaty_with_rashids
@@ -2674,9 +2774,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = -4
+		x = -2
 		y = 5
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_demands_to_qatar
@@ -2698,9 +2799,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 5
-		x = -6
+		x = -4
 		y = 3
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_ANNEXATION }
 	}
 	focus = {
 		id = TUR_ww1_strip_the_autonmy_of_the_hejaz
@@ -2717,9 +2819,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = -6
+		x = -4
 		y = 4
 		relative_position_id = TUR_ww1_healing_the_sick_man
+	    search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_stop_ottoman_isolation
@@ -2733,13 +2836,14 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 5
-		x = 2
+		x = 4
 		y = 1
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
 	}
 	focus = {
 		id = TUR_ww1_new_german_allies
-		icon = GFX_focus_GER_german_hegemony_in_the_middle_east_neutrality
+		icon = GFX_hoi4tgw_germanempire
 		prerequisite = { focus = TUR_ww1_stop_ottoman_isolation }
 		mutually_exclusive = { focus = TUR_ww1_turko_french_ties }
 		completion_reward = {
@@ -2752,9 +2856,10 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 7
-		x = 5
-		y = 2
-		relative_position_id = TUR_ww1_healing_the_sick_man
+		x = 3
+		y = 1
+		relative_position_id = TUR_ww1_stop_ottoman_isolation
+		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_extend_the_german_military_mission
@@ -2769,9 +2874,10 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 10
-		x = 4
+		x = 6
 		y = 3
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_MILITARY_CHARACTER }
 	}
 	focus = {
 		id = TUR_ww1_berlin_baghdad_railway
@@ -2801,6 +2907,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = TUR_ww1_new_german_allies
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_secret_german_ottoman_alliance
@@ -2825,9 +2932,10 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 10
-		x = 5
+		x = 7
 		y = 4
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_cooperation_with_our_allies
@@ -2844,9 +2952,10 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 10
-		x = 7
+		x = 9
 		y = 5
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
 	}
 	focus = {
 		id = TUR_ww1_thunder_armies
@@ -2915,9 +3024,10 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 7
-		x = 7
+		x = 9
 		y = 6
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_MANPOWER }
 	}
 	focus = {
 		id = TUR_ww1_ask_for_bosnia
@@ -2939,9 +3049,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = 9
+		x = 11
 		y = 6
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_ANNEXATION}
 	}
 	focus = {
 		id = TUR_ww1_secret_attack_on_russian_ports
@@ -2962,9 +3073,10 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 2
-		x = 5
+		x = 7
 		y = 5
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_call_for_jihad
@@ -2986,9 +3098,10 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 10
-		x = 5
+		x = 7
 		y = 6
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_MANPOWER }
 	}
 	focus = {
 		id = TUR_ww1_sinai_campaign
@@ -3007,7 +3120,7 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 4
-		x = 2
+		x = 4
 		y = 7
 		relative_position_id = TUR_ww1_healing_the_sick_man
 	}
@@ -3032,9 +3145,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = 1
+		x = 3
 		y = 8
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_ally_with_the_senussis
@@ -3057,9 +3171,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 5
-		x = 2
+		x = 4
 		y = 9
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_claim_tunisia
@@ -3076,9 +3191,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 7
-		x = 2
+		x = 4
 		y = 10
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_ANNEXATION }
 	}
 	focus = {
 		id = TUR_ww1_claim_algeria
@@ -3097,9 +3213,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 7
-		x = 2
+		x = 4
 		y = 11
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_ANNEXATION }
 	}
 	focus = {
 		id = TUR_ww1_letter_to_morocco
@@ -3117,9 +3234,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 7
-		x = 2
+		x = 4
 		y = 12
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_yemen_campaign
@@ -3141,7 +3259,7 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 4
-		x = 4
+		x = 6
 		y = 7
 		relative_position_id = TUR_ww1_healing_the_sick_man
 	}
@@ -3161,9 +3279,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 7
-		x = 4
+		x = 6
 		y = 8
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_support_the_dervish_movement
@@ -3184,9 +3303,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 7
-		x = 4
+		x = 6
 		y = 9
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_support_gobad_and_aussa
@@ -3212,9 +3332,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 7
-		x = 4
+		x = 6
 		y = 10
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_alliance_with_ethiopia
@@ -3234,9 +3355,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = 4
+		x = 6
 		y = 11
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_caucasian_campaign
@@ -3255,7 +3377,7 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 4
-		x = 7
+		x = 9
 		y = 7
 		relative_position_id = TUR_ww1_healing_the_sick_man
 	}
@@ -3278,9 +3400,10 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 10
-		x = 8
+		x = 10
 		y = 8
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ANNEXATION FOCUS_FILTER_MANPOWER }
 	}
 	focus = {
 		id = TUR_ww1_reintegrate_caucasia
@@ -3310,9 +3433,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = 8
+		x = 10
 		y = 9
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_MANPOWER }
 	}
 	focus = {
 		id = TUR_ww1_attack_persia
@@ -3338,9 +3462,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 7
-		x = 6
+		x = 8
 		y = 8
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_ANNEXATION }
 	}
 	focus = {
 		id = TUR_ww1_integrate_border_provinces
@@ -3366,9 +3491,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = 6
+		x = 8
 		y = 9
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_MANPOWER }
 	}
 	focus = {
 		id = TUR_ww1_secret_letter_to_afghanistan
@@ -3387,9 +3513,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 7
-		x = 6
+		x = 8
 		y = 10
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_help_central_asia_to_rebel
@@ -3416,9 +3543,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = 7
+		x = 9
 		y = 11
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_help_kalati_seperatists
@@ -3450,13 +3578,14 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = 6
+		x = 8
 		y = 12
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_turko_french_ties
-		icon = GFX_focus_chi_reach_out_to_france
+		icon = GFX_hoi4tgw_marianne
 		prerequisite = { focus = TUR_ww1_stop_ottoman_isolation }
 		mutually_exclusive = { focus = TUR_ww1_new_german_allies }
 		completion_reward = {
@@ -3469,9 +3598,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 5
-		x = 0
-		y = 2
-		relative_position_id = TUR_ww1_healing_the_sick_man
+		x = -2
+		y = 1
+		relative_position_id = TUR_ww1_stop_ottoman_isolation
+		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_yenikoy_treaty
@@ -3489,13 +3619,14 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = 0
+		x = 2
 		y = 3
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_MANPOWER }
 	}
 	focus = {
 		id = TUR_ww1_join_the_entente
-		icon = GFX_focus_fra_french_union
+		icon = GFX_focus_chi_reach_out_to_france
 		prerequisite = { focus = TUR_ww1_yenikoy_treaty }
 		available = {
 		    NOT = {
@@ -3515,9 +3646,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 5
-		x = 0
+		x = 2
 		y = 4
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_balkan_campaign
@@ -3539,7 +3671,7 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 4
-		x = -2
+		x = 0
 		y = 5
 		relative_position_id = TUR_ww1_healing_the_sick_man
 	}
@@ -3568,9 +3700,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = -3
+		x = -1
 		y = 6
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_claim_bulgaria
@@ -3588,9 +3721,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = -4
+		x = -2
 		y = 7
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_ANNEXATION }
 	}
 	focus = {
 		id = TUR_ww1_claim_bosnia
@@ -3604,9 +3738,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = -2
+		x = 0
 		y = 7
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_ANNEXATION }
 	}
 	focus = {
 		id = TUR_ww1_isolate_greece
@@ -3639,9 +3774,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 7
-		x = -1
+		x = 1
 		y = 6
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_border_treaty_with_the_russians
@@ -3656,9 +3792,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = 0
+		x = 2
 		y = 5
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ANNEXATION }
 	}
 	focus = {
 		id = TUR_ww1_purhcase_kuwait
@@ -3679,9 +3816,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = 2
+		x = 4
 		y = 5
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ANNEXATION }
 	}
 	focus = {
 		id = TUR_ww1_purhcase_cyprus
@@ -3705,9 +3843,10 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = 3
+		x = 5
 		y = 6
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ANNEXATION }
 	}
 	focus = {
 		id = TUR_ww1_demand_arabian_coast
@@ -3722,27 +3861,15 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = 1
+		x = 3
 		y = 6
 		relative_position_id = TUR_ww1_healing_the_sick_man
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ANNEXATION }
 	}
 	#===============================
 	focus = {
 		id = TUR_ww1_army_effort
 		icon = GFX_hoi4tgw_sway_officers
-		allow_branch = {
-			if = {
-				limit = {
-					has_game_rule = {
-						rule = obsolete_focus_branches_visibility
-						option = HIDE
-					}
-				}
-				NOT = {
-				    has_global_flag = kis_treaty_of_versailles
-				}
-			}
-		}
 		completion_reward = {
 			army_experience = 15
 			add_doctrine_cost_reduction = {
@@ -3755,9 +3882,10 @@ focus_tree = {
 		ai_will_do = {
 			factor = 10
 		}
-		cost = 10
-		x = 53
+		cost = 5
+		x = 55
 		y = 0
+		search_filters = { FOCUS_FILTER_ARMY_XP }
 	}
 	focus = {
 		id = TUR_ww1_standardize_army_uniforms
@@ -3814,10 +3942,11 @@ focus_tree = {
 		ai_will_do = {
 			factor = 10
 		}
-		cost = 10
+		cost = 7
 		x = 1
 		y = 3
 		relative_position_id = TUR_ww1_army_effort
+		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_german_training
@@ -3854,10 +3983,11 @@ focus_tree = {
 		ai_will_do = {
 			factor = 0
 		}
-		cost = 10
+		cost = 7
 		x = -1
 		y = 3
 		relative_position_id = TUR_ww1_army_effort
+		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_french_training
@@ -3889,7 +4019,7 @@ focus_tree = {
 		ai_will_do = {
 			factor = 10
 		}
-		cost = 10
+		cost = 5
 		x = 0
 		y = 5
 		relative_position_id = TUR_ww1_army_effort
@@ -3907,7 +4037,7 @@ focus_tree = {
 		ai_will_do = {
 			factor = 10
 		}
-		cost = 10
+		cost = 14
 		x = -1
 		y = 6
 		relative_position_id = TUR_ww1_army_effort
@@ -3958,7 +4088,7 @@ focus_tree = {
 		ai_will_do = {
 			factor = 0
 		}
-		cost = 10
+		cost = 7
 		x = -1
 		y = 9
 		relative_position_id = TUR_ww1_army_effort
@@ -3978,10 +4108,11 @@ focus_tree = {
 		ai_will_do = {
 			factor = 0
 		}
-		cost = 10
+		cost = 7
 		x = 1
 		y = 6
 		relative_position_id = TUR_ww1_army_effort
+		search_filters = { FOCUS_FILTER_RESEARCH }
 	}
 	focus = {
 		id = TUR_ww1_ottoman_artilerry
@@ -3998,10 +4129,11 @@ focus_tree = {
 		ai_will_do = {
 			factor = 0
 		}
-		cost = 10
+		cost = 7
 		x = 1
 		y = 7
 		relative_position_id = TUR_ww1_army_effort
+		search_filters = { FOCUS_FILTER_RESEARCH }
 	}
 	focus = {
 		id = TUR_ww1_ottoman_chemical_corps
@@ -4024,6 +4156,7 @@ focus_tree = {
 		x = 1
 		y = 8
 		relative_position_id = TUR_ww1_army_effort
+		search_filters = { FOCUS_FILTER_RESEARCH }
 	}
 	focus = {
 		id = TUR_ww1_ottoman_tank_projects
@@ -4044,24 +4177,12 @@ focus_tree = {
 		x = 1
 		y = 9
 		relative_position_id = TUR_ww1_army_effort
+		search_filters = { FOCUS_FILTER_RESEARCH }
 	}
 	###########################################################################
 	focus = {
 		id = TUR_ww1_aviation_effort
 		icon = GFX_hoi4tgw_tur_aviation_effort
-		allow_branch = {
-			if = {
-				limit = {
-					has_game_rule = {
-						rule = obsolete_focus_branches_visibility
-						option = HIDE
-					}
-				}
-				NOT = {
-				    has_global_flag = kis_treaty_of_versailles
-				}
-			}
-		}
 		completion_reward = {
 			air_experience = 25
 			if = {
@@ -4142,8 +4263,9 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 10
-		x = 57
+		x = 60
 		y = 0
+		search_filters = { FOCUS_FILTER_AIR_XP }
 	}
 	focus = {
 		id = TUR_ww1_ottoman_planes
@@ -4169,6 +4291,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = TUR_ww1_aviation_effort
+		search_filters = { FOCUS_FILTER_RESEARCH }
 	}
 	focus = {
 		id = TUR_ww1_building_more_airports
@@ -4242,6 +4365,7 @@ focus_tree = {
 		x = -1
 		y = 3
 		relative_position_id = TUR_ww1_aviation_effort
+		search_filters = { FOCUS_FILTER_RESEARCH }
 	}
 	focus = {
 		id = TUR_ww1_ottoman_bombers
@@ -4262,6 +4386,7 @@ focus_tree = {
 		x = -1
 		y = 4
 		relative_position_id = TUR_ww1_aviation_effort
+		search_filters = { FOCUS_FILTER_RESEARCH }
 	}
 	focus = {
 		id = TUR_ww1_continue_with_zeppelins
@@ -4285,6 +4410,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = TUR_ww1_aviation_effort
+		search_filters = { FOCUS_FILTER_RESEARCH }
 	}
 	focus = {
 		id = TUR_ww1_our_own_zeppelin_projects
@@ -4303,6 +4429,7 @@ focus_tree = {
 		x = 1
 		y = 2
 		relative_position_id = TUR_ww1_aviation_effort
+		search_filters = { FOCUS_FILTER_RESEARCH }
 	}
 	focus = {
 		id = TUR_ww1_continue_to_use_german_zeppelins
@@ -4321,10 +4448,11 @@ focus_tree = {
 		ai_will_do = {
 			factor = 0
 		}
-		cost = 10
+		cost = 5
 		x = 3
 		y = 2
 		relative_position_id = TUR_ww1_aviation_effort
+		search_filters = { FOCUS_FILTER_RESEARCH }
 	}
 	###########################################################################################################################
 	focus = {
@@ -4333,19 +4461,6 @@ focus_tree = {
 		available = {
 			any_controlled_state = {
 				is_coastal = yes
-			}
-		}
-		allow_branch = {
-			if = {
-				limit = {
-					has_game_rule = {
-						rule = obsolete_focus_branches_visibility
-						option = HIDE
-					}
-				}
-				NOT = {
-				    has_global_flag = kis_treaty_of_versailles
-				}
 			}
 		}
 		completion_reward = {
@@ -4464,8 +4579,9 @@ focus_tree = {
 			factor = 10
 		}
 		cost = 10
-		x = 62
+		x = 66
 		y = 0
+		search_filters = { FOCUS_FILTER_NAVY_XP }
 	}
 	focus = {
 		id = TUR_ww1_order_british_ships
@@ -4477,12 +4593,13 @@ focus_tree = {
 			}
 		}
 		ai_will_do = {
-			factor = 0
+			factor = 10
 		}
-		cost = 10
+		cost = 5
 		x = 0
 		y = 1
 		relative_position_id = TUR_ww1_naval_effort
+		search_filters = { FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_ww1_modern_dockyards
@@ -4548,6 +4665,7 @@ focus_tree = {
 		x = -1
 		y = 3
 		relative_position_id = TUR_ww1_naval_effort
+		search_filters = { FOCUS_FILTER_RESEARCH }
 	}
 	focus = {
 		id = TUR_ww1_build_modern_dreadnoughts
@@ -4570,6 +4688,7 @@ focus_tree = {
 		x = -1
 		y = 4
 		relative_position_id = TUR_ww1_naval_effort
+		search_filters = { FOCUS_FILTER_RESEARCH }
 	}
 	focus = {
 		id = TUR_ww1_switch_to_wolfpacks
@@ -4593,6 +4712,7 @@ focus_tree = {
 		x = 1
 		y = 3
 		relative_position_id = TUR_ww1_naval_effort
+		search_filters = { FOCUS_FILTER_RESEARCH }
 	}
 	focus = {
 		id = TUR_ww1_build_modern_submarines
@@ -4614,6 +4734,7 @@ focus_tree = {
 		x = 1
 		y = 4
 		relative_position_id = TUR_ww1_naval_effort
+		search_filters = { FOCUS_FILTER_RESEARCH }
 	}
 	focus = {
 		id = TUR_ww1_hegemony_in_the_mediterrean_sea
@@ -4637,7 +4758,7 @@ focus_tree = {
 		ai_will_do = {
 			factor = 0
 		}
-		cost = 10
+		cost = 5
 		x = 0
 		y = 5
 		relative_position_id = TUR_ww1_naval_effort
@@ -4645,19 +4766,6 @@ focus_tree = {
 	###########################################################################################################################
 	focus = {
 		id = TUR_ww1_continue_modernization
-		allow_branch = {
-			if = {
-				limit = {
-					has_game_rule = {
-						rule = obsolete_focus_branches_visibility
-						option = HIDE
-					}
-				}
-				NOT = {
-				    has_global_flag = kis_treaty_of_versailles
-				}
-			}
-		}
 		icon = GFX_focus_CHI_planned_economy
 		completion_reward = {
 			random_owned_controlled_state = {
@@ -4674,14 +4782,14 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
-			unlock_decision_tooltip = TUR_small_debt_payment
 		}
 		ai_will_do = {
 			factor = 10
 		}
 		cost = 5
-		x = 69
+		x = 74
 		y = 0
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	##########################################Industry - Etatism####################################################################
 	focus = {
@@ -4717,11 +4825,12 @@ focus_tree = {
 			}
 		}
 		ai_will_do = {
-			factor = 10
+			factor = 0
 		}
 		cost = 10
 		x = -3
 		y = 1
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_pay_debts
@@ -4731,7 +4840,7 @@ focus_tree = {
 		}
 		available = {
 		}
-		icon = GFX_focus_generic_military_academy
+		icon = GFX_focus_RAJ_institutional_money_laundering
 		completion_reward = {
 			random_owned_controlled_state = {
 				add_building_construction = {
@@ -4743,11 +4852,12 @@ focus_tree = {
 			unlock_decision_tooltip = TUR_small_debt_payment
 		}
 		ai_will_do = {
-			factor = 10
+			factor = 0
 		}
 		cost = 5
 		x = -4
 		y = 2
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_construct_roads
@@ -4777,11 +4887,12 @@ focus_tree = {
 			}
 		}
 		ai_will_do = {
-			factor = 10
+			factor = 0
 		}
 		cost = 7
 		x = -2
 		y = 2
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_construct_roads2
@@ -4819,11 +4930,12 @@ focus_tree = {
 			}
 		}
 		ai_will_do = {
-			factor = 10
+			factor = 0
 		}
 		cost = 10
 		x = -2
 		y = 3
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_construct_roads3
@@ -4861,11 +4973,12 @@ focus_tree = {
 			}
 		}
 		ai_will_do = {
-			factor = 10
+			factor = 0
 		}
 		cost = 5
 		x = -2
 		y = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_construct_roads4
@@ -4903,11 +5016,12 @@ focus_tree = {
 			}
 		}
 		ai_will_do = {
-			factor = 10
+			factor = 0
 		}
 		cost = 5
 		x = -2
 		y = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_fiscal_responsibilty
@@ -4949,6 +5063,7 @@ focus_tree = {
 		cost = 5
 		x = -4
 		y = 3
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_small_scale_nationalization
@@ -4995,6 +5110,7 @@ focus_tree = {
 		cost = 5
 		x = -4
 		y = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_new_bank
@@ -5021,6 +5137,7 @@ focus_tree = {
 		cost = 10
 		x = -4
 		y = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	#####################################Industry - Liberal #####################################################
     focus = {
@@ -5055,11 +5172,12 @@ focus_tree = {
 		    unlock_decision_tooltip = TUR_small_debt_payment
 		}
 		ai_will_do = {
-			factor = 10
+			factor = 0
 		}
 		cost = 5
 		x = 3
 		y = 1
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_western_investments
@@ -5084,6 +5202,7 @@ focus_tree = {
 		cost = 10
 		x = 3
 		y = 2
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_french_investment
@@ -5129,6 +5248,7 @@ focus_tree = {
 		cost = 10
 		x = 2
 		y = 3
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_british_investment
@@ -5160,11 +5280,12 @@ focus_tree = {
 			}
 		}
 		ai_will_do = {
-			factor = 10
+			factor = 0
 		}
 		cost = 10
 		x = 2
 		y = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_oil_for_debts
@@ -5227,11 +5348,12 @@ focus_tree = {
 			}
 		}
 		ai_will_do = {
-			factor = 10
+			factor = 0
 		}
 		cost = 5
 		x = 3
 		y = 6
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_invite_ford
@@ -5279,6 +5401,7 @@ focus_tree = {
 		cost = 5
 		x = 2
 		y = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_german_investment
@@ -5324,6 +5447,7 @@ focus_tree = {
 		cost = 5
 		x = 4
 		y = 3
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_italian_investment
@@ -5383,6 +5507,7 @@ focus_tree = {
 		cost = 10
 		x = 4
 		y = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_austrian_railway
@@ -5407,7 +5532,7 @@ focus_tree = {
 		}
 		completion_reward = {
 		    build_railway = {
-				path = { 982 3922 6940 9874 }
+				path = { 982 3922 6940 9874 3882 3833 3526 11818 }
 			}
 			106 = {
 				add_building_construction = {
@@ -5419,11 +5544,12 @@ focus_tree = {
 			}
 		}
 		ai_will_do = {
-			factor = 10
+			factor = 0
 		}
 		cost = 10
 		x = 4
 		y = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	#####################################Industry - Shared ######################################################
 	focus = {
@@ -5456,9 +5582,10 @@ focus_tree = {
 		ai_will_do = {
 			factor = 10
 		}
-		cost = 10
+		cost = 0
 		x = 0
 		y = 2
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_mining_effort
@@ -5500,11 +5627,12 @@ focus_tree = {
 		    }
 		}
 		ai_will_do = {
-			factor = 10
+			factor = 0
 		}
 		cost = 10
 		x = 0
 		y = 3
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_petroleum_effort
@@ -5546,11 +5674,12 @@ focus_tree = {
 		    }
 		}
 		ai_will_do = {
-			factor = 10
+			factor = 0
 		}
 		cost = 10
 		x = 0
 		y = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_improve_hejaz_railway
@@ -5586,6 +5715,7 @@ focus_tree = {
 		cost = 7
 		x = 1
 		y = 6
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_connect_railways
@@ -5630,6 +5760,7 @@ focus_tree = {
 		cost = 7
 		x = -1
 		y = 6
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	focus = {
 		id = TUR_ww1_modern_economy
@@ -5669,6 +5800,7 @@ focus_tree = {
 		cost = 7
 		x = 0
 		y = 7
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 	}
 	#####################################TREATY OF SEVRES##########################################################
 	
@@ -5699,7 +5831,8 @@ focus_tree = {
 		}
 		cost = 10
 		x = 20
-		y = 0
+		y = 17
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_interwar_allow_for_british_landings
@@ -5723,6 +5856,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = TUR_interwar_ParisPeaceConference
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_interwar_allow_for_italian_landings
@@ -5745,6 +5879,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = TUR_interwar_ParisPeaceConference
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_interwar_question_of_eastern_vilayets
@@ -5765,6 +5900,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = TUR_interwar_allow_for_british_landings
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY FOCUS_FILTER_POLITICAL }
 	}
 	focus = {
 		id = TUR_interwar_disarm_the_resistance
@@ -5785,5 +5921,6 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = TUR_interwar_question_of_eastern_vilayets
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY }
 	}
 }

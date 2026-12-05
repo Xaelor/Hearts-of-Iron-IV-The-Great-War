@@ -95,6 +95,7 @@ set_popularities = {
 	add_ideas = {
 		neutrality_idea
 		limited_conscription
+		SMB_MTG_naval_arms_race_legacy
 	}
 	if = {
 		limit = {

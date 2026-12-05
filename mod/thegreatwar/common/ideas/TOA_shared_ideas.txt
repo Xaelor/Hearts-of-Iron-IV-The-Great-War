@@ -2,6 +2,208 @@ ideas = {
 
 	country = {
 
+		SMB_dreadnought_debt_fake_for_tooltip = { #The purpose of this NS is to display a generic name in the tooltip when used in the scripted effect SMB_dreadnought_debt_fake_for_tooltip
+			
+			allowed = {
+				always = yes
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			picture = ger_mefo_bills_payment
+			
+			modifier = {
+				consumer_goods_factor = 0.05
+			}
+		}
+
+		SMB_dreadnought_debt_usa = {
+			
+			allowed = {
+				always = yes
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			picture = ger_mefo_bills_payment
+			
+			modifier = {
+				consumer_goods_factor = 0.05
+			}
+		}
+
+		SMB_dreadnought_debt_eng = {
+			
+			allowed = {
+				always = yes
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			picture = ger_mefo_bills_payment
+			
+			modifier = {
+				consumer_goods_factor = 0.05
+			}
+		}
+
+		SMB_dreadnought_debt_fra = {
+			
+			allowed = {
+				always = yes
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			picture = ger_mefo_bills_payment
+			
+			modifier = {
+				consumer_goods_factor = 0.05
+			}
+		}
+
+		SMB_dreadnought_debt_ger = {
+			
+			allowed = {
+				always = yes
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			picture = ger_mefo_bills_payment
+			
+			modifier = {
+				consumer_goods_factor = 0.05
+			}
+		}
+
+		SMB_dreadnought_debt_ita = {
+			
+			allowed = {
+				always = yes
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			picture = ger_mefo_bills_payment
+			
+			modifier = {
+				consumer_goods_factor = 0.05
+			}
+		}
+
+		SMB_dreadnought_debt_jap = {
+			
+			allowed = {
+				always = yes
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			picture = ger_mefo_bills_payment
+			
+			modifier = {
+				consumer_goods_factor = 0.05
+			}
+		}
+
+
+		SMB_dreadnought_payments = {
+			
+			allowed = {
+				always = yes
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			picture = ger_mefo_bills_payment
+			
+			modifier = {
+				consumer_goods_factor = -0.05
+			}
+		}
+
+		SMB_MTG_naval_arms_race_legacy = {
+
+			allowed = {
+				always = no
+			}
+			cancel = {
+				IF = {
+					limit = {
+						tag = BRA
+					}
+					ARG = {
+						OR = {
+							has_capitulated = yes
+							exists = no
+							is_subject_of = ROOT
+						}
+					}
+				}
+				IF = {
+					limit = {
+						tag = ARG
+					}
+					BRA = {
+						OR = {
+							has_capitulated = yes
+							exists = no
+							is_subject_of = ROOT
+						}
+					}
+				}
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+
+			picture = generic_navy_bonus
+			
+			modifier = {
+				production_speed_dockyard_factor = -0.4
+				industrial_capacity_dockyard = -0.15
+				production_cost_max_ship_hull_cruiser = 5300
+				production_cost_max_ship_hull_heavy = 10000
+				production_cost_max_ship_hull_carrier = 9500
+			}
+		}
+
 		USA_monroe_doctrine_idea = {
 			picture = generic_usa_conflict
 
