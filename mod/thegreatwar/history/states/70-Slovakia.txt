@@ -39,6 +39,9 @@ state = {
 
         1919.1.1 = {
             owner = CZE
+            SLO = {
+                set_province_controller = 3537
+            }
         }
     }
 }
