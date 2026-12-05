@@ -48,9 +48,6 @@
  ww1_albania.5.a: "Damn!"
  ww1_albania.5.desc: "The Greek Kingdom has annexed the rightful Albanian territory of North Epirus. The powers of Europe have recognized this obvious theft, for now. We can only hope an opportunity arises to get it back someday."
  ww1_albania.5.t: "Greece proclaimed the annexation of Northern Epirus"
- ww1_albania.6.desc: "The Albanians refused to submit to the Turks. A new Albanian uprisings began in Kosovo and the northern mountains. Ottoman government declared martial law and sent a military expedition."
- ww1_albania.6.t: "Albanian insurrection!"
- ww1_albania.6.a: "We'll see how it goes"
 
  ww1_argentina.1.a: "D.E.P."
  ww1_argentina.1.d: "President Roque Sáenz Peña's health has failed him in his time of illness. His vice president, Victorino de la Plaza, has ascended to the presidency."
@@ -313,8 +310,8 @@
  ww1_germany.38.t: "Germany stops their effort for Berlin Baghdad Railway"
  ww1_germany.38.d: "Germans backstabbed us!They promised us to help in the building the Berlin Baghdad Railway but now they said because of British demands they dropped their help.While we know the possiblity of a British anger,we forgot the possiblity of a war between them.Because we relied on German funds for the project now we dont have any power to continue it.It is a shame how this beautiful project have to scrapped because of them..."
  ww1_germany.38.a: "There is not much we can do."
- ww1_germany.39.t: "Germany stops their effort for Berlin Baghdad Railway"
- ww1_germany.39.d: "Who should govern our newly established colony of Mittelafrika?"
+ ww1_germany.39.t: "Governor of Mittelafrika"
+ ww1_germany.39.d: "With our victory in this devastating war, we gained more colonial possessions and gave their administration to Mittelafrika,but a new wuestion came. Who should govern our newly established colony of Mittelafrika?"
  ww1_germany.39.a: "Paul von Lettow-Vorbeck is the Man!"
  ww1_germany.39.b: "Hermann Goering will do"
  # GREECE

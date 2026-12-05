@@ -65,6 +65,7 @@
  TUR_german_zeppelins_ns: "German Zeppelin Models"
  TUR_ottoman_zeppelins_ns: "Ottoman Zeppelin Models"
  TUR_ottoman_hegemony_in_the_mediterrean_ns: "Ottoman Hegemony in the Mediterranean"
+ TUR_ship_purchase_ns: "Purchasing Ships"
 #Industrial Concerns
  Ziraat_bank: "Sümer Bank"
 #Focuses
@@ -505,10 +506,12 @@
  TUR_integrate_turkic_nation_per: "Integrate Persia"
  TUR_integrate_turkic_nation_buk: "Integrate Bukhara"
  TUR_integrate_turkic_nation_khi: "Integrate Khiva"
+ TUR_british_ships_timer: "Purchasing Dreadnoughts From [ENG.GetName]"
  #Country Flags
  TUR_paying_debt_cflg: "Paying Debt"
  OPDA_dissolved_cflg: "OPDA Dissolved"
  TUR_integrating_nation_cflg: "Integrating Another Nation"
+ TUR_albanian_revolt_dec: "Impending Albanian Revolt"
  #State Modifers
  TUR_agitated_population: "Rebellious Population"
  TUR_hejaz_autonomous_state: "Sharifate of Mecca (Autonomus Ottoman Vilayet)"

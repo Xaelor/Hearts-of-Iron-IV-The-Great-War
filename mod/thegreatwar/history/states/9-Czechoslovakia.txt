@@ -21,6 +21,15 @@ state={
 			arms_factory = 1
 			industrial_complex = 2
 			air_base = 4
+			
+			11542 = {
+			 	landmark_prague_castle = {
+			 		level = 1
+			 		allowed = {
+			 			has_dlc = "Peace For Our Time"
+			 		}
+			 	}
+			}
 		}
 		add_core_of = CZE
 		add_core_of = AUH

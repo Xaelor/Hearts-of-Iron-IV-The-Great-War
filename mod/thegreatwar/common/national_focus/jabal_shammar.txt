@@ -210,8 +210,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = JBS_loyal_ottoman_ally
-		mutually_exclusive = { focus = JBS_get_rif_of_turkish_yoke }
-		prerequisite = { focus = JBS_desert_warfarte }
+		prerequisite = { focus = JBS_loyal_ottoman_ally }
 		available = {
 			is_subject_of = TUR
 			TUR = {
@@ -253,7 +252,7 @@ focus_tree = {
 			    limit = {
 	                OR = {
 					    is_core_of = SAU
-						is_core_of = HEJ
+						is_core_of = HJZ
 						is_core_of = YEM
 						is_core_of = OMA
 						is_core_of = UAE
