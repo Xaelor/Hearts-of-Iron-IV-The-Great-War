@@ -310,7 +310,7 @@ create_equipment_variant = {
 	complete_national_focus = ww1_aviation_effort_1
 	# Industry
 	complete_national_focus = infrastructure_effort
-	complete_national_focus = ww1_airfield_expansion_1
+	complete_national_focus = airfield_expansion_1
 	complete_national_focus = construction_effort
 	complete_national_focus = production_effort
 	complete_national_focus = ww1_dockyard_effort_1
