@@ -61,7 +61,7 @@ add_ideas = {
     HSR_economy_1
 	HSR_defend_the_republic  #!
 	RUS_political_deadlock_3
-
+	HSR_lenin_boys
 	HSR_banned_press
 	HSR_banned_religion
 	HSR_economy_1
@@ -80,6 +80,8 @@ recruit_character = HSR_jeno_landler
 recruit_character = HSR_jozsef_cserny
 recruit_character = HSR_tibor_szamuely
 activate_advisor = HSR_tibor_szamuely
+recruit_character = HSR_sandor_garbai
+recruit_character = HSR_ferenc_szombathelyi
 
 1919.1.1 = {
 	# The Hungarian Republic supported by Romania is taking back the control over Hungarian Soviet Republic

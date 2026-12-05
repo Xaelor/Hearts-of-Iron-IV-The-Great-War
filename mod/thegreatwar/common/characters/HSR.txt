@@ -136,4 +136,38 @@ characters = {
 			can_be_fired = no
 		}
 	}
+	HSR_ferenc_szombathelyi = {
+		name = HSR_ferenc_szombathelyi
+		portraits = {
+			army = {
+				large = "gfx/hoi4tgw_portraits/HSR/generals/HSR_ferenc_szombathelyi.dds"
+			}
+		}
+		corps_commander = {
+			traits = { }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+			HSR_sandor_garbai = {
+		name = HSR_sandor_garbai
+		portraits = {
+			civilian = {
+				small = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_sandor_garbai.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = HSR_sandor_garbai
+			allowed = {
+				original_tag = HSR
+			}
+			traits = {silent_workhorse}
+			cost = 50
+			can_be_fired = yes
+		}
+	}
 }

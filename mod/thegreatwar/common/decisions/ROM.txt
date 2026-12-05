@@ -64,7 +64,7 @@ foreign_affairs = {
 				}
 			}
 			HSR = {
-				country_event = { id = hsr_event.11 }
+				country_event = { id = int_communist_hungary.11 }
 			}
 		}
 
