@@ -178,6 +178,24 @@ bookmarks = {
 			}
 		}
 
+		"UKR" = {
+			minor = yes
+			history = "UKR_THE_AFTERMATH_OF_VERSAILLES_DESC"
+			ideology = democratic
+			version = base_game
+			label = { new_content }
+			ideas = {
+				UKR_cossacks_1
+				UKR_crap_economy_2
+				UKR_ww1_ukraine_is_not_yet_lost
+			}
+			focuses = {
+				UKR_go_hetamate
+				UKR_the_new_sd_gov
+				UKR_new_anarchists_russia
+			}
+		}
+
 		effect = {
 			randomize_weather = 12345 # <- Obligatory in every bookmark !
 			#123 = { rain_light = yes }

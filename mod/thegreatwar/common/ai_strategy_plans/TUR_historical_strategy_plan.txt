@@ -49,21 +49,21 @@ TUR_historical_plan = {
 		TUR_ww1_retake_edirne
 
 		TUR_ww1_army_effort
-		TUR_ww1_equipment_effort
-		TUR_ww1_doctrine_effort
-		TUR_ww1_artillery_effort_1
-		TUR_ww1_artillery_effort_2
+		TUR_ww1_standardize_army_uniforms
+		TUR_ww1_depoliticize_the_army
+		TUR_ww1_german_model_army
+		TUR_ww1_german_training
 		TUR_ww1_factory_construction
 		TUR_ww1_mining_effort
 		TUR_ww1_petroleum_effort
 		TUR_ww1_berlin_baghdad_railway
 
-		TUR_ww1_european_policy
+		TUR_ww1_stop_ottoman_isolation
 		TUR_ww1_new_german_allies
 		TUR_ww1_secret_german_ottoman_alliance
 		TUR_ww1_secret_attack_on_russian_ports
-		TUR_ww1_trenchwarfare
-		TUR_ww1_artillery_effort_3
+		TUR_ww1_promote_junior_officers
+		TUR_ww1_develop_ottoman_guns
 	}
 
 	#focus_factors = {

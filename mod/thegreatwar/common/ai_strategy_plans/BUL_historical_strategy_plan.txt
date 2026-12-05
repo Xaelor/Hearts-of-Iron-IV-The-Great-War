@@ -6,27 +6,14 @@ BUL_historical_plan = {
 		original_tag = BUL
 	}
 	enable = {
-		OR = {
-			AND = {
-				is_historical_focus_on = yes
-				has_game_rule = {
-					rule = BUL_ai_behavior
-					option = DEFAULT
-				}
-			}
-			#has_country_flag = BUL_AI_RANDOM_HISTORICAL
-			has_game_rule = {
-				rule = BUL_ai_behavior
-				option = HISTORICAL
-			}
-		}
+		BUL_historical_ai = yes
 	}
 
 	ai_national_focuses = {
 		### 1910 ###
 		BUL_ww1_diplomatic_effort
 		BUL_ww1_industrial_effort
-		BUL_ww1_army_effort
+		BUL_ww1_reorganize_the_bulgarian_army
 		BUL_ww1_infrastructure_effort
 		### 1911 ###
 		BUL_ww1_production_effort

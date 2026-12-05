@@ -221,7 +221,7 @@ ideas = {
 				army_org_factor = -0.1
 				army_attack_factor = -0.5
 				army_defence_factor = -0.5
-				army_speed_factor = -0.1
+				army_speed_factor = -0.9
 				training_time_factor = 0.25
 				naval_coordination = -0.15
 				air_accidents_factor = 0.15
@@ -245,13 +245,14 @@ ideas = {
 			}
 
 			modifier = {
-				conscription = -0.003
-				army_org_factor = -0.05
-				army_attack_factor = -0.25
-				army_defence_factor = -0.20
+				conscription = -0.004
+				army_org_factor = -0.08
+				army_attack_factor = -0.35
+				army_defence_factor = -0.35
+				army_speed_factor = -0.8
 				training_time_factor = 0.10
-				naval_coordination = -0.05
-				air_accidents_factor = 0.05
+				naval_coordination = -0.1
+				air_accidents_factor = 0.1
 			}
 		}
 
@@ -272,11 +273,92 @@ ideas = {
 			}
 
 			modifier = {
+				conscription = -0.003
+				army_org_factor = -0.06
+				army_attack_factor = -0.3
+				army_defence_factor = -0.3
+				army_speed_factor = -0.6
+				training_time_factor = 0.08
+				naval_coordination = -0.08
+				air_accidents_factor = 0.08
+			}
+		}
+		
+		TUR_army_of_bygone_era_3_ns = {
+
+			name = TUR_army_of_bygone_era_ns
+
+			picture = tur_disorganised_armed_forces
+
+			allowed = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			modifier = {
+				conscription = -0.002
+				army_org_factor = -0.04
+				army_attack_factor = -0.2
+				army_defence_factor = -0.2
+				army_speed_factor = -0.4
+				training_time_factor = 0.06
+				naval_coordination = -0.06
+			}
+		}
+		
+		TUR_army_of_bygone_era_4_ns = {
+
+			name = TUR_army_of_bygone_era_ns
+
+			picture = tur_disorganised_armed_forces
+
+			allowed = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			modifier = {
 				conscription = -0.001
-				army_org_factor = -0.01
-				army_attack_factor = -0.15
-				army_defence_factor = -0.10
-				naval_coordination = -0.02
+				army_org_factor = -0.02
+				army_attack_factor = -0.1
+				army_defence_factor = -0.1
+				army_speed_factor = -0.2
+				training_time_factor = 0.03
+				naval_coordination = -0.03
+			}
+		}
+		
+		TUR_army_of_bygone_era_5_ns = {
+
+			name = TUR_army_of_bygone_era_ns
+
+			picture = tur_disorganised_armed_forces
+
+			allowed = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			modifier = {
+				army_attack_factor = -0.05
+				army_defence_factor = -0.05
+				army_speed_factor = -0.05
+				training_time_factor = 0.01
 			}
 		}
 
@@ -581,6 +663,147 @@ ideas = {
 			modifier = {
 			    stability_factor = 0.05
 				war_support_factor = 0.05
+			}
+		}
+		
+		TUR_german_training_ns = {
+
+			picture = prc_low_popular_support3
+
+			allowed = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			modifier = {
+				army_speed_factor = 0.02
+				army_attack_factor = 0.1
+				army_org_factor 0.05
+			}
+		}
+		
+		TUR_french_training_ns = {
+
+			picture = prc_low_popular_support3
+
+			allowed = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			modifier = {
+				army_defence_factor = 0.2
+				army_org_factor 0.1
+			}
+		}
+		
+		TUR_centralized_conscription_ns = {
+
+			picture = prc_low_popular_support3
+
+			allowed = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			modifier = {
+				conscription_factor = 0.1
+			}
+		}
+		
+		TUR_improved_supply_chains_ns = {
+
+			picture = prc_low_popular_support3
+
+			allowed = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			modifier = {
+				supply_consumption_factor = -0.1
+				army_org_factor = 0.1
+			}
+		}
+		
+		TUR_german_zeppelins_ns = {
+
+			picture = prc_low_popular_support3
+
+			allowed = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			research_bonus = {
+				ww1_zeppelin1 = -0.1
+			}
+		}
+		
+		TUR_ottoman_zeppelins_ns = {
+
+			picture = prc_low_popular_support3
+
+			allowed = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			research_bonus = {
+				ww1_zeppelin1 = 0.1
+			}
+		}
+		
+		TUR_ottoman_hegemony_in_the_mediterrean_ns = {
+
+			picture = prc_low_popular_support3
+
+			allowed = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			modifier = {
+			    industrial_capacity_dockyard = 0.1
+				production_speed_dockyard_factor = 0.1
+				navy_capital_ship_attack_factor = 0.1
+				positioning = 0.1
+				spotting_chance = 0.15
 			}
 		}
 		
@@ -995,6 +1218,29 @@ ideas = {
 			targeted_modifier = {
 				tag = ENG
 				consumer_goods_factor =  -0.5
+			}
+		}
+		
+		TUR_ship_purchase_ns = {
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			picture = generic_foreign_capital
+
+			modifier = {
+			    consumer_goods_factor = 0.2
+			}
+
+			targeted_modifier = {
+				tag = ENG
+				consumer_goods_factor =  -0.2
 			}
 		}
 

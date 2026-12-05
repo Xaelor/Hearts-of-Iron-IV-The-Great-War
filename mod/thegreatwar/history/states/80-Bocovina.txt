@@ -1,24 +1,35 @@
-state = {
+state={
 	id=80
 	name="STATE_80"
-	local_supplies = 1.0
 	manpower = 474600
-	state_category=rural
-	provinces={ 577 9548 }
-	resources={
-		wood=0
-	}
-	history={
-		owner=AUH
-		add_core_of=AUH
-		add_core_of=ROM
 
-		buildings={
-			infrastructure=3
-			arms_factory=1
+	resources = {
+		coal = 2
+	}
+	
+	state_category = rural
+	
+	history=
+	{
+		victory_points = {
+			577 5 
 		}
+		owner = AUH
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+		}
+		add_core_of = ROM
+		add_core_of = UKR
+		add_core_of = AUH
+
 		1919.1.1 = {
 			owner = ROM
 		}
 	}
+	provinces={
+		577 9548
+	}
+
+	local_supplies=1.0 
 }

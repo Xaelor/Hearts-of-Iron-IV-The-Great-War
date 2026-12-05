@@ -1,13 +1,10 @@
-
 state={
 	id=1000
 	name="STATE_1000"
-	manpower = 715857
-	resources = {
-		steel = 6
+	resources={
+		steel=6
 	}
 	
-	state_category = town
 	history={
 		owner = PER
 		buildings = {
@@ -25,10 +22,12 @@ state={
 			}
 		}
 	}
-
+	
 	provinces={
-		1896 2071 4755 4825 12793
+		1896 2071 4755 4825 12793 12861 
 	}
-
-	local_supplies=4.0 
+	manpower=715857
+	buildings_max_level_factor=1
+	state_category=town
+	local_supplies=4
 }

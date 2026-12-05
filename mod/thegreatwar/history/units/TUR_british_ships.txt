@@ -1,0 +1,11 @@
+units = {
+    fleet = {
+	    name = "Reşadiye"
+	    naval_base = 4112
+	    task_force = {
+	    	name = "Reşadiye"
+	    	location = 4112
+	    	ship = { name = "Reşadiye" definition = battle_cruiser equipment = { battle_cruiser_1910 = { amount = 1 owner = ROOT } } }
+	    }
+    }
+}
