@@ -51,6 +51,21 @@ characters = {
 			id = -1
 		}
 	}
+	SOV_julius_martov = {
+		name = SOV_julius_martov
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_SOV_julius_martov
+			}
+		}
+		country_leader = {
+			ideology = leninism
+			traits = {
+			}
+			expire = "1935.1.1"
+			id = -1
+		}
+	}
 	SOV_vasily_blyukher = {
 		name = SOV_vasily_blyukher
 		portraits = {
@@ -721,21 +736,6 @@ characters = {
 			ai_will_do = {
 				factor = 1
 			}
-		}
-	}
-	SOV_julius_martov = {
-		name = SOV_julius_martov
-		portraits = {
-			civilian = {
-				large = GFX_Portrait_SOV_julius_martov
-			}
-		}
-		country_leader = {
-			ideology = leninism
-			traits = {
-			}
-			expire = "1935.1.1"
-			id = -1
 		}
 	}
 }

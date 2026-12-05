@@ -17,6 +17,7 @@ recruit_character = SOV_vladimir_lenin
 recruit_character = SOV_lev_kamenev
 recruit_character = SOV_yakov_sverdlov
 recruit_character = SOV_nikolai_bukharin
+recruit_character = SOV_julius_martov
 
 # ARMY
 recruit_character = SOV_vasily_blyukher
