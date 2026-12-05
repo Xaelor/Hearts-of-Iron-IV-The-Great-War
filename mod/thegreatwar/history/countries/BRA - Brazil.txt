@@ -165,6 +165,7 @@ set_technology = {
 	add_ideas = {
 		neutrality_idea
 		limited_conscription
+		SMB_MTG_naval_arms_race_legacy
 	}
 	create_equipment_variant = {
 		name = "Aquidaban Class"

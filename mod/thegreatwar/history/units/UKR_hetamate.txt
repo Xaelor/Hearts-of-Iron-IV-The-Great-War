@@ -1,0 +1,53 @@
+﻿division_template = {
+	name = "Pryzovnyy Pikhotny Batalyon"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+	}
+	support = {
+		artillery = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. Pryzovnyy Pikhotny Batalyon 'Azov'"
+		location = 6420
+		division_template = "Pryzovnyy Pikhotny Batalyon"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "2. Pryzovnyy Pikhotny Batalyon 'Pivnich'"
+		location = 6508
+		division_template = "Pryzovnyy Pikhotny Batalyon"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "1. Prezydentska Hvardiya"
+		location = 3543
+		division_template = "Pryzovnyy Pikhotny Batalyon"
+		start_experience_factor = 2.0
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "2. Prezydentska Hvardiya"
+		location = 3543
+		division_template = "Pryzovnyy Pikhotny Batalyon"
+		start_experience_factor = 2.0
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "3. Prezydentska Hvardiya"
+		location = 3543
+		division_template = "Pryzovnyy Pikhotny Batalyon"
+		start_experience_factor = 2.0
+		start_equipment_factor = 1.0
+	}
+}

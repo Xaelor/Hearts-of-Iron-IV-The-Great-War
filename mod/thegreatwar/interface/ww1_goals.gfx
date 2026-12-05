@@ -314,10 +314,15 @@ spriteTypes = {
 		name = "GFX_hoi4tgw_ww1_generic_ally_morocco"
 		texturefile = "gfx/interface/goals/hoi4tgw/ww1_generic_ally_morocco.dds"
 	}
-	
+
 	SpriteType = {
-		name = "GFX_hoi4tgw_ww1_tur_caucasian_campaign"
-		texturefile = "gfx/interface/goals/hoi4tgw/ww1_tur_caucasian_campaign.dds"
+		name = "GFX_hoi4tgw_ww1_nationalfocus_anarchism"
+		texturefile = "gfx/interface/goals/hoi4tgw/ww1_nationalfocus_anarchism.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_hoi4tgw_ww1_ukr_anarchist_control"
+		texturefile = "gfx/interface/goals/hoi4tgw/ww1_ukr_anarchist_control.dds"
 	}
 	
 }

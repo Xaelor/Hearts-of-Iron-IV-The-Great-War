@@ -79,6 +79,7 @@ if = {
 # LEADERS
 # ==========================
 recruit_character = ENG_edward_vii
+recruit_character = ENG_george_v
 recruit_character = ENG_tom_mann
 recruit_character = ENG_gilbert_elliotmurraykynynmound
 recruit_character = ENG_charles_hardinge
@@ -125,6 +126,8 @@ recruit_character = ENG_wolseley
 recruit_character = ENG_willcocks
 recruit_character = ENG_stewart
 recruit_character = ENG_arthur_connaught
+
+recruit_character = HJZ_t_e_lawrence #Available only for Hejaz
 
 # NAVY
 # ==========================

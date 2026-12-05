@@ -1,4 +1,59 @@
 characters = {
+	AUH_franz_joseph_i = {
+		name = AUH_franz_joseph_i
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_AUH_franz_joseph_i
+			}
+		}
+		country_leader = {
+			ideology = autocracy
+			expire = "1935.1.1.1"
+			id = -1
+		}
+	}
+	AUH_franz_ferdinand = {
+		name = AUH_franz_ferdinand
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_AUH_franz_ferdinand
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1935.1.1.1"
+			id = -1
+		}
+	}
+	AUH_karl_i = {
+		name = AUH_karl_i
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_AUH_karl_i
+			}
+		}
+		country_leader = {
+			desc = AUH_karl_i_DESC
+			ideology = autocracy
+			traits = {
+			}
+			expire = "1935.1.1"
+			id = -1
+		}
+	}
+	AUH_viktor_adler = {
+		name = AUH_viktor_adler
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_AUH_viktor_adler
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			expire = "1935.1.1.1"
+			id = -1
+		}
+	}
 	AUH_anton_haus = {
 		name = AUH_anton_haus
 		portraits = {
@@ -31,45 +86,6 @@ characters = {
 			ai_will_do = {
 				factor = 1
 			}
-		}
-	}
-	AUH_viktor_adler = {
-		name = AUH_viktor_adler
-		portraits = {
-			civilian = {
-				large = GFX_Portrait_AUH_viktor_adler
-			}
-		}
-		country_leader = {
-			ideology = marxism
-			expire = "1935.1.1.1"
-			id = -1
-		}
-	}
-	AUH_franz_ferdinand = {
-		name = AUH_franz_ferdinand
-		portraits = {
-			civilian = {
-				large = GFX_Portrait_AUH_franz_ferdinand
-			}
-		}
-		country_leader = {
-			ideology = despotism
-			expire = "1935.1.1.1"
-			id = -1
-		}
-	}
-	AUH_franz_joseph_i = {
-		name = AUH_franz_joseph_i
-		portraits = {
-			civilian = {
-				large = GFX_Portrait_AUH_franz_joseph_i
-			}
-		}
-		country_leader = {
-			ideology = autocracy
-			expire = "1935.1.1.1"
-			id = -1
 		}
 	}
 	AUH_arthur_von_bolfras = {
@@ -635,22 +651,6 @@ characters = {
 			ai_will_do = {
 				factor = 1
 			}
-		}
-	}
-	AUH_karl_i = {
-		name = AUH_karl_i
-		portraits = {
-			civilian = {
-				large = GFX_Portrait_AUH_karl_i
-			}
-		}
-		country_leader = {
-			desc = AUH_karl_i_DESC
-			ideology = autocracy
-			traits = {
-			}
-			expire = "1935.1.1"
-			id = -1
 		}
 	}
 }

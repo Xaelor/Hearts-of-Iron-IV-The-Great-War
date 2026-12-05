@@ -1,0 +1,35 @@
+UKR_historical_plan = {
+	name = "Ukraine Historical Plan"
+	desc = ""
+
+	allowed = {
+		original_tag = UKR
+	}
+	enable = {
+		UKR_historical_ai = yes
+	}
+
+	#ai_national_focuses = {
+	#}
+
+	focus_factors = {
+		UKR_go_hetamate = 0
+		UKR_go_white = 1
+	}
+
+	#research = {
+	#}
+
+	#ideas = {
+	#}
+
+	# Keep small, as it is used as a factor for some things (such as research needs)
+	# Recommended around 1.0. Useful for relation between plans
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+
+}

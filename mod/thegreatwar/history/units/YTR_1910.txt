@@ -57,7 +57,7 @@ units = {
 
 division= { 
 name = "1. Piyade Tümeni"
-location = 13293
+location = 13470
 division_template="Piyade Tümeni"
 start_experience_factor = 0.05
 # start_equipment_factor = 0.3 
@@ -66,7 +66,7 @@ start_experience_factor = 0.05
 
 division= { 
 name = "2. Piyade Tümeni"
-location = 13293
+location = 13470
 division_template="Piyade Tümeni"
 start_experience_factor = 0.05
 # start_equipment_factor = 0.3 
@@ -75,7 +75,7 @@ start_experience_factor = 0.05
 
 division= { 
 name = "3. Piyade Tümeni"
-location = 13293
+location = 13470
 division_template="Piyade Tümeni"
 start_experience_factor = 0.05
 # start_equipment_factor = 0.3 
@@ -84,7 +84,7 @@ start_experience_factor = 0.05
 
 division= { 
 name = "4. Piyade Tümeni"
-location = 13293
+location = 13470
 division_template="Piyade Tümeni"
 start_experience_factor = 0.1
 }
@@ -116,7 +116,7 @@ start_experience_factor = 0.1
 
 division= { 
 name = "8. Piyade Tümeni"
-location = 13291
+location = 13477
 division_template="Piyade Tümeni"
 start_experience_factor = 0.05
 # start_equipment_factor = 0.3 
@@ -125,14 +125,14 @@ start_experience_factor = 0.05
 
 division= { 
 name = "9. Piyade Tümeni"
-location = 13291
+location = 13477
 division_template="Piyade Tümeni"
 start_experience_factor = 0.1
 }
 
 division= { 
 name = "10. Piyade Tümeni"
-location = 13291
+location = 13477
 division_template="Piyade Tümeni"
 start_experience_factor = 0.1
 }
