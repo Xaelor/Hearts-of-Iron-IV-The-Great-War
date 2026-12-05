@@ -489,19 +489,6 @@
  
  TUR_liberalism: "Republic of Turkey" # FIXED WRONG COUNTRY NAME IN DEMOCRACY (LITERALLY LIBERALISM)
  TUR_liberalism_DEF: "the Republic of Turkey" # FIXED WRONG COUNTRY NAME IN DEMOCRACY (LITERALLY LIBERALISM)
- 
- TUK_neutrality: "Government of the Grand National Assembly of Turkey"
- TUK_neutrality_DEF: "the Government of the Grand National Assembly of Turkey"
- TUK_democratic: "Republic of Turkey"
- TUK_democratic_DEF: "the Republic of Turkey"
- TUK_fascism: "Turkish National State"
- TUK_fascism_DEF: "the Turkish National State"
- TUK_communism: "Turkish Soviet Republic"
- TUK_communism_DEF: "the Turkish Soviet Republic"
- TUK_neutrality_ADJ: "Turkish"
- TUK_democratic_ADJ: "Turkish"
- TUK_fascism_ADJ: "Turkish"
- TUK_communism_ADJ: "Turkish"
  # ===================================================================================================
  # U
  # ===================================================================================================

@@ -1269,11 +1269,6 @@ NGA = {
 	color_ui = rgb { 44 99 38 }
 }
 
-TUK = {
-	color = rgb { 159 32 39 }
-	color_ui = rgb { 159 32 39 }
-}
-
 BLR = {
 	color = rgb { 216 234 194 }
 	color_ui = rgb { 202 219 182 }

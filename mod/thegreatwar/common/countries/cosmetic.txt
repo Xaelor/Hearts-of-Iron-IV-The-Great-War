@@ -678,13 +678,9 @@ GREATER_LIT = {
 	color = rgb { 154  69  116 }
 	color_ui = rgb { 154  69  116 }
 }
-TUK_rep = {
+TUR_republic_of_turkey = {
 	color = rgb { 171 190 152 }
 	color_ui = rgb { 222 247 198 }
-}
-TUK_sultanate = {
-	color = rgb { 227 10 23 }
-	color_ui = rgb { 227 10 23 }
 }
 CRO_dshs = {
 	color = rgb { 176 62 137 }
@@ -717,4 +713,8 @@ TUR_monarchist_path = {
 UKR_anarcho_russia = {
 	color = rgb { 25 25 25 }
 	color_ui = rgb { 25 25 25 }
+}
+TUR_turkish_national_movment = {
+	color = rgb { 159 32 39 }
+	color_ui = rgb { 159 32 39 }
 }

@@ -75,6 +75,14 @@ WLK = {
 	has_cosmetic_tag = POL_wielkopolska
 }
 
+# Turkish National Movement
+TUK = {
+	original_tag = TUR
+	has_country_flag = TUR_turkish_national_movment_cflg
+}
+
+#### FACTION LEADERS ####
+
 # Balkan League Leader
 BLL = {
 	has_country_flag = BLL_balkan_league_leader
