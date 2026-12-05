@@ -240,6 +240,7 @@ recruit_character = SPR_julian_besteiro
 recruit_character = SPR_ramon_lamoneda
 recruit_character = SPR_alejandro_lerroux
 recruit_character = SPR_pablo_iglesias
+recruit_character = SPR_niceto_alcala_zamora
 
 #-------------------------------------------------------------------------------
 

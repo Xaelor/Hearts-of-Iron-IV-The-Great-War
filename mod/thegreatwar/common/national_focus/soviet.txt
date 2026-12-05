@@ -1093,16 +1093,7 @@ focus_tree = {
 		completion_reward = {
 			add_political_power = 20
 			add_stability = 0.1
-			recruit_character = SOV_julius_martov
 			promote_character = SOV_julius_martov
-			# create_country_leader = {
-			# 	name = "Julius Martov"
-			# 	picture = "gfx/hoi4tgw_portraits/SOV/country_leaders/SOV_Julius_Martov.dds"
-			# 	expire = "1935.1.1"
-			# 	ideology = leninism
-			# 	traits = {
-			# 	}
-			# }
 		}
 		ai_will_do = {
 			factor = 10
@@ -1458,20 +1449,15 @@ focus_tree = {
 				limit = {
 					has_completed_focus = SOV_ww1_authority
 				}
-				recruit_character = RUS_nikolay_ii
+				RUS = {
+					RUS_nikolay_ii = {
+						set_nationality = SOV
+					}
+				}
 				promote_character = {
 					character = RUS_nikolay_ii
 					ideology = autocracy
 				}
-				# create_country_leader = {
-				# 	name = "Nikolay II"
-				# 	desc = RUS_nikolai_ii_DESC
-				# 	picture = "gfx/hoi4tgw_portraits/RUS/country_leaders/RUS_nikolai_ii.dds"
-				# 	expire = "1935.1.1"
-				# 	ideology = autocracy
-				# 	traits = {
-				# 	}
-				# }
 			}
 		}
 		ai_will_do = {

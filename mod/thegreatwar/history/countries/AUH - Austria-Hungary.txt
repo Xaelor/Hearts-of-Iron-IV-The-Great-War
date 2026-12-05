@@ -12,8 +12,9 @@ set_convoys = 200
 #-------------------------------------------------------
 #LEADERS
 recruit_character = AUH_franz_joseph_i
-recruit_character = AUH_viktor_adler
 recruit_character = AUH_franz_ferdinand
+recruit_character = AUH_karl_i
+recruit_character = AUH_viktor_adler
 #ARMY
 recruit_character = AUH_conrad_von_hotzendorf
 recruit_character = AUH_arthur_von_bolfras

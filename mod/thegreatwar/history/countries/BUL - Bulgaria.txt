@@ -21,7 +21,7 @@ recruit_character = BUL_dimitar_blagoev
 recruit_character = BUL_vladimir_vazov
 recruit_character = BUL_ivan_lukov
 recruit_character = BUL_ivan_kolev
-recruit_character = BUL_ivan_fichev
+recruit_character = BUL_ivan_fichev # Ale High Command
 recruit_character = BUL_nikola_zhekov # Also Theorist
 # ADMIRALS
 recruit_character = BUL_rashko_serafimov # Also Navy Chief
@@ -58,7 +58,6 @@ recruit_character = BUL_nikola_topaldzhikov
 recruit_character = BUL_mihail_savov
 recruit_character = BUL_pravoslav_tenev
 recruit_character = BUL_lazar_draganov
-recruit_character = BUL_ivan_fichev
 recruit_character = BUL_stepan_paprikov
 # ========================================
 #-------------------------------------------------------

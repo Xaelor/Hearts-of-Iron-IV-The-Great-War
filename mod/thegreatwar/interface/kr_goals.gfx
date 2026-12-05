@@ -200,4 +200,24 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/kr_import/foreign_diplomacy.png"
 	}
 
+	spriteType = {
+		name = "GFX_goal_national_populism"
+		texturefile = "gfx/interface/goals/kr_import/national_populism.png"
+	}
+
+	spriteType = {
+		name = "GFX_goal_German_Investements"
+		texturefile = "gfx/interface/goals/kr_import/WAL_German_Investements.png"
+	}
+
+	spriteType = {
+		name = "GFX_goal_UKR_stabilise_west"
+		texturefile = "gfx/interface/goals/kr_import/UKR_stabilise_west.png"
+	}
+
+	spriteType = {
+		name = "GFX_goal_UKR_destiny_of_ukraine"
+		texturefile = "gfx/interface/goals/kr_import/UKR_destiny_of_ukraine.png"
+	}
+
 }

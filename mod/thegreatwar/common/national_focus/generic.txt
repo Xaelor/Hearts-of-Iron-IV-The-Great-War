@@ -2587,6 +2587,15 @@ shared_focus = {
 	id = industrial_effort
 	icon = GFX_goal_generic_production
 	completion_reward = {
+		if = {
+			limit = {
+				original_tag = UKR
+			}
+			swap_ideas = {
+				remove_idea = UKR_crap_economy_1
+				add_idea = UKR_crap_economy_2
+			}
+		}
 		add_tech_bonus = {
 			name = industrial_bonus
 			bonus = 0.15
@@ -2749,6 +2758,15 @@ shared_focus = {
 		}
 	}
 	completion_reward = {
+		if = {
+			limit = {
+				original_tag = UKR
+			}
+			swap_ideas = {
+				remove_idea = UKR_crap_economy_2
+				add_idea = UKR_crap_economy_3
+			}
+		}
 		random_owned_controlled_state = {
 			limit = {
 				free_building_slots = {
@@ -2815,6 +2833,15 @@ shared_focus = {
 		}
 	}
 	completion_reward = {
+		if = {
+			limit = {
+				original_tag = UKR
+			}
+			swap_ideas = {
+				remove_idea = UKR_crap_economy_2
+				add_idea = UKR_crap_economy_3
+			}
+		}
 		random_owned_controlled_state = {
 			limit = {
 				free_building_slots = {
@@ -3108,6 +3135,26 @@ shared_focus = {
 		}
 	}
 	completion_reward = {
+		if = {
+			limit = {
+				original_tag = UKR
+			}
+			if = {
+				limit = {
+					has_idea = UKR_crap_economy_3
+				}
+				swap_ideas = {
+					remove_idea = UKR_crap_economy_3
+					add_idea = UKR_crap_economy_4
+				}
+			}
+			else = {
+				swap_ideas = {
+					remove_idea = UKR_crap_economy_4
+					add_idea = UKR_crap_economy_5
+				}
+			}
+		}
 		random_owned_controlled_state = {
 			limit = {
 				free_building_slots = {
@@ -3177,6 +3224,26 @@ shared_focus = {
 		}
 	}
 	completion_reward = {
+		if = {
+			limit = {
+				original_tag = UKR
+			}
+			if = {
+				limit = {
+					has_idea = UKR_crap_economy_3
+				}
+				swap_ideas = {
+					remove_idea = UKR_crap_economy_3
+					add_idea = UKR_crap_economy_4
+				}
+			}
+			else = {
+				swap_ideas = {
+					remove_idea = UKR_crap_economy_4
+					add_idea = UKR_crap_economy_5
+				}
+			}
+		}
 		random_owned_controlled_state = {
 			limit = {
 				free_building_slots = {
@@ -3470,6 +3537,20 @@ shared_focus = {
 		}
 	}
 	completion_reward = {
+		if = {
+			limit = {
+				original_tag = UKR
+			}
+			if = {
+				limit = {
+					has_idea = UKR_crap_economy_4
+				}
+				swap_ideas = {
+					remove_idea = UKR_crap_economy_4
+					add_idea = UKR_crap_economy_5
+				}
+			}
+		}
 		random_owned_controlled_state = {
 			limit = {
 				free_building_slots = {
@@ -3539,6 +3620,20 @@ shared_focus = {
 		}
 	}
 	completion_reward = {
+		if = {
+			limit = {
+				original_tag = UKR
+			}
+			if = {
+				limit = {
+					has_idea = UKR_crap_economy_4
+				}
+				swap_ideas = {
+					remove_idea = UKR_crap_economy_4
+					add_idea = UKR_crap_economy_5
+				}
+			}
+		}
 		random_owned_controlled_state = {
 			limit = {
 				free_building_slots = {
