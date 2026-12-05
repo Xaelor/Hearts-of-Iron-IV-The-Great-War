@@ -1,0 +1,234 @@
+TUR_ww1_initialize_turkish_national_movement = {
+	custom_effect_tooltip = TUR_ww1_initialize_turkish_national_movement_tt
+	create_dynamic_country = {
+		original_tag = TUR
+		set_country_flag = TUR_turkish_national_movment_cflg
+		set_cosmetic_tag = TUR_turkish_national_movment
+
+		remove_ideas = {
+			#TUR_ottoman_public_debt_administration_ns
+			#TUR_ottoman_public_debt_administration_1_ns
+			#TUR_ottoman_public_debt_administration_2_ns
+			#TUR_small_debt_payment_ns
+			#TUR_large_debt_payment_ns
+			TUR_outdated_industry_ns
+			TUR_outdated_industry_1_ns
+			TUR_outdated_industry_2_ns
+			TUR_outdated_industry_3_ns
+			TUR_army_of_bygone_era_ns
+			TUR_army_of_bygone_era_1_ns
+			TUR_army_of_bygone_era_2_ns
+			TUR_army_of_bygone_era_3_ns
+			TUR_army_of_bygone_era_4_ns
+			TUR_army_of_bygone_era_5_ns
+			TUR_separatist_movements_ns
+			TUR_separatist_movements_2_ns
+			TUR_separatist_movements_3_ns
+			TUR_separatist_movements_4_ns
+			TUR_separatist_movements_5_ns
+			TUR_separatist_movements_6_ns
+			TUR_capitulations_ns
+			TUR_capitulations_2_ns
+			TUR_capitulations_3_ns
+			TUR_capitulations_4_ns
+			TUR_Mehmed_V_ns
+			TUR_Mehmed_VI_ns
+			TUR_german_training_ns
+			TUR_french_training_ns
+			TUR_centralized_conscription_ns
+			TUR_improved_supply_chains_ns
+			TUR_german_zeppelins_ns
+			TUR_ottoman_zeppelins_ns
+			TUR_ottoman_hegemony_in_the_mediterrean_ns
+			TUR_turkish_refugees_ns
+			TUR_new_constution_ns
+			TUR_ottoman_federation_ns
+			TUR_new_parliement_ns
+			TUR_secret_police_ns
+			TUR_absolutism_ns
+			TUR_renesaince_ns
+			TUR_lale_devri_ns
+			TUR_istimalet_policy_ns
+			TUR_westernization_ns
+			TUR_foreign_military_advisors_ns
+			TUR_foreign_military_advisors_2_ns
+			TUR_jihad_ns
+			TUR_sinai_campaign_ns
+			TUR_yemen_campaign_ns
+			TUR_sarikamish_operation_ns
+			TUR_balkan_campaign_ns
+			TUR_land_purchase_ns
+			TUR_ship_purchase_ns
+			TUR_great_purge_ns
+			TUR_nationalist_education_ns
+			TUR_modern_army_ns
+			TUR_redoing_bureucracy_ns
+			TUR_start_of_the_reform_age_ns
+			TUR_secularization_ns
+			TUR_secularization_2_ns
+			TUR_democratization_ns
+			TUR_kemalist_constution_ns
+			TUR_middle_eastern_democracy
+			TUR_three_pashas_ns
+			TUR_one_party_state_ns
+			TUR_pan_turkism_ns
+			TUR_one_nation_one_religion_one_country_ns
+		}
+
+		TUK = {
+			transfer_state = 348
+			transfer_state = 798
+			transfer_state = 349
+			transfer_state = 355
+			transfer_state = 356
+
+			add_state_core = 348
+			add_state_core = 798
+			add_state_core = 349
+			add_state_core = 355
+			add_state_core = 356
+			add_state_core = 354
+			add_state_core = 353
+			add_state_core = 800
+			add_state_core = 352
+			add_state_core = 1105
+			add_state_core = 350
+			add_state_core = 344
+			add_state_core = 339
+			add_state_core = 340
+			add_state_core = 797
+			add_state_core = 341
+			add_state_core = 342
+			add_state_core = 347
+			add_state_core = 343
+			add_state_core = 49
+			add_state_core = 345
+			add_state_core = 346
+			load_oob = "TUK_1919"
+			declare_war_on = {
+				target = TUR
+				type = take_state
+				generator = {
+					797
+				}
+			}
+		}
+		if = {
+			limit = {
+				TUR = {
+					controls_state = 354
+					controls_state = 353
+					controls_state = 800
+					controls_state = 352
+				}
+			}
+			TUK = {
+				transfer_state = 354
+				transfer_state = 353
+				transfer_state = 800
+				transfer_state = 352
+			}
+		}
+
+		add_ideas = {
+			TUK_turkish_national_movement
+		}
+
+		TUR_mustafa_kemal = {
+			set_nationality = TUK
+			remove_country_leader_role = {
+				ideology = liberalism
+			}
+			remove_country_leader_role = {
+				ideology = autocracy
+			}
+			add_country_leader_role = {
+				promote_leader = yes
+				country_leader = {
+					ideology = autocracy
+					expire = "1938.1.1.1"
+					traits = {
+						TUR_ww1_national_hero
+					}
+				}
+			}
+		}
+		TUR_mustafa_ismet = {
+			set_nationality = TUK
+		}
+		create_corps_commander = {
+			name = "Kâzım Karabekir"
+			portrait_path="gfx/hoi4tgw_portraits/TUK/army_generals/TUK_Kazim_Karabekir.dds"
+			traits = { }
+			skill = 3 
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+
+		create_corps_commander = {
+			name = "Asım Gündüz"
+			portrait_path="gfx/hoi4tgw_portraits/TUK/army_generals/TUK_Asim_Gunduz.dds"
+			traits = { }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+
+		create_corps_commander = {
+			name = "Cafer Tayyar Eğilmez"
+			portrait_path="gfx/hoi4tgw_portraits/TUK/army_generals/TUK_Cafer_Tayyar_Egilmez.dds"
+			traits = { }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+
+		create_corps_commander = {
+			name = "Reşat Çiğiltepe"
+			portrait_path="gfx/hoi4tgw_portraits/TUK/army_generals/TUK_Resat_Cigiltepe.dds"
+			traits = { }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+
+		set_politics = {
+			ruling_party = neutrality
+			last_election = "1919.7.1"
+			election_frequency = 48
+			elections_allowed = yes
+		}
+		set_popularities = {
+			democratic = 14
+			fascism = 6
+			communism = 12
+			neutrality = 68
+		}
+
+		TUK = {
+			diplomatic_relation = {
+				country = TUR
+				relation = military_access
+				active = yes
+			}
+		}
+
+		set_war_support = 0.8
+		set_stability = 0.8
+		set_convoys = 40
+
+		set_capital = {
+			state = 49
+		}
+
+		load_oob = "TUK_Natio"
+	}
+}
