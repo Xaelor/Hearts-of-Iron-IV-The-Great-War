@@ -3366,6 +3366,9 @@ focus_tree = {
 		prerequisite = { focus = TUR_ww1_call_for_jihad }
 		available = {
 		    has_war_with = RUS
+			NOT = {
+			    has_global_flag = 
+			}
 		}
 		completion_reward = {
 		    add_timed_idea = {
