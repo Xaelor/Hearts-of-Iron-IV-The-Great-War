@@ -178,6 +178,12 @@ focus_tree = {
 			    has_war_with = GER
 			}
 		}
+		bypass = {
+		    has_war_with = FRA
+			has_war_with = RUS
+			has_war_with = ENG
+			has_war_with = BEL
+		}
 		completion_reward = {
 		    country_event = { id = ww1_ottoman.35 }
 		}
@@ -199,6 +205,12 @@ focus_tree = {
 		        tooltip = rejected_the_capitulations_tt
 		    	has_country_flag =  TUR_began_negoitations_for_capitulations_cflg
 		    }
+		}
+		bypass = {
+		    has_war_with = FRA
+			has_war_with = RUS
+			has_war_with = ENG
+			has_war_with = BEL
 		}
 		completion_reward = {
 		    RUS = {
@@ -483,6 +495,11 @@ focus_tree = {
 		id = TUR_push_to_central_asia
 		icon = GFX_goal_generic_wolf_pack
 		prerequisite = { focus = TUR_ww1_enver_pashas_leadership }
+		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
+		}
 		completion_reward = {
 		    every_state = {
 				limit = {
@@ -566,6 +583,9 @@ focus_tree = {
 		id = TUR_ww1_unite_the_turks
 		icon = GFX_focus_TUR_turanist_ambition
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 			all_state = {
 				OR = {
 					region = 134
@@ -762,8 +782,8 @@ focus_tree = {
 		    }
 			set_party_name = {
 			    ideology = democratic
-			    long_name = TUR_MLP
-			    name = TUR_MLP_long_name
+				name = TUR_MLP
+			    long_name = TUR_MLP_long_name
 		    }
 			set_politics = {
 				ruling_party = democratic
@@ -825,6 +845,14 @@ focus_tree = {
 		id = TUR_ww1_millet_mektepleri
 		icon = GFX_focus_research2
 		prerequisite = { focus = TUR_ww1_secularization } 
+		available = {
+		    NOT = {
+			    has_government = communism
+            }			
+		}
+		bypass = {
+		    has_government = communism
+		}
 		completion_reward = {
 		    add_research_slot = 1
 		    add_political_power = 150
@@ -2438,6 +2466,11 @@ focus_tree = {
 		id = TUR_ww1_balkan_policy
 		icon = GFX_hoi4tgw_balkans_policy
 		prerequisite = { focus = TUR_ww1_protect_the_empire }
+		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
+		}
 		completion_reward = {
 			add_political_power = 50
 			add_war_support = 0.03
@@ -2648,6 +2681,9 @@ focus_tree = {
 		icon = GFX_focus_generic_worker_administration
 		prerequisite = { focus = TUR_ww1_victory_in_the_balkan_war }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    controls_state = 48
 		}
 		completion_reward = {
@@ -2670,6 +2706,11 @@ focus_tree = {
 		id = TUR_ww1_arabian_policy
 		icon = GFX_goal_generic_military_sphere
 		prerequisite = { focus = TUR_ww1_protect_the_empire }
+		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
+		}
 		completion_reward = {
 			add_political_power = 100
 			add_war_support = 0.03
@@ -2687,6 +2728,11 @@ focus_tree = {
 		id = TUR_ww1_help_the_rashids
 		icon = GFX_focus_generic_agricultural_subsidies
 		prerequisite = { focus = TUR_ww1_arabian_policy }
+		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
+		}
 		completion_reward = {
 			JBS = {
 			    add_ideas = {
@@ -2712,6 +2758,9 @@ focus_tree = {
 		icon = GFX_goal_generic_occupy_states_ongoing_war
 		prerequisite = { focus = TUR_ww1_arabian_policy }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    JBS = {
 			    is_subject_of = TUR
 			}
@@ -2754,6 +2803,9 @@ focus_tree = {
 		prerequisite = { focus = TUR_ww1_destroy_the_saudi_state }
 		icon = GFX_goal_generic_military_deal
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 			country_exists = JBS
 			JBS = {
 				controls_state = 292
@@ -2784,11 +2836,13 @@ focus_tree = {
 		prerequisite = { focus = TUR_ww1_arabian_policy }
 		icon = GFX_focus_generic_subjugation
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 			QAT = {
 			    is_subject_of = TUR
 				exists = yes
 			}
-			
 		}
 		completion_reward = {
 			QAT = {
@@ -2808,6 +2862,11 @@ focus_tree = {
 		id = TUR_ww1_strip_the_autonmy_of_the_hejaz
 		prerequisite = { focus = TUR_ww1_demands_to_qatar }
 		icon = GFX_goal_generic_territory_or_war
+		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
+		}
 		completion_reward = {
 			add_stability = -0.1
 			add_war_support = -0.1
@@ -2828,6 +2887,11 @@ focus_tree = {
 		id = TUR_ww1_stop_ottoman_isolation
 		icon = GFX_focus_usa_focus_on_europe
 		prerequisite = { focus = TUR_ww1_healing_the_sick_man }
+		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
+		}
 		completion_reward = {
 			add_political_power = 50
 			add_war_support = 0.03
@@ -2846,6 +2910,11 @@ focus_tree = {
 		icon = GFX_hoi4tgw_germanempire
 		prerequisite = { focus = TUR_ww1_stop_ottoman_isolation }
 		mutually_exclusive = { focus = TUR_ww1_turko_french_ties }
+		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
+		}
 		completion_reward = {
 			add_opinion_modifier = {
 				target = GER
@@ -2865,6 +2934,12 @@ focus_tree = {
 		id = TUR_ww1_extend_the_german_military_mission
 		icon = GFX_goal_generic_axis_build_infantry
 		prerequisite = { focus = TUR_ww1_new_german_allies }
+		available = {
+		    has_idea = TUR_foreign_military_advisors_ns
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
+		}
 		completion_reward = {
 			GER = {
 			    country_event = { id = ww1_ottoman.2 days = 3 }
@@ -2882,10 +2957,11 @@ focus_tree = {
 	focus = {
 		id = TUR_ww1_berlin_baghdad_railway
 		icon = GFX_focus_generic_railroad
-		prerequisite = {
-		    focus = TUR_ww1_new_german_allies
-		}
+		prerequisite = { focus = TUR_ww1_new_german_allies }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 			controls_state = 291
 		}
 		completion_reward = {
@@ -2916,6 +2992,9 @@ focus_tree = {
 		prerequisite = { focus = TUR_ww1_extend_the_german_military_mission }
 		available = {
 		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
+		    NOT = {
 			    has_government = communism
 				has_idea = TUR_lale_devri_ns
 			}
@@ -2942,6 +3021,9 @@ focus_tree = {
 		icon = GFX_goal_generic_improve_relations
 		prerequisite = { focus = TUR_ww1_secret_german_ottoman_alliance }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    is_in_faction_with = GER
 		}
 		completion_reward = {
@@ -2962,6 +3044,9 @@ focus_tree = {
 		icon = GFX_focus_secret_rearmament
 		prerequisite = { focus = TUR_ww1_cooperation_with_our_allies }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    is_in_faction_with = GER
 		}
 		completion_reward = {
@@ -3034,6 +3119,9 @@ focus_tree = {
 		icon = GFX_hoi4tgw_demand_bosnia
 		prerequisite = { focus = TUR_ww1_cooperation_with_our_allies }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    any_country = {
 			    is_in_faction_with = TUR
 				controls_state = 104
@@ -3059,6 +3147,9 @@ focus_tree = {
 		icon = GFX_focus_generic_battleship_guns
 		prerequisite = { focus = TUR_ww1_secret_german_ottoman_alliance }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    custom_trigger_tooltip = {
 			    tooltip = TUR_has_bought_german_ships_tt
 				has_global_flag = ottomans_bought_german_ships_gflg
@@ -3083,6 +3174,9 @@ focus_tree = {
 		icon = GFX_focus_generic_islamic_propaganda
 		prerequisite = { focus = TUR_ww1_secret_attack_on_russian_ports }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    OR = {
 			    has_war_with = RUS
 				has_war_with = ENG
@@ -3108,6 +3202,9 @@ focus_tree = {
 		icon = GFX_focus_generic_the_suez
 		prerequisite = { focus = TUR_ww1_call_for_jihad }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    has_war_with = EGY
 		}
 		completion_reward = {
@@ -3129,6 +3226,9 @@ focus_tree = {
 		icon = GFX_goal_generic_occupy_states_ongoing_war
 		prerequisite = { focus = TUR_ww1_sinai_campaign }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    controls_state = 907
 			EGY = {
 			    OR = {
@@ -3155,6 +3255,9 @@ focus_tree = {
 		icon = GFX_goal_generic_improve_relations
 		prerequisite = { focus = TUR_ww1_sinai_campaign }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 			OR = {
 			    has_war_with = ENG
 				has_war_with = FRA
@@ -3181,6 +3284,9 @@ focus_tree = {
 		icon = GFX_goal_generic_more_territorial_claims
 		prerequisite = { focus = TUR_ww1_ally_with_the_senussis }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    has_completed_focus = TUR_ww1_ottomanism_and_Islamism
 		}
 		completion_reward = {
@@ -3201,6 +3307,9 @@ focus_tree = {
 		icon = GFX_goal_generic_demand_territory
 		prerequisite = { focus = TUR_ww1_claim_tunisia }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    has_completed_focus = TUR_ww1_ottomanism_and_Islamism
 		}
 		completion_reward = {
@@ -3223,6 +3332,9 @@ focus_tree = {
 		icon = GFX_hoi4tgw_ww1_generic_ally_morocco
 		prerequisite = { focus = TUR_ww1_claim_algeria }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    has_completed_focus = TUR_ww1_ottomanism_and_Islamism
 		}
 		completion_reward = {
@@ -3243,7 +3355,10 @@ focus_tree = {
 		id = TUR_ww1_yemen_campaign
 		icon = GFX_goal_generic_small_arms
 		prerequisite = { focus = TUR_ww1_call_for_jihad }
-		available = {
+		available = { 
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    has_war_with = ENG
 		}
 		completion_reward = {
@@ -3268,6 +3383,9 @@ focus_tree = {
 		icon = GFX_goal_generic_more_territorial_claims
 		prerequisite = { focus = TUR_ww1_yemen_campaign }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    has_war_with = ENG
 		}
 		completion_reward = {
@@ -3289,6 +3407,9 @@ focus_tree = {
 		icon = GFX_goal_generic_alliance
 		prerequisite = { focus = TUR_ww1_letter_to_muscat }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    SOM = {
 			    has_war_with = ENG
 			    exists = yes
@@ -3313,6 +3434,9 @@ focus_tree = {
 		icon = GFX_goal_generic_army_doctrines
 		prerequisite = { focus = TUR_ww1_support_the_dervish_movement }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    AFA = {
 			    exists = yes
 			}
@@ -3342,6 +3466,9 @@ focus_tree = {
 		icon = GFX_focus_generic_befriend_ethiopia
 		prerequisite = { focus = TUR_ww1_support_gobad_and_aussa }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    ETH = {
 			    exists = yes
 			}
@@ -3365,10 +3492,10 @@ focus_tree = {
 		icon = GFX_hoi4tgw_ww1_tur_caucasian_campaign
 		prerequisite = { focus = TUR_ww1_call_for_jihad }
 		available = {
-		    has_war_with = RUS
-			NOT = {
-			    has_global_flag = 
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
 			}
+		    has_war_with = RUS
 		}
 		completion_reward = {
 		    add_timed_idea = {
@@ -3389,6 +3516,9 @@ focus_tree = {
 		icon = GFX_focus_generic_manpower
 		prerequisite = { focus = TUR_ww1_caucasian_campaign }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    has_war_with = RUS
 		}
 		completion_reward = {
@@ -3413,6 +3543,9 @@ focus_tree = {
 		icon = GFX_goal_generic_position_armies
 		prerequisite = { focus = TUR_ww1_caucasus_Islam_army }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    controls_state = 229
 			controls_state = 232
 			controls_state = 821
@@ -3446,6 +3579,9 @@ focus_tree = {
 		prerequisite = { focus = TUR_ww1_caucasian_campaign }
 		icon = GFX_focus_generic_attack_iran
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    country_exists = PER
 			OR = {
 			    has_war_with = ENG
@@ -3475,6 +3611,9 @@ focus_tree = {
 		prerequisite = { focus = TUR_ww1_attack_persia }
 		icon = GFX_goal_generic_improve_relations
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    controls_state = 419
 			controls_state = 420
 			controls_state = 1000
@@ -3504,6 +3643,9 @@ focus_tree = {
 		prerequisite = { focus = TUR_ww1_integrate_border_provinces }
 		icon = GFX_focus_JAP_ally_afghanistan
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    country_exists = AFG
 			has_war_with = ENG
 		}
@@ -3526,6 +3668,9 @@ focus_tree = {
 		prerequisite = { focus = TUR_ww1_secret_letter_to_afghanistan }
 		icon = GFX_focus_SOV_bukharan_republic
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 			has_war_with = RUS
 			BUK = {
 			    exists = yes
@@ -3556,6 +3701,9 @@ focus_tree = {
 		prerequisite = { focus = TUR_ww1_secret_letter_to_afghanistan }
 		icon = GFX_focus_AFG_future_of_balochistan
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 			has_war_with = RAJ
 			RAJ = {
 			    controls_state = 988
@@ -3591,6 +3739,11 @@ focus_tree = {
 		icon = GFX_hoi4tgw_marianne
 		prerequisite = { focus = TUR_ww1_stop_ottoman_isolation }
 		mutually_exclusive = { focus = TUR_ww1_new_german_allies }
+		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
+		}
 		completion_reward = {
 			add_opinion_modifier = {
 				target = FRA
@@ -3610,6 +3763,11 @@ focus_tree = {
 		id = TUR_ww1_yenikoy_treaty
 		icon = GFX_goal_generic_position_armies
 		prerequisite = { focus = TUR_ww1_turko_french_ties }
+		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
+		}
 		completion_reward = {
 			800 = {
 			    add_dynamic_modifier = { modifier = TUR_autonomus_ottoman_vilayet }
@@ -3632,6 +3790,9 @@ focus_tree = {
 		icon = GFX_focus_chi_reach_out_to_france
 		prerequisite = { focus = TUR_ww1_yenikoy_treaty }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    NOT = {
 			    OR = {
 				    has_government = communism
@@ -3659,6 +3820,9 @@ focus_tree = {
 		icon = GFX_SOV_demand_balkan_submission_ccp_2d_sov_compatibility
 		prerequisite = { focus = TUR_ww1_join_the_entente }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    OR = {
 			    has_war_with = BUL
 				has_war_with = AUH
@@ -3683,6 +3847,9 @@ focus_tree = {
 		icon = GFX_focus_YUG_dissolve_serbia
 		prerequisite = { focus = TUR_ww1_balkan_campaign }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    is_in_faction_with = SER  
 		}
 		completion_reward = {
@@ -3713,6 +3880,9 @@ focus_tree = {
 		icon = GFX_focus_generic_attack_bulgaria
 		prerequisite = { focus =  TUR_ww1_aid_to_serbia }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    has_war_with = BUL  
 		}
 		completion_reward = {
@@ -3733,6 +3903,11 @@ focus_tree = {
 		id = TUR_ww1_claim_bosnia
 		icon = GFX_hoi4tgw_demand_bosnia
 		prerequisite = { focus = TUR_ww1_aid_to_serbia }
+		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
+		}
 		completion_reward = {
 			add_state_claim = 104
 			add_state_claim = 804
@@ -3751,6 +3926,9 @@ focus_tree = {
 		icon = GFX_focus_generic_attack_greece
 		prerequisite = { focus =  TUR_ww1_balkan_campaign }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		    NOT = {
 			    has_war_with = GRE
 			}
@@ -3786,6 +3964,15 @@ focus_tree = {
 		id = TUR_ww1_border_treaty_with_the_russians
 		icon = GFX_goal_generic_position_armies
 		prerequisite = { focus = TUR_ww1_join_the_entente }
+		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
+			is_in_faction_with = RUS
+			RUS = {
+			    controls_state = 1105
+			}
+		}
 		completion_reward = {
 			RUS = {
 			    country_event = { id = ww1_russia.35 hours = 18}
@@ -3805,6 +3992,9 @@ focus_tree = {
 		icon = GFX_focus_chi_british_cooperation
 		prerequisite = { focus = TUR_ww1_join_the_entente }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 			is_in_faction_with = KUW
 			NOT = {
 				has_idea = TUR_land_purchase_ns
@@ -3829,6 +4019,9 @@ focus_tree = {
 		icon = GFX_focus_generic_befriend_cyprus
 		prerequisite = { focus = TUR_ww1_purhcase_kuwait }
 		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
 			is_in_faction_with = ENG
 			NOT = {
 				controls_state = 183
@@ -3855,6 +4048,16 @@ focus_tree = {
 		id = TUR_ww1_demand_arabian_coast
 		icon = GFX_focus_TUR_taking_over_defense_of_the_gulf
 		prerequisite = { focus = TUR_ww1_purhcase_kuwait }
+		available = {
+		    NOT = {
+			    has_global_flag = kis_treaty_of_versailles
+			}
+			is_in_faction_with = ENG
+			ENG = {
+			    controls_state = 658
+			    controls_state = 659
+			}
+		}
 		completion_reward = {
 			ENG = {
 			    country_event = { id = ww1_ottoman.56 hours = 18 }
