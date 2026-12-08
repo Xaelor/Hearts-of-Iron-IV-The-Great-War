@@ -1365,9 +1365,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GER_ww1_turkey_friend
-		prerequisite = {
-			focus = GER_ww1_send_advisor
-		}
+		prerequisite = { focus = GER_ww1_send_advisor focus = GER_ww1_second_bruderkrieg }
 		icon = GFX_focus_generic_befriend_turkey
 		available = {
 			has_war_with = FRA

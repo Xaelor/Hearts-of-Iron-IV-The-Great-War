@@ -38,7 +38,7 @@ country_event = {
 		    	}
 		    }
 			news_event = {
-				id = ww1_news.1
+				id = kis_news.4
 				days = 1
 			}
 		}
@@ -566,7 +566,10 @@ country_event = {
 		
 		#Code that prevents this event from firing in 1919 start date 
 		NOT = {
-			has_global_flag = kis_treaty_of_versailles
+		    OR = { 
+			    has_completed_focus = TUR_ww1_power_the_sultan
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		}
 	}
 
@@ -611,7 +614,10 @@ country_event = {
 		
 		#Code that prevents this event from firing in 1919 start date 
 		NOT = {
-			has_global_flag = kis_treaty_of_versailles
+		    OR = { 
+			    has_completed_focus = TUR_ww1_power_the_sultan
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		}
 	}
 	
@@ -656,7 +662,10 @@ country_event = {
 		
 		#Code that prevents this event from firing in 1919 start date 
 		NOT = {
-			has_global_flag = kis_treaty_of_versailles
+		    OR = { 
+			    has_completed_focus = TUR_ww1_power_the_sultan
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		}
 	}
 	
@@ -694,10 +703,7 @@ country_event = {
 	trigger = {
 		tag = TUR
 
-		has_war = yes
 		date > 1913.1.1
-		
-		has_civil_war = no
 		
 		NOT = {
 			has_country_flag = TUR_young_turk_rebellion_cflg
@@ -705,7 +711,10 @@ country_event = {
 		
 		#Code that prevents this event from firing in 1919 start date 
 		NOT = {
-			has_global_flag = kis_treaty_of_versailles
+		    OR = { 
+			    has_completed_focus = TUR_ww1_power_the_sultan
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		}
 	}
 	
@@ -780,7 +789,10 @@ country_event = {
 		
 		#Code that prevents this event from firing in 1919 start date 
 		NOT = {
-			has_global_flag = kis_treaty_of_versailles
+		    OR = { 
+			    has_completed_focus = TUR_ww1_power_the_sultan
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		}
 	}
 	
@@ -839,7 +851,10 @@ country_event = {
 		
 		#Code that prevents this event from firing in 1919 start date 
 		NOT = {
-			has_global_flag = kis_treaty_of_versailles
+		    OR = { 
+			    has_completed_focus = TUR_ww1_power_the_sultan
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		}
 	}
 	
