@@ -213,9 +213,6 @@ characters = {
 		advisor = {
 			slot = political_advisor
 			idea_token = HSR_dezso_bokanyi
-			allowed = {
-				original_tag = HSR
-			}
 			traits = { popular_figurehead }
 			cost = 125
 			can_be_fired = yes
@@ -232,9 +229,6 @@ characters = {
 		advisor = {
 			slot = political_advisor
 			idea_token = HSR_matyas_rakosi
-			allowed = {
-				original_tag = HSR
-			}
 			traits = { ideological_crusader }
 			cost = 100
 			can_be_fired = yes
