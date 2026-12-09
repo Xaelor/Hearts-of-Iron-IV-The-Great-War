@@ -203,4 +203,71 @@ characters = {
 			logistics_skill = 2
 		}
 	}
+		HSR_dezso_bokanyi = {
+		name = HSR_dezso_bokanyi
+		portraits = {
+			civilian = {
+				small = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_dezso_bokanyi.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = HSR_dezso_bokanyi
+			allowed = {
+				original_tag = HSR
+			}
+			traits = { popular_figurehead }
+			cost = 125
+			can_be_fired = yes
+		}
+	}
+
+		HSR_matyas_rakosi = {
+		name = HSR_matyas_rakosi
+		portraits = {
+			civilian = {
+				small = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_matyas_rakosi.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = HSR_matyas_rakosi
+			allowed = {
+				original_tag = HSR
+			}
+			traits = { ideological_crusader }
+			cost = 100
+			can_be_fired = yes
+		}
+	}
+		HSR_bela_szanto = {
+		name = HSR_bela_szanto
+		portraits = {
+			civilian = {
+				small = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_bela_szanto.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = HSR_bela_szanto
+			traits = { armaments_organizer }
+			cost = 100
+			can_be_fired = yes
+		}
+	}
+		HSR_jeno_varga = {
+		name = HSR_jeno_varga
+		portraits = {
+			civilian = {
+				small = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_jeno_varga.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = HSR_jeno_varga
+			traits = { economist }
+			cost = 100
+			can_be_fired = yes
+		}
+	}
 }
