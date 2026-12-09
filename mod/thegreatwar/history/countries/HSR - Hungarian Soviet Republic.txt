@@ -86,7 +86,7 @@ recruit_character = HSR_bela_vago
 recruit_character = HSR_henrik_werth
 recruit_character = HSR_dezso_bokanyi
 recruit_character = HSR_matyas_rakosi
-#recruit_character = HSR_bela_szanto
+recruit_character = HSR_bela_szanto
 recruit_character = HSR_jeno_varga
 
 1919.1.1 = {
