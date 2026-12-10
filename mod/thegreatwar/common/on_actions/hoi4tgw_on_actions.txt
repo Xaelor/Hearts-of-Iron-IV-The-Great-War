@@ -238,6 +238,10 @@ on_actions = {
 						target = CHI
 						transfer_troops = no
 					}
+					add_timed_idea = {
+				        idea = QIN_aftermath_of_xinhai
+				        days = 720
+			        }
 				}
 				set_global_flag = kis_xinhai_revolution_ended
 				news_event = { id = kis_news.123 hours = 6 }
@@ -258,6 +262,10 @@ on_actions = {
 						target = QIN
 						transfer_troops = no
 					}
+					add_timed_idea = {
+				        idea = QIN_aftermath_of_xinhai
+				        days = 720
+			        }
 				}
 				set_global_flag = kis_xinhai_revolution_ended
 				news_event = { id = kis_news.119 hours = 6 }

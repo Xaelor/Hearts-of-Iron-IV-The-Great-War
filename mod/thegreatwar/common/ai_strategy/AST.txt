@@ -1,6 +1,8 @@
 australian_gallipoli_campaign = {
-	enable = {
+	allowed = {
 		original_tag = AST
+	}
+	enable = {
 		is_historical_focus_on = yes
 		has_global_flag = kis_franzferdinand_murdered
 		date > 1915.02.01

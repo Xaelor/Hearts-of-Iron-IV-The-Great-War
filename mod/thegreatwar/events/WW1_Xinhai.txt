@@ -29,7 +29,7 @@ country_event = {
 		}
 		custom_effect_tooltip = qing_chosen
 	}
-	# Support PRC
+	# Support Rebels
 	option = {
 		name = ww1_xinhai.2.b
 		custom_effect_tooltip = roc_chosen
@@ -57,7 +57,7 @@ country_event = {
 					limit = {
 						original_tag = QIN
 					}
-					to_state = 593
+					to_state = 608
 				}
 			}
 		}

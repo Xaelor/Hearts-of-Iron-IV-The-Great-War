@@ -1,7 +1,10 @@
 Dervish_ENG = {
 
-	enable = {
+	allowed = {
 		original_tag = ENG
+	}
+
+	enable = {
 		country_exists = SOM
 	}
 
@@ -37,8 +40,10 @@ Dervish_ENG = {
 }
 
 british_gallipoli_campaign = {
-	enable = {
+	allowed = {
 		original_tag = ENG
+	}
+	enable = {
 		is_historical_focus_on = yes
 		has_global_flag = kis_franzferdinand_murdered
 		date > 1915.02.01
@@ -73,8 +78,10 @@ british_gallipoli_campaign = {
 }
 
 british_defense_of_northern_france = {
-	enable = {
+	allowed = {
 		original_tag = ENG
+	}
+	enable = {
 		has_global_flag = kis_franzferdinand_murdered
 		date > 1915.03.01
 		has_war_with = GER
@@ -100,8 +107,10 @@ british_defense_of_northern_france = {
 }
 
 british_offensives_against_germany = {
+	allowed = {
+		original_tag = ENG
+	}
 	enable = {
-		original_tag = FRA
 		is_historical_focus_on = yes
 		has_global_flag = kis_franzferdinand_murdered
 		date > 1915.04.01
@@ -128,8 +137,10 @@ british_offensives_against_germany = {
 }
 
 british_war_with_japan = {
-	enable = {
+	allowed = {
 		original_tag = ENG
+	}
+	enable = {
 		has_war_with = JAP
 	}
 	abort = {

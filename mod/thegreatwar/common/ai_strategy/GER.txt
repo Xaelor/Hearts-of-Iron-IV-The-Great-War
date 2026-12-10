@@ -1,4 +1,7 @@
 centralpowers_stay_away_from_the_royal_navy = {
+	allowed = {
+		original_tag = GER
+	}
 	enable = {
 		has_war_with = ENG
 		date < 1914.1.1
@@ -273,8 +276,10 @@ GER_no_one_gets_our_troops = {
 }
 
 german_defense_of_elsass = {
-	enable = {
+	allowed = {
 		original_tag = GER
+	}
+	enable = {
 		is_historical_focus_on = yes
 		has_global_flag = kis_franzferdinand_murdered
 		date > 1914.07.01
@@ -315,8 +320,10 @@ german_defense_of_elsass = {
 }
 
 german_battle_of_verdun_offensive_phase = {
-	enable = {
+	allowed = {
 		original_tag = GER
+	}
+	enable = {
 		is_historical_focus_on = yes
 		has_global_flag = kis_franzferdinand_murdered
 		has_war_with = FRA
@@ -348,8 +355,10 @@ german_battle_of_verdun_offensive_phase = {
 }
 
 german_battle_of_verdun_defensive_phase = {
-	enable = {
+	allowed = {
 		original_tag = GER
+	}
+	enable = {
 		is_historical_focus_on = yes
 		has_global_flag = kis_franzferdinand_murdered
 		has_war_with = FRA
@@ -381,8 +390,10 @@ german_battle_of_verdun_defensive_phase = {
 }
 
 german_kaiserschlacht = {
-	enable = {
+	allowed = {
 		original_tag = GER
+	}
+	enable = {
 		is_historical_focus_on = yes
 		has_global_flag = kis_franzferdinand_murdered
 		has_war_with = FRA
@@ -415,8 +426,10 @@ german_kaiserschlacht = {
 }
 
 german_schlieffen_started_defend_east = {
-	enable = {
+	allowed = {
 		original_tag = GER
+	}
+	enable = {
 		has_war_with = RUS
 		OR = {
 			has_war_with = BEL
