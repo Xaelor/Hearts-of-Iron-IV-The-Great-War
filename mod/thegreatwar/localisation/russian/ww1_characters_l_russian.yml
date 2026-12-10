@@ -172,7 +172,6 @@
  CAN_richard_turner:0 "Ричард Тернер"
  CAN_malcolm_mercer:0 "Малкольм Мерсер"
  CAN_herbert_cyril_thacker:0 "Герберт Сирил Такер"
- CAN_arthur_currie:0 "Артур Карри"
  CAN_edwin_alderson:0 "Эдвин Алдерсон"
  CAN_charles_kingsmill:0 "Чарльз Кингсмилл"
  CAN_william_bishop:0 "Уильям Бишоп"
@@ -1051,7 +1050,6 @@
  # TUR
  TUR_abdulhamid_ii:0 "Абдул-Хамид II"
  TUR_mehmed_vi:0 "Мехмед VI"
- TUR_mustafa_kemal:0 "Мустафа Кемаль"
  TUR_mustafa_kemal:0 "Мустафа Кемаль-паша"
  TUR_mehmed_v:0 "Мехмед V"
  TUR_damat_ferid_pasha:0 "Дамат Ферид-паша"
@@ -1287,3 +1285,8 @@
 
  DNZ_heinrich_sahm:0 "Генрих Зам"
  DNZ_ernst_ziehm:0 "Эрнст Цим"
+
+ BUL_aleksandar_malinov:0 "Александр Малинов"
+ BUL_ivan_evstratiev_geshov:0 "Иван Евстратиев Гешов"
+ BUL_vasil_radoslavov:0 "Васил Радославов"
+ TUK_mustafa_ismet:0 "Мустафа Исмет"

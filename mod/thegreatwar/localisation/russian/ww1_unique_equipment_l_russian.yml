@@ -1,7 +1,5 @@
 ﻿l_russian:
- infantry_equipment_4:0 "Пехотное снаряжение IV"
- infantry_equipment_4_short:0 "Оружие IV"
- 
+
  USA_infantry_equipment_0:0 "Springfield модель 1892 года"
  USA_infantry_equipment_0_short:0 "Springfield Krag"
  USA_infantry_equipment_1:0 "Springfield M1903"
@@ -18,7 +16,7 @@
  USA_infantry_equipment_6_short:0 "T20 Garand"
  USA_infantry_equipment_7:0 "M14"
  USA_infantry_equipment_7_short:0 "M14"
- 
+
  ENG_infantry_equipment_0:0 "Magazine Lee–Enfield"
  ENG_infantry_equipment_0_short:0 "MLE"
  ENG_infantry_equipment_1:0 "Lee-Enfiend No.1 Mk.III"
@@ -35,7 +33,7 @@
  ENG_infantry_equipment_6_short:0 "STEN Mk.V"
  ENG_infantry_equipment_7:0 "Enfield L1A1 самозарядная винтовка"
  ENG_infantry_equipment_7_short:0 "L1A1 SLR"
- 
+
  SOV_infantry_equipment_0:0 "Винтовка Мосина M91"
  SOV_infantry_equipment_0_short:0 "Винтовка Мосина M91"
  SOV_infantry_equipment_1:0 "Madsen M1902"
@@ -68,7 +66,7 @@
  RUS_infantry_equipment_6_short:0 "СКС-45"
  RUS_infantry_equipment_7:0 "AK-47"
  RUS_infantry_equipment_7_short:0 "AK-47"
- 
+
  GER_infantry_equipment_0:0 "Gewehr M98"
  GER_infantry_equipment_0_short:0 "Gewehr 98"
  GER_infantry_equipment_1:0 "Madsen M1902"
@@ -85,7 +83,7 @@
  GER_infantry_equipment_6_short:0 "StG 44"
  GER_infantry_equipment_7:0 "Fabrique National G1"
  GER_infantry_equipment_7_short:0 "G1"
- 
+
  BAY_infantry_equipment_0:0 "Gewehr M98"
  BAY_infantry_equipment_0_short:0 "Gewehr 98"
  BAY_infantry_equipment_1:0 "Madsen M1902"
@@ -102,7 +100,7 @@
  BAY_infantry_equipment_6_short:0 "StG 44"
  BAY_infantry_equipment_7:0 "Fabrique National G1"
  BAY_infantry_equipment_7_short:0 "G1"
- 
+
  ALB_infantry_equipment_0:0 "Martini Henry 1874"
  ALB_infantry_equipment_0_short:0 "Martini Henry 1874"
  ALB_infantry_equipment_1:0 "Carcano обр. 1891 года"
@@ -119,7 +117,7 @@
  ALB_infantry_equipment_6_short:0 "M56"
  ALB_infantry_equipment_7:0 "AK-47"
  ALB_infantry_equipment_7_short:0 "AK-47"
- 
+
  FRA_infantry_equipment_0:0 "Berthier Mousqueton Mle 1890"
  FRA_infantry_equipment_0_short:0 "Berthier обр. 1890 года"
  FRA_infantry_equipment_1:0 "Mle 1907/15-M34 Berthier"
@@ -136,7 +134,7 @@
  FRA_infantry_equipment_6_short:0 "MAS обр. 1944 года"
  FRA_infantry_equipment_7:0 "MAS обр. 1949 года"
  FRA_infantry_equipment_7_short:0 "MAS обр. 1949 года"
- 
+
  SWE_infantry_equipment_0:0 "Remington обр. 1867 года"
  SWE_infantry_equipment_0_short:0 "Remington M1867"
  SWE_infantry_equipment_1:0 "Gevär m/1896"
@@ -153,7 +151,7 @@
  SWE_infantry_equipment_6_short:0 "Automatgevär m/42"
  SWE_infantry_equipment_7:0 "SAFN-49"
  SWE_infantry_equipment_7_short:0 "SAFN-49"
- 
+
  FIN_infantry_equipment_0:0 "Винтовка Мосина M1891"
  FIN_infantry_equipment_0_short:0 "Винтовка Мосина M1891"
  FIN_infantry_equipment_1:0 "Mosin-Nagant M/-39"
@@ -164,7 +162,7 @@
  FIN_infantry_equipment_3_short:0 "Suomi KP/-31 SJR"
  FIN_infantry_equipment_4:0 "AK-47"
  FIN_infantry_equipment_4_short:0 "AK-47"
- 
+
  NOR_infantry_equipment_0:0 "Krag–Jørgensen M1894"
  NOR_infantry_equipment_0_short:0 "Krag–Jørgensen m/94"
  NOR_infantry_equipment_1:0 "Krag–Jørgensen M1912/18"
@@ -181,7 +179,7 @@
  NOR_infantry_equipment_6_short:0 "STEN Mk.V"
  NOR_infantry_equipment_7:0 "SAFN-49"
  NOR_infantry_equipment_7_short:0 "SAFN-49"
- 
+
  DEN_infantry_equipment_0:0 "Krag–Jørgensen Gevær M/89"
  DEN_infantry_equipment_0_short:0 "Gevær M/89"
  DEN_infantry_equipment_1:0 "Madsen M1902"
@@ -198,7 +196,7 @@
  DEN_infantry_equipment_6_short:0 "Automatiskgevær M/42"
  DEN_infantry_equipment_7:0 "SAFN-49"
  DEN_infantry_equipment_7_short:0 "SAFN-49"
- 
+
  CZE_infantry_equipment_0:0 "vz. 1895"
  CZE_infantry_equipment_0_short:0 "vz. 1895"
  CZE_infantry_equipment_1:0 "vz. 24"
@@ -209,7 +207,7 @@
  CZE_infantry_equipment_3_short:0 "ZK-383"
  CZE_infantry_equipment_4:0 "vz. 58"
  CZE_infantry_equipment_4_short:0 "vz. 58"
- 
+
  CHI_infantry_equipment_0:0 "Gewehr 1888"
  CHI_infantry_equipment_0_short:0 "Тип 88"
  CHI_infantry_equipment_1:0 "Arisaka тип 38"
@@ -242,8 +240,8 @@
  QIN_infantry_equipment_6_short:0 "Тип 29"
  QIN_infantry_equipment_7:0 "Тип 56"
  QIN_infantry_equipment_7_short:0 "Тип 56"
- 
- 
+
+
  EST_infantry_equipment_0:0 "Винтовка Мосина M1891"
  EST_infantry_equipment_0_short:0 "Винтовка Мосина M1891"
  EST_infantry_equipment_1:0 "Lee-Enfield No.1 Mk.III"
@@ -284,7 +282,7 @@
  POL_infantry_equipment_3_short:0 "SKS wz.45"
  POL_infantry_equipment_4:0 "wz. 47"
  POL_infantry_equipment_4_short:0 "wz. 47"
- 
+
  BUL_infantry_equipment_0:0 "Pushka Mannlicher обр. 1896 года"
  BUL_infantry_equipment_0_short:0 "Mannlicher M96g"
  BUL_infantry_equipment_1:0 "Madsen M1902"
@@ -301,7 +299,7 @@
  BUL_infantry_equipment_6_short:0 "ZK-383"
  BUL_infantry_equipment_7:0 "AK-47"
  BUL_infantry_equipment_7_short:0 "AK-47"
- 
+
  HUN_infantry_equipment_0:0 "Gyalogsági Ismétlő Puska M95"
  HUN_infantry_equipment_0_short:0 "M95 Puska"
  HUN_infantry_equipment_1:0 "FÉG Puska 35M"
@@ -312,7 +310,7 @@
  HUN_infantry_equipment_3_short:0 "Danuvia 43M"
  HUN_infantry_equipment_4:0 "AK-47"
  HUN_infantry_equipment_4_short:0 "AK-47"
- 
+
  ITA_infantry_equipment_0:0 "Carcano обр. 1891 года"
  ITA_infantry_equipment_0_short:0 "Carcano M1891"
  ITA_infantry_equipment_1:0 "Mle 1907/15-M34 Berthier"
@@ -329,7 +327,7 @@
  ITA_infantry_equipment_6_short:0 "Fucile M39"
  ITA_infantry_equipment_7:0 "Beretta Modello 59"
  ITA_infantry_equipment_7_short:0 "BM-59"
- 
+
  AUS_infantry_equipment_0:0 "Repeating Rifle Muster 1888"
  AUS_infantry_equipment_0_short:0 "Mannlicher M1888"
  AUS_infantry_equipment_1:0 "Mauser M1912"
@@ -362,7 +360,7 @@
  AUH_infantry_equipment_6_short:0 "StG 44"
  AUH_infantry_equipment_7:0 "Fabrique National G1"
  AUH_infantry_equipment_7_short:0 "G1" 
- 
+
  JAP_infantry_equipment_0:0 "Murata тип 22"
  JAP_infantry_equipment_0_short:0 "Тип 22"
  JAP_infantry_equipment_1:0 "Arisaka тип 38"
@@ -379,7 +377,7 @@
  JAP_infantry_equipment_6_short:0 "Тип 100/44"
  JAP_infantry_equipment_7:0 "Howa тип 64"
  JAP_infantry_equipment_7_short:0 "Тип 64"
- 
+
  CAN_infantry_equipment_0:0 "Magazine Lee–Enfield"
  CAN_infantry_equipment_0_short:0 "MLE"
  CAN_infantry_equipment_1:0 "Ross Mk.IIIB"
@@ -396,8 +394,8 @@
  CAN_infantry_equipment_6_short:0 "M3 Grease Gun"
  CAN_infantry_equipment_7:0 "Enfield L1A1 самозарядная винтовка"
  CAN_infantry_equipment_7_short:0 "L1A1 SLR"
- 
- 
+
+
  SAF_infantry_equipment_0:0 "Lee-Enfield No.1 Mk.III"
  SAF_infantry_equipment_0_short:0 "SMLE No.1"
  SAF_infantry_equipment_1:0 "Lee-Enfield No.4 Mk.I"
@@ -406,7 +404,7 @@
  SAF_infantry_equipment_2_short:0 "STEN Mk.II"
  SAF_infantry_equipment_3:0 "Автоматическая винтовка Rieder"
  SAF_infantry_equipment_3_short:0 "Rieder"
- 
+
  BEL_infantry_equipment_0:0 "Lebel обр. 1886 года"
  BEL_infantry_equipment_0_short:0 "Lebel обр. 1886 года"
  BEL_infantry_equipment_1:0 "Mauser Model 1889"
@@ -423,7 +421,7 @@
  BEL_infantry_equipment_6_short:0 "STEN Mk.V"
  BEL_infantry_equipment_7:0 "SAFN-49"
  BEL_infantry_equipment_7_short:0 "SAFN-49"
- 
+
  HOL_infantry_equipment_0:0 "Mannlicher M.1895"
  HOL_infantry_equipment_0_short:0 "M.1895"
  HOL_infantry_equipment_1:0 "Madsen M1902"
@@ -440,7 +438,7 @@
  HOL_infantry_equipment_6_short:0 "M1928"
  HOL_infantry_equipment_7:0 "SAFN-49"
  HOL_infantry_equipment_7_short:0 "SAFN-49"
- 
+
  ROM_infantry_equipment_0:0 "Martini Henry 1874"
  ROM_infantry_equipment_0_short:0 "Martini Henry 1874"
  ROM_infantry_equipment_1:0 "Винтовка Мосина M91"
@@ -457,7 +455,7 @@
  ROM_infantry_equipment_6_short:0 "СКС-45"
  ROM_infantry_equipment_7:0 "AK-47"
  ROM_infantry_equipment_7_short:0 "AK-47"
- 
+
  GRE_infantry_equipment_0:0 "Berthier Mousqueton Mle 1890"
  GRE_infantry_equipment_0_short:0 "Berthier обр. 1890 года"
  GRE_infantry_equipment_1:0 "Mannlicher–Schönauer 1903/14"
@@ -474,7 +472,7 @@
  GRE_infantry_equipment_6_short:0 "M3 Grease Gun"
  GRE_infantry_equipment_7:0 "Fabrique National L1A1 самозарядная винтовка"
  GRE_infantry_equipment_7_short:0 "L1A1 SLR"
- 
+
  BRA_infantry_equipment_0:0 "Gewehr 1888"
  BRA_infantry_equipment_0_short:0 "Gewehr 88"
  BRA_infantry_equipment_1:0 "Mauser M98"
@@ -491,7 +489,7 @@
  BRA_infantry_equipment_6_short:0 "M3 Grease Gun"
  BRA_infantry_equipment_7:0 "SAFN-49"
  BRA_infantry_equipment_7_short:0 "SAFN-49"
- 
+
  MON_infantry_equipment_0:0 "Винтовка Мосина M91/30"
  MON_infantry_equipment_0_short:0 "Винтовка Мосина M91/30"
  MON_infantry_equipment_1:0 "Самозарядная винтовка Токарева, модель 1940 года"
@@ -502,7 +500,7 @@
  MON_infantry_equipment_3_short:0 "СКС-45"
  MON_infantry_equipment_4:0 "AK-47"
  MON_infantry_equipment_4_short:0 "AK-47"
- 
+
  AST_infantry_equipment_0:0 "Magazine Lee–Enfield"
  AST_infantry_equipment_0_short:0 "MLE"
  AST_infantry_equipment_1:0 "Lee-Enfiend No.1 Mk.III"
@@ -519,7 +517,7 @@
  AST_infantry_equipment_6_short:0 "Owen Gun"
  AST_infantry_equipment_7:0 "Enfield L1A1 самозарядная винтовка"
  AST_infantry_equipment_7_short:0 "L1A1 SLR"
- 
+
  NZL_infantry_equipment_0:0 "Magazine Lee Metford"
  NZL_infantry_equipment_0_short:0 "MLM"
  NZL_infantry_equipment_1:0 "Lee-Enfiend No.1 Mk.III"
@@ -536,7 +534,7 @@
  NZL_infantry_equipment_6_short:0 "Owen Gun"
  NZL_infantry_equipment_7:0 "Enfield L1A1 самозарядная винтовка"
  NZL_infantry_equipment_7_short:0 "L1A1 SLR"
- 
+
  TAN_infantry_equipment_0:0 "Винтовка Мосина M91/30"
  TAN_infantry_equipment_0_short:0 "Винтовка Мосина M91/30"
  TAN_infantry_equipment_1:0 "Самозарядная винтовка Токарева, модель 1940 года"
@@ -547,7 +545,7 @@
  TAN_infantry_equipment_3_short:0 "СКС-45"
  TAN_infantry_equipment_4:0 "AK-47"
  TAN_infantry_equipment_4_short:0 "AK-47"
- 
+
  RAJ_infantry_equipment_0:0 "Magazine Lee Metford"
  RAJ_infantry_equipment_0_short:0 "MLM"
  RAJ_infantry_equipment_1:0 "Lee-Enfiend No.1 Mk.III"
@@ -564,7 +562,7 @@
  RAJ_infantry_equipment_6_short:0 "STEN Mk.V"
  RAJ_infantry_equipment_7:0 "Enfield L1A1 самозарядная винтовка"
  RAJ_infantry_equipment_7_short:0 "L1A1 SLR"
- 
+
  YUG_infantry_equipment_0:0 "Mannlicher M95"
  YUG_infantry_equipment_0_short:0 "Mannlicher M95"
  YUG_infantry_equipment_1:0 "vz. 24"
@@ -575,8 +573,8 @@
  YUG_infantry_equipment_3_short:0 "СКС-45"
  YUG_infantry_equipment_4:0 "AK-47"
  YUG_infantry_equipment_4_short:0 "AK-47"
- 
- 
+
+
  LUX_infantry_equipment_0:0 "Lebel обр. 1886 года"
  LUX_infantry_equipment_0_short:0 "Lebel обр. 1886 года"
  LUX_infantry_equipment_1:0 "Mauser обр. 1889 года"
@@ -593,7 +591,7 @@
  LUX_infantry_equipment_6_short:0 "StG 44"
  LUX_infantry_equipment_7:0 "SAFN-49"
  LUX_infantry_equipment_7_short:0 "SAFN-49"
- 
+
  TUR_infantry_equipment_0:0 "Martini Henry 1874"
  TUR_infantry_equipment_0_short:0 "Martini Henry 1874"
  TUR_infantry_equipment_1:0 "Turkish Mauser 1903"
@@ -610,7 +608,7 @@
  TUR_infantry_equipment_6_short:0 "STEN Mk.V"
  TUR_infantry_equipment_7:0 "SAFN-49"
  TUR_infantry_equipment_7_short:0 "SAFN-49"
- 
+
  MEX_infantry_equipment_0:0 "Mauser 1898"
  MEX_infantry_equipment_0_short:0 "Mauser M98"
  MEX_infantry_equipment_1:0 "Mondragón M1908"
@@ -627,7 +625,7 @@
  MEX_infantry_equipment_6_short:0 "M3 Grease Gun"
  MEX_infantry_equipment_7:0 "Fabrique National L1A1 самозарядная винтовка"
  MEX_infantry_equipment_7_short:0 "L1A1 SLR"
- 
+
  IRE_infantry_equipment_0:0 "Lee-Enfield No.1 Mk.III"
  IRE_infantry_equipment_0_short:0 "SMLE No.1"
  IRE_infantry_equipment_1:0 "Lee-Enfield No.4 Mk.I"
@@ -638,7 +636,7 @@
  IRE_infantry_equipment_3_short:0 "STEN Mk.V"
  IRE_infantry_equipment_4:0 "Enfield L1A1 самозарядная винтовка"
  IRE_infantry_equipment_4_short:0 "L1A1 SLR"
- 
+
  ARG_infantry_equipment_0:0 "Argentine Mauser 1891"
  ARG_infantry_equipment_0_short:0 "Mauser M1891"
  ARG_infantry_equipment_1:0 "Gewehr M98"
@@ -655,7 +653,7 @@
  ARG_infantry_equipment_6_short:0 "Sterling L2A1"
  ARG_infantry_equipment_7:0 "SAFN-49"
  ARG_infantry_equipment_7_short:0 "SAFN-49"
- 
+
  SPR_infantry_equipment_0:0 "Oviedo Mauser M1893"
  SPR_infantry_equipment_0_short:0 "Mauser M1893"
  SPR_infantry_equipment_1:0 "Oviedo Mauser M1916"
@@ -672,7 +670,7 @@
  SPR_infantry_equipment_6_short:0 "Star Z-45"
  SPR_infantry_equipment_7:0 "SAFN-49"
  SPR_infantry_equipment_7_short:0 "SAFN-49"
- 
+
  POR_infantry_equipment_0:0 "Mannlicher M.1896"
  POR_infantry_equipment_0_short:0 "M.1896"
  POR_infantry_equipment_1:0 "Mauser–Vergueiro m/1904-39"
@@ -689,7 +687,7 @@
  POR_infantry_equipment_6_short:0 "Sterling L2A1"
  POR_infantry_equipment_7:0 "SAFN-49"
  POR_infantry_equipment_7_short:0 "SAFN-49"
- 
+
  SWI_infantry_equipment_0:0 "Vetterli обр. 1868 года"
  SWI_infantry_equipment_0_short:0 "Vetterli обр. 1868 года"
  SWI_infantry_equipment_1:0 "Schmidt–Rubin Infanteriegewehr обр. 1911 года"
@@ -706,7 +704,7 @@
  SWI_infantry_equipment_6_short:0 "Suomi KP/-31 SJR"
  SWI_infantry_equipment_7:0 "SAFN-49"
  SWI_infantry_equipment_7_short:0 "SAFN-49"
- 
+
  IRQ_infantry_equipment_0:0 "Винтовка Мосина M1891"
  IRQ_infantry_equipment_0_short:0 "Винтовка Мосина M1891"
  IRQ_infantry_equipment_1:0 "Lee-Enfield No.4 Mk.I"
@@ -717,7 +715,7 @@
  IRQ_infantry_equipment_3_short:0 "Sterling L2A1"
  IRQ_infantry_equipment_4:0 "AK-47"
  IRQ_infantry_equipment_4_short:0 "AK-47"
- 
+
  PER_infantry_equipment_0:0 "Martini Henry 1874"
  PER_infantry_equipment_0_short:0 "Martini Henry 1874"
  PER_infantry_equipment_1:0 "Винтовка Мосина M1891"
@@ -734,7 +732,7 @@
  PER_infantry_equipment_6_short:0 "ППШ-41"
  PER_infantry_equipment_7:0 "AK-47"
  PER_infantry_equipment_7_short:0 "AK-47"
- 
+
  AFG_infantry_equipment_0:0 "Martini Henry 1874"
  AFG_infantry_equipment_0_short:0 "Martini Henry 1874"
  AFG_infantry_equipment_1:0 "Винтовка Мосина M1891"
@@ -751,24 +749,8 @@
  AFG_infantry_equipment_6_short:0 "СКС-45"
  AFG_infantry_equipment_7:0 "AK-47"
  AFG_infantry_equipment_7_short:0 "AK-47"
- 
- TUR_infantry_equipment_0:0 "Martini Henry 1874"
- TUR_infantry_equipment_0_short:0 "Martini Henry 1874"
- TUR_infantry_equipment_1:0 "Turkish Mauser 1903"
- TUR_infantry_equipment_1_short:0 "Turkish Mauser 1903"
- TUR_infantry_equipment_2:0 "Maschinenpistole 18/I"
- TUR_infantry_equipment_2_short:0 "MP 18"
- TUR_infantry_equipment_3:0 "Browning M1918 BAR"
- TUR_infantry_equipment_3_short:0 "M1918 BAR"
- TUR_infantry_equipment_4:0 "Mauser M38"
- TUR_infantry_equipment_4_short:0 "Mauser M38"
- TUR_infantry_equipment_5:0 "Maschinenpistole 28/II"
- TUR_infantry_equipment_5_short:0 "MP-28"
- TUR_infantry_equipment_6:0 "STEN Mk. V"
- TUR_infantry_equipment_6_short:0 "STEN Mk.V"
- TUR_infantry_equipment_7:0 "SAFN-49"
- TUR_infantry_equipment_7_short:0 "SAFN-49"
- 
+
+
  SIK_infantry_equipment_0:0 "Винтовка Мосина M91/30"
  SIK_infantry_equipment_0_short:0 "Винтовка Мосина M91/30"
  SIK_infantry_equipment_1:0 "Самозарядная винтовка Токарева, обр. 1940 года"
@@ -1208,7 +1190,7 @@
  LBA_infantry_equipment_3_short:0 "Sterling L2A1"
  LBA_infantry_equipment_4:0 "AK-47"
  LBA_infantry_equipment_4_short:0 "AK-47"
- 
+
  SIA_infantry_equipment_0:0 "Тип 45 Mauser"
  SIA_infantry_equipment_0_short:0 "Тип 45"
  SIA_infantry_equipment_1:0 "Тип 47 Mauser"
@@ -1225,7 +1207,7 @@
  SIA_infantry_equipment_6_short:0 "Тип 100"
  SIA_infantry_equipment_7:0 "Fabrique National L1A1 самозарядная винтовка"
  SIA_infantry_equipment_7_short:0 "L1A1 SLR"
- 
+
  ETH_infantry_equipment_0:0 "Carcano обр. 1891 года"
  ETH_infantry_equipment_0_short:0 "Carcano M1891"
  ETH_infantry_equipment_1:0 "Винтовка Мосина M91"
@@ -1242,7 +1224,7 @@
  ETH_infantry_equipment_6_short:0 "MAB-38"
  ETH_infantry_equipment_7:0 "AK-47"
  ETH_infantry_equipment_7_short:0 "AK-47"
- 
+
  CRO_infantry_equipment_0:0 "Mannlicher M95"
  CRO_infantry_equipment_0_short:0 "Mannlicher M95"
  CRO_infantry_equipment_1:0 "vz. 24"
@@ -1297,7 +1279,7 @@
  SLV_infantry_equipment_3_short:0 "СКС-45"
  SLV_infantry_equipment_4:0 "AK-47"
  SLV_infantry_equipment_4_short:0 "AK-47"
- 
+
  SER_infantry_equipment_0:0 "Mannlicher M95"
  SER_infantry_equipment_0_short:0 "Mannlicher M95"
  SER_infantry_equipment_1:0 "Mauser M1910"
@@ -1314,7 +1296,7 @@
  SER_infantry_equipment_6_short:0 "СКС-45"
  SER_infantry_equipment_7:0 "AK-47"
  SER_infantry_equipment_7_short:0 "AK-47"
- 
+
  BOS_infantry_equipment_0:0 "Mannlicher M95"
  BOS_infantry_equipment_0_short:0 "Mannlicher M95"
  BOS_infantry_equipment_1:0 "Mauser M1910"
@@ -1331,23 +1313,6 @@
  BOS_infantry_equipment_6_short:0 "СКС-45"
  BOS_infantry_equipment_7:0 "AK-47"
  BOS_infantry_equipment_7_short:0 "AK-47"
- 
- MNT_infantry_equipment_0:0 "Винтовка Бердана"
- MNT_infantry_equipment_0_short:0 "Винтовка Бердана"
- MNT_infantry_equipment_1:0 "Винтовка Мосина M91"
- MNT_infantry_equipment_1_short:0 "Винтовка Мосина M91"
- MNT_infantry_equipment_2:0 "Пулемёт Льюиса"
- MNT_infantry_equipment_2_short:0 "Пулемёт Льюиса"
- MNT_infantry_equipment_3:0 "Ceska Zbrojovka vz. 26 LMG"
- MNT_infantry_equipment_3_short:0 "Ceska Zbrojovka vz. 26"
- MNT_infantry_equipment_4:0 "vz. 24"
- MNT_infantry_equipment_4_short:0 "vz. 24"
- MNT_infantry_equipment_5:0 "Автоматическая винтовка Beretta обр. 1938 года"
- MNT_infantry_equipment_5_short:0 "MAB-38"
- MNT_infantry_equipment_6:0 "СКС-45"
- MNT_infantry_equipment_6_short:0 "СКС-45"
- MNT_infantry_equipment_7:0 "AK-47"
- MNT_infantry_equipment_7_short:0 "AK-47"
 
  MNT_infantry_equipment_0:0 "Винтовка Бердана"
  MNT_infantry_equipment_0_short:0 "Винтовка Бердана"
@@ -1365,7 +1330,8 @@
  MNT_infantry_equipment_6_short:0 "СКС-45"
  MNT_infantry_equipment_7:0 "AK-47"
  MNT_infantry_equipment_7_short:0 "AK-47"
- 
+
+
  MCD_infantry_equipment_0:0 "Mannlicher M95"
  MCD_infantry_equipment_0_short:0 "Mannlicher M95"
  MCD_infantry_equipment_1:0 "vz. 24"

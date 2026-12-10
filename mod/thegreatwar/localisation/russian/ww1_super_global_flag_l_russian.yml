@@ -23,3 +23,27 @@
 
  kis_ottoman_empire_war_flag:0 "Мы примем новую систему мандатов"
  kis_ottoman_empire_war_flag_effect:0 "Мы примем новую систему мандатов"
+
+ kis_italy_accept_auh_offer: "Принято австро-венгерское предложение"
+ kis_romania_accept_auh_offer: "Принято австро-венгерское предложение"
+ second_balkan_war: "Вторая Балканская война"
+
+ SUPER_GLOBAL_Adios_Francisco_Madero_1913:0 "Военный переворот в Мексике"
+ ger_auh_alliance_focus:0 "Немецко-австрийский альянс"
+ ger_bul_alliance_focus:0 "Немецко-болгарский альянс"
+ kis_alternativehistory_5:0 "Российская реакция"
+ kis_franzferdinand_murdered:0 "Июльский кризис"
+ kis_venizelists_flag:0 "Национальный раскол в Греции"
+ usa_zimmermann_telegram:0 "Телеграмма Циммермана"
+
+ ITA_Lib_War_End_Victory:0 "Закончилась итало-турецкая война"
+ italian_libya_war:0 "Началась итало-турецкая война"
+ join_centralpower:0 "Присоединиться к Центральным державам"
+ join_entente:0 "Присоединиться к Антанте"
+ leaved_triple_alliance:0 "Покинуть Центральные державы"
+
+ kis_Rasputin_Murdered: "Распутин убит"
+ kis_brestlitovsk: "Брест-Литовский мирный договор"
+ kis_tsarnicholasabdicated: "Царь отрекся от престола"
+
+ leaved_triple_entente:0 "Покинуть Антанту"

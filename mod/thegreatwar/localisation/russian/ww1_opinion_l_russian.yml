@@ -36,7 +36,6 @@ HOI4TGW_Opinion_JAP_china_21:0 "Двадцать одно требование"
 HOI4TGW_Opinion_diplomats_bonus:0 "Дипломатические отношения изменились"
 
 # Substract -20
-HOI4TGW_Opinion_ger_ita_alliance_focus_malus:0 ""
 HOI4TGW_Opinion_ger_ita_alliance_focus_malus:0 "Дипломатические отношения изменились"
 HOI4TGW_Opinion_ger_auh_alliance_focus_malus:0 "Дипломатические отношения изменились"
 
@@ -71,3 +70,5 @@ germany_friendship:0 "Дружба с Германией"
  companias.1:0 "Новые союзы"
  #Nordic
  nordic_leadership.1:0 "Скандинавское лидерство"
+
+ triple_alliance_opinion:0 "Дипломатический бонус"
