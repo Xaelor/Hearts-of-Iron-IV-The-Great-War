@@ -399,3 +399,12 @@
  ww1_soviet.3.t:0 "Большевики-добровольцы"
  ww1_soviet.3.d:0 "Всё больше большевиков-добровольцев присоединяются к нашей борьбе в Петрограде!"
  ww1_soviet.3.a:0 "Это поможет нам"
+
+ ww1_soviet.1.desc: "We can gain independence from Soviets. But they can answer with forces to this. What should we do?"
+ ww1_soviet.2.desc: "Not everyone agrees with revolution. For a long time tensions in Caucasus Region were growing."
+ ww1_soviet.2.a: "This is not good"
+ ww1_soviet.2.b: "At least order restored"
+ ww1_soviet.4.title: "Soviets Demand Armenia!"
+ ww1_soviet.4.desc: ""
+ ww1_soviet.4.a: "we have no choice.."
+ ww1_soviet.4.b: "Let them try!"

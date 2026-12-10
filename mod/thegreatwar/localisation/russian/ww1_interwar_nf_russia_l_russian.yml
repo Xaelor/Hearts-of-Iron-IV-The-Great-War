@@ -46,3 +46,10 @@
  RUS_int_burn_the_treaty_of_fredrikshamn_desc:0 ""
 
  ############################################################################################
+
+ RUS_int_reconciliation: "Reconciliation"
+ RUS_int_reconciliation_desc: ""
+ RUS_int_reclamation: "Reclamation"
+ RUS_int_reclamation_desc: ""
+ RUS_int_reconquer_chukotka: "Reconquer Chukotka"
+ RUS_int_reconquer_chukotka_desc: ""

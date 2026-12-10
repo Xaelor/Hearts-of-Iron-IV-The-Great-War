@@ -71,3 +71,10 @@
  ENG_interwar_OperationThinkable:0 "Операция «Мыслимое»"
  ENG_interwar_OperationThinkable_desc:0 ""
  #=========================================================================
+
+ ENG_interwar_jabbal_shammar_act: "Connect British Mesapotemia"
+ ENG_interwar_jabbal_shammar_act_desc: ""
+ ENG_interwar_UnitedEmpire: "United Empire"
+ ENG_interwar_UnitedEmpire_desc: ""
+ ENG_interwar_StreetsOfRaj: "Streets of Raj"
+ ENG_interwar_StreetsOfRaj_desc: ""

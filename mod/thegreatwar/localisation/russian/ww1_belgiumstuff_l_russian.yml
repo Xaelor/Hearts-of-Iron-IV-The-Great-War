@@ -62,3 +62,28 @@
 
  #--------------------------------------------------------------
  # Naval Tree
+
+ BEL_adios_1839_agreement: "Revise the London Treaty"
+ BEL_adios_1839_agreement_desc: "The Treaty of 1839 is old and outdated, and it primarily serves the British and Germans as a geopolitical instrument. We must demand a revision of its terms to better secure our sovereignty and independence, as well as the free use of our ports and naval bases."
+ BEL_ww1_congo: "Congolese Policy"
+ BEL_ww1_congo_desc: "It is remarkable that such a small nation as ours possesses such a vast colonial empire! We must not leave the initiative to the private sector, but instead invest decisively more in our colonial policy, hire administrators, and dedicate a ministry to these matters."
+ BEL_ww1_congo_infra: "Congolese Infrastructure Financing Plan"
+ BEL_ww1_congo_infra_desc: "The Congo is potentially immensely rich and is inhabited by diligent and willing people. Our colonial minister has drawn up a thirty-point plan based on an ambitious financing project: roads, railway lines, ports, stations, warehouses, private enterprises, and public spaces! Let us spend without counting the cost."
+ BEL_ww1_ReorganizeForcePublique: "Reorganize La Force Publique"
+ BEL_ww1_ReorganizeForcePublique_desc: "Our colonial army can no longer rely exclusively on soldiers from the homeland, who are sent with great difficulty to the heart of Africa, are few in number, and regularly suffer from disease and supply issues. We must rely on the locals and involve the Congolese in the exercise of public authority."
+ BEL_ww1_congo_RubberMonocultureExpansion: "Rubber Monoculture Expansion"
+ BEL_ww1_congo_RubberMonocultureExpansion_desc: ""
+ BEL_ww1_ApproveLeopoldLegacyCongo: "Defend Leopold II's Legacy"
+ BEL_ww1_ApproveLeopoldLegacyCongo_desc: "Despite his brutal suppression orders, Leopold II left Belgium a vast territory in Africa. It is thanks to him that we were able to take possession of the entire Congo Basin! We must honor his efforts."
+ BEL_ww1_CongoFreeState: "Reestablish the Congo Free State"
+ BEL_ww1_CongoFreeState_desc: "The independent Congo Free State, founded in 1885, paved the way for the future restoration of a free and sovereign state. We propose to continue on this path, and one day, the Congo will be our most valuable ally."
+ BEL_ww1_ColonialRepression: "Colonial Repression"
+ BEL_ww1_ColonialRepression_desc: "Recent unrest in our African colonies threatens to spread like wildfire. We must send clear and unequivocal instructions to our colonial authorities and order the merciless suppression of uprisings and banditry!"
+ BEL_ww1_InviteEuropeanSettlers: "Invite European Settlers"
+ BEL_ww1_InviteEuropeanSettlers_desc: "To increase our influence on the land, we must encourage Belgians to migrate to the heart of Africa. More settlers ultimately mean more businesses, goods, and power."
+ BEL_ww1_DenyLeopoldLegacyCongo: "Deny Defend Leopold II's Legacy"
+ BEL_ww1_DenyLeopoldLegacyCongo_desc: "King Leopold II was wise, but he also made terrible mistakes and exploited the colonized population in dreadful ways. These horrors must never be repeated... and we must discreetly sweep this unfortunate legacy under the rug."
+ BEL_ww1_FreeCongo: "Free Congo"
+ BEL_ww1_FreeCongo_desc: "History is not moving in the direction of oppression. The Congolese deserve to be free and independent like everyone else, especially since this colony has not brought us much. We must meet with local politicians and prepare the full autonomy of the country."
+ BEL_ww1_ClaimingHumanRightsAfrica: "Claiming Human Rights in Africa"
+ BEL_ww1_ClaimingHumanRightsAfrica_desc: "Human rights are a universal truth, whether for white, black, or any other peoples on Earth! It was a disastrous blindness to deny this until now. The Congolese are a proud and free people who have suffered enough."
