@@ -402,8 +402,8 @@
 
  ww1_soviet.1.desc: "We can gain independence from Soviets. But they can answer with forces to this. What should we do?"
  ww1_soviet.2.desc: "Not everyone agrees with revolution. For a long time tensions in Caucasus Region were growing."
- ww1_soviet.2.a: "This is not good"
- ww1_soviet.2.b: "At least order restored"
+ ww1_soviet.2.a: "Это нехорошо"
+ ww1_soviet.2.b: "По крайней мере, порядок восстановлен"
  ww1_soviet.4.title: "Soviets Demand Armenia!"
  ww1_soviet.4.desc: ""
  ww1_soviet.4.a: "we have no choice.."
