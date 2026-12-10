@@ -1,7 +1,7 @@
 ﻿l_russian:
  Eastern_puppet_states_angered: "§ROur Eastern Puppet States will suffer greatly from our confiscation and they will receive major debuffs!§!"
  Historical_choice: "§RThis is the historical choice!§!"
- modifier_state_trench_max_level_terrain_limit: "Maximum $trench$ level"
+ modifier_state_trench_max_level_terrain_limit: "Макс. уровень укреплений ($trench$)"
  modifier_trench_max_level_terrain_limit: "$modifier_trench_max_level_terrain_limit$"
  trench_max_level_terrain_limit_tt: "$modifier_trench_max_level_terrain_limit$: $RIGHT|G=0$"
- FOCUS_FILTER_DIPLOMATIC: "Diplomacy"
+ FOCUS_FILTER_DIPLOMATIC: "Дипломатия"

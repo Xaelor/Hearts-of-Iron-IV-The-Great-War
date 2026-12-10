@@ -47,9 +47,9 @@
 
  ############################################################################################
 
- RUS_int_reconciliation: "Reconciliation"
+ RUS_int_reconciliation: "Примирение"
  RUS_int_reconciliation_desc: ""
- RUS_int_reclamation: "Reclamation"
+ RUS_int_reclamation: "Возвращение земель"
  RUS_int_reclamation_desc: ""
- RUS_int_reconquer_chukotka: "Reconquer Chukotka"
+ RUS_int_reconquer_chukotka: "Отвоевать Чукотку"
  RUS_int_reconquer_chukotka_desc: ""
