@@ -43,4 +43,4 @@
  SAU_air_tactics_desc: ""
  SAU_air_innnovations: "Упор на авиацию"
  SAU_air_innnovations_desc: ""
- SAU_naval_forces_tt: "Any costal state:\n   Owned and controlled by [ROOT.GetFlag]§Y[ROOT.GetName]§!"
+ SAU_naval_forces_tt: "Любой прибрежный регион:<br>   Во владении и под контролем [ROOT.GetFlag]§Y[ROOT.GetName]§!"

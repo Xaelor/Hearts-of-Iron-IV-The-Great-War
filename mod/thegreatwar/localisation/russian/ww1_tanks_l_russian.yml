@@ -344,7 +344,7 @@
  TUR_ww1_armored_car_equipment_1:0 "Hotchkiss"
  TUR_ww1_armored_car_equipment_2:0 "Panhard-Genty"
  #----------------------------------------------------
- ARMORED_CAR_TITLE_LIGHT:0 "ARMORED\nCARS"
+ ARMORED_CAR_TITLE_LIGHT:0 "БРОНЕ-<br>АВТОМОБИЛИ"
  # Description added, ugly but meh
  ww1_armored_car_equipment_desc:0 "Бронеавтомобиль I"
 

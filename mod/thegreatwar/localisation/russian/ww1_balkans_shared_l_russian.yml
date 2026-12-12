@@ -1,6 +1,6 @@
 ﻿l_russian:
  BLL_russian_protection_ns: "Российское покровительство"
- BLL_russian_protection_ns_modifier_tt: "[RUS.GetFlag]§Y[RUS.GetNonIdeologyName]§! will come to our defence."
+ BLL_russian_protection_ns_modifier_tt: "[RUS.GetFlag]§Y[RUS.GetNonIdeologyName]§! выступит на нашу защиту."
  BLL_liberation_of_the_balkans_ns: "Освобождение Балкан"
  BLL_appeasement_in_the_balkans_ns: "Умиротворение на Балканах"
  BLL_pacifism_ns: "Умиротворение на Балканах"
