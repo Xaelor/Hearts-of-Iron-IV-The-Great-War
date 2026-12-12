@@ -215,4 +215,9 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/kr_import/UKR_destiny_of_ukraine.png"
 	}
 
+	spriteType = {
+		name = "GFX_goal_ideology_national_populist"
+		texturefile = "gfx/interface/goals/kr_import/ideology_national_populist.png"
+	}
+
 }

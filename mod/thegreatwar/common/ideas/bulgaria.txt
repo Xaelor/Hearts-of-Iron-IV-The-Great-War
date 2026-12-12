@@ -285,6 +285,47 @@ ideas = {
 			}
 		}
 
+		BUL_ww1_increased_municipal_autonomy_ns = {
+
+			picture = RUS_land_reforms
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.1
+				monthly_population = 0.1
+				consumer_goods_factor = 0.03
+			}
+		}
+
+		BUL_ww1_breaking_the_political_machines_ns = {
+
+			picture = RUS_popular_anger
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = -0.15
+				stability_weekly = 0.005
+			}
+		}
+
 		BUL_ww1_rural_school_initiative_ns = {
 
 			picture = jap_supremacy_of_technology
