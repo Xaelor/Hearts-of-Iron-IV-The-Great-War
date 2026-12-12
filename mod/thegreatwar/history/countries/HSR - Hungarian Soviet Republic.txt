@@ -59,13 +59,11 @@ add_ideas = {
     HSR_banned_press
     HSR_banned_religion
     HSR_economy_1
-	HSR_defend_the_republic  #!
+	HSR_defend_the_republic
 	RUS_political_deadlock_3
 	HSR_lenin_boys
-	HSR_banned_press
-	HSR_banned_religion
-	HSR_economy_1
 
+	HSR_tibor_szamuely
 }
 add_timed_idea = {
 	idea = HSR_millitary_chaos
@@ -100,5 +98,9 @@ recruit_character = HSR_jeno_varga
 		target = CZE
 		type = annex_everything
 	}
-	puppet = SLO 
+	
+	set_autonomy = {
+		target = SLO
+		autonomy_state = autonomy_volkskommissariat
+	}
 }
