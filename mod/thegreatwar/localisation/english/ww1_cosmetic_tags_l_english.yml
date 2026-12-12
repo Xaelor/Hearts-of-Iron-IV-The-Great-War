@@ -8,6 +8,7 @@
  AUH_EMP_fascism:0 "Austrian Empire"
  AUH_EMP_fascism_DEF:0 "The Austrian Empire"
  AUH_EMP_fascism_ADJ:0 "Austrian"
+ 
  SER_YUG_democratic:0 "Yugoslavia"
  SER_YUG_democratic_DEF:0 "Yugoslavia"
  SER_YUG_democratic_ADJ:0 "Yugoslavian"
@@ -20,49 +21,60 @@
  SER_YUG_communism:0 "Yugoslavia"
  SER_YUG_communism_DEF:0 "Yugoslavia"
  SER_YUG_communism_ADJ:0 "Yugoslavian"
+ 
  PHI_US_subject:0 "Insular Government of Philippines"
  PHI_US_subject_DEF:0 "the Insular Government of the Philippine Islands"
+ 
  CRO_HUN_autonomy_puppet:0 "Kingdom of Illyria"
  CRO_HUN_autonomy_puppet_DEF:0 "the Kingdom of Illyria"
+ 
  GER_kaiserreich_neutrality:0 "German Empire"
  GER_kaiserreich_democratic:0 "German Empire"
  GER_kaiserreich_fascism:0 "German Empire"
  GER_kaiserreich_communism:0 "German Empire"
+ 
  TUR_WAR_neutrality:0 "Turkish National Movement"
  TUR_WAR_fascism:0 "Turkish National Movement"
  TUR_WAR_communism:0 "Turkish National Movement"
  TUR_WAR_democratic:0 "Turkish National Movement"
+ 
  czech_republic_neutrality:0 "Kingdom of Bohemia"
  czech_republic_communism:0 "Czech Soviet republic"
  czech_republic_fascism:0 "Czech State"
  czech_republic_democratic:0 "Czech Republic"
+ 
  TUK_rep_neutrality:0 "Republic of Turkey"
  TUK_rep_fascism:0 "Turkish National State"
  TUK_rep_communism:0 "Turkish Socialist Republic"
  TUK_rep_democratic:0 "Republic of Turkey"
+ TUK_rep_neutrality:0 "Republic of Turkey"
+ 
  TUK_sultanate_neutrality:0 "Sultanate of Turkey"
  TUK_sultanate_fascism:0 "Turkish Empire"
  TUK_sultanate_communism:0 "Union of Ottoman Socialist States"
  TUK_sultanate_democratic:0 "Sultanate of Turkey"
- TUK_rep_neutrality:0 "Republic of Turkey"
+ 
  MNT_K_neutrality:0 "Kingdom of Montenegro"
  MNT_K_neutrality_DEF:0 "the Kingdom of Montenegro"
  MNT_K_neutrality_ADJ:0 "Montenegrin"
  MNT_K_democratic:0 "Kingdom of Montenegro"
  MNT_K_democratic_DEF:0 "the Kingdom of Montenegro"
  MNT_K_democratic_ADJ:0 "Montenegrin"
+ 
  CRO_dshs: "State of Slovenes, Croats and Serbs"
  CRO_dshs_DEF: "the State of Slovenes, Croats and Serbs"
  CRO_dshs_ADJ: "Serbo-Slovene-Croatian"
+ 
  YTR_fascism:0 "National Army of the Turks"
  YTR_communism:0 "Peoples Liberation Army"
  YTR_democratic:0 "Second Action Army"
  YTR_neutrality:0 "Second Action Army"
- YTR_fascism_DEF:0 "Turkish"
- YTR_communism_DEF:0 "Turkish"
- YTR_democratic_DEF:0 "Turkish"
- YTR_neutrality_DEF:0 "Turkish"
- YTR_neutrality_ADJ:0 "Turkish"
+ YTR_fascism_DEF:0 "the National Army of the Turks"
+ YTR_communism_DEF:0 "the Peoples Liberation Army"
+ YTR_democratic_DEF:0 "the Second Action Army"
+ YTR_neutrality_DEF:0 "the Second Action Army"
+ YTR_ADJ:0 "Turkish"
+ 
  TUR_turan_fascism:0 "Pan Turkic Empire"
  TUR_turan_communism:0 "Union of Turkic Socialist Republics"
  TUR_turan_democratic:0 "Turkic Federation"
@@ -72,13 +84,31 @@
  TUR_turan_democratic_DEF:0 "the Turkic Federation"
  TUR_turan_neutrality_DEF:0 "the Turkic Union"
  TUR_turan_ADJ:0 "Turkic Union"
+ 
  SAU_nejd_and_hasa:0 "Emirate of Nejd and Hasa"
  SAU_nejd_and_hasa_DEF:0 "the Emirate of Nejd and Hasa"
  SAU_nejd_and_hasa_ADJ:0 "Emirate of Nejd and Hasa"
+ 
  TUR_sublime_federation:0 "Sublime Ottoman Federation"
  TUR_sublime_federation_DEF:0 "the Sublime Ottoman Federation"
+ 
  JBS_caliphate:0 "Kingdom of Rashidi Arabia"
- JBS_caliphate_DEF:0 "Kingdom of Rashidi Arabia"
+ JBS_caliphate_DEF:0 "the Kingdom of Rashidi Arabia"
+ 
  UKR_anarcho_russia: "United Free Territories of Russia"
  UKR_anarcho_russia_DEF: "the United Free Territories of Russia"
  UKR_anarcho_russia_ADJ: "Russian Anarchist"
+ 
+ POR_iberian_union_fascism:0 "Iberian Empire"
+ POR_iberian_union_communism:0 "Iberian Union"
+ POR_iberian_union_democratic:0 "Iberian Union"
+ POR_iberian_union_neutrality:0 "Iberian Kingdom"
+ POR_iberian_union_fascism_DEF:0 "the Iberian Empire"
+ POR_iberian_union_communism_DEF:0 "the Iberian Union"
+ POR_iberian_union_democratic_DEF:0 "the Iberian Union"
+ POR_iberian_union_neutrality_DEF:0 "the Iberian Kingdom"
+ POR_iberian_union_ADJ:0 "Iberian"
+ 
+ POR_portugese_empire: "Portuguese Empire"
+ POR_portugese_empire_DEF: "the Portuguese Empire"
+ POR_portugese_empire_ADJ: "Portuguese"

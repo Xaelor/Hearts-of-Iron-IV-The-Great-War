@@ -1,11 +1,14 @@
 ﻿l_english:
 #Ideas
+ POR_unstable_monarchy: "Unstable Monarchy"
+ POR_unstable_republic: "Unstable Republic"
+ POR_portuguese_empire_ns: "Portuguese Empire"
 #Focuses
  POR_ww1_political: "Address the Republican Movement"
  POR_ww1_political_desc: "We can no longer ignore the Republican threat, we need to decide on a course of action"
  POR_ww1_political_avoid_revolution: "Take steps to curtail Revolution"
  POR_ww1_political_avoid_revolution_desc: ""
- POR_ww1_political_claim_brazil: "Claim Brazil"
+ POR_ww1_political_claim_brazil: "Reclaim Brazil"
  POR_ww1_political_claim_brazil_desc: "Brazil has rejected the holy institution of monarchy, we should set them right"
  POR_ww1_centralizedpower: "Centralized Power"
  POR_ww1_centralizedpower_desc: ""
@@ -15,7 +18,9 @@
  POR_ww1_democracy_desc: ""
  POR_ww1_freespeech: "Free Speech"
  POR_ww1_freespeech_desc: ""
- POR_ww1_reorganization_act: "Reorganization act"
+ POR_ww1_reintegrate_brazil: "Create the Portuguese Empire"
+ POR_ww1_reintegrate_brazil_desc: ""
+ POR_ww1_reorganization_act: "Reorganization Act"
  POR_ww1_reorganization_act_desc: ""
  POR_ww1_full_rearmament: "Full Rearmament"
  POR_ww1_full_rearmament_desc: ""

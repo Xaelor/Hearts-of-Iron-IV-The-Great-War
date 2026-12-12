@@ -198,7 +198,7 @@ ideas = {
 			removal_cost = -1
 
 			modifier = {
-				weekly_stability = 0.0025
+				stability_weekly = 0.0025
 				political_power_factor = -0.05
 			}
 		}
@@ -281,7 +281,7 @@ ideas = {
 
 			modifier = {
 				political_power_factor = 0.5
-				weekly_stability = 0.002
+				stability_weekly = 0.002
 			}
 		}
 

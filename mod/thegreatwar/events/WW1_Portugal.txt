@@ -26,6 +26,7 @@ news_event = {
 		set_global_flag = kis_portugal_revolution
 		hidden_effect = {
 			POR={
+			    drop_cosmetic_tag = yes
 				set_politics = {
 					ruling_party = democratic
 					elections_allowed = yes
@@ -36,7 +37,13 @@ news_event = {
 					fascism = 5
 					democratic = 85
 					communism = 5
-				}	
+				}
+                set_party_name = {
+			        ideology = neutrality
+					name = POR_revolution_n
+			        long_name = POR_revolution_n_long
+			        
+		        }				
 				retire_country_leader = yes
 				create_country_leader = {
 					name = "Teofilo Braga"
@@ -46,6 +53,10 @@ news_event = {
 					ideology = liberalism
 					traits = {}
 				}
+				swap_ideas = {
+			        remove_idea =  POR_unstable_monarchy
+			        add_idea = POR_unstable_republic
+			    }
 			}
 		}
 	}
