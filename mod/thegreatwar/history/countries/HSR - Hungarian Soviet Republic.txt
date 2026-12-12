@@ -62,8 +62,6 @@ add_ideas = {
 	HSR_defend_the_republic
 	RUS_political_deadlock_3
 	HSR_lenin_boys
-
-	HSR_tibor_szamuely
 }
 add_timed_idea = {
 	idea = HSR_millitary_chaos

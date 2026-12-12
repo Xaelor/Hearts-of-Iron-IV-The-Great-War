@@ -339,6 +339,7 @@ country_event = {
 	option = {
 		name = int_communist_hungary.11.a
 	}
+}
 
 
 country_event = {
@@ -392,4 +393,4 @@ country_event = {
 		name = int_communist_hungary.13.a
 	}
 }
-}
+
