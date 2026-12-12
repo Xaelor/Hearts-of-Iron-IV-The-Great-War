@@ -324,5 +324,15 @@ spriteTypes = {
 		name = "GFX_hoi4tgw_ww1_ukr_anarchist_control"
 		texturefile = "gfx/interface/goals/hoi4tgw/ww1_ukr_anarchist_control.dds"
 	}
+
+	SpriteType = {
+		name = "GFX_hoi4tgw_ww1_auh_transylvania_shields"
+		texturefile = "gfx/interface/goals/hoi4tgw/ww1_auh_transylvania_shields.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_hoi4tgw_ww1_ukr_grain"
+		texturefile = "gfx/interface/goals/hoi4tgw/ww1_ukr_grain.dds"
+	}
 	
 }

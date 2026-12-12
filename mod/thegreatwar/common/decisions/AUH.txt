@@ -31,7 +31,7 @@ foreign_affairs = {
 		}
 		
 		visible = {
-			foreign_affairs_great_war_visible = yes
+			foreign_affairs_balkan_powderkeg_visible = yes
 			great_war_ongoing = yes
 			has_global_flag = kis_firstbalkanwar_victory
 		}
@@ -76,6 +76,54 @@ foreign_affairs = {
 				factor = 3
 				date > 1915.07.01
 			}
+		}
+	}
+
+	AUH_integrate_bosnia = {
+
+		icon = eng_ally_imperialist_coup
+
+		fire_only_once = yes
+
+		allowed = {
+			original_tag = AUH
+		}
+
+		visible = {
+			foreign_affairs_balkan_powderkeg_visible = yes
+			NOT = {
+				OR = {
+					103 = {
+						is_core_of = AUH
+					}
+					804 = {
+						is_core_of = AUH
+					}
+				}
+			}
+		}
+		cancel_if_not_visible = no
+
+		available = {
+			NOT = {
+				OR = {
+					103 = {
+						is_core_of = AUH
+					}
+					804 = {
+						is_core_of = AUH
+					}
+				}
+			}
+		}
+
+		complete_effect = {
+			add_state_core = 103
+			add_state_core = 804
+		}
+
+		ai_will_do = {
+			base = 150
 		}
 	}
 }

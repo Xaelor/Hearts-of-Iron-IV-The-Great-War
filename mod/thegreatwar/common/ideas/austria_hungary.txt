@@ -110,6 +110,206 @@ ideas = {
 			}
 
 		}
+
+		AUH_czech_parliament = {
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = -0.1
+				consumer_goods_factor = 0.1
+			}
+		}
+		AUH_czech_parliament_1 = {
+
+			picture = AUH_czech_parliament
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				consumer_goods_factor = 0.1
+			}
+		}
+		AUH_polish_separatism = {
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = -0.1
+				resistance_damage_to_garrison = 0.25 
+			}
+		}
+		AUH_polish_separatism_1 = {
+
+			picture = AUH_polish_separatism
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				resistance_damage_to_garrison = 0.1 
+			}
+		}
+		AUH_hungarian_dualism = {
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = -1
+				war_support_factor = -0.05
+			}
+		}
+		AUH_hungarian_dualism_1 = {
+
+			picture = AUH_hungarian_dualism
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = -0.25
+			}
+		}
+		AUH_romanian_protestors = {
+
+			picture = prc_low_popular_support2
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = -1
+				war_support_factor = -0.05
+			}
+		}
+		AUH_romanian_protestors_1 = {
+
+			picture = prc_low_popular_support2
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = -0.25
+			}
+		}
+		AUH_slavic_brotherhood = {
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				resistance_damage_to_garrison = -0.05
+				stability_factor = 0.1
+			}
+		}
+		AUH_transylvie_for_both = {
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				war_support_factor = 0.1
+				stability_factor = 0.05
+			}
+		}
+		AUH_reconstruct_after_civil_war = {
+
+			picture = generic_production_bonus
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				consumer_goods_factor = -0.25
+				industry_repair_factor = 0.3
+				production_speed_arms_factory_factor = 0.5
+				production_speed_dockyard_factor = 0.5
+				production_speed_industrial_complex_factor = 0.5
+				production_speed_infrastructure_factor = 0.5
+			}
+		}
 	}
 
 	naval_manufacturer = {

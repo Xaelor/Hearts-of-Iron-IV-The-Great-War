@@ -28,9 +28,6 @@
  foreign_affairs_great_war_button_delayed_tt: ""
  # TEMPLATE #
  foreign_affairs_great_war_template: "$foreign_affairs_great_war_button_tt$: InsertText"
- # AUH #
- AUH_instate_friendly_occupation_of_albania: "$foreign_affairs_great_war_button_tt$: Instate the Friendly Occupation of Albania"
- AUH_instate_friendly_occupation_of_albania_desc: "The Serbian Army seems to be on the retreat. As large portions of their forces are escaping through Albania, limited infrastructure and bad weather has been slowing them down. We should follow and instate a \"friendly occupation\" of Albania to capture those of our enemies that we can, and furthermore prevent them from coming back from there.\n\nThe Abanian institutions can largely be allowed to continue as before, and maybe we'll invest somewhat in the freshly independent country as well."
  # BEL #
  BEL_remove_1839_agreement: "$foreign_affairs_great_war_button_tt$: Ignore the 1839 Agreement"
  # FRA #
@@ -54,6 +51,10 @@
  foreign_affairs_balkan_powderkeg_button_delayed_tt: ""
  # TEMPLATE #
  foreign_affairs_balkan_powderkeg_template: "$foreign_affairs_balkan_powderkeg_button_tt$: InsertText"
+ # AUH #
+ AUH_instate_friendly_occupation_of_albania: "$foreign_affairs_balkan_powderkeg_button_tt$: Instate the Friendly Occupation of Albania"
+ AUH_instate_friendly_occupation_of_albania_desc: "The Serbian Army seems to be on the retreat. As large portions of their forces are escaping through Albania, limited infrastructure and bad weather has been slowing them down. We should follow and instate a \"friendly occupation\" of Albania to capture those of our enemies that we can, and furthermore prevent them from coming back from there.\n\nThe Abanian institutions can largely be allowed to continue as before, and maybe we'll invest somewhat in the freshly independent country as well."
+ AUH_integrate_bosnia: "$foreign_affairs_balkan_powderkeg_button_tt$: Integrate Bosnia"
  # BLL #
  BLL_mobilize_the_country_1bw: "$foreign_affairs_balkan_powderkeg_button_tt$: Mobilize the Country"
  BLL_mobilize_the_country_2bw: "$foreign_affairs_balkan_powderkeg_button_tt$: Mobilize the Country"

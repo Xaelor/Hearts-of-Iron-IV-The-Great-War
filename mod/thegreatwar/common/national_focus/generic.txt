@@ -1601,7 +1601,7 @@ shared_focus = {
 	x = 17
 	y = 0
 	offset = {
-		x = 7
+		x = 12
 		trigger = {
 			has_focus_tree = auh_focus
 		}
@@ -2144,7 +2144,7 @@ shared_focus = {
 	x = 22
 	y = 0
 	offset = {
-		x = 7
+		x = 12
 		trigger = {
 			has_focus_tree = auh_focus
 		}
@@ -2605,7 +2605,7 @@ shared_focus = {
 	x = 29
 	y = 0
 	offset = {
-		x = 7
+		x = 12
 		trigger = {
 			has_focus_tree = auh_focus
 		}
@@ -4099,7 +4099,7 @@ shared_focus = {
 	x = 35
 	y = 0
 	offset = {
-		x = 7
+		x = 12
 		trigger = {
 			has_focus_tree = auh_focus
 		}

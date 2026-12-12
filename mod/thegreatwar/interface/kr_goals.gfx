@@ -215,4 +215,24 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/kr_import/UKR_destiny_of_ukraine.png"
 	}
 
+	spriteType = {
+		name = "GFX_focus_SAF_colonialist_crusade2"
+		texturefile = "gfx/interface/goals/kr_import/SAF_colonialist_crusade2.png"
+	}
+
+	spriteType = {
+		name = "GFX_goal_POL_austrian_king"
+		texturefile = "gfx/interface/goals/kr_import/pol_austrian_king.png"
+	}
+
+	spriteType = {
+		name = "GFX_goal_RUS_oppression"
+		texturefile = "gfx/interface/goals/kr_import/RUS_oppression.png"
+	}
+
+	spriteType = {
+		name = "GFX_goal_generic_espionage"
+		texturefile = "gfx/interface/goals/kr_import/generic_espionage.png"
+	}
+
 }
