@@ -62,6 +62,8 @@ add_ideas = {
 	HSR_defend_the_republic
 	RUS_political_deadlock_3
 	HSR_lenin_boys
+
+	HSR_tibor_szamuely
 }
 add_timed_idea = {
 	idea = HSR_millitary_chaos
@@ -75,7 +77,6 @@ recruit_character = HSR_aurel_stromfeld
 recruit_character = HSR_jeno_landler
 recruit_character = HSR_jozsef_cserny
 recruit_character = HSR_tibor_szamuely
-activate_advisor = HSR_tibor_szamuely
 recruit_character = HSR_sandor_garbai
 recruit_character = HSR_ferenc_szombathelyi
 recruit_character = HSR_bela_vago
@@ -99,6 +100,6 @@ recruit_character = HSR_jeno_varga
 	
 	set_autonomy = {
 		target = SLO
-		autonomy_state = autonomy_volkskommissariat
+		autonomy_state = autonomy_integrated_puppet
 	}
 }

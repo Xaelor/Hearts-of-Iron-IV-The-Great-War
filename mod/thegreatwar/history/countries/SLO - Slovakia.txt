@@ -8,7 +8,7 @@ set_technology = {
 	ww1_train = 1
 
 	light_field_gun1 = 1
-	 
+	
 	heavy_field_gun1 = 1
 	motorised_infantry = 1
 	electronic_mechanical_engineering = 1
@@ -17,12 +17,12 @@ set_technology = {
 	ww1_destroyer0_mtg = 1
 	ww1_destroyer1 = 1
 	ww1_destroyer1_mtg = 1
-	 
+	
 	ww1_light_cruiser1 = 1
 	ww1_light_cruiser1_mtg = 1
 	ww1_light_cruiser0 = 1
 	ww1_light_cruiser0_mtg = 1
-	 
+	
 	ww1_battleship0 = 1
 	ww1_battleship0_mtg = 1
 	ww1_battleship1 = 1
@@ -43,17 +43,17 @@ set_technology = {
 }
 
 set_politics = {
-    ruling_party = fascism
-    last_election = "1910.1.1"
-    election_frequency = 48
-    elections_allowed = no
+	ruling_party = fascism
+	last_election = "1910.1.1"
+	election_frequency = 48
+	elections_allowed = no
 }
 
 set_popularities = {
-    democratic = 5
-    fascism = 70
-    communism = 24
-    neutrality = 1
+	democratic = 5
+	fascism = 70
+	communism = 24
+	neutrality = 1
 }
 
 set_stability = 0.70
@@ -66,7 +66,7 @@ set_stability = 0.70
 
 		light_field_gun1 = 1
 		light_field_gun2=1
-		 
+		
 		heavy_field_gun1 = 1
 		heavy_field_gun2=1
 
@@ -94,21 +94,21 @@ set_stability = 0.70
 		tech_mountaineers = 1
 		ww1_destroyer0 = 1
 		ww1_destroyer0_mtg = 1
-		 
+		
 		ww1_destroyer1 = 1
 		ww1_destroyer1_mtg = 1
 		ww1_destroyer2 = 1
 		ww1_destroyer2_mtg = 1
-		 
+		
 		basic_light_cruiser=1
 		#KiS early_protected_cruiser=1
 		ww1_light_cruiser1 = 1
 		ww1_light_cruiser1_mtg = 1
 		ww1_light_cruiser0 = 1
 		ww1_light_cruiser0_mtg = 1
-		 
-		 
-		 
+		
+		
+		
 		early_battlecruiser=1
 		ww1_battleship0 = 1
 		ww1_battleship0_mtg = 1
@@ -134,19 +134,26 @@ set_stability = 0.70
 		#KiS #tech_signal_company=1
 	}
 }
+
 1919.1.1 = {
-    oob = "SLO_1919"
+	oob = "SLO_1919"
 
-    declare_war_on = {
-        target = CZE
-        type = annex_everything
-    }
-}
+	declare_war_on = {
+		target = HUN
+		type = annex_everything
+	}
 
-1936.1.1 = { 
-	capital = 70
+	declare_war_on = {
+		target = CZE
+		type = annex_everything
+	}
 
-	#oob="SLO_1939"
-	#set_technology = { gw_artillery=1 interwar_artillery=1 interwar_antiair=1 gwtank=1 basic_light_tank=1 infantry_weapons = 1 ww1infantry_weapons1=1 ww1ww1infantry_weapons1=1 support_weapons=1 tech_support = 1 tech_recon = 1 tech_mountaineers = 1 tech_engineers = 1 early_fighter=1 early_bomber=1 CAS1=1 }
-	create_country_leader={ name=SLO_POLITICS_JOZEF_TISO desc = "POLITICS_JOZEF_TISO_DESC" picture="Portrait_Slovakia_Jozef_Tiso.dds" expire="1965.1.1" ideology=fascism_ideology traits = { } }
+	if = {
+		limit = {
+			has_start_date < 1920.1.1
+		}
+		set_capital = {
+			state = 664
+		}
+	}
 }
