@@ -198,7 +198,7 @@ characters = {
 				original_tag = RUS
 			}
 			traits = {
-				army_chief_maneuver_1
+				army_chief_maneuver_2
 			}
 			ai_will_do = {
 				factor = 1

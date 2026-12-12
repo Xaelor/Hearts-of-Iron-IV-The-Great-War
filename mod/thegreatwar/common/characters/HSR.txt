@@ -301,4 +301,39 @@ characters = {
 			}
 		}
 	}
+		HSR_jozsef_kerekes = {
+		name = HSR_jozsef_kerekes
+		portraits = {
+			army = {
+				large = "gfx/hoi4tgw_portraits/HSR/generals/HSR_jozsef_kerekes.dds"
+			}
+		}
+		corps_commander = {
+			traits = { }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	HSR_jozsef_haubrich = {
+    name = HSR_jozsef_haubrich
+    portraits = {
+        army = {
+            small = gfx/hoi4tgw_portraits/HSR/generals/HSR_jozsef_haubrich.dds
+        }
+    }
+    advisor = {
+        idea_token = HSR_jozsef_haubrich
+        slot = high_command
+        ledger = army
+        traits = {
+            army_commando_1
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+}
 }
