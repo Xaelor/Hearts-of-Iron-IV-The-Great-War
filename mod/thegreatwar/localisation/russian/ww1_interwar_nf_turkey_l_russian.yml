@@ -323,3 +323,16 @@
 
  TUK_interwar_Marines:0 "Морская десантная война"
  TUK_interwar_Marines_desc:0 ""
+
+ TUK_interwar_push_for_misak_i_milli: "Борьба за Национальный обет"
+ TUK_interwar_push_for_misak_i_milli_desc: ""
+ TUK_interwar_demand_thrace_and_the_agean_islands: "Demand Thrace and the Aegan Islands"
+ TUK_interwar_demand_thrace_and_the_agean_islands_desc: ""
+ TUK_interwar_demand_syria: "Потребовать Сирию"
+ TUK_interwar_demand_syria_desc: ""
+ TUK_interwar_demand_mosul_and_kirkuk: "Потребовать Мосул и Киркук"
+ TUK_interwar_demand_mosul_and_kirkuk_desc: ""
+ TUK_interwar_treaty_of_ankara: "Анкарский договор"
+ TUK_interwar_treaty_of_ankara_desc: ""
+ TUK_interwar_sign_the_treaty_of_kars: "Sign the Treaty of Kars"
+ TUK_interwar_sign_the_treaty_of_kars_desc: ""

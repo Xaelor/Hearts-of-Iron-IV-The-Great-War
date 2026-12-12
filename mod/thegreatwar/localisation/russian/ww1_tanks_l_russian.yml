@@ -104,8 +104,8 @@
  FRA_ww1_light_tank_equipment_1_desc:0 "Renault FT — это новейшая танковая разработка. Этим небольшим танком управляют два человека, водитель и командир танка. Танк оснащён 37-мм пушкой и пулеметом Гочкиса. Мобильный и маневренный, защищённый 16-миллиметровой броней, его соотношение цены и качества является лучшим в своем роде."
  FRA_ww1_armored_car_equipment_5_desc:0 "Этот совершенно новый автомобиль хорошо защищён, может развивать скорость 65 км/ч с запасом хода 300 километров. На случай боя у него есть грозная автоматическая пушка в башне меньшего калибра, чем у Р-16, но с гораздо лучшей оптикой для стрельбы и гораздо более высокой скорострельностью; а также два современных пулемёта."
 
- FRA_ww1_light_tank_equipment_1b_short:0 "Renault FT (Canon)"
- FRA_ww1_light_tank_equipment_1b:0 "Renault FT (Canon)"
+ FRA_ww1_light_tank_equipment_1b_short:0 "Renault FT (пуш.)"
+ FRA_ww1_light_tank_equipment_1b:0 "Renault FT (пушечный)"
 
  FRA_ww1_light_tank_equipment_2_short:0 "Renault NC"
  FRA_ww1_light_tank_equipment_2:0 "Renault NC"
@@ -182,8 +182,8 @@
 
  GER_ww1_heavy_tank_equipment_2_short:0 "Oberschlesien"
  GER_ww1_heavy_tank_equipment_2:0 "Sturmpanzerwagen Oberschlesien"
- GER_ww1_heavy_tank_equipment_3:0 "Grostraktor"
- GER_ww1_heavy_tank_equipment_3_short:0 "Grostraktor"
+ GER_ww1_heavy_tank_equipment_3:0 "Großtraktor"
+ GER_ww1_heavy_tank_equipment_3_short:0 "Großtraktor"
  GER_ww1_heavy_tank_equipment_3_desc:0 "Grostraktor включал в себя целую серию прототипов тяжёлого танка, разработанных в Германии. После Первой мировой войны Германия была ограничена в военных разработках Версальским договором, но в рамках секретной программы 'Трактор' разрабатывались новые образцы бронированной военной техники и артиллерии."
  GER_ww1_super_heavy_tank_equipment_short:0 "K-Wagen"
  GER_ww1_super_heavy_tank_equipment:0 "K-Wagen"
@@ -202,9 +202,9 @@
  USA_ww1_light_tank_equipment_1b_short:0 "Ford 3-Ton"
  USA_ww1_light_tank_equipment_1b:0 "Ford 3-Ton M1918"
  USA_ww1_light_tank_equipment_2_short:0 "T1 Light"
- USA_ww1_light_tank_equipment_2:0 "T1 Light Tank"
+ USA_ww1_light_tank_equipment_2:0 "Лёгкий танк T1"
  USA_ww1_light_tank_equipment_3_short:0 "M1 Light"
- USA_ww1_light_tank_equipment_3:0 "M1 Light Tank"
+ USA_ww1_light_tank_equipment_3:0 "Лёгкий танк M1"
  USA_ww1_heavy_tank_equipment_2_short:0 "Skeleton"
  USA_ww1_heavy_tank_equipment_2:0 "Skeleton Tank"
  USA_ww1_heavy_tank_equipment_3_short:0 "Mark VIII"
@@ -220,7 +220,7 @@
  ENG_ww1_armored_car_equipment_3:0 "Rolls Royce Mk.I"
  ENG_ww1_armored_car_equipment_4:0 "Lanchester 6x4"
  ENG_ww1_armored_car_equipment_5_short:0 "Daimler Dingo"
- ENG_ww1_armored_car_equipment_5:0 "Daimler Dingo Scout Car"
+ ENG_ww1_armored_car_equipment_5:0 "Разведывательный бронеавтомобиль Daimler Dingo"
 
  ENG_ww1_light_tank__nostepback:0 "Whippet"
  ENG_ww1_light_tank_equipment_1:0 "Whippet"
@@ -230,11 +230,11 @@
  ENG_ww1_light_tank_equipment_1b:0 "Medium Mark B"
  ENG_ww1_light_tank_equipment_2_short:0 "Mark C Hornet"
  ENG_ww1_light_tank_equipment_2:0 "Medium Mark C Hornet"
- ENG_ww1_light_tank_equipment_3_short:0 "Vickers Light Tank"
+ ENG_ww1_light_tank_equipment_3_short:0 "Лёгкий танк Vickers"
  ENG_ww1_light_tank_equipment_3:0 "Vickers Light Tank Mark I"
 
  ENG_ww1_heavy_tank__nostepback:0 "Mark I"
- ENG_ww1_heavy_tank_equipment_1:0 "Mark I Tank"
+ ENG_ww1_heavy_tank_equipment_1:0 "Танк Mark I"
  ENG_ww1_heavy_tank_equipment_1_short:0 "Mark I"
 
  ENG_ww1_heavy_tank_equipment_2_short:0 "Mark IV"
@@ -261,16 +261,16 @@
  RUS_ww1_light_tank_equipment_1b:0 "Вездеход 2"
  RUS_ww1_light_tank_equipment_2_short:0 "Рено-русский"
  RUS_ww1_light_tank_equipment_2:0 "Рено-русский"
- RUS_ww1_light_tank_equipment_3_short:0 "T-18"
- RUS_ww1_light_tank_equipment_3:0 "T-18"
+ RUS_ww1_light_tank_equipment_3_short:0 "Т-18"
+ RUS_ww1_light_tank_equipment_3:0 "Т-18"
 
  RUS_ww1_heavy_tank__nostepback:0 "Танк Рыбинского завода"
  RUS_ww1_heavy_tank_equipment_1:0 "Танк Рыбинского завода"
  RUS_ww1_heavy_tank_equipment_1_short:0 "Танк Рыбинского завода"
 
  #RUS_ww1_heavy_tank_equipment_2:0 "Russian Armor II"
- RUS_ww1_heavy_tank_equipment_3_short:0 "T-24"
- RUS_ww1_heavy_tank_equipment_3:0 "T-24"
+ RUS_ww1_heavy_tank_equipment_3_short:0 "Т-24"
+ RUS_ww1_heavy_tank_equipment_3:0 "Т-24"
  RUS_ww1_super_heavy_tank_equipment:0 "Танк Менделеева"
  RUS_ww1_super_heavy_tank_equipment_short:0 "Танк Менделеева"
  RUS_ww1_super_heavy_tank_equipment_desc:0 "Танк Менделеева — установившееся в историко-технической литературе обозначение первого русского и одного из первых мировых проектов танка. Разработан в 1911—1915 годах инженером-кораблестроителем В.Д. Менделеевым. Будучи первым в мире проектом сверхтяжёлого танка, отличался высочайшими для своего времени показателями огневой мощи и бронезащиты. Не был воплощён в металле."
@@ -326,10 +326,10 @@
  JAP_ww1_armored_car_equipment_4:0 "Бронеавтомобиль Chiyoda"
  JAP_ww1_armored_car_equipment_5:0 "Sumida M.2593"
 
- JAP_ww1_light_tank__nostepback:0 "Ko-Gata Sensha"
+ JAP_ww1_light_tank__nostepback:0 "Ко-Гата Сэнся"
 
- JAP_ww1_light_tank_equipment_1:0 "Ko-Gata Sensha"
- JAP_ww1_light_tank_equipment_1_short:0 "Ko-Gata Sensha"
+ JAP_ww1_light_tank_equipment_1:0 "Ко-Гата Сэнся"
+ JAP_ww1_light_tank_equipment_1_short:0 "Ко-Гата Сэнся"
 
  JAP_ww1_light_tank_equipment_3:0 "Тип 92"
  JAP_ww1_light_tank_equipment_3_short:0 "Тип 92"
