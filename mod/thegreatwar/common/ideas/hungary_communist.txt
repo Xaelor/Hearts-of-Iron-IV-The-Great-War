@@ -371,11 +371,9 @@ ideas = {
 			modifier = {
 				stability_factor = 0.05
 				war_support_factor = 0.05
-				army_defence_factor = 0.20
-				army_attack_factor = -0.20
-				army_maneuver_factor = 0.10
-				weekly_stability = 0.10
-				weekly_war_support = 0.10
+				army_defence_factor = 0.1
+				army_attack_factor = -0.1
+				army_speed_factor = 0.05
 			}
 
 		}
