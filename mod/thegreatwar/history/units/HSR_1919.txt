@@ -59,9 +59,6 @@ units = {
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.8
 	}
-
-	
-	
 	division = {
 		division_name = { 
 			is_name_ordered = yes 
@@ -83,22 +80,14 @@ units = {
 		start_equipment_factor = 0.8
 	}
 	division = {
-		division_name = { 
-			"10th Workers' Rifle Division"
-			is_name_ordered = yes 
-			name_order = 1 
-		}
+		name = "10th Workers' Rifle Division"
 		location = 6751
 		division_template = "Communist Partisans"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.8
 	}
 	division = {
-		division_name = { 
-			"2nd Budapest Rifle Division"
-			is_name_ordered = yes 
-			name_order = 1 
-		}
+		name = "2nd Budapest Rifle Division"
 		location = 6751
 		division_template = "Communist Partisans"
 		start_experience_factor = 0.1
@@ -164,7 +153,7 @@ units = {
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.8
 	}
-		division = {
+	division = {
 		division_name = { 
 			is_name_ordered = yes 
 			name_order = 1 
@@ -175,7 +164,7 @@ units = {
 		start_equipment_factor = 0.8
 		
 	}
-			division = {
+	division = {
 		division_name = { 
 			is_name_ordered = yes 
 			name_order = 1 
