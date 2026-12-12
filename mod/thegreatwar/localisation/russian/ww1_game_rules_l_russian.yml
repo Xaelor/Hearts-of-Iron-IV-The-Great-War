@@ -1,7 +1,7 @@
 ﻿l_russian:
  SER_AI_BEHAVIOR: "@SER Сербия"
  UKR_AI_BEHAVIOR: "@UKR Украина"
- RULE_OPTION_DEMOCRATIC_HISTORICAL_CANADA_DESC: "The Canadian AI will attempt to follow the historical chain of events as much as possible."
+ RULE_OPTION_DEMOCRATIC_HISTORICAL_CANADA_DESC: "Канадский ИИ будет стараться максимально точно следовать исторической цепочке событий."
  RULE_OPTION_BRITISH_COMPROMISE: "Британский компромисс"
  RULE_OPTION_BRITISH_COMPROMISE_DESC: "The Canadian AI will attempt to become free while remaining friendly with United Kingdom by going down the relevant path in the national focus tree."
  RULE_OPTION_REPUBLICAN: "Республиканец"

@@ -19,7 +19,7 @@
 
  ENG_infantry_equipment_0:0 "Магазинная винтовка Ли-Энфилд"
  ENG_infantry_equipment_0_short:0 "MLE"
- ENG_infantry_equipment_1:0 "Lee-Enfiend No.1 Mk.III"
+ ENG_infantry_equipment_1:0 "Lee-Enfield No.1 Mk.III"
  ENG_infantry_equipment_1_short:0 "SMLE No.1"
  ENG_infantry_equipment_2:0 "Пулемёт Льюиса"
  ENG_infantry_equipment_2_short:0 "Пулемёт Льюиса"
@@ -503,7 +503,7 @@
 
  AST_infantry_equipment_0:0 "Магазинная винтовка Ли-Энфилд"
  AST_infantry_equipment_0_short:0 "MLE"
- AST_infantry_equipment_1:0 "Lee-Enfiend No.1 Mk.III"
+ AST_infantry_equipment_1:0 "Lee-Enfield No.1 Mk.III"
  AST_infantry_equipment_1_short:0 "SMLE No.1"
  AST_infantry_equipment_2:0 "Пулемёт Льюиса"
  AST_infantry_equipment_2_short:0 "Пулемёт Льюиса"
@@ -520,7 +520,7 @@
 
  NZL_infantry_equipment_0:0 "Магазинная винтовка Ли-Метфорд"
  NZL_infantry_equipment_0_short:0 "MLM"
- NZL_infantry_equipment_1:0 "Lee-Enfiend No.1 Mk.III"
+ NZL_infantry_equipment_1:0 "Lee-Enfield No.1 Mk.III"
  NZL_infantry_equipment_1_short:0 "SMLE No.1"
  NZL_infantry_equipment_2:0 "Hotchkiss обр. 1909"
  NZL_infantry_equipment_2_short:0 "обр. 1909"
@@ -548,7 +548,7 @@
 
  RAJ_infantry_equipment_0:0 "Магазинная винтовка Ли-Метфорд"
  RAJ_infantry_equipment_0_short:0 "MLM"
- RAJ_infantry_equipment_1:0 "Lee-Enfiend No.1 Mk.III"
+ RAJ_infantry_equipment_1:0 "Lee-Enfield No.1 Mk.III"
  RAJ_infantry_equipment_1_short:0 "SMLE No.1"
  RAJ_infantry_equipment_2:0 "Пулемёт Льюиса"
  RAJ_infantry_equipment_2_short:0 "Пулемёт Льюиса"
