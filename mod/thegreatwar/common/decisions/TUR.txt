@@ -197,6 +197,7 @@ foreign_affairs = {
 		}
 
 		ai_will_do = {
+		    factor = 100
 		}
 
 		visible = {
@@ -217,8 +218,9 @@ foreign_affairs = {
 		}
 		
 		cancel_effect = {
-		    add_stability = 0.1
+		    add_stability = 0.05
 			add_political_power = 70
+			set_country_flag = TUR_albanion_revolt_ended_cflg
 		}
 
 		timeout_effect = {
@@ -235,9 +237,10 @@ foreign_affairs = {
 			TUR = {
 			    declare_war_on = {
 					target = ALB
-					type = annex_country
+					type = annex_everything
 				}
 			}
+			set_country_flag = TUR_albanion_revolt_ended_cflg
 		}
 	}
 

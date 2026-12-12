@@ -40,8 +40,14 @@ focus_tree = {
 		icon = GFX_goal_tfv_strengthen_commonwealth_ties
 		prerequisite = {focus = POR_ww1_political}
 		mutually_exclusive = {focus=POR_ww1_political_embrace_revolution}
+		available = {
+		    NOT = {
+			    has_global_flag = kis_portugal_revolution
+			}
+		}
 		completion_reward = {
 			add_political_power=-150
+			custom_effect_tooltip = POR_revolution_will_be_avoided_tt
 			set_global_flag=kis_portugal_revolution_avoided
 		}
 		cost = 10
@@ -51,11 +57,11 @@ focus_tree = {
 	}
 	focus = {
 		id = POR_ww1_political_claim_brazil
-		icon = GFX_focus_por_reclaim_crown_jewel
+		icon = GFX_focus_por_recover_brazil
 		prerequisite = {focus = POR_ww1_political_avoid_revolution}
 		completion_reward = {
 			create_wargoal = {
-				type = puppet_wargoal_focus
+				type = annex_everything
 				target = BRA
 			}
 		}
@@ -65,58 +71,66 @@ focus_tree = {
 		ai_will_do = { factor = 100 }
 	}
 	focus = {
-		id = POR_ww1_centralizedpower
+		id = POR_ww1_reintegrate_brazil #In game name: Create the Portuguese Empire
 		prerequisite = { focus=POR_ww1_political_claim_brazil }
-		icon = GFX_goal_molotov_ribbentrop_pact
-
-		completion_reward = {
-			random_owned_controlled_state = {
-				limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 0
-						include_locked = yes
-					}
-					OR = {
-						is_in_home_area = yes
-						NOT = {
-							owner = {
-								any_owned_state = {
-									free_building_slots = {
-										building = industrial_complex
-										size > 0
-										include_locked = yes
-									}
-									is_in_home_area = yes
-								}
-							}
+		icon = GFX_focus_por_the_kingdom_reunited
+		available = {
+		    OR = {
+			    POR = {
+				    controls_state = 500
+					BRA = {
+					    OR = {
+						    exists = no
+							has_capitulated = yes
 						}
 					}
 				}
-				add_extra_state_shared_building_slots = 1
-				add_building_construction = {
-					type = industrial_complex
-					level = 1
-					instant_build = yes
+			}
+			BRA = {
+				is_subject_of = ROOT
+			}
+		}
+		completion_reward = {
+		    set_cosmetic_tag = POR_portugese_empire
+			add_ideas = POR_portuguese_empire_ns
+		    if = {
+			    limit = {
+				    BRA = {
+					    is_subject_of = POR
+					}
 				}
+			    annex_country = {
+				    target = BRA
+				    transfer_troops = yes
+			    }
 			}
-			add_political_power = 30
-		}
-		complete_tooltip = {
-			add_extra_state_shared_building_slots = 1
-			add_building_construction = {
-				type = industrial_complex
-				level = 1
-				instant_build = yes
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = BRA
+					}
+				}
+				add_core_of = ROOT
 			}
 		}
-
 		cost = 10
 		x = 0
 		y = 3
 		ai_will_do = { factor = 10 }
 	}
-
+    focus = {
+		id = POR_ww1_democracy
+		icon = GFX_goal_support_democracy
+		prerequisite = {focus = POR_ww1_political_embrace_revolution}
+		mutually_exclusive = {focus=POR_ww1_communism}
+		completion_reward = {
+			add_political_power=50
+		}
+		cost = 10
+		x = 2
+		y = 2
+		ai_will_do = { factor = 100 }
+	}
 	focus = {
 		id = POR_ww1_freespeech
 		prerequisite = { focus=POR_ww1_democracy }
@@ -140,13 +154,22 @@ focus_tree = {
 
 	focus = {
 		id = POR_ww1_reorganization_act
-		prerequisite = { focus=POR_ww1_centralizedpower focus=POR_ww1_freespeech }
+		prerequisite = { focus = POR_ww1_reintegrate_brazil focus = POR_ww1_freespeech }
 		icon = GFX_goal_generic_production2
 		x = 1
 		y = 4
 		cost = 10
 		ai_will_do = { factor = 10 }	
 		completion_reward = {
+		    if = {
+			    limit = {
+				    has_idea = POR_unstable_republic
+				}
+				remove_ideas = POR_unstable_republic
+			}
+			else = {
+			    remove_ideas = POR_unstable_monarchy
+			}
 			random_owned_controlled_state = {
 				limit = {
 					free_building_slots = {
@@ -201,7 +224,7 @@ focus_tree = {
 		x = 0
 		y = 5
 		mutually_exclusive = { focus=POR_ww1_full_rearmament }
-		ai_will_do = { factor = 10 }
+		ai_will_do = { factor = 0 }
 	}
 
 	focus = {
@@ -224,6 +247,9 @@ focus_tree = {
 		id = POR_ww1_political_embrace_revolution
 		icon = GFX_goal_generic_intelligence_exchange
 		prerequisite = {focus = POR_ww1_political}
+		available = {
+			has_global_flag = kis_portugal_revolution
+		}
 		mutually_exclusive = {focus=POR_ww1_political_avoid_revolution}
 		completion_reward = {
 			add_political_power=50
@@ -288,10 +314,9 @@ focus_tree = {
 	focus = {
 		id = POR_ww1_political_commissars
 		prerequisite = { focus=POR_ww1_indoctrination_focus }
-		icon = GFX_goal_generic_forceful_treaty
+		icon = GFX_focus_generic_soviet_politics
 		completion_reward = {
-			add_ideas=political_commissars_focus
-			if={
+		    if={
 				limit={
 					has_government=fascism
 				}
@@ -309,7 +334,8 @@ focus_tree = {
 					popularity=0.2
 				}
 			}
-			add_political_power=200
+			add_political_power = 200
+			add_ideas = political_commissars_focus
 		}
 		cost = 10
 		x = 4
@@ -319,10 +345,10 @@ focus_tree = {
 	focus = {
 		id = POR_ww1_iberian_union_wargoal
 		prerequisite = { focus=POR_ww1_political_commissars }
-		icon = GFX_goal_generic_forceful_treaty
+		icon = GFX_focus_focus_fra_intervention_spain
 		completion_reward = {
 			create_wargoal = {
-				type = puppet_wargoal_focus
+				type = annex_everything
 				target = SPR
 			}
 		}
@@ -336,14 +362,34 @@ focus_tree = {
 		prerequisite = { focus=POR_ww1_iberian_union_wargoal }
 		icon = GFX_focus_por_workers_of_iberia
 		available = {
+		    OR = {
+			    POR = {
+				    controls_state = 41
+					SPR = {
+					    OR = {
+						    exists = no
+							has_capitulated = yes
+						}
+					}
+				}
+			}
 			SPR = {
 				is_subject_of = ROOT
 			}
 		}
 		completion_reward = {
-			annex_country = {
-				target = SPR
-				transfer_troops = yes
+		    set_cosmetic_tag = POR_iberian_union
+			remove_ideas = POR_unstable_republic
+		    if = {
+			    limit = {
+				    SPR = {
+					    is_subject_of = POR
+					}
+				}
+			    annex_country = {
+				    target = SPR
+				    transfer_troops = yes
+			    }
 			}
 			every_state = {
 				limit = {
@@ -360,19 +406,6 @@ focus_tree = {
 		x = 4
 		y = 7
 		ai_will_do = { factor = 10 }
-	}
-	focus = {
-		id = POR_ww1_democracy
-		icon = GFX_goal_support_democracy
-		prerequisite = {focus = POR_ww1_political_embrace_revolution}
-		mutually_exclusive = {focus=POR_ww1_communism}
-		completion_reward = {
-			add_political_power=50
-		}
-		cost = 10
-		x = 2
-		y = 2
-		ai_will_do = { factor = 100 }
 	}
 
 }

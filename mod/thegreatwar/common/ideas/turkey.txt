@@ -668,7 +668,7 @@ ideas = {
 		
 		TUR_german_training_ns = {
 
-			picture = prc_low_popular_support3
+			picture = GFX_idea_German_staff_ww1
 
 			allowed = {
 				always = no
@@ -689,7 +689,7 @@ ideas = {
 		
 		TUR_french_training_ns = {
 
-			picture = prc_low_popular_support3
+			picture = MEX_politicised_army_2
 
 			allowed = {
 				always = no
@@ -709,7 +709,7 @@ ideas = {
 		
 		TUR_centralized_conscription_ns = {
 
-			picture = prc_low_popular_support3
+			picture = generic_manpower_bonus
 
 			allowed = {
 				always = no
@@ -728,7 +728,7 @@ ideas = {
 		
 		TUR_improved_supply_chains_ns = {
 
-			picture = prc_low_popular_support3
+			picture = generic_supply_depot
 
 			allowed = {
 				always = no
@@ -748,7 +748,7 @@ ideas = {
 		
 		TUR_german_zeppelins_ns = {
 
-			picture = prc_low_popular_support3
+			picture = strategic_bombing_focus
 
 			allowed = {
 				always = no
@@ -767,7 +767,7 @@ ideas = {
 		
 		TUR_ottoman_zeppelins_ns = {
 
-			picture = prc_low_popular_support3
+			picture = strategic_bombing_focus
 
 			allowed = {
 				always = no
@@ -786,7 +786,7 @@ ideas = {
 		
 		TUR_ottoman_hegemony_in_the_mediterrean_ns = {
 
-			picture = prc_low_popular_support3
+			picture = generic_sea_focused_navy
 
 			allowed = {
 				always = no

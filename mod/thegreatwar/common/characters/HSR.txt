@@ -72,7 +72,7 @@ characters = {
 		}
 		advisor = {
 			slot = army_chief
-			idea_token = HSR_aurel_stromfeld_army_chief
+			idea_token = HSR_aurel_stromfeld
 			allowed = {
 				original_tag = HSR
 			}
@@ -85,23 +85,23 @@ characters = {
 			}
 		}
 	}
-	HSR_jeno_landler = {
-	name = HSR_jeno_landler
-	portraits = {
-		army = {
-			large = "gfx/hoi4tgw_portraits/HSR/generals/HSR_jeno_landler.dds"
-			small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_jeno_landler_small.dds"
+		HSR_jeno_landler = {
+		name = HSR_jeno_landler
+		portraits = {
+			army = {
+				large = "gfx/hoi4tgw_portraits/HSR/generals/HSR_jeno_landler.dds"
+				small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_jeno_landler_small.dds"
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected offensive_doctrine }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
 		}
 	}
-	corps_commander = {
-		traits = { politically_connected offensive_doctrine }
-		skill = 3
-		attack_skill = 2
-		defense_skill = 1
-		planning_skill = 2
-		logistics_skill = 2
-	}
-}
 	HSR_jozsef_cserny = {
 		name = HSR_jozsef_cserny
 		portraits = {
@@ -111,7 +111,7 @@ characters = {
 			}
 		}
 		corps_commander = {
-			traits = {brave_soldier}
+			traits = { brave }
 			skill = 2
 			attack_skill = 2
 			defense_skill = 1
@@ -129,11 +129,16 @@ characters = {
 		advisor = {
 			slot = political_advisor
 			idea_token = HSR_tibor_szamuely
+			allowed = {
+				original_tag = HSR
+			}
 			traits = {
 				prince_of_terror
 			}
-			cost = 100
-			can_be_fired = no
+			cost = 150
+			ai_will_do = {
+				factor = 1
+			}
 		}
 	}
 	HSR_ferenc_szombathelyi = {
@@ -152,7 +157,7 @@ characters = {
 			logistics_skill = 2
 		}
 	}
-			HSR_sandor_garbai = {
+	HSR_sandor_garbai = {
 		name = HSR_sandor_garbai
 		portraits = {
 			civilian = {
@@ -165,12 +170,16 @@ characters = {
 			allowed = {
 				original_tag = HSR
 			}
-			traits = {silent_workhorse}
-			cost = 50
-			can_be_fired = yes
+			traits = {
+				silent_workhorse
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 1
+			}
 		}
 	}
-		HSR_bela_vago = {
+	HSR_bela_vago = {
 		name = HSR_bela_vago
 		portraits = {
 			army = {
@@ -186,7 +195,7 @@ characters = {
 			logistics_skill = 2
 		}
 	}
-		HSR_henrik_werth = {
+	HSR_henrik_werth = {
 		name = HSR_henrik_werth
 		portraits = {
 			army = {
@@ -195,7 +204,7 @@ characters = {
 			}
 		}
 		corps_commander = {
-			traits = {organizer}
+			traits = { organizer }
 			skill = 3
 			attack_skill = 2
 			defense_skill = 3
@@ -203,7 +212,7 @@ characters = {
 			logistics_skill = 2
 		}
 	}
-		HSR_dezso_bokanyi = {
+	HSR_dezso_bokanyi = {
 		name = HSR_dezso_bokanyi
 		portraits = {
 			civilian = {
@@ -213,13 +222,20 @@ characters = {
 		advisor = {
 			slot = political_advisor
 			idea_token = HSR_dezso_bokanyi
-			traits = { popular_figurehead }
-			cost = 125
-			can_be_fired = yes
+			allowed = {
+				original_tag = HSR
+			}
+			traits = {
+				popular_figurehead
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 1
+			}
 		}
 	}
 
-		HSR_matyas_rakosi = {
+	HSR_matyas_rakosi = {
 		name = HSR_matyas_rakosi
 		portraits = {
 			civilian = {
@@ -229,12 +245,19 @@ characters = {
 		advisor = {
 			slot = political_advisor
 			idea_token = HSR_matyas_rakosi
-			traits = { ideological_crusader }
-			cost = 100
-			can_be_fired = yes
+			allowed = {
+				original_tag = HSR
+			}
+			traits = {
+				ideological_crusader
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 1
+			}
 		}
 	}
-		HSR_bela_szanto = {
+	HSR_bela_szanto = {
 		name = HSR_bela_szanto
 		portraits = {
 			civilian = {
@@ -244,12 +267,19 @@ characters = {
 		advisor = {
 			slot = political_advisor
 			idea_token = HSR_bela_szanto
-			traits = { armaments_organizer }
-			cost = 100
-			can_be_fired = yes
+			allowed = {
+				original_tag = HSR
+			}
+			traits = {
+				armaments_organizer
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 1
+			}
 		}
 	}
-		HSR_jeno_varga = {
+	HSR_jeno_varga = {
 		name = HSR_jeno_varga
 		portraits = {
 			civilian = {
@@ -259,9 +289,16 @@ characters = {
 		advisor = {
 			slot = political_advisor
 			idea_token = HSR_jeno_varga
-			traits = { economist }
-			cost = 100
-			can_be_fired = yes
+			allowed = {
+				original_tag = HSR
+			}
+			traits = {
+				economist
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 1
+			}
 		}
 	}
 }

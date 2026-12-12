@@ -1,6 +1,8 @@
 austro_hungarian_homeland_defense = {
-	enable = {
+	allowed = {
 		original_tag = AUH
+	}
+	enable = {
 		OR = {
 			owns_state = 4
 			owns_state = 152

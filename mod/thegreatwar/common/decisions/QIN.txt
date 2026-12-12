@@ -79,10 +79,6 @@ foreign_affairs = {
 		timeout_effect = {
 			country_event = ww1_xinhai.2
 			remove_ideas = QIN_revolutionary_woes
-			add_timed_idea = {
-				idea = QIN_aftermath_of_xinhai
-				days = 720
-			}
 			hidden_effect = {
 				load_oob = "QIN_Civil_War"
 				set_global_flag = kis_xinhai_revolution
@@ -108,7 +104,24 @@ foreign_affairs = {
 						autonomy_state = autonomy_dominion
 					}
 				}
+				1063 = {
+				    teleport_armies = {
+				    	limit = {
+				    		original_tag = QIN
+				    	}
+				    	to_state = 608
+				    }
+			    }
+		        620 = {
+			    	teleport_armies = {
+			    		limit = {
+			    			original_tag = QIN
+			    		}
+			    		to_state = 608
+			    	}
+			    }
 				CHI = {
+					transfer_state = 1063
 					transfer_state = 620
 
 					declare_war_on = {
