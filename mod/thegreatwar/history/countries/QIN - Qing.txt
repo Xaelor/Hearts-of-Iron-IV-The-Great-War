@@ -68,6 +68,7 @@ add_ideas = {
 	QIN_massive_debt_burden_2
 	QIN_new_policies_1
 	QIN_low_literacy_rate
+	QIN_collapsing_army
 
 	free_trade
 }

@@ -668,7 +668,7 @@ ideas = {
 		
 		TUR_german_training_ns = {
 
-			picture = GFX_idea_German_staff_ww1
+			picture = German_staff_ww1
 
 			allowed = {
 				always = no

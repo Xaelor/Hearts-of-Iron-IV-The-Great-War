@@ -12,11 +12,17 @@ italoturkish_war = {
 		has_global_flag = ITA_Lib_War_End
 	}
 
+    ai_strategy = {
+        type = invade
+        id = TUR
+        value = -100
+    }
 	ai_strategy = {
 		type = area_priority
 		id = africa
 		value = 200
 	}
+	
 }
 
 do_not_get_involved_in_the_balkan_wars = {

@@ -39,6 +39,27 @@ ideas = {
 			}
 
 		}
+		
+		QIN_collapsing_army = {
+
+			picture = chi_army_corruption
+
+			allowed = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				conscription = -0.005
+				army_org_factor = -0.1
+				army_attack_factor = -0.5
+				army_defence_factor = -0.5
+				army_speed_factor = -0.9
+				naval_coordination = -0.15
+			}
+
+		}
 
 		QIN_massive_debt_burden_1 = {
 

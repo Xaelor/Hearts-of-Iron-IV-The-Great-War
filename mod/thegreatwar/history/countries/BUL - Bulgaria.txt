@@ -15,6 +15,7 @@ recruit_character = BUL_ferdinand_i
 recruit_character = BUL_boris_iii
 recruit_character = BUL_aleksandar_malinov
 recruit_character = BUL_ivan_evstratiev_geshov # Also Advisor
+recruit_character = BUL_dimitar_dragiev # Also Advisor
 recruit_character = BUL_aleksandar_stamboliyski
 recruit_character = BUL_dimitar_blagoev
 # GENERALS & ADMIRALS
@@ -119,16 +120,16 @@ set_technology = {
 		ww1_fortification1 = 1
 	}
 	set_politics = {
-		ruling_party = neutrality
-		last_election = "1907.12.22"
-		election_frequency = 48
+		ruling_party = democratic
+		last_election = 1908.5.25
+		election_frequency = 60
 		elections_allowed = yes
 	}
 	set_popularities = {
-		democratic = 5
-		fascism = 14
-		communism = 1
-		neutrality = 80
+		democratic = 87
+		fascism = 2
+		communism = 3
+		neutrality = 8
 	}
 	add_ideas = {
 		limited_conscription
@@ -146,42 +147,37 @@ set_technology = {
 	#-------------------------------------------------------
 	#Army
 	complete_national_focus = BUL_ww1_reorganize_the_bulgarian_army
-	complete_national_focus = BUL_ww1_equipment_effort
-	complete_national_focus = BUL_ww1_artillery_effort_1
+	complete_national_focus = BUL_ww1_militarize_the_nation
+	complete_national_focus = BUL_ww1_focus_on_quantity
 	complete_national_focus = BUL_ww1_doctrine_effort
-	complete_national_focus = BUL_ww1_trenchwarfare
+	complete_national_focus = BUL_ww1_streamline_equipment_production
 	# Air
-	complete_national_focus = BUL_ww1_aviation_effort
-	complete_national_focus = BUL_ww1_aviation_effort_2
+	complete_national_focus = BUL_ww1_expand_the_aviation_squad
+	complete_national_focus = BUL_ww1_train_our_pilots_overseas
+	complete_national_focus = BUL_ww1_build_new_aerodromes
 	# Industry
-	complete_national_focus = BUL_ww1_industrial_effort
-	complete_national_focus = BUL_ww1_infrastructure_effort
-	complete_national_focus = BUL_ww1_airfield_expansion_1
-	complete_national_focus = BUL_ww1_construction_effort
-	complete_national_focus = BUL_ww1_production_effort
-	complete_national_focus = BUL_ww1_dockyard_effort_1
+	complete_national_focus = BUL_ww1_develop_the_country
+	complete_national_focus = BUL_ww1_expand_our_railway_network
+	complete_national_focus = BUL_ww1_establish_the_markovo_industrial_park
+	complete_national_focus = BUL_ww1_build_new_textile_mills
 	# Naval
-	complete_national_focus = BUL_ww1_naval_effort
-	complete_national_focus = BUL_ww1_newnavalcanons_1
+	complete_national_focus = BUL_ww1_start_naval_armament
+	complete_national_focus = BUL_ww1_naval_wargames
+	complete_national_focus = BUL_ww1_reinforce_ports
 	#Political
-	complete_national_focus = BUL_ww1_political_effort
-	complete_national_focus = BUL_ww1_Reconciliation
-	complete_national_focus = BUL_ww1_LimitDemocracy
-	complete_national_focus = BUL_ww1_reorganization_act
+	unlock_national_focus = BUL_ww1_crack_down_on_corruption
+	complete_national_focus = BUL_ww1_reform_the_national_bank
+	complete_national_focus = BUL_ww1_fifth_grand_national_assembly_amendment
+	unlock_national_focus = BUL_ww1_the_geshov_government
+	complete_national_focus = BUL_ww1_grant_tsar_diplomatic_powers
+	complete_national_focus = BUL_ww1_judicial_reforms
 	#Diplomatic
-	complete_national_focus = BUL_ww1_diplomatic_effort
 	complete_national_focus = BLL_balkan_politics
 	complete_national_focus = BLL_anti_ottoman_policy
-	unlock_national_focus = BUL_ww1_balkan_war_propaganda
 	unlock_national_focus = BUL_second_balkan
-	complete_national_focus = BUL_ww1_assert_position_west
-	complete_national_focus = BUL_ww1_pro_ger
-	complete_national_focus = BUL_ww1_pro_auh
-	complete_national_focus = BUL_ww1_equip_ger
-	complete_national_focus = BUL_ww1_assert_position_east
-	complete_national_focus = BUL_ww1_develop_the_country
-	complete_national_focus = BUL_ww1_bulgaria_first
-	complete_national_focus = BUL_ww1_reinforce_ottoman_border
+	unlock_national_focus = BUL_second_balkan_defeat
+	complete_national_focus = BUL_revanchist_policy
+	complete_national_focus = BUL_ww1_improve_relations_with_germany
 	#-------------------------------------------------------
 	set_technology = {
 		# Infantry
@@ -245,21 +241,22 @@ set_technology = {
 		ww1_fortification2 = 1
 	}
 	set_politics = {
-		ruling_party = neutrality
-		last_election = "1913.12.31"
+		ruling_party = democratic
+		last_election = 1913.11.24
 		election_frequency = 48
 		elections_allowed = yes
 	}
 	set_popularities = {
-		democratic = 5
-		fascism = 14
-		communism = 1
-		neutrality = 80
+		democratic = 77
+		fascism = 3
+		communism = 12
+		neutrality = 8
 	}
 	add_ideas = {
 		limited_conscription
 		partial_economic_mobilisation
 	}
+	promote_character = BUL_ivan_evstratiev_geshov
 	set_global_flag = second_balkan_war
 }
 
@@ -269,9 +266,23 @@ set_technology = {
 	#-------------------------------------------------------
 	#							NF
 	#-------------------------------------------------------
-	complete_national_focus = BUL_ww1_ready_country
-	unlock_national_focus = BUL_ww1_EmbargoFrance
-	unlock_national_focus = BUL_ww1_EmbargoRussia
+	#Army
+	complete_national_focus = BUL_ww1_prussia_of_the_balkans
+	# Air
+	complete_national_focus = BUL_ww1_develop_zeppelin_blueprints
+	complete_national_focus = BUL_ww1_air_innovation
+	# Industry
+	complete_national_focus = BUL_ww1_help_the_farmers
+	complete_national_focus = BUL_ww1_stabilize_the_lev
+	complete_national_focus = BUL_ww1_promote_agrarian_credit_unions
+	# Naval
+	unlock_national_focus = BUL_ww1_destroyer_fleet
+	unlock_national_focus = BUL_ww1_varna_security
+	#Political
+	complete_national_focus = BUL_ww1_establish_the_home_guard
+	unlock_national_focus = BUL_ww1_fund_higher_education
+	complete_national_focus = BUL_ww1_make_bulgaria_healthy
+	#Diplomatic
 	unlock_national_focus = BUL_ww1_join_the_central_powers
 	#-------------------------------------------------------
 }
