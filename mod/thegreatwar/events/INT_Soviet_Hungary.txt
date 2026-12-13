@@ -378,6 +378,10 @@ country_event = {
 		}
 
 	}
+	option = {
+		name = int_communist_hungary.15.b
+		add_political_power = 10
+	}
 }
 
 
