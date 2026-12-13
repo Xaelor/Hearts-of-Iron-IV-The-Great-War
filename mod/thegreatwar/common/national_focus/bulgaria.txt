@@ -355,7 +355,7 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			promote_character = BUL_ivan_evstratiev_geshov
+			promote_character = BUL_dimitar_dragiev
 		}
 
 		ai_will_do = {
@@ -394,6 +394,59 @@ focus_tree = {
 
 		search_filters = {
 			FOCUS_FILTER_STABILITY FOCUS_FILTER_POLITICAL
+		}
+	}
+	focus = {
+		id = BUL_ww1_increase_municipal_autonomy
+		icon = GFX_goal_generic_land_reform
+		cost = 10
+
+		prerequisite = {
+			focus = BUL_ww1_cut_the_red_tape
+		}
+
+		x = 0
+		y = 1
+		relative_position_id = BUL_ww1_cut_the_red_tape
+
+		completion_reward = {
+			add_ideas = BUL_ww1_increased_municipal_autonomy_ns
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+
+		search_filters = {
+			FOCUS_FILTER_POLITICAL FOCUS_FILTER_INDUSTRY
+		}
+	}
+	focus = {
+		id = BUL_ww1_break_the_political_machines
+		icon = GFX_goal_ideology_national_populist
+		cost = 10
+
+		prerequisite = {
+			focus = BUL_ww1_increase_municipal_autonomy
+		}
+
+		x = 0
+		y = 1
+		relative_position_id = BUL_ww1_increase_municipal_autonomy
+
+		completion_reward = {
+			add_timed_idea = {
+				idea = BUL_ww1_breaking_the_political_machines_ns
+				days = 100
+			}
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+
+		search_filters = {
+			FOCUS_FILTER_POLITICAL FOCUS_FILTER_INDUSTRY
 		}
 	}
 	focus = {
@@ -464,7 +517,9 @@ focus_tree = {
 			leave_faction = yes
 		}
 
-		ai_will_do = { factor = 0 }
+		ai_will_do = {
+			base = 1
+		}
 		cost = 5
 		x = 19
 		y = 0
@@ -500,7 +555,9 @@ focus_tree = {
 			add_war_support = -0.05
 		}
 
-		ai_will_do = { factor = 20 }
+		ai_will_do = {
+			base = 20
+		}
 		cost = 10
 		x = 0
 		y = 2
@@ -1804,7 +1861,7 @@ focus_tree = {
 		completion_reward = {
 			air_experience = 50
 			add_tech_bonus = {
-				name = ww1_air_innovation_bonus
+				name = air_bonus
 				bonus = 1.0
 				uses = 1
 				category = air_equipment
@@ -1834,7 +1891,7 @@ focus_tree = {
 		completion_reward = {
 			navy_experience = 50
 			add_doctrine_cost_reduction = {
-				name = nav_doc_bonus
+				name = naval_doc_bonus
 				cost_reduction = 0.3
 				uses = 1
 				category = naval_doctrine
