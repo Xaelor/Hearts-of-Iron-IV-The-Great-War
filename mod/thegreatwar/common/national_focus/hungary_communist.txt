@@ -621,15 +621,36 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			white_peace = ROM
+			custom_effect_tooltip = HSR_seek_peace_on_our_terms_effect_tt
+			hidden_effect = {
+				white_peace = ROM
+				white_peace = YUG
+				white_peace = CZE
 
-			annex_country = {
-				target = HUN
-				transfer_troops = no
-			}
+				annex_country = {
+					target = HUN
+					transfer_troops = no
+				}
 
-			76 = {
-				transfer_state_to = HSR
+				every_core_state = {
+					limit = {
+						is_controlled_by = ROOT
+					}
+					transfer_state_to = ROOT
+				}
+				if = {
+					limit = {
+						has_subject = SLO
+					}
+					SLO = {
+						every_core_state = {
+							limit = {
+								is_controlled_by = ROOT
+							}
+							transfer_state_to = PREV
+						}
+					}
+				}
 			}
 		}
 	}
