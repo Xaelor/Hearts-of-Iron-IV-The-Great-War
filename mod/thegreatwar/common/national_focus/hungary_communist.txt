@@ -12,27 +12,12 @@ focus_tree = {
 	### POLITICS ###
 
 	focus = {
-		id = HSR_holy_politics
-		icon = GFX_goal_generic_secret_weapon
-		x = 3
-		y = 0
-		cost = 4
-
-		completion_reward = {
-			add_political_power = 100
-		}
-	}
-	focus = {
 		id = HSR_social_democracy
 		icon = GFX_focus_generic_social_democracy
-		relative_position_id = HSR_holy_politics
-		x = -2
-		y = 1
+		x = 1
+		y = 0
 		cost = 5
 
-		prerequisite = {
-			focus = HSR_holy_politics
-		}
 		mutually_exclusive = {
 			focus = HSR_politic_maintain_curse
 		}
@@ -184,14 +169,11 @@ focus_tree = {
 	focus = {
 		id = HSR_politic_maintain_curse
 		icon = GFX_goal_support_communism
-		relative_position_id = HSR_holy_politics
-		x = 2
-		y = 1
+		relative_position_id = HSR_social_democracy
+		x = 4
+		y = 0
 		cost = 5
 
-		prerequisite = {
-			focus = HSR_holy_politics
-		}
 		mutually_exclusive = {
 			focus = HSR_social_democracy
 		}
@@ -249,9 +231,9 @@ focus_tree = {
 	focus = {
 		id = HSR_end_democratic_compromise
 		icon = GFX_focus_generic_strike_at_democracy2
-		relative_position_id = HSR_holy_politics
-		x = 2
-		y = 3
+		relative_position_id = HSR_workers_councils
+		x = 0
+		y = 1
 		cost = 5
 
 		prerequisite = {
@@ -298,9 +280,9 @@ focus_tree = {
 	focus = {
 		id = HSR_restore_public_view
 		icon = GFX_focus_GER_the_peoples_victory
-		relative_position_id = HSR_holy_politics
-		x = 0 
-		y = 5
+		relative_position_id = HSR_freepress
+		x = 2
+		y = 1
 		cost = 10
 		prerequisite = {
 			focus = HSR_freepress
@@ -1106,7 +1088,7 @@ focus_tree = {
 	focus = {
 		id = HSR_economic_stuff1
 		icon = GFX_goal_generic_production2
-		x = 26
+		x = 24
 		y = 0
 		cost = 7.2
 
@@ -1133,7 +1115,7 @@ focus_tree = {
 		id = HSR_maintain_curse
 		icon = GFX_focus_generic_communist
 		relative_position_id = HSR_economic_stuff1
-		x = -5
+		x = -3
 		y = 1
 		cost = 10
 
@@ -1262,71 +1244,10 @@ focus_tree = {
 	}
 
 	focus = {
-		id = HSR_Open_new_routes_to_AUS
-		icon = GFX_focus_generic_befriend_austria
-		relative_position_id = HSR_economic_stuff1
-		x = 1
-		y = 1
-		cost = 5
-
-		prerequisite = {
-			focus = HSR_economic_stuff1
-		}
-		bypass = {
-			has_completed_focus = HSR_backup
-		}
-		completion_reward = {
-			remove_ideas = HSR_economic_blockade_1
-			add_ideas = HSR_economic_blockade_2
-			add_political_power = -50
-		}
-	}
-
-	focus = {
-		id = HSR_invest_in_soc_construction
-		icon = GFX_SOV_rebuild_the_nation_ccp_2d_sov_compatibility
-		relative_position_id = HSR_economic_stuff1
-		x = 1
-		y = 2
-		cost = 5
-
-		prerequisite = {
-			focus = HSR_Open_new_routes_to_AUS
-		}
-		bypass = {
-			has_completed_focus = HSR_backup
-		}
-		completion_reward = {
-			remove_ideas = HSR_economic_blockade_2
-			add_ideas = HSR_economic_blockade_3
-			add_political_power = -50
-		}
-	}
-
-	focus = {
-		id = HSR_negotiate_YUG
-		icon = GFX_focus_invite_yugoslavia
-		relative_position_id = HSR_economic_stuff1
-		x = 1
-		y = 3
-		cost = 5
-
-		prerequisite = {
-			focus = HSR_invest_in_soc_construction
-		}
-		bypass = {
-			has_completed_focus = HSR_backup
-		}
-		completion_reward = {
-			country_event = int_communist_hungary.2
-		}
-	}
-
-	focus = {
 		id = HSR_abolish_nationalisation
 		icon = GFX_focus_AST_abolition_of_private_property
 		relative_position_id = HSR_economic_stuff1
-		x = -2
+		x = 0
 		y = 1
 		cost = 10
 
@@ -1348,9 +1269,9 @@ focus_tree = {
 	focus = {
 		id = HSR_land_to_Peasants
 		icon = GFX_focus_ARG_women_in_industry
-		relative_position_id = HSR_economic_stuff1
-		x = -3
-		y = 2
+		relative_position_id = HSR_abolish_nationalisation
+		x = -1
+		y = 1
 		cost = 5
 
 		prerequisite = {
@@ -1358,17 +1279,19 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			remove_ideas = HSR_economy_1
-			add_ideas = HSR_economy_2
+			swap_ideas = {
+				remove_idea = HSR_economy_1
+				add_idea = HSR_economy_2
+			}
 		}
 	}
 
 	focus = {
 		id = HSR_motivatetheworkers
 		icon = GFX_focus_HUN_reinstate_the_lenin_boys
-		relative_position_id = HSR_economic_stuff1
-		x = -3
-		y = 3
+		relative_position_id = HSR_land_to_Peasants
+		x = 0
+		y = 1
 		cost = 5
 
 		prerequisite = {
@@ -1377,10 +1300,10 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			remove_ideas = HSR_economy_2
-			add_ideas = HSR_economy_3
-			add_political_power = -100
-			add_war_support = 0.025
+			swap_ideas = {
+				remove_idea = HSR_economy_2
+				add_idea = HSR_economy_3
+			}
 		}
 	}
 
@@ -1395,8 +1318,13 @@ focus_tree = {
 		prerequisite = {
 			focus = HSR_abolish_nationalisation
 		}
+
+		available = {
+			controls_state = 43
+		}
+
 		completion_reward = {
-			155 = {
+			43 = {
 				add_resource = {
 					type = steel
 					amount = 4
@@ -1409,13 +1337,14 @@ focus_tree = {
 			}
 		}
 	}
+
 	focus = {
 		id = HSR_invite_foreign_investors
 		icon = GFX_focus_RAJ_special_economic_zones
 		relative_position_id = HSR_abolish_nationalisation
 		x = 1
 		y = 2
-		cost = 5.4
+		cost = 7.2
 
 		prerequisite = {
 			focus = HSR_revive_czespel
@@ -1423,177 +1352,31 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			973 = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
 					type = infrastructure
-					level = 1
-					instant_build = yes
-				}
-				add_building_construction = {
-					type = industrial_complex
-					level = 1
-					instant_build = yes
-				}
-			}
-			add_stability = 0.05
-		}
-	}
-
-	focus = {
-		id = HSR_first_airport
-		icon = GFX_goal_generic_air_fighter2
-		relative_position_id = HSR_further_invest_poor_regions
-		x = 0
-		y = 1
-		cost = 5.8
-
-		prerequisite = {
-			focus = HSR_further_invest_poor_regions
-		}
-
-		completion_reward = {
-			random_owned_controlled_state = {
-				add_building_construction = {
-					type = air_base
-					level = 1
-					instant_build = yes
-				}
-			}
-			add_stability = 0.035
-		}
-	}
-
-	focus = {
-		id = HSR_industrial_effort_1
-		icon = GFX_focus_generic_modernize_industry
-		relative_position_id = HSR_economic_stuff1
-		x = 5
-		y = 1
-		cost = 7.2
-
-		prerequisite = {
-			focus = HSR_economic_stuff1
-		}
-
-		completion_reward = {
-			add_tech_bonus = {
-				name = industrial_bonus
-				bonus = 0.5
-				uses = 3
-				category = industry
-			}
-
-			974 = {
-				add_building_construction = {
-					type = fuel_silo
-					level = 1
-					instant_build = yes
-				}
-			}
-		}
-	}
-	focus = {
-		id = HSR_research_effort
-		icon = GFX_focus_CZE_military_research_institute
-		relative_position_id = HSR_industrial_effort_1
-		x = 1
-		y = 1
-		cost = 7.2
-
-		prerequisite = {
-			focus = HSR_industrial_effort_1
-		}
-
-		completion_reward = {
-			add_tech_bonus = {
-				name = industrial_bonus
-				bonus = 1
-				uses = 3
-				category = infantry_weapons
-			}
-		}
-	}
-	focus = {
-		id = HSR_research_effort_2
-		icon = GFX_focus_research
-		relative_position_id = HSR_industrial_effort_1
-		x = 2
-		y = 2
-		cost = 7.2
-
-		prerequisite = {
-			focus = HSR_research_effort
-		}
-
-		completion_reward = {
-			add_tech_bonus = {
-				name = industrial_bonus
-				bonus = 0.5
-				uses = 3
-				category = infantry_weapons
-			}
-			add_tech_bonus = {
-				name = industrial_bonus
-				bonus = 0.35
-				uses = 3
-				category = artillery
-			}
-			add_tech_bonus = {
-				name = industrial_bonus
-				bonus = 0.35
-				uses = 3
-				category = engineers_tech
-			}
-		}
-	}
-	focus = {
-		id = HSR_industrial_research_coop
-		icon = GFX_focus_generic_western_pacific_agreement
-		relative_position_id = HSR_industrial_effort_1
-		x = 0
-		y = 2
-		cost = 7.2
-
-		prerequisite = {
-			focus = HSR_industrial_effort_2
-			focus = HSR_research_effort
-
-		}
-
-		completion_reward = {
-			add_tech_bonus = {
-				name = industrial_bonus
-				bonus = 0.35
-				uses = 5
-				category = industry
-			}
-			973 = {
-				add_building_construction = {
-					type = industrial_complex
-					level = 1
-					instant_build = yes
-				}
-			}
-			add_stability = 0.10
-		}
-	}
-	focus = {
-		id = HSR_industrial_effort_3
-		icon = GFX_goal_generic_construct_civ_factory
-		relative_position_id = HSR_industrial_effort_1
-		x = -2
-		y = 2
-		cost = 7.2
-
-		prerequisite = {
-			focus = HSR_industrial_effort_2
-		}
-
-		completion_reward = {
-			add_political_power = 200
-			974 = {
-				add_building_construction = {
-					type = industrial_complex
 					level = 1
 					instant_build = yes
 				}
@@ -1607,7 +1390,7 @@ focus_tree = {
 		relative_position_id = HSR_abolish_nationalisation
 		x = 0
 		y = 3
-		cost = 7.2
+		cost = 5
 
 		prerequisite = {
 			focus = HSR_motivatetheworkers
@@ -1623,54 +1406,121 @@ focus_tree = {
 				uses = 1
 				category = industry
 			}
-
-			974 = {
+			custom_effect_tooltip = generic_skip_one_line_tt
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
 					type = infrastructure
 					level = 1
 					instant_build = yes
 				}
 			}
-			add_stability = 0.05
-			add_political_power = 50
 		}
 	}
+
 	focus = {
-		id = HSR_industrial_effort_2
-		icon = GFX_focus_generic_industral_devlopment_bucket
-		relative_position_id = HSR_industrial_effort_1
-		x = -1
+		id = HSR_first_airport
+		icon = GFX_goal_generic_air_fighter2
+		relative_position_id = HSR_further_invest_poor_regions
+		x = 0
 		y = 1
-		cost = 7.2
+		cost = 5
 
 		prerequisite = {
-			focus = HSR_industrial_effort_1
+			focus = HSR_further_invest_poor_regions
 		}
 
 		completion_reward = {
-			add_tech_bonus = {
-				name = industrial_bonus
-				bonus = 0.25
-				uses = 1
-				category = industry
-			}
-
-			973 = {
+			random_owned_controlled_state = {
+				prioritize = { 43 }
+				limit = {
+					free_building_slots = {
+						building = air_base
+						size > 0
+					}
+				}
 				add_building_construction = {
-					type = industrial_complex
+					type = air_base
 					level = 1
 					instant_build = yes
 				}
 			}
-			add_stability = 0.05
-			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = HSR_Open_new_routes_to_AUS
+		icon = GFX_focus_generic_befriend_austria
+		relative_position_id = HSR_economic_stuff1
+		x = 3
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_economic_stuff1
+		}
+		bypass = {
+			has_completed_focus = HSR_backup
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = HSR_economic_blockade_1
+				add_idea = HSR_economic_blockade_2
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_invest_in_soc_construction
+		icon = GFX_goal_generic_construct_civilian
+		relative_position_id = HSR_Open_new_routes_to_AUS
+		x = 0
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_Open_new_routes_to_AUS
+		}
+		bypass = {
+			has_completed_focus = HSR_backup
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = HSR_economic_blockade_2
+				add_idea = HSR_economic_blockade_3
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_negotiate_YUG
+		icon = GFX_focus_invite_yugoslavia
+		relative_position_id = HSR_invest_in_soc_construction
+		x = 0
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_invest_in_soc_construction
+		}
+		bypass = {
+			has_completed_focus = HSR_backup
+		}
+		completion_reward = {
+			country_event = int_communist_hungary.2
 		}
 	}
 	focus = {
 		id = HSR_mobilization
 		icon = GFX_focus_generic_full_social_mobilization
-		x = 18
-		y = 6
+		x = 32
+		y = 0
 		cost = 5
 		completion_reward = {
 			if = {
@@ -1714,42 +1564,7 @@ focus_tree = {
 			focus = HSR_mobilization
 		}
 		completion_reward = {
-			if = {
-				limit = {
-					has_idea = civilian_economy
-				}
-				swap_ideas = {
-					remove_idea = civilian_economy
-					add_idea = low_economic_mobilisation
-				}
-			}
-			else_if = {
-				limit = {
-					has_idea = low_economic_mobilisation
-				}
-				swap_ideas = {
-					remove_idea = low_economic_mobilisation
-					add_idea = partial_economic_mobilisation
-				}
-			}
-			else_if = {
-				limit = {
-					has_idea = partial_economic_mobilisation
-				}
-				swap_ideas = {
-					remove_idea = partial_economic_mobilisation
-					add_idea = war_economy
-				}
-			}
-			else_if = {
-				limit = {
-					has_idea = war_economy
-				}
-				swap_ideas = {
-					remove_idea = war_economy
-					add_idea = tot_economic_mobilisation
-				}
-			}
+			upgrade_economy_law = yes
 		}
 	}
 	focus = {
@@ -1764,8 +1579,8 @@ focus_tree = {
 			focus = HSR_economic_mobilization
 		}
 		available = {
-	has_idea = HSR_millitary_disaster_4
-	}
+			has_idea = HSR_millitary_disaster_4
+		}
 
 		completion_reward = {
 			add_ideas = {
@@ -1776,363 +1591,363 @@ focus_tree = {
 		}
 	}
 	focus = {
-	id = HSR_maneuver_focus
-	icon = GFX_focus_generic_motor_cycle
-	relative_position_id = HSR_reorganize_army
-	x = 4
-	y = 1
-	cost = 5
+		id = HSR_maneuver_focus
+		icon = GFX_focus_generic_motor_cycle
+		relative_position_id = HSR_reorganize_army
+		x = 2
+		y = 1
+		cost = 5
 
-	prerequisite = {
-		focus = HSR_reorganize_army
+		prerequisite = {
+			focus = HSR_reorganize_army
+		}
+		mutually_exclusive = {
+			focus = HSR_quality_focus_1
+			focus = HSR_quantity_focus_1
+		}
+		completion_reward = {
+			add_political_power = 100
+			add_tech_bonus = {
+				name = HSR_truck_production_bonus
+				bonus = 2
+				uses = 1
+				category = motorized_equipment
+			}
+		}
 	}
-	mutually_exclusive = {
-		focus = HSR_quality_focus_1
-		focus = HSR_quantity_focus_1
+
+	focus = {
+		id = HSR_maneuver_focus_2
+		icon = GFX_focus_generic_truck
+		relative_position_id = HSR_maneuver_focus
+		x = 0
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_maneuver_focus
+		}
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+			name = HSR_motorised_doctrine_bonus
+			cost_reduction = 0.5
+			uses = 1
+			category = land_doctrine
+			}
+			swap_ideas = {
+				remove_idea = HSR_reorganized_army_1
+				add_idea = HSR_reorganized_army_2_maneuver
+			}
+			army_experience = 15
+		}
 	}
-	completion_reward = {
+	focus = {
+		id = HSR_maneuver_focus_3
+		icon = GFX_focus_FIN_motti_tactics 
+		relative_position_id = HSR_maneuver_focus
+		x = 0
+		y = 2
+		cost = 7
+
+		prerequisite = {
+			focus = HSR_maneuver_focus_2
+		}
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = HSR_reorganized_army_2_maneuver
+				add_idea = HSR_reorganized_army_3_maneuver
+			}
+			army_experience = 25
+		}
+	}
+	focus = {
+		id = HSR_maneuver_focus_4
+		icon = GFX_focus_ARG_march_to_la_casa_rosada
+		relative_position_id = HSR_maneuver_focus
+		x = 0
+		y = 3
+		cost = 8
+
+		prerequisite = {
+			focus = HSR_maneuver_focus_3
+		}
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = HSR_reorganized_army_3_maneuver
+				add_idea = HSR_reorganized_army_4_maneuver
+			}
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = HSR_maneuver_focus_5
+		icon = GFX_focus_generic_horse_studs
+		relative_position_id = HSR_maneuver_focus
+		x = 0
+		y = 4
+		cost = 7.2
+
+		prerequisite = {
+			focus = HSR_maneuver_focus_4
+		}
+
+		completion_reward = {
+			army_experience = 25
+
+			create_unit = {
+				division = "name = \"Experienced Cavalry Division\" division_template = \"Cavalry Division\" start_experience_factor = 0.6 start_equipment_factor = 1"
+				owner = ROOT
+				location = 9660
+			}
+		}
+	}
+	focus = {
+		id = HSR_quality_focus_1
+		icon = GFX_focus_AUS_raid_military_storages
+		relative_position_id = HSR_reorganize_army
+		x = 0
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_reorganize_army
+		}
+		mutually_exclusive = {
+			focus = HSR_maneuver_focus
+			focus = HSR_quantity_focus_1
+		}
+
+		completion_reward = {
 		add_political_power = 100
 		add_tech_bonus = {
-			name = HSR_truck_production_bonus
-			bonus = 2
-			uses = 1
-			category = motorized_equipment
-		}
-	}
-}
-
-focus = {
-	id = HSR_maneuver_focus_2
-	icon = GFX_focus_generic_truck
-	relative_position_id = HSR_maneuver_focus
-	x = 0
-	y = 1
-	cost = 5
-
-	prerequisite = {
-		focus = HSR_maneuver_focus
-	}
-
-	completion_reward = {
-		add_doctrine_cost_reduction = {
-		name = HSR_motorised_doctrine_bonus
-		cost_reduction = 0.5
-		uses = 1
-		category = land_doctrine
-		}
-		swap_ideas = {
-			remove_idea = HSR_reorganized_army_1
-			add_idea = HSR_reorganized_army_2_maneuver
-		}
-		army_experience = 15
-	}
-}
-focus = {
-	id = HSR_maneuver_focus_3
-	icon = GFX_focus_FIN_motti_tactics 
-	relative_position_id = HSR_maneuver_focus
-	x = 0
-	y = 2
-	cost = 7
-
-	prerequisite = {
-		focus = HSR_maneuver_focus_2
-	}
-
-	completion_reward = {
-		swap_ideas = {
-			remove_idea = HSR_reorganized_army_2_maneuver
-			add_idea = HSR_reorganized_army_3_maneuver
-		}
-		army_experience = 25
-	}
-}
-focus = {
-	id = HSR_maneuver_focus_4
-	icon = GFX_focus_ARG_march_to_la_casa_rosada
-	relative_position_id = HSR_maneuver_focus
-	x = 0
-	y = 3
-	cost = 8
-
-	prerequisite = {
-		focus = HSR_maneuver_focus_3
-	}
-
-	completion_reward = {
-		swap_ideas = {
-			remove_idea = HSR_reorganized_army_3_maneuver
-			add_idea = HSR_reorganized_army_4_maneuver
-		}
-		army_experience = 25
-	}
-}
-
-focus = {
-	id = HSR_maneuver_focus_5
-	icon = GFX_focus_generic_horse_studs
-	relative_position_id = HSR_maneuver_focus
-	x = 0
-	y = 4
-	cost = 7.2
-
-	prerequisite = {
-		focus = HSR_maneuver_focus_4
-	}
-
-	completion_reward = {
-		army_experience = 25
-
-		create_unit = {
-			division = "name = \"Experienced Cavalry Division\" division_template = \"Cavalry Division\" start_experience_factor = 0.6 start_equipment_factor = 1"
-			owner = ROOT
-			location = 9660
-		}
-	}
-}
-focus = {
-	id = HSR_quality_focus_1
-	icon = GFX_focus_AUS_raid_military_storages
-	relative_position_id = HSR_reorganize_army
-	x = 0
-	y = 1
-	cost = 5
-
-	prerequisite = {
-		focus = HSR_reorganize_army
-	}
-	mutually_exclusive = {
-		focus = HSR_maneuver_focus
-		focus = HSR_quantity_focus_1
-	}
-
-	completion_reward = {
-	add_political_power = 100
-	add_tech_bonus = {
-		name = HSR_infantry_artillery_bonus
-		bonus = 0.5
-		uses = 2
-		category = infantry_weapons
-		category = artillery
-	}
-	add_war_support = 0.05
-}
-
-}
-focus = {
-	id = HSR_quality_focus_2 #learnfromthepast
-	icon = GFX_focus_proclaim_the_restauration_of_Austria_Hungary
-	relative_position_id = HSR_reorganize_army
-	x = 0
-	y = 2
-	cost = 7.2.8
-
-	prerequisite = {
-		focus = HSR_quality_focus_1
-	}
-
-	completion_reward = {
-	add_political_power = 250
-	add_tech_bonus = {
-		name = HSR_infantry_artillery_bonus
-		bonus = 0.10
-		uses = 10
-		category = infantry_weapons
-		category = artillery
-	}
-	army_experience = 25
-	add_war_support = 0.05
-	add_stability = 0.05
-	add_popularity = {
-				ideology = neutrality
-				popularity = 0.05
-	}
-	swap_ideas = {
-		remove_idea = HSR_reorganized_army_1
-		add_idea = HSR_reorganized_army_1_quality
-	}
-	
-
-}
-
-}
-focus = {
-	id = HSR_quality_focus_3 #buynewbullets
-	icon = GFX_focus_PRC_equipment_from_copper_coins
-	relative_position_id = HSR_reorganize_army
-	x = 0
-	y = 3
-	cost = 5
-
-	prerequisite = {
-		focus = HSR_quality_focus_2
-	}
-
-	completion_reward = {
-	add_political_power = 50
-	army_experience = 25
-	swap_ideas = {
-		remove_idea = HSR_reorganized_army_1_quality
-		add_idea = HSR_reorganized_army_2_quality
-	}
-	
-
-}
-
-}
-focus = {
-	id = HSR_quality_focus_4 #homeproduction
-	icon = GFX_focus_SWE_lynx_armored_car
-	relative_position_id = HSR_reorganize_army
-	x = 0
-	y = 4
-	cost = 5
-
-	prerequisite = {
-		focus = HSR_quality_focus_3
-	}
-
-	completion_reward = {
-		army_experience = 35
-	add_political_power = 50
-	swap_ideas = {
-		remove_idea = HSR_reorganized_army_2_quality
-		add_idea = HSR_reorganized_army_3_quality
-	}
-	
-
-}
-
-}
-focus = {
-	id = HSR_quality_focus_5
-	icon = GFX_focus_generic_combined_arms
-	relative_position_id = HSR_quality_focus_1
-	x = 0
-	y = 4
-	cost = 7.2
-
-	prerequisite = {
-		focus = HSR_quality_focus_4
-	}
-
-	completion_reward = {
-		create_unit = {
-			division = "name = \"Experienced Infantry Division\" division_template = \"Infantry Division\" start_experience_factor = 0.6 start_equipment_factor = 1"
-			owner = ROOT
-			location = 9660
-		}
-		army_experience = 10
-	}
-}
-focus = {
-	id = HSR_quantity_focus_1
-	icon = GFX_focus_SOV_mobilization_plan
-	relative_position_id = HSR_reorganize_army
-	x = -4
-	y = 1
-	cost = 5
-
-	prerequisite = {
-		focus = HSR_reorganize_army
-	}
-	mutually_exclusive = {
-		focus = HSR_quality_focus_1
-		focus = HSR_maneuver_focus
-	}
-
-	completion_reward = {
-		army_experience = 10
-		add_war_support = -0.05
-		add_tech_bonus = {
-			name = HSR_infantry_support_bonus
+			name = HSR_infantry_artillery_bonus
 			bonus = 0.5
-			uses = 4
+			uses = 2
 			category = infantry_weapons
-			category = support_tech
+			category = artillery
 		}
-	}
-}
-
-focus = {
-	id = HSR_quantity_focus_2
-	icon = GFX_goal_generic_small_arms
-	relative_position_id = HSR_quantity_focus_1
-	x = 0
-	y = 1
-	cost = 5
-
-	prerequisite = {
-		focus = HSR_quantity_focus_1
+		add_war_support = 0.05
 	}
 
-	completion_reward = {
+	}
+	focus = {
+		id = HSR_quality_focus_2 #learnfromthepast
+		icon = GFX_focus_proclaim_the_restauration_of_Austria_Hungary
+		relative_position_id = HSR_reorganize_army
+		x = 0
+		y = 2
+		cost = 7.2.8
+
+		prerequisite = {
+			focus = HSR_quality_focus_1
+		}
+
+		completion_reward = {
+		add_political_power = 250
+		add_tech_bonus = {
+			name = HSR_infantry_artillery_bonus
+			bonus = 0.10
+			uses = 10
+			category = infantry_weapons
+			category = artillery
+		}
+		army_experience = 25
+		add_war_support = 0.05
+		add_stability = 0.05
+		add_popularity = {
+					ideology = neutrality
+					popularity = 0.05
+		}
 		swap_ideas = {
 			remove_idea = HSR_reorganized_army_1
-			add_idea = HSR_reorganized_army_1_quantity
+			add_idea = HSR_reorganized_army_1_quality
 		}
-		army_experience = 15
-	}
-}
+		
 
-focus = {
-	id = HSR_quantity_focus_3
-	icon = GFX_focus_NORDIC_com_selector_army
-	relative_position_id = HSR_quantity_focus_1
-	x = 0
-	y = 2
-	cost = 5
-
-	prerequisite = {
-		focus = HSR_quantity_focus_2
 	}
 
-	completion_reward = {
-		swap_ideas = {
-			remove_idea = HSR_reorganized_army_1_quantity
-			add_idea = HSR_reorganized_army_2_quantity
+	}
+	focus = {
+		id = HSR_quality_focus_3 #buynewbullets
+		icon = GFX_focus_PRC_equipment_from_copper_coins
+		relative_position_id = HSR_reorganize_army
+		x = 0
+		y = 3
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_quality_focus_2
 		}
-		army_experience = 20
-	}
-}
-focus = {
-	id = HSR_quantity_focus_4
-	icon = GFX_focus_generic_soldier_salute
-	relative_position_id = HSR_quantity_focus_1
-	x = 0
-	y = 3
-	cost = 5
 
-	prerequisite = {
-		focus = HSR_quantity_focus_3
-	}
-
-	completion_reward = {
-		swap_ideas = {
-			remove_idea = HSR_reorganized_army_2_quantity
-			add_idea = HSR_reorganized_army_3_quantity
-		}
+		completion_reward = {
+		add_political_power = 50
 		army_experience = 25
-	}
-}
-focus = {
-	id = HSR_quantity_focus_5
-	icon = GFX_focus_generic_workers_and_farmers_rise 
-	relative_position_id = HSR_quantity_focus_1
-	x = 0
-	y = 4
-	cost = 5
-
-	prerequisite = {
-		focus = HSR_quantity_focus_4
-	}
-
-	completion_reward = {
 		swap_ideas = {
-			remove_idea = HSR_reorganized_army_3_quantity
-			add_idea = HSR_reorganized_army_4_quantity
+			remove_idea = HSR_reorganized_army_1_quality
+			add_idea = HSR_reorganized_army_2_quality
 		}
-		army_experience = 25
+		
+
 	}
-}
+
+	}
+	focus = {
+		id = HSR_quality_focus_4 #homeproduction
+		icon = GFX_focus_SWE_lynx_armored_car
+		relative_position_id = HSR_reorganize_army
+		x = 0
+		y = 4
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_quality_focus_3
+		}
+
+		completion_reward = {
+			army_experience = 35
+		add_political_power = 50
+		swap_ideas = {
+			remove_idea = HSR_reorganized_army_2_quality
+			add_idea = HSR_reorganized_army_3_quality
+		}
+		
+
+	}
+
+	}
+	focus = {
+		id = HSR_quality_focus_5
+		icon = GFX_focus_generic_combined_arms
+		relative_position_id = HSR_quality_focus_1
+		x = 0
+		y = 4
+		cost = 7.2
+
+		prerequisite = {
+			focus = HSR_quality_focus_4
+		}
+
+		completion_reward = {
+			create_unit = {
+				division = "name = \"Experienced Infantry Division\" division_template = \"Infantry Division\" start_experience_factor = 0.6 start_equipment_factor = 1"
+				owner = ROOT
+				location = 9660
+			}
+			army_experience = 10
+		}
+	}
+	focus = {
+		id = HSR_quantity_focus_1
+		icon = GFX_focus_SOV_mobilization_plan
+		relative_position_id = HSR_reorganize_army
+		x = -2
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_reorganize_army
+		}
+		mutually_exclusive = {
+			focus = HSR_quality_focus_1
+			focus = HSR_maneuver_focus
+		}
+
+		completion_reward = {
+			army_experience = 10
+			add_war_support = -0.05
+			add_tech_bonus = {
+				name = HSR_infantry_support_bonus
+				bonus = 0.5
+				uses = 4
+				category = infantry_weapons
+				category = support_tech
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_quantity_focus_2
+		icon = GFX_goal_generic_small_arms
+		relative_position_id = HSR_quantity_focus_1
+		x = 0
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_quantity_focus_1
+		}
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = HSR_reorganized_army_1
+				add_idea = HSR_reorganized_army_1_quantity
+			}
+			army_experience = 15
+		}
+	}
+
+	focus = {
+		id = HSR_quantity_focus_3
+		icon = GFX_focus_NORDIC_com_selector_army
+		relative_position_id = HSR_quantity_focus_1
+		x = 0
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_quantity_focus_2
+		}
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = HSR_reorganized_army_1_quantity
+				add_idea = HSR_reorganized_army_2_quantity
+			}
+			army_experience = 20
+		}
+	}
+	focus = {
+		id = HSR_quantity_focus_4
+		icon = GFX_focus_generic_soldier_salute
+		relative_position_id = HSR_quantity_focus_1
+		x = 0
+		y = 3
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_quantity_focus_3
+		}
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = HSR_reorganized_army_2_quantity
+				add_idea = HSR_reorganized_army_3_quantity
+			}
+			army_experience = 25
+		}
+	}
+	focus = {
+		id = HSR_quantity_focus_5
+		icon = GFX_focus_generic_workers_and_farmers_rise 
+		relative_position_id = HSR_quantity_focus_1
+		x = 0
+		y = 4
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_quantity_focus_4
+		}
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = HSR_reorganized_army_3_quantity
+				add_idea = HSR_reorganized_army_4_quantity
+			}
+			army_experience = 25
+		}
+	}
 }

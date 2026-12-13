@@ -44,14 +44,15 @@ country_event = {
 			remove_ideas = YUG_int_ckj_on_the_rise
 		}
 		HSR = {
-			remove_ideas = HSR_economic_blockade_3
-			add_ideas = HSR_economic_blockade_4
+			swap_ideas = {
+				remove_idea = HSR_economic_blockade_3
+				add_idea = HSR_economic_blockade_4
+			}
 		}
 	}
 
 	option = {
 		name = int_communist_hungary.2.b
-		add_political_power = -50
 	}
 }
 
