@@ -56,18 +56,31 @@ add_ideas = {
 	ww1_revolutionary_republic
 	HSR_economic_blockade_1
 	HSR_millitary_disaster_1
-    HSR_banned_press
-    HSR_banned_religion
     HSR_economy_1
 	HSR_defend_the_republic
 	RUS_political_deadlock_3
-	HSR_lenin_boys
 
 	HSR_tibor_szamuely
 }
 add_timed_idea = {
 	idea = HSR_millitary_chaos
 	days = 45
+}
+
+## SECOND HOME OF REVOLUTION ##
+add_dynamic_modifier = {
+	modifier = HSR_ww1_second_home_of_revolution
+}
+set_variable = { HSR_revolution_political_power_factor = -0.5 }
+set_variable = { HSR_revolution_consumer_goods_factor = 0.1 }
+set_variable = { HSR_revolution_stability_factor = -0.25 }
+set_variable = { HSR_revolution_war_support_factor = -0.1 }
+set_variable = { HSR_revolution_communism_drift = 0.03 }
+set_variable = { HSR_revolution_democratic_drift = -0.03 }
+
+## HUNGARIAN RED ARMY ##
+add_dynamic_modifier = {
+	modifier = HSR_ww1_hungarian_red_army
 }
 
 recruit_character = HSR_Bela_Kun

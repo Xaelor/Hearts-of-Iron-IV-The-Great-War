@@ -1,0 +1,16 @@
+HSR_ww1_second_home_of_revolution = {
+	enable = { always = yes }
+	icon = GFX_idea_socialist_science_focus
+
+	political_power_factor = HSR_revolution_political_power_factor
+	consumer_goods_factor = HSR_revolution_consumer_goods_factor
+	stability_factor = HSR_revolution_stability_factor
+	war_support_factor = HSR_revolution_war_support_factor
+	communism_drift = HSR_revolution_communism_drift
+	democratic_drift = HSR_revolution_democratic_drift
+}
+
+HSR_ww1_hungarian_red_army = {
+	enable = { always = yes }
+	icon = GFX_idea_generic_communist_army
+}

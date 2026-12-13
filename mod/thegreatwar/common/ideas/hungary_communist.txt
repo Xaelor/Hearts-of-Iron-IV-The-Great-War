@@ -334,33 +334,6 @@ ideas = {
 				breakthrough_bonus_against = 0.05
 			}
 		}
-		HSR_banned_religion = {
-			picture = ARG_state_atheism
-
-			allowed = {
-				always = no
-			}
-
-			modifier = {
-				stability_factor = -0.10
-				war_support_factor = -0.075
-				conscription_factor =0.05
-			}
-		}
-		HSR_banned_press = {
-			picture = generic_oppression
-
-			allowed = {
-				always = no
-			}
-
-			modifier = {
-				stability_factor = -0.05
-				war_support_factor = -0.05
-				communism_drift =0.01
-
-			}
-		}
 		HSR_state_reanimation = {
 			picture = JAP_free_asia_pacific
 
@@ -415,126 +388,110 @@ ideas = {
 				army_org_factor = -0.80
 			}
 		}
-	HSR_workers_councils = {
-	picture = generic_agrarian_reform
+		HSR_workers_councils = {
+			picture = generic_agrarian_reform
 
-	modifier = {
-		production_factory_efficiency_gain_factor = 0.04
-		production_factory_max_efficiency_factor = 0.04
-		industrial_capacity_factory = 0.02
-		production_speed_buildings_factor = 0.03
-		consumer_goods_factor = -0.02
-		stability_factor = 0.10
-	}
-}
-HSR_lenin_boys = {
-	picture = socialist_science_focus
-
-	modifier = {
-		army_defence_factor = -0.10
-		army_org_factor = -0.15
-		land_reinforce_rate = -0.10
-		political_power_factor = -0.10
-		stability_factor = -0.10
-		war_support_factor = 0.05
-		consumer_goods_factor = 0.10
-		communism_drift = 0.02
-		democratic_drift = -0.02
-		conscription_factor = 0.10
-	}
-}
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.04
+				production_factory_max_efficiency_factor = 0.04
+				industrial_capacity_factory = 0.02
+				production_speed_buildings_factor = 0.03
+				consumer_goods_factor = -0.02
+				stability_factor = 0.10
+			}
+		}
 #####ARMY#####
-	HSR_reorganized_army_1 = {
-		picture = HUN_hti_turan
+		HSR_reorganized_army_1 = {
+			picture = HUN_hti_turan
 
-		modifier = {
-			army_attack_factor = 0.025
+			modifier = {
+				army_attack_factor = 0.025
+			}
 		}
-	}
-	HSR_reorganized_army_2_maneuver = {
-		picture = HUN_hti_turan
-		modifier = {
-		army_attack_factor = 0.025
-		army_speed_factor = 0.10
-	}
-	}
-	HSR_reorganized_army_3_maneuver = {
-		picture = HUN_hti_turan
-		modifier = {
-		army_attack_factor = 0.03
-		army_defence_factor = 0.015
-		army_speed_factor = 0.125
-		land_reinforce_rate = 0.05
-		}
-	}
-	HSR_reorganized_army_4_maneuver = {
+		HSR_reorganized_army_2_maneuver = {
 			picture = HUN_hti_turan
 			modifier = {
-			army_attack_factor = 0.05
-			army_defence_factor = 0.015
-			army_speed_factor = 0.15
-			land_reinforce_rate = 0.10
-			army_org_factor = 0.05
+				army_attack_factor = 0.025
+				army_speed_factor = 0.10
+			}
+		}
+		HSR_reorganized_army_3_maneuver = {
+			picture = HUN_hti_turan
+			modifier = {
+				army_attack_factor = 0.03
+				army_defence_factor = 0.015
+				army_speed_factor = 0.125
+				land_reinforce_rate = 0.05
+			}
+		}
+		HSR_reorganized_army_4_maneuver = {
+			picture = HUN_hti_turan
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.015
+				army_speed_factor = 0.15
+				land_reinforce_rate = 0.10
+				army_org_factor = 0.05
 			}
 		}
 	
-	HSR_reorganized_army_5_maneuver = {
+		HSR_reorganized_army_5_maneuver = {
 			picture = HUN_hti_turan
 			modifier = {
-			army_attack_factor = 0.06
-			army_defence_factor = 0.016
-			army_speed_factor = 0.20
-			land_reinforce_rate = 0.10
-			army_org_factor = 0.05
-			supply_consumption_factor = -0.05
-			
+				army_attack_factor = 0.06
+				army_defence_factor = 0.016
+				army_speed_factor = 0.20
+				land_reinforce_rate = 0.10
+				army_org_factor = 0.05
+				supply_consumption_factor = -0.05
 			}
 		}
-	HSR_reorganized_army_1_quality = {
-	picture = HUN_hti_turan
-	modifier = {
-		army_attack_factor = 0.05
-		army_defence_factor = 0.025
-		dig_in_speed_factor = 0.05
-		production_speed_arms_factory_factor = 0.05
-		supply_consumption_factor = -0.05
-		army_org_factor = 0.01
-		consumer_goods_factor = 0.15
+		HSR_reorganized_army_1_quality = {
+			picture = HUN_hti_turan
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.025
+				dig_in_speed_factor = 0.05
+				production_speed_arms_factory_factor = 0.05
+				supply_consumption_factor = -0.05
+				army_org_factor = 0.01
+				consumer_goods_factor = 0.15
+			}
+		}
+		HSR_reorganized_army_2_quality = {
+			picture = HUN_hti_turan
+			modifier = {
+				army_attack_factor = 0.075
+				army_defence_factor = 0.05
+				dig_in_speed_factor = 0.075
+				production_speed_arms_factory_factor = 0.10
+				supply_consumption_factor = -0.08
+				army_org_factor = 0.04
+				consumer_goods_factor = 0.10
+			}
+		}
+		HSR_reorganized_army_3_quality = {
+			picture = HUN_hti_turan
+			modifier = {
+				army_attack_factor = 0.10
+				army_defence_factor = 0.075
+				dig_in_speed_factor = 0.10
+				production_speed_arms_factory_factor = 0.125
+				supply_consumption_factor = -0.10
+				army_org_factor = 0.05
+				consumer_goods_factor = 0.05
+			}
+		}
+		HSR_reorganized_army_4_quality = {
+			picture = HUN_hti_turan
+			modifier = {
+				army_attack_factor = 0.10
+				army_defence_factor = 0.10
+				dig_in_speed_factor = 0.125
+				production_speed_arms_factory_factor = 0.15
+				supply_consumption_factor = -0.15
+				army_org_factor = 0.10
+			}
+		}
 	}
-}
-HSR_reorganized_army_2_quality = {
-	picture = HUN_hti_turan
-	modifier = {
-		army_attack_factor = 0.075
-		army_defence_factor = 0.05
-		dig_in_speed_factor = 0.075
-		production_speed_arms_factory_factor = 0.10
-		supply_consumption_factor = -0.08
-		army_org_factor = 0.04
-		consumer_goods_factor = 0.10
-	}
-}
-HSR_reorganized_army_3_quality = {
-	picture = HUN_hti_turan
-	modifier = {
-		army_attack_factor = 0.10
-		army_defence_factor = 0.075
-		dig_in_speed_factor = 0.10
-		production_speed_arms_factory_factor = 0.125
-		supply_consumption_factor = -0.10
-		army_org_factor = 0.05
-		consumer_goods_factor = 0.05
-	}
-}
-HSR_reorganized_army_4_quality = {
-	picture = HUN_hti_turan
-	modifier = {
-		army_attack_factor = 0.10
-		army_defence_factor = 0.10
-		dig_in_speed_factor = 0.125
-		production_speed_arms_factory_factor = 0.15
-		supply_consumption_factor = -0.15
-		army_org_factor = 0.10
-	}
-}
 }

@@ -41,13 +41,7 @@ focus_tree = {
 
 		mutually_exclusive = {
 			focus = HSR_tisa_offensive
-		}
-
-		available = {
-			NOT = {
-				has_completed_focus = HSR_a_balanced_technique
-				has_completed_focus = HSR_tisa_offensive
-			}
+			focus = HSR_a_balanced_technique
 		}
 
 		completion_reward = {
@@ -88,13 +82,7 @@ focus_tree = {
 
 		mutually_exclusive = {
 			focus = HSR_backup
-		}
-
-		available = {
-			NOT = {
-				has_completed_focus = HSR_backup
-				has_completed_focus = HSR_a_balanced_technique
-			}
+			focus = HSR_a_balanced_technique
 		}
 
 		ai_will_do = {
@@ -188,11 +176,9 @@ focus_tree = {
 			focus = HSR_end
 		}
 
-		available = {
-			NOT = {
-				has_completed_focus = HSR_backup
-				has_completed_focus = HSR_tisa_offensive
-			}
+		mutually_exclusive = {
+			focus = HSR_backup
+			focus = HSR_tisa_offensive
 		}
 
 		completion_reward = {
@@ -644,8 +630,15 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			remove_ideas = HSR_banned_religion
-			add_political_power = 50
+			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
+			add_to_variable = {
+				HSR_revolution_stability_factor = 0.1
+				tooltip = stability_factor_tt
+			}
+			add_to_variable = {
+				HSR_revolution_war_support_factor = 0.05
+				tooltip = war_support_factor_tt
+			}
 		}
 	}
 
@@ -662,15 +655,28 @@ focus_tree = {
 		}
 
 		completion_reward = {
+			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
+			add_to_variable = {
+				HSR_revolution_stability_factor = 0.05
+				tooltip = stability_factor_tt
+			}
+			add_to_variable = {
+				HSR_revolution_political_power_factor = 0.05
+				tooltip = political_power_factor_tt
+			}
+			add_to_variable = {
+				HSR_revolution_democratic_drift = 0.02
+				tooltip = democratic_drift_tt
+			}
+			add_to_variable = {
+				HSR_revolution_communism_drift = -0.01
+				tooltip = communism_drift_tt
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
 			add_popularity = {
 				ideology = democratic
 				popularity = 0.20
 			}
-
-			remove_ideas = HSR_banned_press
-			add_political_power = 100
-			add_stability = 0.05
-			add_war_support = -0.01
 		}
 	}
 	focus = {
@@ -757,12 +763,16 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			add_stability = 0.10
-			add_war_support = 0.05
-			add_political_power = 150
-			remove_ideas = {
-				HSR_lenin_boys
+			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
+			add_to_variable = {
+				HSR_revolution_war_support_factor = -0.05
+				tooltip = war_support_factor_tt
 			}
+			add_to_variable = {
+				HSR_revolution_stability_factor = 0.05
+				tooltip = stability_factor_tt
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
 
 			if = {
 				limit = { has_character = HSR_jozsef_cserny }
