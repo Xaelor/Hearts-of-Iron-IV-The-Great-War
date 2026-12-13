@@ -36,6 +36,13 @@ focus_tree = {
 		mutually_exclusive = {
 			focus = HSR_politic_maintain_curse
 		}
+
+		available = {
+			NOT = {
+				has_completed_focus = HSR_maintain_gov
+			}
+		}
+
 		completion_reward = {
 			add_country_leader_role = {
 				character = HSR_vilmos_bohm
@@ -192,6 +199,12 @@ focus_tree = {
 			base = 3
 		}
 
+		available = {
+			NOT = {
+				has_completed_focus = HSR_democratic_government
+			}
+		}
+
 		completion_reward = {
 			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
 			add_to_variable = {
@@ -307,12 +320,34 @@ focus_tree = {
 	focus = {
 		id = HSR_end
 		icon = GFX_focus_GER_end_european_communism
-		x = 12
+		x = 13
 		y = 0
 		cost = 4
 
 		completion_reward = {
 			country_event = int_communist_hungary.3
+		}
+	}
+
+	focus = {
+		id = HSR_aid_from_sov
+		icon = GFX_focus_PRC_a_modern_army
+		relative_position_id = HSR_end
+		x = 5
+		y = 1
+		cost = 5.3
+
+		prerequisite = {
+			focus = HSR_end
+		}
+
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 350
+				producer = SOV
+			}
+			army_experience = 50
 		}
 	}
 
@@ -407,8 +442,15 @@ focus_tree = {
 			focus = HSR_backup
 		}
 		mutually_exclusive = {
-		focus = HSR_maintain_gov
+			focus = HSR_maintain_gov
 		}
+
+		available = {
+			NOT = {
+				has_completed_focus = HSR_politic_maintain_curse
+			}
+		}
+
 		completion_reward = {
 			add_popularity = {
 				ideology = democratic
@@ -461,8 +503,8 @@ focus_tree = {
 		id = HSR_rebuild_the_country
 		icon = GFX_goal_generic_construct_civilian
 		relative_position_id = HSR_ensure_peace_and_stability
-		x = 1
-		y = 2
+		x = -1
+		y = 1
 		cost = 10
 
 		prerequisite = {
@@ -537,6 +579,12 @@ focus_tree = {
 			focus = HSR_democratic_government
 		}
 
+		available = {
+			NOT = {
+				has_completed_focus = HSR_social_democracy
+			}
+		}
+
 		completion_reward = {
 			add_political_power = 100
 		}
@@ -571,7 +619,7 @@ focus_tree = {
 		id = HSR_alone_victor
 		icon = GFX_focus_CZE_german_puppet
 		relative_position_id = HSR_backup
-		x = 1
+		x = 0
 		y = 3
 		cost = 10
 
@@ -600,6 +648,41 @@ focus_tree = {
 
 			declare_war_on = {
 				target = CZE
+				type = annex_everything
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_how_the_turn_tables
+		icon = GFX_focus_generic_total_war
+		relative_position_id = HSR_remilitarise_tisantul
+		x = 1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_remilitarise_tisantul
+		}
+		mutually_exclusive = {
+			focus = HSR_alone_victor
+		}
+		available = {
+			is_neighbor_of = SOV
+		}
+		will_lead_to_war_with = CZE
+		will_lead_to_war_with = ROM
+		completion_reward = {
+			SOV = {
+				country_event = generic.2
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			create_wargoal = {
+				target = CZE
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = ROM
 				type = annex_everything
 			}
 		}
@@ -713,7 +796,6 @@ focus_tree = {
 			}
 		}
 	}
-
 
 	# BALANCED STRATEGY BRANCH
 
@@ -853,6 +935,33 @@ focus_tree = {
 		}
 	}
 
+	focus = {
+		id = HSR_freeze_front_CZE
+		icon = GFX_focus_generic_befriend_czechoslovakia
+		relative_position_id = HSR_a_balanced_technique
+		x = 1
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_all_on_forts
+			focus = HSR_seek_peace_with_ROM
+		}
+
+		mutually_exclusive = {
+			focus = HSR_continue_summer_offensive
+			focus = HSR_seek_peace_on_our_terms
+		}
+
+		completion_reward = {
+			white_peace = CZE
+
+			73 = {
+				transfer_state_to = HSR
+			}
+		}
+	}
+
 	# SUMMER OFFENSIVE
 
 	focus = {
@@ -885,10 +994,32 @@ focus_tree = {
 	}
 
 	focus = {
+		id = HSR_accuse_of_war_crimes_rom
+		icon = GFX_focus_RAJ_burn_down_the_cellular_jail
+		x = 1
+		y = 1
+		relative_position_id = HSR_seek_peace_on_our_terms
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_continue_summer_offensive
+			focus = hsr_alone_victor
+			focus = hsr_how_the_turn_tables
+			focus = HSR_seek_peace_on_our_terms
+		}
+
+		completion_reward = {
+			ROM = {
+				add_ideas = ROM_minor_sanctions
+			}
+		}
+	}
+
+	focus = {
 		id = HSR_burgenland_question
 		icon = GFX_focus_HUN_stage_an_uprising_in_leitha
 		relative_position_id = HSR_continue_summer_offensive
-		x = 1
+		x = -2
 		y = 2
 		cost = 5
 
@@ -907,17 +1038,15 @@ focus_tree = {
 
 		completion_reward = {
 			country_event = int_communist_hungary.4
-
-			add_war_support = 0.05
 		}
 	}
 	focus = {
-		id = hsr_event_south_problem
+		id = HSR_the_south_problem
 		icon = GFX_goal_generic_demand_territory
 		relative_position_id = HSR_continue_summer_offensive
 		x = -2
 		y = 3
-		cost = 7.3
+		cost = 7.2
 
 		prerequisite = {
 			focus = HSR_burgenland_question
@@ -925,35 +1054,49 @@ focus_tree = {
 
 		completion_reward = {
 			country_event = int_communist_hungary.7
-
-			add_war_support = 0.05
 		}
 	}
 
-
 	focus = {
-		id = HSR_freeze_front_CZE
-		icon = GFX_focus_generic_befriend_czechoslovakia
-		relative_position_id = HSR_a_balanced_technique
-		x = 1
-		y = 2
-		cost = 5
+		id = HSR_alliance_with_soviet
+		icon = GFX_focus_generic_join_comintern
+		relative_position_id = HSR_the_south_problem
+		x = -2
+		y = 1
+		cost = 7.2
 
 		prerequisite = {
-			focus = HSR_all_on_forts
-			focus = HSR_seek_peace_with_ROM
+			focus = HSR_the_south_problem
+			focus = HSR_alone_victor
+			focus = HSR_how_the_turn_tables
 		}
 
-		mutually_exclusive = {
-			focus = HSR_continue_summer_offensive
-			focus = HSR_seek_peace_on_our_terms
+		available = {
+			has_government = communism
+			has_civil_war = no
+
+			SOV = {
+				exists = yes
+				is_faction_leader = yes
+			}
+			NOT = { has_war_with = ROM }
+			NOT = { has_war_with = CZE }
+
+			OR = {
+				controls_state = 76
+				any_neighbor_country = {
+					original_tag = SOV
+				}
+			}
+		}
+
+		bypass = {
+			is_in_faction_with = SOV
 		}
 
 		completion_reward = {
-			white_peace = CZE
-
-			73 = {
-				transfer_state_to = HSR
+			SOV = {
+				country_event = generic.2
 			}
 		}
 	}
@@ -963,7 +1106,7 @@ focus_tree = {
 	focus = {
 		id = HSR_economic_stuff1
 		icon = GFX_goal_generic_production2
-		x = 25
+		x = 26
 		y = 0
 		cost = 5.5
 
@@ -1130,29 +1273,6 @@ focus_tree = {
 	}
 
 	focus = {
-		id = HSR_aid_from_sov
-		icon = GFX_focus_PRC_a_modern_army
-		relative_position_id = HSR_end
-		x = 5
-		y = 1
-		cost = 5.3
-
-		prerequisite = {
-			focus = HSR_end
-		}
-
-		completion_reward = {
-			HSR = {
-				add_equipment_to_stockpile = {
-					type = infantry_equipment
-					amount = 350
-					producer = SOV
-				}
-			}
-			army_experience = 50
-		}
-	}
-	focus = {
 		id = HSR_heavy_industry1
 		icon = GFX_focus_generic_industry_1
 		relative_position_id = HSR_maintain_curse
@@ -1303,83 +1423,7 @@ focus_tree = {
 			add_stability = 0.035
 		}
 	}
-	focus = {
-		id = HSR_how_the_turn_tables
-		icon = GFX_focus_generic_total_war
-		relative_position_id = HSR_backup
-		x = 3
-		y = 3
-		cost = 5
 
-		prerequisite = {
-			focus = HSR_remilitarise_tisantul
-		}
-		mutually_exclusive = {
-			focus = HSR_alone_victor
-		}
-		available = {
-			is_neighbor_of = SOV
-		}
-		will_lead_to_war_with = CZE
-		will_lead_to_war_with = ROM
-		completion_reward = {
-			SOV = {
-				country_event = generic.2
-			}
-
-			create_wargoal = {
-				target = CZE
-				type = annex_everything
-			}
-
-			create_wargoal = {
-				target = ROM
-				type = annex_everything
-			}
-		}
-	}
-
-	focus = {
-		id = HSR_alliance_with_soviet
-		icon = GFX_focus_generic_join_comintern
-		relative_position_id = hsr_event_south_problem
-		x = -2
-		y = 1
-		cost = 7.3
-
-		prerequisite = {
-			focus = hsr_event_south_problem
-			focus = HSR_alone_victor
-			focus = HSR_how_the_turn_tables
-		}
-
-		available = {
-			has_government = communism
-			has_civil_war = no
-
-			SOV = {
-				exists = yes
-				is_faction_leader = yes
-			}
-			NOT = { has_war_with = ROM }
-			NOT = { has_war_with = CZE }
-
-			OR = {
-				controls_state = 76
-				any_neighbor_country = {
-					original_tag = SOV
-				}
-			}
-		}
-
-		completion_reward = {
-			SOV = {
-				add_to_faction = HSR
-			}
-			add_war_support = 0.05
-			add_stability = -0.025
-		}
-	}
 	focus = {
 		id = HSR_industrial_effort_1
 		icon = GFX_focus_generic_modernize_industry
@@ -1619,30 +1663,6 @@ focus_tree = {
 			}
 		}
 	}
-	focus = {
-		id = HSR_accuse_of_war_crimes_rom
-		icon = GFX_focus_RAJ_burn_down_the_cellular_jail
-		x = 1
-		y = 1
-		relative_position_id = HSR_how_the_turn_tables
-		cost = 5
-
-		prerequisite = {
-			focus = HSR_continue_summer_offensive
-			focus = hsr_alone_victor
-			focus = hsr_how_the_turn_tables
-			focus = HSR_seek_peace_on_our_terms
-		}
-
-		completion_reward = {
-			ROM = {
-				add_ideas = ROM_minor_sanctions
-			}
-			add_war_support = 0.05 
-			add_political_power = 100
-
-		}
-	}
 
 	focus = {
 		id = HSR_economic_mobilization
@@ -1815,7 +1835,7 @@ focus = {
 	relative_position_id = HSR_maneuver_focus
 	x = 0
 	y = 4
-	cost = 7.3
+	cost = 7.2
 
 	prerequisite = {
 		focus = HSR_maneuver_focus_4
