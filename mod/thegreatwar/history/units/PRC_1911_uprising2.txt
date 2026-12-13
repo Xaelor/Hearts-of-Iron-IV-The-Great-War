@@ -76,22 +76,22 @@ units = {
 	}
 
 	division= { 
-		name = "1. Jiujiang Revolutionary Army"
-		location = 1628 # Jiujiang
+		name = "1. Shanxi Revolutionary Army"
+		location = 4174 # Taiyun
 		division_template="Infantry Division"
 		start_experience_factor = 0.4
 	}
 
 	division= { 
-		name = "2. Jiujiang Revolutionary Army"
-		location = 1628 # Jiujiang
+		name = "2. Shanxi Revolutionary Army"
+		location = 4174 # Taiyun
 		division_template="Infantry Division"
 		start_experience_factor = 0.4
 	}
 
 	division= { 
-		name = "3. Jiujiang Revolutionary Army"
-		location = 1628 # Jiujiang
+		name = "1. Yunnan Revolutionary Army"
+		location = 1319 # Kumming
 		division_template="Infantry Division"
 		start_experience_factor = 0.4
 	}

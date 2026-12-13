@@ -9,7 +9,6 @@ state = {
 		owner = QIN
 		add_core_of = QIN
 		add_core_of = CHI
-		add_core_of = MAN
 
 		victory_points = {
 			10463 1 # Jiamusi

@@ -8,7 +8,8 @@ state = {
 		wood=0
 		}
 	history={
-		owner=FRA
+		owner = FRA
+		add_core_of = RAJ
 		1936.1.1={ 
 			owner=FRA
 			buildings={
