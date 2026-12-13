@@ -48,28 +48,206 @@ focus_tree = {
 
 		completion_reward = {
 			custom_effect_tooltip = focus_unlocked_event_tt
-			white_peace = ROM
-			white_peace = YUG
-			white_peace = CZE
 
-			remove_ideas = HSR_economic_blockade_1
-			remove_ideas = HSR_economic_blockade_2
-			remove_ideas = HSR_economic_blockade_3
+			custom_effect_tooltip = generic_skip_one_line_tt
 
-			add_stability = 0.25
-			add_war_support = 0.05
+			custom_effect_tooltip = HSR_backup_effect_tt
+			hidden_effect = {
+				white_peace = ROM
+				white_peace = YUG
+				white_peace = CZE
 
-			annex_country = {
-				target = HUN
-				transfer_troops = no
+				annex_country = {
+					target = HUN
+					transfer_troops = no
+				}
+
+				CZE = {
+					annex_country = {
+						target = SLO
+						transfer_troops = yes
+					}
+				}
+
+				154 = {
+					set_demilitarized_zone = yes
+				}
 			}
-			154 = {
-				set_demilitarized_zone = yes
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			if = {
+				limit = {
+					has_idea = HSR_economic_blockade_1
+				}
+				remove_ideas = HSR_economic_blockade_1
+				else_if = {
+					limit = {
+						has_idea = HSR_economic_blockade_2
+					}
+					remove_ideas = HSR_economic_blockade_2
+				}
+				else_if = {
+					limit = {
+						has_idea = HSR_economic_blockade_3
+					}
+					remove_ideas = HSR_economic_blockade_3
+				}
 			}
 		}
 
 		search_filters = {
 			FOCUS_FILTER_COMPLETED_BY_EVENT
+		}
+	}
+	focus = {
+		id = HSR_democratic_government
+		icon = GFX_focus_generic_democratic_europe
+		relative_position_id = HSR_backup
+		x = -1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_backup
+		}
+		mutually_exclusive = {
+		focus = HSR_maintain_gov
+		}
+		completion_reward = {
+			add_political_power = 100
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.25
+			}
+			set_politics = {
+				ruling_party = democratic
+			}
+		}
+	}
+	focus = {
+		id = HSR_ensure_peace_and_stability
+		icon = GFX_focus_generic_world_peace
+		relative_position_id = HSR_backup
+		x = -2
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_democratic_government
+		}
+
+		completion_reward = {
+			add_stability = 0.10
+			add_war_support = 0.05
+			add_political_power = 100
+		}
+	}
+	focus = {
+		id = HSR_withdraw_from_slovakia
+		icon = GFX_focus_generic_befriend_czechoslovakia
+		relative_position_id = HSR_tisa_offensive
+		x = -4
+		y = 2
+		cost = 5.9
+
+		prerequisite = {
+			focus = HSR_democratic_government
+		}
+		
+
+		completion_reward = {
+			white_peace = CZE
+
+			664 = {
+				transfer_state_to = CZE
+			}
+
+			add_war_support = -0.05
+			add_stability = 0.075
+		}
+	}
+	focus = {
+		id = HSR_rebuild_the_country
+		icon = GFX_goal_generic_construct_civilian
+		relative_position_id = HSR_backup
+		x = 0
+		y = 3
+		cost = 10
+
+		prerequisite = {
+			focus = HSR_ensure_peace_and_stability
+			focus = HSR_withdraw_from_slovakia
+			focus = HSR_remilitarise_tisantul
+		}
+		completion_reward = {
+			43 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			155 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			155 = {
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_maintain_gov
+		icon = GFX_focus_generic_join_comintern
+		relative_position_id = HSR_backup
+		x = 2
+		y = 1
+		cost = 7.2
+
+		prerequisite = {
+			focus = HSR_backup
+		}
+
+		mutually_exclusive = {
+			focus = HSR_democratic_government
+		}
+
+		completion_reward = {
+			add_political_power = 100
+		}
+	}
+
+	focus = {
+		id = HSR_remilitarise_tisantul
+		icon = GFX_focus_HUN_kadars_hussars
+		relative_position_id = HSR_backup
+		x = 2
+		y = 2
+		cost = 7.2
+
+		prerequisite = {
+			focus = HSR_maintain_gov
+		}
+		available = {
+			has_army_manpower = {
+				size > 150000
+			}
+		}
+
+		completion_reward = {
+			154 = {
+				set_demilitarized_zone = no
+			}
+			#TODO: Add Remilitarize the Rhineland style reaction from Romania
 		}
 	}
 
@@ -103,12 +281,22 @@ focus_tree = {
 		}
 
 		completion_reward = {
+			custom_effect_tooltip = focus_unlocked_event_tt
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
+			add_to_variable = {
+				HSR_revolution_war_support_factor = 0.05
+				tooltip = war_support_factor_tt
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
 			add_timed_idea = {
 				idea = HSR_eastern_offensive
 				days = 60
 			}
-
-			add_war_support = 0.05
 		}
 
 		search_filters = {
@@ -117,42 +305,15 @@ focus_tree = {
 	}
 
 	focus = {
-		id = HSR_unexpected_succed
-		icon = GFX_focus_HUN_kadars_hussars
+		id = HSR_seek_peace_on_our_terms
+		icon = GFX_focus_SOV_builder_of_the_red_army
 		relative_position_id = HSR_tisa_offensive
 		x = 0
-		y = 1
-		cost = 0
+		y = 2
+		cost = 5
 
 		prerequisite = {
 			focus = HSR_tisa_offensive
-		}
-
-		available = {
-			controls_state = 154
-			controls_state = 76
-		}
-
-		ai_will_do = {
-			base = 1000
-		}
-
-		completion_reward = {
-			add_stability = 0.05
-			add_war_support = 0.20
-		}
-	}
-
-	focus = {
-		id = HSR_seek_peace_on_our_terms
-		icon = GFX_focus_SOV_builder_of_the_red_army
-		relative_position_id = HSR_unexpected_succed
-		x = 0
-		y = 1
-		cost = 1
-
-		prerequisite = {
-			focus = HSR_unexpected_succed
 		}
 
 		mutually_exclusive = {
@@ -222,7 +383,7 @@ focus_tree = {
 		id = HSR_seek_peace_with_ROM
 		icon = GFX_focus_invite_romania
 		relative_position_id = HSR_a_balanced_technique
-		x = 1
+		x = 2
 		y = 1
 		cost = 5.8
 
@@ -259,7 +420,7 @@ focus_tree = {
 		id = HSR_all_on_forts
 		icon = GFX_goal_fortify_the_westwall
 		relative_position_id = HSR_a_balanced_technique
-		x = -1
+		x = 0
 		y = 1
 		cost = 5
 
@@ -280,29 +441,27 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			add_war_support = 0.05
-
 			43 = {
 				add_building_construction = {
-					type = bunker
+					type = trench
 					level = 1
 					province = 6716
 					instant_build = yes
 				}
 				add_building_construction = {
-					type = bunker
+					type = trench
 					level = 1
 					province = 684
 					instant_build = yes
 				}
 				add_building_construction = {
-					type = bunker
+					type = trench
 					level = 1
 					province = 11520
 					instant_build = yes
 				}
 				add_building_construction = {
-					type = bunker
+					type = trench
 					level = 1
 					province = 3713
 					instant_build = yes
@@ -310,7 +469,7 @@ focus_tree = {
 			}
 			973 = {
 				add_building_construction = {
-					type = bunker
+					type = trench
 					level = 1
 					province = 6700
 					instant_build = yes
@@ -332,7 +491,7 @@ focus_tree = {
 		prerequisite = {
 			focus = HSR_all_on_forts
 			focus = HSR_seek_peace_with_ROM
-			focus = HSR_unexpected_succed
+			focus = HSR_tisa_offensive
 		}
 
 		mutually_exclusive = {
@@ -421,51 +580,6 @@ focus_tree = {
 			73 = {
 				transfer_state_to = HSR
 			}
-		}
-	}
-
-
-	focus = {
-		id = HSR_withdraw_from_slovakia
-		icon = GFX_focus_generic_befriend_czechoslovakia
-		relative_position_id = HSR_tisa_offensive
-		x = -4
-		y = 2
-		cost = 5.9
-
-		prerequisite = {
-			focus = HSR_democratic_government
-		}
-		
-
-		completion_reward = {
-			white_peace = CZE
-
-			664 = {
-				transfer_state_to = CZE
-			}
-
-			add_war_support = -0.05
-			add_stability = 0.075
-		}
-	}
-
-	focus = {
-		id = HSR_ensure_peace_and_stability
-		icon = GFX_focus_generic_world_peace
-		relative_position_id = HSR_backup
-		x = -2
-		y = 2
-		cost = 5
-
-		prerequisite = {
-			focus = HSR_democratic_government
-		}
-
-		completion_reward = {
-			add_stability = 0.10
-			add_war_support = 0.05
-			add_political_power = 100
 		}
 	}
 
@@ -671,7 +785,7 @@ focus_tree = {
 
 	focus = {
 		id = HSR_freepress
-		icon = GFX_SOV_return_democracy_to_the_party_ccp_2d_sov_compatibility
+		icon = GFX_focus_generic_printing_press
 		relative_position_id = HSR_social_democracy
 		x = 0
 		y = 3
@@ -917,68 +1031,6 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = HSR_democratic_government
-		icon = GFX_focus_generic_democratic_europe
-		relative_position_id = HSR_backup
-		x = -1
-		y = 1
-		cost = 5
-
-		prerequisite = {
-			focus = HSR_backup
-		}
-		mutually_exclusive = {
-		focus = HSR_maintain_gov
-		}
-		completion_reward = {
-			add_political_power = 100
-			add_popularity = {
-				ideology = democratic
-				popularity = 0.25
-			}
-			set_politics = {
-				ruling_party = democratic
-			}
-		}
-	}
-	focus = {
-		id = HSR_rebuild_the_country
-		icon = GFX_SOV_rebuild_the_nation_ccp_2d_sov_compatibility
-		relative_position_id = HSR_backup
-		x = 0
-		y = 3
-		cost = 10
-
-		prerequisite = {
-			focus = HSR_ensure_peace_and_stability
-			focus = HSR_withdraw_from_slovakia
-			focus = HSR_remilitarise_tisantul
-		}
-		completion_reward = {
-			43 = {
-				add_building_construction = {
-					type = industrial_complex
-					level = 2
-					instant_build = yes
-				}
-			}
-			155 = {
-				add_building_construction = {
-					type = industrial_complex
-					level = 1
-					instant_build = yes
-				}
-			}
-			155 = {
-				add_building_construction = {
-					type = arms_factory
-					level = 1
-					instant_build = yes
-				}
-			}
-		}
-	}
-	focus = {
 		id = HSR_heavy_industry1
 		icon = GFX_focus_generic_industry_1
 		relative_position_id = HSR_maintain_curse
@@ -1186,55 +1238,6 @@ focus_tree = {
 			create_wargoal = {
 				target = ROM
 				type = annex_everything
-			}
-		}
-	}
-
-	focus = {
-		id = HSR_maintain_gov
-		icon = GFX_focus_generic_join_comintern
-		relative_position_id = HSR_backup
-		x = 2
-		y = 1
-		cost = 7.2
-
-		prerequisite = {
-			focus = HSR_backup
-		}
-
-		mutually_exclusive = {
-			focus = HSR_democratic_government
-		}
-
-		completion_reward = {
-			add_political_power = 100
-		}
-	}
-
-	focus = {
-		id = HSR_remilitarise_tisantul
-		icon = GFX_focus_HUN_kadars_hussars
-		relative_position_id = HSR_backup
-		x = 2
-		y = 2
-		cost = 7.2
-
-		prerequisite = {
-			focus = HSR_maintain_gov
-		}
-		available = {
-			has_army_manpower = {
-				size > 200000
-			}
-		}
-
-		completion_reward = {
-			add_political_power = 100
-			add_stability = 0.05
-			add_war_support = 0.10
-
-			154 = {
-				set_demilitarized_zone = no
 			}
 		}
 	}
