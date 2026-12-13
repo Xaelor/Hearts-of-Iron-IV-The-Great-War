@@ -2097,7 +2097,7 @@ focus = {
 }
 focus = {
 	id = HSR_quantity_focus_4
-	icon = GFX_goal_generic_small_arms 
+	icon = GFX_focus_generic_soldier_salute
 	relative_position_id = HSR_quantity_focus_1
 	x = 0
 	y = 3
