@@ -40,4 +40,14 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/kr_import/UKR_immortal_will_of_the_ukrainian_nation_spirit.png"
 	}
 
+	spriteType = {
+		name = "GFX_idea_RUS_land_reforms"
+		texturefile = "gfx/interface/ideas/kr_import/RUS_land_reforms.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_RUS_popular_anger"
+		texturefile = "gfx/interface/ideas/kr_import/RUS_popular_anger.png"
+	}
+
 }
