@@ -603,5 +603,14 @@ HSR_reorganized_army_4_quantity = {
 		
 	}
 }
+HSR_defeated_in_minds = {
+	picture = BEL_the_kings_surrender
+	modifier = {
+		surrender_limit = -0.20
+		
+	}
 }
+}
+
+
 }
