@@ -412,7 +412,7 @@ ideas = {
 			}
 
 			modifier = {
-				army_org_factor = -0.70
+				army_org_factor = -0.60
 			}
 		}
 	HSR_workers_councils = {
