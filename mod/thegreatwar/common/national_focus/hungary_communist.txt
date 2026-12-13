@@ -307,7 +307,7 @@ focus_tree = {
 	focus = {
 		id = HSR_end
 		icon = GFX_focus_GER_end_european_communism
-		x = 14
+		x = 12
 		y = 0
 		cost = 4
 
@@ -322,7 +322,7 @@ focus_tree = {
 		id = HSR_backup
 		icon = GFX_focus_generic_surrender
 		relative_position_id = HSR_end
-		x = -4
+		x = -3
 		y = 1
 		cost = 0
 
@@ -410,7 +410,6 @@ focus_tree = {
 		focus = HSR_maintain_gov
 		}
 		completion_reward = {
-			add_political_power = 100
 			add_popularity = {
 				ideology = democratic
 				popularity = 0.25
@@ -418,14 +417,28 @@ focus_tree = {
 			set_politics = {
 				ruling_party = democratic
 			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
+			add_to_variable = {
+				HSR_revolution_communism_drift = -0.05
+				tooltip = political_power_factor_tt
+			}
+			hidden_effect = {
+				remove_dynamic_modifier = {
+					modifier = HSR_ww1_second_home_of_revolution
+				}
+				add_dynamic_modifier = {
+					modifier = HSR_ww1_legacy_of_1919
+				}
+			}
 		}
 	}
 	focus = {
 		id = HSR_ensure_peace_and_stability
 		icon = GFX_focus_generic_world_peace
-		relative_position_id = HSR_backup
-		x = -2
-		y = 2
+		relative_position_id = HSR_democratic_government
+		x = 0
+		y = 1
 		cost = 5
 
 		prerequisite = {
@@ -433,64 +446,72 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			add_stability = 0.10
-			add_war_support = 0.05
-			add_political_power = 100
-		}
-	}
-	focus = {
-		id = HSR_withdraw_from_slovakia
-		icon = GFX_focus_generic_befriend_czechoslovakia
-		relative_position_id = HSR_tisa_offensive
-		x = -4
-		y = 2
-		cost = 5.9
-
-		prerequisite = {
-			focus = HSR_democratic_government
-		}
-		
-
-		completion_reward = {
-			white_peace = CZE
-
-			664 = {
-				transfer_state_to = CZE
+			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
+			add_to_variable = {
+				HSR_revolution_political_power_factor = 0.1
+				tooltip = political_power_factor_tt
 			}
-
-			add_war_support = -0.05
-			add_stability = 0.075
+			add_to_variable = {
+				HSR_revolution_stability_factor = 0.05
+				tooltip = stability_factor_tt
+			}
 		}
 	}
 	focus = {
 		id = HSR_rebuild_the_country
 		icon = GFX_goal_generic_construct_civilian
-		relative_position_id = HSR_backup
-		x = 0
-		y = 3
+		relative_position_id = HSR_ensure_peace_and_stability
+		x = 1
+		y = 2
 		cost = 10
 
 		prerequisite = {
 			focus = HSR_ensure_peace_and_stability
-			focus = HSR_withdraw_from_slovakia
 			focus = HSR_remilitarise_tisantul
 		}
 		completion_reward = {
-			43 = {
+			random_owned_controlled_state = {
+				prioritize = { 43 }
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
 					level = 2
 					instant_build = yes
 				}
 			}
-			155 = {
+			random_owned_controlled_state = {
+				prioritize = { 155 }
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
 					type = industrial_complex
 					level = 1
 					instant_build = yes
 				}
 			}
-			155 = {
+			random_owned_controlled_state = {
+				prioritize = { 155 }
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
 					type = arms_factory
 					level = 1
@@ -504,7 +525,7 @@ focus_tree = {
 		id = HSR_maintain_gov
 		icon = GFX_focus_generic_join_comintern
 		relative_position_id = HSR_backup
-		x = 2
+		x = 1
 		y = 1
 		cost = 7.2
 
@@ -525,7 +546,7 @@ focus_tree = {
 		id = HSR_remilitarise_tisantul
 		icon = GFX_focus_HUN_kadars_hussars
 		relative_position_id = HSR_backup
-		x = 2
+		x = 1
 		y = 2
 		cost = 7.2
 
@@ -543,6 +564,44 @@ focus_tree = {
 				set_demilitarized_zone = no
 			}
 			#TODO: Add Remilitarize the Rhineland style reaction from Romania
+		}
+	}
+
+	focus = {
+		id = HSR_alone_victor
+		icon = GFX_focus_CZE_german_puppet
+		relative_position_id = HSR_backup
+		x = 1
+		y = 3
+		cost = 10
+
+		prerequisite = {
+			focus = HSR_remilitarise_tisantul
+		}
+
+		mutually_exclusive = {
+			focus = HSR_how_the_turn_tables
+		}
+
+		completion_reward = {
+			add_political_power = 250
+			add_stability = 0.15
+			add_war_support = 0.25
+
+			add_timed_idea = {
+				idea = HSR_total_war
+				days = 100
+			}
+
+			declare_war_on = {
+				target = ROM
+				type = annex_everything
+			}
+
+			declare_war_on = {
+				target = CZE
+				type = annex_everything
+			}
 		}
 	}
 
@@ -904,7 +963,7 @@ focus_tree = {
 	focus = {
 		id = HSR_economic_stuff1
 		icon = GFX_goal_generic_production2
-		x = 27
+		x = 25
 		y = 0
 		cost = 5.5
 
@@ -923,7 +982,7 @@ focus_tree = {
 		id = HSR_Open_new_routes_to_AUS
 		icon = GFX_focus_generic_befriend_austria
 		relative_position_id = HSR_economic_stuff1
-		x = 4
+		x = 1
 		y = 1
 		cost = 5
 
@@ -944,7 +1003,7 @@ focus_tree = {
 		id = HSR_invest_in_soc_construction
 		icon = GFX_SOV_rebuild_the_nation_ccp_2d_sov_compatibility
 		relative_position_id = HSR_economic_stuff1
-		x = 4
+		x = 1
 		y = 2
 		cost = 5
 
@@ -965,7 +1024,7 @@ focus_tree = {
 		id = HSR_negotiate_YUG
 		icon = GFX_focus_invite_yugoslavia
 		relative_position_id = HSR_economic_stuff1
-		x = 4
+		x = 1
 		y = 3
 		cost = 5
 
@@ -986,7 +1045,7 @@ focus_tree = {
 		id = HSR_maintain_curse
 		icon = GFX_focus_generic_communist
 		relative_position_id = HSR_economic_stuff1
-		x = -2
+		x = -5
 		y = 1
 		cost = 5
 
@@ -1012,7 +1071,7 @@ focus_tree = {
 		id = HSR_abolish_nationalisation
 		icon = GFX_focus_AST_abolition_of_private_property
 		relative_position_id = HSR_economic_stuff1
-		x = 1
+		x = -2
 		y = 1
 		cost = 5
 
@@ -1035,7 +1094,7 @@ focus_tree = {
 		id = HSR_land_to_Peasants
 		icon = GFX_focus_ARG_women_in_industry
 		relative_position_id = HSR_economic_stuff1
-		x = 0
+		x = -3
 		y = 2
 		cost = 5
 
@@ -1053,7 +1112,7 @@ focus_tree = {
 		id = HSR_motivatetheworkers
 		icon = GFX_focus_HUN_reinstate_the_lenin_boys
 		relative_position_id = HSR_economic_stuff1
-		x = 0
+		x = -3
 		y = 3
 		cost = 5
 
@@ -1074,7 +1133,7 @@ focus_tree = {
 		id = HSR_aid_from_sov
 		icon = GFX_focus_PRC_a_modern_army
 		relative_position_id = HSR_end
-		x = 8
+		x = 5
 		y = 1
 		cost = 5.3
 
@@ -1248,7 +1307,7 @@ focus_tree = {
 		id = HSR_how_the_turn_tables
 		icon = GFX_focus_generic_total_war
 		relative_position_id = HSR_backup
-		x = 4
+		x = 3
 		y = 3
 		cost = 5
 
@@ -1280,43 +1339,6 @@ focus_tree = {
 		}
 	}
 
-	focus = {
-		id = HSR_alone_victor
-		icon = GFX_focus_CZE_german_puppet
-		relative_position_id = HSR_backup
-		x = 2
-		y = 3
-		cost = 10
-
-		prerequisite = {
-			focus = HSR_remilitarise_tisantul
-		}
-
-		mutually_exclusive = {
-			focus = HSR_how_the_turn_tables
-		}
-
-		completion_reward = {
-			add_political_power = 250
-			add_stability = 0.15
-			add_war_support = 0.25
-
-			add_timed_idea = {
-				idea = HSR_total_war
-				days = 100
-			}
-
-			declare_war_on = {
-				target = ROM
-				type = annex_everything
-			}
-
-			declare_war_on = {
-				target = CZE
-				type = annex_everything
-			}
-		}
-	}
 	focus = {
 		id = HSR_alliance_with_soviet
 		icon = GFX_focus_generic_join_comintern
@@ -1362,7 +1384,7 @@ focus_tree = {
 		id = HSR_industrial_effort_1
 		icon = GFX_focus_generic_modernize_industry
 		relative_position_id = HSR_economic_stuff1
-		x = 8
+		x = 5
 		y = 1
 		cost = 7.2
 
@@ -1564,9 +1586,8 @@ focus_tree = {
 	focus = {
 		id = HSR_mobilization
 		icon = GFX_focus_generic_full_social_mobilization
-		relative_position_id = HSR_end
-		x = 6
-		y = 5
+		x = 18
+		y = 6
 		cost = 5
 		completion_reward = {
 			if = {

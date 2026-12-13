@@ -1,0 +1,13 @@
+#Correct Home of Revolution Name
+defined_text = {
+	name = Get2ndHomeOfRevolutionName
+	text = {
+		trigger = {
+			has_dynamic_modifier = HSR_ww1_legacy_of_1919
+		}
+		localization_key = HSR_ww1_legacy_of_1919
+	}
+	text = {
+		localization_key = HSR_ww1_second_home_of_revolution
+	}
+}
