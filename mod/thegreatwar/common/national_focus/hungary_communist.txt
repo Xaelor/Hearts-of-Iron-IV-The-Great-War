@@ -14,7 +14,7 @@ focus_tree = {
 	focus = {
 		id = HSR_holy_politics
 		icon = GFX_goal_generic_secret_weapon
-		x = -10
+		x = 3
 		y = 0
 		cost = 4
 
@@ -307,7 +307,7 @@ focus_tree = {
 	focus = {
 		id = HSR_end
 		icon = GFX_focus_GER_end_european_communism
-		x = 1
+		x = 14
 		y = 0
 		cost = 4
 
@@ -878,18 +878,14 @@ focus_tree = {
 		}
 	}
 
-	# ECONOMIC BRANCH
+	### ECONOMY
 
 	focus = {
 		id = HSR_economic_stuff1
 		icon = GFX_goal_generic_production2
-		x = 12
-		y = 1
+		x = 27
+		y = 0
 		cost = 5.5
-
-		prerequisite = {
-			focus = HSR_end
-		}
 
 		completion_reward = {
 			43 = {
