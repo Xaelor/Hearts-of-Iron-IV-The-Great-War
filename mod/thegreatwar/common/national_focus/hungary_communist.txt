@@ -460,7 +460,7 @@ focus_tree = {
 
 	focus = {
 		id = HSR_economic_stuff1
-		icon = GFX_focus_PRC_revolutionary_war_of_the_masses
+		icon = GFX_goal_generic_production2
 		x = 12
 		y = 1
 		cost = 2.5
@@ -1978,6 +1978,22 @@ focus = {
 			add_idea = HSR_reorganized_army_4_quantity
 		}
 		army_experience = 25
+	}
+}
+focus = {
+	id = HSR_restore_public_view
+	icon = GFX_focus_GER_the_peoples_victory
+	relative_position_id = HSR_holy_politics
+	x = 0 
+	y = 5
+	cost = 10 prerequisite = {
+		focus = HSR_freepress
+		focus = HSR_all_power_to_soviets
+	}
+	completion_reward = {
+		remove_ideas = {
+			HSR_defeated_in_minds
+		}
 	}
 }
 }
