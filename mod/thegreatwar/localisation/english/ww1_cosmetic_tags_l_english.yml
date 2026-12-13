@@ -112,3 +112,11 @@
  POR_portugese_empire: "Portuguese Empire"
  POR_portugese_empire_DEF: "the Portuguese Empire"
  POR_portugese_empire_ADJ: "Portuguese"
+ 
+ RAJ_UK_dominion: "Dominion of India"
+ RAJ_UK_dominion_DEF: "the Dominion of India"
+ RAJ_UK_dominion_ADJ: "Indian"
+ 
+ RAJ_INDEPENDENCE_WAR: "Provisional Government of Free India"
+ RAJ_INDEPENDENCE_WAR_DEF: "the Provisional Government of Free India"
+ RAJ_INDEPENDENCE_WAR_ADJ: "Indian"

@@ -326,13 +326,13 @@ focus_tree = {
 					leave_faction = yes
 				}
 				hidden_effect = {
-					set_cosmetic_tag = RAJ_FREE
+					news_event = ww1_raj.3
 				}
+				set_cosmetic_tag = RAJ_INDEPENDENCE_WAR
 				set_politics = {
 					ruling_party = democratic
 					elections_allowed = no
 				}
-				news_event = ww1_raj.3
 			}
 			if = {
 				limit = { 
@@ -421,6 +421,9 @@ focus_tree = {
 		completion_reward = {
 			add_political_power = 100
 			country_event = ww1_raj.4
+			hidden_effect = {
+			    set_cosmetic_tag = RAJ_FREE
+			}
 		}
 	}
 	focus = {
@@ -433,13 +436,16 @@ focus_tree = {
 		x = 0
 		y = 8
 		completion_reward = {
-			every_owned_state = {
-				limit = {
-					has_dynamic_modifier = RAJ_ww1_princely_autonomy_2
-				}
-				remove_dynamic_modifier = {
-					modifier = RAJ_ww1_princely_autonomy_2
-				}
+		    custom_effect_tooltip = RAJ_princely_states_gone_tt
+			hidden_effect = {
+			    every_owned_state = {
+				    limit = {
+				    	has_dynamic_modifier = RAJ_ww1_princely_autonomy_2
+				    }
+				    remove_dynamic_modifier = {
+				    	modifier = RAJ_ww1_princely_autonomy_2
+				    }
+			    }
 			}
 		}
 	}
@@ -762,17 +768,6 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = RAJ_persian_south
-		icon = GFX_focus_eng_move_to_secure_the_dominions
-		cost = 10
-		prerequisite = {
-			focus = RAJ_reunification_of_bengal
-		}
-		x = 8
-		y = 6
-
-	}
-	focus = {
 		id = RAJ_deal_with_dissidence
 		icon = GFX_goal_tfv_saf_anti_colonialist_crusade
 		cost = 10
@@ -948,7 +943,7 @@ focus_tree = {
 			}
 		}
 		x = 7
-		y = 7
+		y = 6
 
 	}
 	focus = {
@@ -989,7 +984,7 @@ focus_tree = {
 		y = 6
 		completion_reward = {
 			add_autonomy_score = {
-				value = 150
+				value = 300
 				localization = RAJ_develop_self_government
 			}
 		}
@@ -1017,17 +1012,6 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = RAJ_indian_empire
-		icon = GFX_focus_RAJ_the_jewel_becomes_the_crown
-		cost = 10
-		prerequisite = {
-			focus = RAJ_dominion_of_india
-		}
-		x = 11
-		y = 8
-
-	}
-	focus = {
 		id = RAJ_rajabazar_science_college
 		icon = GFX_focus_research
 		cost = 10
@@ -1035,7 +1019,7 @@ focus_tree = {
 			focus = RAJ_all_indian_education_program
 		}
 		x = 9
-		y = 7
+		y = 6
 		completion_reward = {
 			add_research_slot = 1
 		}
@@ -1045,16 +1029,38 @@ focus_tree = {
 		icon = GFX_focus_generic_attack_nepal
 		cost = 10
 		prerequisite = {
-			focus = RAJ_indian_empire
+			focus = RAJ_dominion_of_india
 		}
-		completion_reward = {
-		    annex_country = {
-			    target = NEP
-				transfer_troops = yes
+		available = {
+			NEP = {
+			    exists = yes
 			}
 		}
+		completion_reward = {
+		    if = {
+			    limit = {
+				    NEP = {
+					    OR = {
+						    is_subject_of = ENG
+							is_subject_of = RAJ
+						}
+					}
+				}
+				annex_country = {
+			        target = NEP
+				    transfer_troops = yes
+			    }
+			}
+			else = {
+			    create_wargoal = {
+				    target = NEP
+					type = annex_everything
+				}
+			}
+		    
+		}
 		x = 11
-		y = 9
+		y = 8
 
 	}
 	focus = {
@@ -1062,16 +1068,38 @@ focus_tree = {
 		icon = GFX_focus_PHI_malayo_polynesia
 		cost = 10
 		prerequisite = {
-			focus = RAJ_indian_empire
+			focus = RAJ_dominion_of_india
 		}
-		completion_reward = {
-		    annex_country = {
-			    target = MAL
-				transfer_troops = yes
+		available = {
+			MAL = {
+			    exists = yes
 			}
 		}
+		completion_reward = {
+		    if = {
+			    limit = {
+				    MAL = {
+					    OR = {
+						    is_subject_of = ENG
+							is_subject_of = RAJ
+						}
+					}
+				}
+				annex_country = {
+			        target = MAL
+				    transfer_troops = yes
+			    }
+			}
+			else = {
+			    create_wargoal = {
+				    target = MAL
+					type = annex_everything
+				}
+			}
+		    
+		}
 		x = 13
-		y = 9
+		y = 8
 
 	}
 	focus = {
@@ -1079,17 +1107,22 @@ focus_tree = {
 		icon = GFX_focus_generic_attack_iran
 		cost = 10
 		prerequisite = {
-			focus = RAJ_indian_empire
+			focus = RAJ_dominion_of_india
 		}
-		completion_reward = {
-		    create_wargoal = {
-				type = puppet_wargoal_focus
-				target = PER
+		available = {
+			PER = {
+			    exists = yes
 			}
 		}
+		completion_reward = {
+			create_wargoal = {
+			    target = PER
+				type = puppet_wargoal_focus
+			}
+		    
+		}
 		x = 9
-		y = 9
-		
+		y = 8		
 	}
 
 }
