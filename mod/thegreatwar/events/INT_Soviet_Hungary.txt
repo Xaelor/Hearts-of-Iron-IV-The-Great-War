@@ -373,7 +373,7 @@ country_event = {
 		add_war_support = 0.05
 
 		country_event = {
-			int_communist_hungary.13
+			id = int_communist_hungary.13
 			days = 5
 		}
 
@@ -391,6 +391,7 @@ country_event = {
 
 	option = {
 		name = int_communist_hungary.13.a
+			add_ideas = HSR_front_collapse
 	}
 }
 
