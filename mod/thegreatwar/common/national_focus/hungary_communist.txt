@@ -1608,6 +1608,9 @@ focus_tree = {
 		prerequisite = {
 			focus = HSR_economic_mobilization
 		}
+		available = {
+	has_idea = HSR_millitary_disaster_4
+	}
 
 		completion_reward = {
 			add_ideas = {
@@ -1630,6 +1633,7 @@ focus_tree = {
 	}
 	mutually_exclusive = {
 		focus = HSR_quality_focus_1
+		focus = HSR_quantity_focus_1
 	}
 	completion_reward = {
 		add_political_power = 100
@@ -1744,6 +1748,7 @@ focus = {
 	}
 	mutually_exclusive = {
 		focus = HSR_maneuver_focus
+		focus = HSR_quantity_focus_1
 	}
 
 	completion_reward = {
@@ -1822,7 +1827,7 @@ focus = {
 }
 focus = {
 	id = HSR_quality_focus_4 #homeproduction
-	icon = GFX_focus_generic_mass_production
+	icon = GFX_focus_SWE_lynx_armored_car
 	relative_position_id = HSR_reorganize_army
 	x = 0
 	y = 4
@@ -1846,7 +1851,7 @@ focus = {
 }
 focus = {
 	id = HSR_quality_focus_5
-	icon = GFX_goal_generic_allies_build_infantry
+	icon = GFX_focus_generic_combined_arms
 	relative_position_id = HSR_quality_focus_1
 	x = 0
 	y = 4
@@ -1863,6 +1868,116 @@ focus = {
 			location = 9660
 		}
 		army_experience = 10
+	}
+}
+focus = {
+	id = HSR_quantity_focus_1
+	icon = GFX_focus_SOV_mobilization_plan
+	relative_position_id = HSR_reorganize_army
+	x = -4
+	y = 1
+	cost = 5
+
+	prerequisite = {
+		focus = HSR_reorganize_army
+	}
+	mutually_exclusive = {
+		focus = HSR_quality_focus_1
+		focus = HSR_maneuver_focus
+	}
+
+	completion_reward = {
+		army_experience = 10
+		add_war_support = -0.05
+		add_tech_bonus = {
+			name = HSR_infantry_support_bonus
+			bonus = 0.5
+			uses = 4
+			category = infantry_weapons
+			category = support_tech
+		}
+	}
+}
+
+focus = {
+	id = HSR_quantity_focus_2
+	icon = GFX_goal_generic_small_arms
+	relative_position_id = HSR_quantity_focus_1
+	x = 0
+	y = 1
+	cost = 5
+
+	prerequisite = {
+		focus = HSR_quantity_focus_1
+	}
+
+	completion_reward = {
+		swap_ideas = {
+			remove_idea = HSR_reorganized_army_1
+			add_idea = HSR_reorganized_army_1_quantity
+		}
+		army_experience = 15
+	}
+}
+
+focus = {
+	id = HSR_quantity_focus_3
+	icon = GFX_focus_NORDIC_com_selector_army
+	relative_position_id = HSR_quantity_focus_1
+	x = 0
+	y = 2
+	cost = 5
+
+	prerequisite = {
+		focus = HSR_quantity_focus_2
+	}
+
+	completion_reward = {
+		swap_ideas = {
+			remove_idea = HSR_reorganized_army_1_quantity
+			add_idea = HSR_reorganized_army_2_quantity
+		}
+		army_experience = 20
+	}
+}
+focus = {
+	id = HSR_quantity_focus_4
+	icon = GFX_goal_generic_small_arms 
+	relative_position_id = HSR_quantity_focus_1
+	x = 0
+	y = 3
+	cost = 5
+
+	prerequisite = {
+		focus = HSR_quantity_focus_3
+	}
+
+	completion_reward = {
+		swap_ideas = {
+			remove_idea = HSR_reorganized_army_2_quantity
+			add_idea = HSR_reorganized_army_3_quantity
+		}
+		army_experience = 25
+	}
+}
+focus = {
+	id = HSR_quantity_focus_5
+	icon = GFX_focus_generic_workers_and_farmers_rise 
+	relative_position_id = HSR_quantity_focus_1
+	x = 0
+	y = 4
+	cost = 5
+
+	prerequisite = {
+		focus = HSR_quantity_focus_4
+	}
+
+	completion_reward = {
+		swap_ideas = {
+			remove_idea = HSR_reorganized_army_3_quantity
+			add_idea = HSR_reorganized_army_4_quantity
+		}
+		army_experience = 25
 	}
 }
 }

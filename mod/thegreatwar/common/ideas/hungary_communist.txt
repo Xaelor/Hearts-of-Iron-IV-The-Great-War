@@ -207,8 +207,8 @@ ideas = {
 			}
 
 			modifier = {
-				army_attack_factor = 0.015
-                army_defence_factor = 0.025 
+				army_attack_factor = 0.01
+                army_defence_factor = 0.01
                 land_reinforce_rate = 0.01 
                 experience_gain_army_factor = 0.01
                 training_time_factor = -0.05
@@ -449,6 +449,7 @@ HSR_lenin_boys = {
 
 		modifier = {
 			army_attack_factor = 0.025
+			experience_gain_army_factor = 0.01
 		}
 	}
 	HSR_reorganized_army_2_maneuver = {
@@ -456,6 +457,7 @@ HSR_lenin_boys = {
 		modifier = {
 		army_attack_factor = 0.025
 		army_speed_factor = 0.10
+		experience_gain_army_factor = 0.01
 	}
 	}
 	HSR_reorganized_army_3_maneuver = {
@@ -465,6 +467,7 @@ HSR_lenin_boys = {
 		army_defence_factor = 0.015
 		army_speed_factor = 0.125
 		land_reinforce_rate = 0.05
+		experience_gain_army_factor = 0.01
 		}
 	}
 	HSR_reorganized_army_4_maneuver = {
@@ -475,6 +478,7 @@ HSR_lenin_boys = {
 			army_speed_factor = 0.15
 			land_reinforce_rate = 0.10
 			army_org_factor = 0.05
+			experience_gain_army_factor = 0.01
 			}
 		}
 	
@@ -487,7 +491,8 @@ HSR_lenin_boys = {
 			land_reinforce_rate = 0.10
 			army_org_factor = 0.05
 			supply_consumption_factor = -0.05
-			
+			army_org_regain = 0.02
+			experience_gain_army_factor = 0.01
 			}
 		}
 	HSR_reorganized_army_1_quality = {
@@ -500,6 +505,7 @@ HSR_lenin_boys = {
 		supply_consumption_factor = -0.05
 		army_org_factor = 0.01
 		consumer_goods_factor = 0.15
+		experience_gain_army_factor = 0.01
 	}
 }
 HSR_reorganized_army_2_quality = {
@@ -512,6 +518,7 @@ HSR_reorganized_army_2_quality = {
 		supply_consumption_factor = -0.08
 		army_org_factor = 0.04
 		consumer_goods_factor = 0.10
+		experience_gain_army_factor = 0.01
 	}
 }
 HSR_reorganized_army_3_quality = {
@@ -524,6 +531,7 @@ HSR_reorganized_army_3_quality = {
 		supply_consumption_factor = -0.10
 		army_org_factor = 0.05
 		consumer_goods_factor = 0.05
+		experience_gain_army_factor = 0.01
 	}
 }
 HSR_reorganized_army_4_quality = {
@@ -535,6 +543,65 @@ HSR_reorganized_army_4_quality = {
 		production_speed_arms_factory_factor = 0.15
 		supply_consumption_factor = -0.15
 		army_org_factor = 0.10
+		army_org_regain = 0.05
+		experience_gain_army_factor = 0.01
 	}
+}
+HSR_reorganized_army_1_quantity = {
+	picture = HUN_hti_turan
+	modifier = {
+		conscription = 0.0025
+		conscription_factor = 0.03
+		training_time_factor = -0.03
+		land_reinforce_rate = 0.03
+		army_defence_factor = 0.02
+		army_org_regain = 0.02
+		army_attack_factor = 0.02
+		non_core_manpower = 0.01
+		training_time_factor = -0.05
+	}
+}
+HSR_reorganized_army_2_quantity = {
+	picture = HUN_hti_turan
+	modifier = {
+		conscription = 0.005
+		conscription_factor = 0.05
+		training_time_factor = -0.05
+		land_reinforce_rate = 0.05
+		army_defence_factor = 0.035
+		army_org_regain = 0.05
+		army_attack_factor = 0.03
+		non_core_manpower = 0.025
+		
+	}
+}
+HSR_reorganized_army_3_quantity = {
+	picture = HUN_hti_turan
+	modifier = {
+		conscription = 0.0075
+		conscription_factor = 0.075
+		training_time_factor = -0.075
+		land_reinforce_rate = 0.075
+		army_defence_factor = 0.05
+		army_org_regain = 0.075
+		army_attack_factor = 0.05
+		non_core_manpower = 0.05
+		
+	}
+}
+HSR_reorganized_army_4_quantity = {
+	picture = HUN_hti_turan
+	modifier = {
+		conscription = 0.01
+		conscription_factor = 0.10
+		training_time_factor = -0.10
+		land_reinforce_rate = 0.10
+		army_defence_factor = 0.075
+		army_org_regain = 0.10
+		army_attack_factor = 0.075
+		non_core_manpower = 0.075
+		
+	}
+}
 }
 }
