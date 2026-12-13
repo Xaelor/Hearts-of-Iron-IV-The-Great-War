@@ -104,6 +104,17 @@
  HSR_invite_foreign_investors_desc: "Hooray! After finaly letting the economy be more free, we can invite some foreign investors to invest in us."
  HSR_first_airport: "First Airport"
  HSR_first_airport_desc: ""
+ HSR_industrial_effort_1: "Industrial Effort"
+ HSR_industrial_effort_1_desc: "Common, people! Do more! Work more!"
+ HSR_industrial_effort_2: "Industrial Effort II"
+ HSR_industrial_effort_3: "Industrial Effort III"
+ HSR_research_effort: "Research Effort"
+ HSR_research_effort_desc: "Our technologies are very outdated. We got to fix that."
+ HSR_industrial_research_coop: "Industrial-Researching Cooperation"
+ HSR_industrial_research_coop_desc: ""
+ HSR_research_effort_2: "Research Effort II"
+ HSR_further_invest_poor_regions: "Further Investments in Poor Regions"
+
 #Events
  int_communist_hungary.1.t: "Entente Demand for Burgenland"
  int_communist_hungary.1.d: "On 20 July 1919, representatives of the Entente Powers informed the Hungarian government of their demands concerning the western Hungarian territories. During the Paris Peace Conference of 1919, Britain, France, Italy and the United States discussed the new territorial order in Central Europe following the collapse of the Austro-Hungarian Monarchy. The Austrian government had laid claim to territories in western Hungary, particularly those inhabited by a significant German-speaking population. The victorious Allied Powers considered the transfer of these territories to Austria necessary for establishing the new border between the two countries. On 10 September 1919, Austria's new territorial arrangements would be formally established by the Treaty of Saint-Germain. The Entente now demands that Hungary accept the transfer of Burgenland to Austria. If we do not accept, we risk further isolation and potential military action."
