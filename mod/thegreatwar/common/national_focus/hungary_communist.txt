@@ -1621,14 +1621,16 @@ focus_tree = {
 	id = HSR_maneuver_focus
 	icon = GFX_focus_generic_motor_cycle
 	relative_position_id = HSR_reorganize_army
-	x = 2
+	x = 4
 	y = 1
 	cost = 5
 
 	prerequisite = {
 		focus = HSR_reorganize_army
 	}
-
+	mutually_exclusive = {
+		focus = HSR_quality_focus_1
+	}
 	completion_reward = {
 		add_political_power = 100
 		add_tech_bonus = {
@@ -1668,7 +1670,7 @@ focus = {
 }
 focus = {
 	id = HSR_maneuver_focus_3
-	icon = GFX_focus_generic_horse_studs
+	icon = GFX_focus_FIN_motti_tactics 
 	relative_position_id = HSR_maneuver_focus
 	x = 0
 	y = 2
@@ -1706,6 +1708,29 @@ focus = {
 		army_experience = 25
 	}
 }
+
+focus = {
+	id = HSR_maneuver_focus_5
+	icon = GFX_focus_generic_horse_studs
+	relative_position_id = HSR_maneuver_focus
+	x = 0
+	y = 4
+	cost = 7.3
+
+	prerequisite = {
+		focus = HSR_maneuver_focus_4
+	}
+
+	completion_reward = {
+		army_experience = 25
+
+		create_unit = {
+			division = "name = \"Experienced Cavalry Division\" division_template = \"Cavalry Division\" start_experience_factor = 0.6 start_equipment_factor = 1"
+			owner = ROOT
+			location = 9660
+		}
+	}
+}
 focus = {
 	id = HSR_quality_focus_1
 	icon = GFX_focus_AUS_raid_military_storages
@@ -1717,19 +1742,127 @@ focus = {
 	prerequisite = {
 		focus = HSR_reorganize_army
 	}
+	mutually_exclusive = {
+		focus = HSR_maneuver_focus
+	}
 
 	completion_reward = {
-		add_ideas = {
-			HSR_reorganized_army_2_quality
+	add_political_power = 100
+	add_tech_bonus = {
+		name = HSR_infantry_artillery_bonus
+		bonus = 0.5
+		uses = 2
+		category = infantry_weapons
+		category = artillery
+	}
+	add_war_support = 0.05
+}
+
+}
+focus = {
+	id = HSR_quality_focus_2 #learnfromthepast
+	icon = GFX_focus_proclaim_the_restauration_of_Austria_Hungary
+	relative_position_id = HSR_reorganize_army
+	x = 0
+	y = 2
+	cost = 6.8
+
+	prerequisite = {
+		focus = HSR_quality_focus_1
+	}
+
+	completion_reward = {
+	add_political_power = 250
+	add_tech_bonus = {
+		name = HSR_infantry_artillery_bonus
+		bonus = 0.10
+		uses = 10
+		category = infantry_weapons
+		category = artillery
+	}
+	army_experience = 25
+	add_war_support = 0.05
+	add_stability = 0.05
+	add_popularity = {
+				ideology = neutrality
+				popularity = 0.05
+	}
+	swap_ideas = {
+		remove_idea = HSR_reorganized_army_1
+		add_idea = HSR_reorganized_army_1_quality
+	}
+	
+
+}
+
+}
+focus = {
+	id = HSR_quality_focus_3 #buynewbullets
+	icon = GFX_focus_PRC_equipment_from_copper_coins
+	relative_position_id = HSR_reorganize_army
+	x = 0
+	y = 3
+	cost = 5
+
+	prerequisite = {
+		focus = HSR_quality_focus_2
+	}
+
+	completion_reward = {
+	add_political_power = 50
+	army_experience = 25
+	swap_ideas = {
+		remove_idea = HSR_reorganized_army_1_quality
+		add_idea = HSR_reorganized_army_2_quality
+	}
+	
+
+}
+
+}
+focus = {
+	id = HSR_quality_focus_4 #homeproduction
+	icon = GFX_focus_generic_mass_production
+	relative_position_id = HSR_reorganize_army
+	x = 0
+	y = 4
+	cost = 5
+
+	prerequisite = {
+		focus = HSR_quality_focus_3
+	}
+
+	completion_reward = {
+		army_experience = 35
+	add_political_power = 50
+	swap_ideas = {
+		remove_idea = HSR_reorganized_army_2_quality
+		add_idea = HSR_reorganized_army_3_quality
+	}
+	
+
+}
+
+}
+focus = {
+	id = HSR_quality_focus_5
+	icon = GFX_goal_generic_allies_build_infantry
+	relative_position_id = HSR_quality_focus_1
+	x = 0
+	y = 4
+	cost = 6
+
+	prerequisite = {
+		focus = HSR_quality_focus_4
+	}
+
+	completion_reward = {
+		create_unit = {
+			division = "name = \"Experienced Infantry Division\" division_template = \"Infantry Division\" start_experience_factor = 0.6 start_equipment_factor = 1"
+			owner = ROOT
+			location = 9660
 		}
-		add_political_power = 100
-		add_tech_bonus = {
-			name = HSR_truck_production_bonus
-			bonus = 2
-			uses = 1
-			category = motorized_equipment
-		}
-		add_war_support = 0.05
+		army_experience = 10
 	}
 }
 }

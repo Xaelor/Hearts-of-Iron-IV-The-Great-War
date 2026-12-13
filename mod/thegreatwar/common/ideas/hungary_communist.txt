@@ -443,6 +443,7 @@ HSR_lenin_boys = {
 		conscription_factor = 0.10
 	}
 }
+#####ARMY#####
 	HSR_reorganized_army_1 = {
 		picture = HUN_hti_turan
 
@@ -476,7 +477,7 @@ HSR_lenin_boys = {
 			army_org_factor = 0.05
 			}
 		}
-	}
+	
 	HSR_reorganized_army_5_maneuver = {
 			picture = HUN_hti_turan
 			modifier = {
@@ -485,7 +486,55 @@ HSR_lenin_boys = {
 			army_speed_factor = 0.20
 			land_reinforce_rate = 0.10
 			army_org_factor = 0.05
+			supply_consumption_factor = -0.05
 			
 			}
 		}
+	HSR_reorganized_army_1_quality = {
+	picture = HUN_hti_turan
+	modifier = {
+		army_attack_factor = 0.05
+		army_defence_factor = 0.025
+		dig_in_speed_factor = 0.05
+		production_speed_arms_factory_factor = 0.05
+		supply_consumption_factor = -0.05
+		army_org_factor = 0.01
+		consumer_goods_factor = 0.15
 	}
+}
+HSR_reorganized_army_2_quality = {
+	picture = HUN_hti_turan
+	modifier = {
+		army_attack_factor = 0.075
+		army_defence_factor = 0.05
+		dig_in_speed_factor = 0.075
+		production_speed_arms_factory_factor = 0.10
+		supply_consumption_factor = -0.08
+		army_org_factor = 0.04
+		consumer_goods_factor = 0.10
+	}
+}
+HSR_reorganized_army_3_quality = {
+	picture = HUN_hti_turan
+	modifier = {
+		army_attack_factor = 0.10
+		army_defence_factor = 0.075
+		dig_in_speed_factor = 0.10
+		production_speed_arms_factory_factor = 0.125
+		supply_consumption_factor = -0.10
+		army_org_factor = 0.05
+		consumer_goods_factor = 0.05
+	}
+}
+HSR_reorganized_army_4_quality = {
+	picture = HUN_hti_turan
+	modifier = {
+		army_attack_factor = 0.10
+		army_defence_factor = 0.10
+		dig_in_speed_factor = 0.125
+		production_speed_arms_factory_factor = 0.15
+		supply_consumption_factor = -0.15
+		army_org_factor = 0.10
+	}
+}
+}
