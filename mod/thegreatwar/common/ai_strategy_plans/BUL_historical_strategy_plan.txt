@@ -12,20 +12,20 @@ BUL_historical_plan = {
 	ai_national_focuses = {
 		### 1910 ###
 		BUL_ww1_diplomatic_effort
-		BUL_ww1_industrial_effort
+		BUL_ww1_develop_the_country
 		BUL_ww1_reorganize_the_bulgarian_army
-		BUL_ww1_infrastructure_effort
+		BUL_ww1_expand_our_railway_network
 		### 1911 ###
-		BUL_ww1_production_effort
+		BUL_ww1_build_new_textile_mills
 		BUL_ww1_assert_position_west
 		BLL_balkan_politics
 		BUL_ww1_assert_position_east
 		BLL_anti_ottoman_policy
-		BUL_ww1_construction_effort
+		BUL_ww1_establish_the_markovo_industrial_park
 		BUL_ww1_doctrine_effort
 		### 1912 ###
 		BUL_ww1_develop_the_country
-		BUL_ww1_naval_effort
+		BUL_ww1_start_naval_armament
 		BUL_ww1_bulgaria_first
 		BUL_ww1_reinforce_ottoman_border
 		BUL_ww1_infrastructure_effort_2

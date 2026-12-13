@@ -355,7 +355,7 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			promote_character = BUL_ivan_evstratiev_geshov
+			promote_character = BUL_dimitar_dragiev
 		}
 
 		ai_will_do = {
@@ -517,7 +517,9 @@ focus_tree = {
 			leave_faction = yes
 		}
 
-		ai_will_do = { factor = 0 }
+		ai_will_do = {
+			base = 1
+		}
 		cost = 5
 		x = 19
 		y = 0
@@ -553,7 +555,9 @@ focus_tree = {
 			add_war_support = -0.05
 		}
 
-		ai_will_do = { factor = 20 }
+		ai_will_do = {
+			base = 20
+		}
 		cost = 10
 		x = 0
 		y = 2
