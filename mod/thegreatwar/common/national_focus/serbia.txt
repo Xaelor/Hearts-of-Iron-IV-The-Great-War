@@ -982,7 +982,7 @@ focus_tree = {
 		prerequisite = {
 			focus = SER_ww1_reinforce_ottoman_border
 		}
-		icon = GFX_goal_generic_construct_mil_factory
+		icon = GFX_goal_generic_defence
 		available = {
 			SER = {
 				controls_state = 107
@@ -1115,30 +1115,6 @@ focus_tree = {
 		cost = 10
 		x = 16
 		y = 5
-	}
-	focus = {
-		id = SER_form_yugoslavia
-		#prerequisite = { focus= SER_ww1_support_croatia_revolt focus= SER_ww1_reinforce_austria_border}
-		icon = GFX_goal_generic_position_armies
-		available = {
-			has_war = no
-			has_global_flag = kis_treaty_of_versailles
-			SER = {
-				controls_state = 104
-				controls_state = 107
-				controls_state = 108
-			}
-		}
-		completion_reward = {
-			set_cosmetic_tag = SER_YUG
-			add_stability = 0.02
-		}
-		ai_will_do = {
-			factor = 500
-		}
-		cost = 10
-		x = 15
-		y = 6
 	}
 	#-----------------------------------------------------------------------
 	focus = {
@@ -3978,6 +3954,10 @@ focus_tree = {
 		y = 10
 		available = {
 			has_country_flag = great_war_winner
+			controls_state = 1119
+			NOT = {
+				has_war_with = MNT
+			}
 		}
 		bypass = {
 			MNT = {
@@ -4014,6 +3994,7 @@ focus_tree = {
 			base = 200
 		}
 		completion_reward = {
+			set_cosmetic_tag = SER_YUG
 			every_state = {
 				limit = {
 					#yugoslavia_states = yes #TODO Set Manually

@@ -11,13 +11,18 @@ TUR_crush_albanian_revolt = {
 
 	ai_strategy = {
 		type = put_unit_buffers
+		ratio = 0.3
 		states = {
-		    970
-		    44
+			44
 		}
-		ratio = 0.25
-		area = europe
-		subtract_invasion_from_need = no
-		subtract_fronts_from_need = no
+		subtract_fronts_from_need = yes 
+	}
+	ai_strategy = {
+		type = put_unit_buffers
+		ratio = 0.3
+		states = {
+			970
+		}
+		subtract_fronts_from_need = yes
 	}
 }

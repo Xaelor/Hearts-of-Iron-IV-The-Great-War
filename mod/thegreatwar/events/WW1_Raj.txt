@@ -52,7 +52,7 @@ news_event = {
 	id = ww1_raj.3
 	title = ww1_raj.3.t
 	desc = ww1_raj.3.d
-	picture = GFX_news_event_generic_sign_treaty2
+	picture = GFX_news_event_india_protests2
 
 	major = yes
 	is_triggered_only = yes
@@ -78,6 +78,7 @@ country_event = {
 	title = ww1_raj.4.t
 	desc = ww1_raj.4.d
 	id = ww1_raj.4
+	picture = GFX_report_event_generic_read_write
 
 	is_triggered_only = yes
 	
@@ -103,9 +104,6 @@ country_event = {
 	}
 	option = {
 		name = ww1_raj.4.b	#socialist Jawaharlal Nehru
-		trigger = {
-			has_idea = RAJ_revolutionary_workers
-		}
 		add_popularity = { 
 			ideology = democratic
 			popularity = 0.25
@@ -151,12 +149,7 @@ country_event = {
 		ai_chance = { base = 5 }
 	}
 	option = {
-		name = ww1_raj.4.cc	#communist S.V.Ghate
-		trigger = {
-			has_idea = RAJ_revolutionary_workers
-			SOV = { exists = yes }
-			NOT = { has_global_flag = raj_bolshevik_conspiracy }
-		}
+		name = ww1_raj.4.d	#communist S.V.Ghate
 		add_popularity = { 
 			ideology = communism
 			popularity = 0.25
@@ -181,16 +174,60 @@ country_event = {
 	title = ww1_raj.5.t
 	desc = ww1_raj.5.d
 	id = ww1_raj.5
+	picture = GFX_report_event_partition_of_india
 
 	is_triggered_only = yes
 	
 	option = {
-		name = ww1_raj.5.a	#Leave Baluchistan
-		trigger = { owns_state = 444 }
+		name = ww1_raj.5.a	#Gave Burma and Muslim States Autonomy
+		trigger = { owns_state = 440 }
 		every_owned_state = {
-			limit = { is_core_of = PAK }
-			PAK = { transfer_state = PREV }
+			limit = { is_core_of = BUR }
+			BUR = { transfer_state = PREV }
 		}
+		set_autonomy = {
+			target = BUR
+			autonomy_state = autonomy_ww1_protectorate
+		}
+		PAK = {
+			transfer_state = 442
+			transfer_state = 987
+			transfer_state = 440
+			transfer_state = 445
+		}
+		set_autonomy = {
+			target = PAK
+			autonomy_state = autonomy_ww1_protectorate
+		}
+		BLC = {
+			transfer_state = 1012
+			transfer_state = 988
+			transfer_state = 444
+		}
+		set_autonomy = {
+			target = BLC
+			autonomy_state = autonomy_ww1_protectorate
+		}
+		KAS = {
+			transfer_state = 787
+			transfer_state = 441
+		}
+		set_autonomy = {
+			target = KAS
+			autonomy_state = autonomy_ww1_protectorate
+		}
+		BAN = {
+			transfer_state = 430
+			transfer_state = 431
+			transfer_state = 432
+			transfer_state = 990
+			transfer_state = 985
+		}
+		set_autonomy = {
+			target = BAN
+			autonomy_state = autonomy_ww1_protectorate
+		}
+		custom_effect_tooltip = generic_skip_one_line_tt
 		if = {
 			limit = { has_idea = RAJ_cooperation_with_muslim_community }
 			remove_ideas = RAJ_cooperation_with_muslim_community
@@ -226,6 +263,7 @@ country_event = {
 	title = ww1_raj.6.t
 	desc = ww1_raj.6.d
 	id = ww1_raj.6
+	picture = GFX_report_event_chinese_soldiers_mountain
 
 	is_triggered_only = yes
 	
@@ -246,6 +284,7 @@ country_event = {
 	title = ww1_raj.7.t
 	desc = ww1_raj.7.d
 	id = ww1_raj.7
+	picture = GFX_report_event_indian_soldiers
 
 	trigger = {
 		tag = RAJ
@@ -283,6 +322,7 @@ country_event = {
 	title = ww1_raj.8.t
 	desc = ww1_raj.8.d
 	id = ww1_raj.8
+	picture = GFX_report_event_chinese_soldiers_mountain
 
 	is_triggered_only = yes
 	
@@ -297,6 +337,7 @@ country_event = {
 	title = ww1_raj.9.t
 	desc = ww1_raj.9.d
 	id = ww1_raj.9
+	picture = GFX_report_event_ast_troops_landing
 
 	is_triggered_only = yes
 	
@@ -319,6 +360,7 @@ country_event = {
 	title = ww1_raj.10.t
 	desc = ww1_raj.10.d
 	id = ww1_raj.10
+	picture = GFX_report_event_ast_troops_landing
 
 	is_triggered_only = yes
 	
@@ -342,6 +384,7 @@ country_event = {
 	id = ww1_raj.11
 	title = ww1_raj.11.t
 	desc = ww1_raj.11.d
+	picture = GFX_report_event_yugoslavian_cavalry
 
 	is_triggered_only = yes
 	immediate = {
@@ -402,6 +445,7 @@ country_event = {
 	title = ww1_raj.12.t
 	desc = ww1_raj.12.d
 	id = ww1_raj.12
+	picture = GFX_report_event_generic_communist_militia
 
 	trigger = {
 		tag = RAJ
@@ -453,6 +497,7 @@ country_event = {
 	title = ww1_raj.13.t
 	desc = ww1_raj.13.d
 	id = ww1_raj.13
+	picture = GFX_report_event_gre_rural_rebels
 
 	trigger = {
 		tag = RAJ
@@ -479,6 +524,7 @@ country_event = {
 	title = ww1_raj.14.t
 	desc = ww1_raj.14.d
 	id = ww1_raj.14
+	picture = GFX_report_event_chinese_soldiers_mountain
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -487,14 +533,14 @@ country_event = {
 		name = ww1_raj.14.a
 		ai_chance = { base = 100 }
 		RAJ = {
-		    country_event = { id = ww1_raj.15 hours = 10 }
+			country_event = { id = ww1_raj.15 hours = 10 }
 		}
 	}
 	option = {
 		name = ww1_raj.14.b
 		ai_chance = { base = 0 }
 		RAJ = {
-		    country_event = { id = ww1_raj.16 hours = 10 }
+			country_event = { id = ww1_raj.16 hours = 10 }
 		}
 	}
 }
@@ -504,6 +550,7 @@ country_event = {
 	title = ww1_raj.15.t
 	desc = ww1_raj.15.d
 	id = ww1_raj.15
+	picture = GFX_report_event_chinese_soldiers_mountain
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -523,6 +570,7 @@ country_event = {
 	title = ww1_raj.16.t
 	desc = ww1_raj.16.d
 	id = ww1_raj.16
+	picture = GFX_report_event_chinese_soldiers_mountain
 
 	fire_only_once = yes
 	is_triggered_only = yes
