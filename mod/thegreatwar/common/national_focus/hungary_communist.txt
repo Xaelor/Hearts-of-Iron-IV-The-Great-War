@@ -14,14 +14,10 @@ focus_tree = {
 		icon = GFX_focus_GER_end_european_communism
 		x = 1
 		y = 0
-		cost = 1
+		cost = 4
 
 		completion_reward = {
 			country_event = int_communist_hungary.3
-
-			add_war_support = 0.01
-			add_stability = 0.01
-			add_political_power = 100
 		}
 	}
 
@@ -31,9 +27,9 @@ focus_tree = {
 		id = HSR_backup
 		icon = GFX_focus_generic_surrender
 		relative_position_id = HSR_end
-		x = -3
+		x = -4
 		y = 1
-		cost = 1
+		cost = 0
 
 		prerequisite = {
 			focus = HSR_end
@@ -44,7 +40,14 @@ focus_tree = {
 			focus = HSR_a_balanced_technique
 		}
 
+		available = {
+			hidden_trigger = {
+				always = no
+			}
+		}
+
 		completion_reward = {
+			custom_effect_tooltip = focus_unlocked_event_tt
 			white_peace = ROM
 			white_peace = YUG
 			white_peace = CZE
@@ -61,8 +64,12 @@ focus_tree = {
 				transfer_troops = no
 			}
 			154 = {
-			set_demilitarized_zone = yes
+				set_demilitarized_zone = yes
+			}
 		}
+
+		search_filters = {
+			FOCUS_FILTER_COMPLETED_BY_EVENT
 		}
 	}
 
@@ -72,9 +79,9 @@ focus_tree = {
 		id = HSR_tisa_offensive
 		icon = GFX_focus_focus_fra_revolution_utmost
 		relative_position_id = HSR_end
-		x = 1
+		x = 0
 		y = 1
-		cost = 1
+		cost = 0
 
 		prerequisite = {
 			focus = HSR_end
@@ -83,6 +90,12 @@ focus_tree = {
 		mutually_exclusive = {
 			focus = HSR_backup
 			focus = HSR_a_balanced_technique
+		}
+
+		available = {
+			hidden_trigger = {
+				always = no
+			}
 		}
 
 		ai_will_do = {
@@ -96,6 +109,10 @@ focus_tree = {
 			}
 
 			add_war_support = 0.05
+		}
+
+		search_filters = {
+			FOCUS_FILTER_COMPLETED_BY_EVENT
 		}
 	}
 
@@ -168,9 +185,9 @@ focus_tree = {
 		id = HSR_a_balanced_technique
 		icon = GFX_focus_por_workers_of_iberia
 		relative_position_id = HSR_tisa_offensive
-		x = 4
+		x = 3
 		y = 0
-		cost = 3
+		cost = 0
 
 		prerequisite = {
 			focus = HSR_end
@@ -181,13 +198,23 @@ focus_tree = {
 			focus = HSR_tisa_offensive
 		}
 
+		available = {
+			hidden_trigger = {
+				always = no
+			}
+		}
+
 		completion_reward = {
 			add_timed_idea = {
 				idea = HSR_state_reanimation
 				days = 130
 			}
 
-			add_stability = 0.06767
+			add_stability = 0.05
+		}
+
+		search_filters = {
+			FOCUS_FILTER_COMPLETED_BY_EVENT
 		}
 	}
 
@@ -195,9 +222,9 @@ focus_tree = {
 		id = HSR_seek_peace_with_ROM
 		icon = GFX_focus_invite_romania
 		relative_position_id = HSR_a_balanced_technique
-		x = 2
+		x = 1
 		y = 1
-		cost = 2.8
+		cost = 5.8
 
 		prerequisite = {
 			focus = HSR_a_balanced_technique
@@ -234,7 +261,7 @@ focus_tree = {
 		relative_position_id = HSR_a_balanced_technique
 		x = -1
 		y = 1
-		cost = 3
+		cost = 5
 
 		prerequisite = {
 			focus = HSR_a_balanced_technique
@@ -300,7 +327,7 @@ focus_tree = {
 		relative_position_id = HSR_a_balanced_technique
 		x = -1
 		y = 2
-		cost = 3
+		cost = 5
 
 		prerequisite = {
 			focus = HSR_all_on_forts
@@ -327,7 +354,7 @@ focus_tree = {
 		id = HSR_burgenland_question
 		icon = GFX_focus_HUN_stage_an_uprising_in_leitha
 		relative_position_id = HSR_continue_summer_offensive
-		x = 0
+		x = 1
 		y = 2
 		cost = 5
 
@@ -374,9 +401,9 @@ focus_tree = {
 		id = HSR_freeze_front_CZE
 		icon = GFX_focus_generic_befriend_czechoslovakia
 		relative_position_id = HSR_a_balanced_technique
-		x = 2
+		x = 1
 		y = 2
-		cost = 3
+		cost = 5
 
 		prerequisite = {
 			focus = HSR_all_on_forts
@@ -404,7 +431,7 @@ focus_tree = {
 		relative_position_id = HSR_tisa_offensive
 		x = -4
 		y = 2
-		cost = 2.9
+		cost = 5.9
 
 		prerequisite = {
 			focus = HSR_democratic_government
@@ -449,7 +476,7 @@ focus_tree = {
 		icon = GFX_focus_PRC_revolutionary_war_of_the_masses
 		x = 12
 		y = 1
-		cost = 2.5
+		cost = 5.5
 
 		prerequisite = {
 			focus = HSR_end
@@ -472,7 +499,7 @@ focus_tree = {
 		relative_position_id = HSR_economic_stuff1
 		x = 4
 		y = 1
-		cost = 4
+		cost = 5
 
 		prerequisite = {
 			focus = HSR_economic_stuff1
@@ -514,7 +541,7 @@ focus_tree = {
 		relative_position_id = HSR_economic_stuff1
 		x = 4
 		y = 3
-		cost = 3
+		cost = 5
 
 		prerequisite = {
 			focus = HSR_invest_in_soc_construction
@@ -561,7 +588,7 @@ focus_tree = {
 		relative_position_id = HSR_economic_stuff1
 		x = 1
 		y = 1
-		cost = 4
+		cost = 5
 
 		prerequisite = {
 			focus = HSR_economic_stuff1
@@ -584,7 +611,7 @@ focus_tree = {
 		relative_position_id = HSR_economic_stuff1
 		x = 0
 		y = 2
-		cost = 3
+		cost = 5
 
 		prerequisite = {
 			focus = HSR_abolish_nationalisation
@@ -602,7 +629,7 @@ focus_tree = {
 		relative_position_id = HSR_economic_stuff1
 		x = 0
 		y = 3
-		cost = 4
+		cost = 5
 
 		prerequisite = {
 			focus = HSR_land_to_Peasants
@@ -623,7 +650,7 @@ focus_tree = {
 		relative_position_id = HSR_social_democracy
 		x = 1
 		y = 2
-		cost = 4
+		cost = 5
 
 		prerequisite = {
 			focus = HSR_New_reforms
@@ -648,7 +675,7 @@ focus_tree = {
 		relative_position_id = HSR_social_democracy
 		x = 0
 		y = 3
-		cost = 4
+		cost = 5
 
 		prerequisite = {
 			focus = HSR_restorereligeon
@@ -685,7 +712,7 @@ focus_tree = {
 		relative_position_id = HSR_end
 		x = -10
 		y = 1
-		cost = 2
+		cost = 4
 
 		prerequisite = {
 			focus = HSR_end
@@ -701,7 +728,7 @@ focus_tree = {
 		relative_position_id = HSR_holy_politics
 		x = -2
 		y = 1
-		cost = 2
+		cost = 5
 
 		prerequisite = {
 			focus = HSR_holy_politics
@@ -734,7 +761,7 @@ focus_tree = {
 		relative_position_id = HSR_social_democracy
 		x = 0
 		y = 1
-		cost = 3.5
+		cost = 5
 
 		prerequisite = {
 			focus = HSR_social_democracy
@@ -755,7 +782,7 @@ focus_tree = {
 		relative_position_id = HSR_social_democracy
 		x = -1
 		y = 2
-		cost = 3
+		cost = 5
 
 		prerequisite = {
 			focus = HSR_New_reforms
@@ -789,7 +816,7 @@ focus_tree = {
 		relative_position_id = HSR_end
 		x = 8
 		y = 1
-		cost = 4.3
+		cost = 5.3
 
 		prerequisite = {
 			focus = HSR_end
@@ -813,33 +840,32 @@ focus_tree = {
 		relative_position_id = HSR_holy_politics
 		x = 2
 		y = 1
-		cost = 3
+		cost = 5
 
 		prerequisite = {
 			focus = HSR_holy_politics
 		}
 		mutually_exclusive = {
-		focus = HSR_social_democracy
+			focus = HSR_social_democracy
 		}
 		ai_will_do = {
 			base = 3
 		}
 
 		completion_reward = {
-			add_popularity = {
-				ideology = democratic
-				popularity = -0.10
+			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
+			add_to_variable = {
+				HSR_revolution_communism_drift = 0.03
+				tooltip = communism_drift_tt
 			}
-
-			HUN = {
-				add_political_power = 100
-				add_popularity = {
-				ideology = communism
-				popularity = 0.05
+			add_to_variable = {
+				HSR_revolution_democratic_drift = -0.05
+				tooltip = democratic_drift_tt
 			}
+			add_to_variable = {
+				HSR_revolution_stability_factor = 0.05
+				tooltip = stability_factor_tt
 			}
-
-			add_stability = -0.05
 		}
 	}
 	focus = {
@@ -848,7 +874,7 @@ focus_tree = {
 		relative_position_id = HSR_politic_maintain_curse
 		x = 0
 		y = 1
-		cost = 3.5
+		cost = 5
 
 		prerequisite = {
 			focus = HSR_politic_maintain_curse
@@ -873,16 +899,20 @@ focus_tree = {
 		relative_position_id = HSR_holy_politics
 		x = 2
 		y = 3
-		cost = 3.5
+		cost = 5
 
 		prerequisite = {
 			focus = HSR_workers_councils
 		}
 		completion_reward = {
-			add_political_power = -100
-			add_popularity = {
-				ideology = democratic
-				popularity = -0.10
+			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
+			add_to_variable = {
+				HSR_revolution_political_power_factor = 0.1
+				tooltip = political_power_factor_tt
+			}
+			add_to_variable = {
+				HSR_revolution_democratic_drift = -0.05
+				tooltip = democratic_drift_tt
 			}
 		}
 	}
@@ -954,7 +984,7 @@ focus_tree = {
 		relative_position_id = HSR_maintain_curse
 		x = 0
 		y = 1
-		cost = 4.4
+		cost = 5.4
 
 		prerequisite = {
 			focus = HSR_maintain_curse
@@ -997,7 +1027,7 @@ focus_tree = {
 		relative_position_id = HSR_maintain_curse
 		x = 0
 		y = 3
-		cost = 6
+		cost = 7.2
 
 		prerequisite = {
 			focus = HSR_heavy_industry2
@@ -1027,7 +1057,7 @@ focus_tree = {
 		relative_position_id = HSR_abolish_nationalisation
 		x = 1
 		y = 1
-		cost = 4
+		cost = 5
 
 		prerequisite = {
 			focus = HSR_abolish_nationalisation
@@ -1052,7 +1082,7 @@ focus_tree = {
 		relative_position_id = HSR_abolish_nationalisation
 		x = 1
 		y = 2
-		cost = 4.4
+		cost = 5.4
 
 		prerequisite = {
 			focus = HSR_revive_czespel
@@ -1082,27 +1112,22 @@ focus_tree = {
 		relative_position_id = HSR_end_democratic_compromise
 		x = 0
 		y = 1
-		cost = 5.7
+		cost = 7.2
 
 		prerequisite = {
 			focus = HSR_end_democratic_compromise
 		}
 
 		completion_reward = {
-			HUN = {
-				add_political_power = 100
-				add_popularity = {
-				ideology = communism
-				popularity = 0.15
+			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
+			add_to_variable = {
+				HSR_revolution_communism_drift = 0.05
+				tooltip = communism_drift_tt
 			}
+			add_to_variable = {
+				HSR_revolution_war_support_factor = 0.1
+				tooltip = war_support_factor_tt
 			}
-			add_popularity = {
-				ideology = communism
-				popularity = 0.25
-			}
-			add_stability = -0.10
-			add_war_support = 0.10
-			add_political_power = 50
 		}
 	}
 
@@ -1298,7 +1323,7 @@ focus_tree = {
 		relative_position_id = HSR_economic_stuff1
 		x = 8
 		y = 1
-		cost = 6.5
+		cost = 7.2.5
 
 		prerequisite = {
 			focus = HSR_economic_stuff1
@@ -1327,7 +1352,7 @@ focus_tree = {
 		relative_position_id = HSR_industrial_effort_1
 		x = 1
 		y = 1
-		cost = 6.5
+		cost = 7.2.5
 
 		prerequisite = {
 			focus = HSR_industrial_effort_1
@@ -1348,7 +1373,7 @@ focus_tree = {
 		relative_position_id = HSR_industrial_effort_1
 		x = 2
 		y = 2
-		cost = 6.5
+		cost = 7.2.5
 
 		prerequisite = {
 			focus = HSR_research_effort
@@ -1381,7 +1406,7 @@ focus_tree = {
 		relative_position_id = HSR_industrial_effort_1
 		x = 0
 		y = 2
-		cost = 6.5
+		cost = 7.2.5
 
 		prerequisite = {
 			focus = HSR_industrial_effort_2
@@ -1412,7 +1437,7 @@ focus_tree = {
 		relative_position_id = HSR_industrial_effort_1
 		x = -2
 		y = 2
-		cost = 6.5
+		cost = 7.2.5
 
 		prerequisite = {
 			focus = HSR_industrial_effort_2
@@ -1436,7 +1461,7 @@ focus_tree = {
 		relative_position_id = HSR_abolish_nationalisation
 		x = 0
 		y = 3
-		cost = 6.5
+		cost = 7.2.5
 
 		prerequisite = {
 			focus = HSR_motivatetheworkers
@@ -1470,7 +1495,7 @@ focus_tree = {
 		relative_position_id = HSR_industrial_effort_1
 		x = -1
 		y = 1
-		cost = 6.5
+		cost = 7.2.5
 
 		prerequisite = {
 			focus = HSR_industrial_effort_1
@@ -1563,7 +1588,7 @@ focus_tree = {
 		relative_position_id = HSR_mobilization
 		x = 0
 		y = 1
-		cost = 2.9
+		cost = 5.9
 		prerequisite = {
 			focus = HSR_mobilization
 		}
@@ -1779,7 +1804,7 @@ focus = {
 	relative_position_id = HSR_reorganize_army
 	x = 0
 	y = 2
-	cost = 6.8
+	cost = 7.2.8
 
 	prerequisite = {
 		focus = HSR_quality_focus_1
@@ -1864,7 +1889,7 @@ focus = {
 	relative_position_id = HSR_quality_focus_1
 	x = 0
 	y = 4
-	cost = 6
+	cost = 7.2
 
 	prerequisite = {
 		focus = HSR_quality_focus_4
