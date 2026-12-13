@@ -20,10 +20,10 @@ set_technology = {
 	tech_support = 1
 	tech_engineers = 1
 	tech_recon = 1
-	#tech_military_police = 1
-	#tech_maintenance_company = 1
-	#tech_field_hospital = 1
-	#tech_logistics_company = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_field_hospital = 1
+	tech_logistics_company = 1
 
 	# Artillery
 	light_field_gun1 = 1
@@ -58,7 +58,6 @@ add_ideas = {
 	HSR_millitary_disaster_1
     HSR_economy_1
 	HSR_defend_the_republic
-	RUS_political_deadlock_3
 
 	HSR_tibor_szamuely
 }
@@ -78,11 +77,7 @@ set_variable = { HSR_revolution_war_support_factor = -0.1 }
 set_variable = { HSR_revolution_communism_drift = 0.03 }
 set_variable = { HSR_revolution_democratic_drift = -0.03 }
 
-## HUNGARIAN RED ARMY ##
-add_dynamic_modifier = {
-	modifier = HSR_ww1_hungarian_red_army
-}
-
+## CHARACTERS ##
 recruit_character = HSR_Bela_Kun
 recruit_character = HSR_vilmos_bohm
 recruit_character = HSR_mihaly_karolyi
@@ -100,6 +95,7 @@ recruit_character = HSR_bela_szanto
 recruit_character = HSR_jeno_varga
 recruit_character = HSR_jozsef_kerekes
 recruit_character = HSR_jozsef_haubrich
+
 1919.1.1 = {
 	# The Hungarian Republic supported by Romania is taking back the control over Hungarian Soviet Republic
 	declare_war_on = {

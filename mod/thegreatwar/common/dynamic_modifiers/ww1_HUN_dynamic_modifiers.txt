@@ -9,8 +9,3 @@ HSR_ww1_second_home_of_revolution = {
 	communism_drift = HSR_revolution_communism_drift
 	democratic_drift = HSR_revolution_democratic_drift
 }
-
-HSR_ww1_hungarian_red_army = {
-	enable = { always = yes }
-	icon = GFX_idea_generic_communist_army
-}

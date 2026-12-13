@@ -14,16 +14,16 @@ ideas = {
 				attack_bonus_against = 0.30
 				breakthrough_bonus_against = 0.05
 				defense_bonus_against = -0.30
-				
+
 			}
 			targeted_modifier = {
 				tag = HUN
 				attack_bonus_against = 0.35
 				breakthrough_bonus_against = 0.05
 				defense_bonus_against = -0.25
-				
+
 			}
-			
+
 		}
 
 		HSR_northern_offensive = {
@@ -40,7 +40,7 @@ ideas = {
 				defense_bonus_against = -0.10
 			}
 		}
-		
+
 		HSR_economic_blockade_0 = {
 
 			name = HSR_economic_blockade
@@ -147,12 +147,12 @@ ideas = {
 			}
 
 			modifier = {
-				army_attack_factor = -0.05  
-                army_defence_factor = -0.15    
-                land_reinforce_rate = -0.10      
-                experience_gain_army_factor = -0.25 
-                training_time_factor = -0.40       
-                army_org_factor = -0.13
+				army_attack_factor = -0.05
+				army_defence_factor = -0.15
+				land_reinforce_rate = -0.10
+				experience_gain_army_factor = -0.25
+				training_time_factor = -0.40
+				army_org_factor = -0.13
 			}
 		}
 
@@ -167,12 +167,12 @@ ideas = {
 			}
 
 			modifier = {
-				army_attack_factor = -0.025  
-                army_defence_factor = -0.10    
-                land_reinforce_rate = -0.08  
-                experience_gain_army_factor = -0.20
-                training_time_factor = -0.35       
-                army_org_factor = -0.07
+				army_attack_factor = -0.025
+				army_defence_factor = -0.10
+				land_reinforce_rate = -0.08
+				experience_gain_army_factor = -0.20
+				training_time_factor = -0.35
+				army_org_factor = -0.07
 			}
 		}
 
@@ -188,11 +188,11 @@ ideas = {
 
 			modifier = {
 				army_attack_factor = 0.01
-                army_defence_factor = -0.05     
-                land_reinforce_rate = -0.04 
-                experience_gain_army_factor = -0.10
-                training_time_factor = -0.25       
-                army_org_factor = -0.03
+				army_defence_factor = -0.05
+				land_reinforce_rate = -0.04
+				experience_gain_army_factor = -0.10
+				training_time_factor = -0.25
+				army_org_factor = -0.03
 			}
 		}
 
@@ -208,11 +208,11 @@ ideas = {
 
 			modifier = {
 				army_attack_factor = 0.01
-                army_defence_factor = 0.01
-                land_reinforce_rate = 0.01 
-                experience_gain_army_factor = 0.01
-                training_time_factor = -0.05
-                army_org_factor = 0.02
+				army_defence_factor = 0.01
+				land_reinforce_rate = 0.01
+				experience_gain_army_factor = 0.01
+				training_time_factor = -0.05
+				army_org_factor = 0.02
 			}
 		}
 
@@ -434,7 +434,7 @@ ideas = {
 				army_org_factor = 0.05
 			}
 		}
-	
+
 		HSR_reorganized_army_5_maneuver = {
 			picture = HUN_hti_turan
 			modifier = {

@@ -710,10 +710,6 @@ focus_tree = {
 		focus = HSR_politic_maintain_curse
 		}
 		completion_reward = {
-			add_stability = 0.05
-
-			retire_country_leader = yes
-
 			add_country_leader_role = {
 				character = HSR_vilmos_bohm
 				promote_leader = yes
@@ -723,8 +719,11 @@ focus_tree = {
 					id = -1
 				}
 			}
-			remove_ideas = {
-				RUS_political_deadlock_3
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
+			add_to_variable = {
+				HSR_revolution_political_power_factor = 0.3
+				tooltip = political_power_factor_tt
 			}
 		}
 	}
