@@ -8,4 +8,5 @@ HSR_ww1_second_home_of_revolution = {
 	war_support_factor = HSR_revolution_war_support_factor
 	communism_drift = HSR_revolution_communism_drift
 	democratic_drift = HSR_revolution_democratic_drift
+	surrender_limit = HSR_revolution_surrender_limit
 }

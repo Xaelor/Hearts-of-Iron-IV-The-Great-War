@@ -76,6 +76,7 @@ set_variable = { HSR_revolution_stability_factor = -0.25 }
 set_variable = { HSR_revolution_war_support_factor = -0.1 }
 set_variable = { HSR_revolution_communism_drift = 0.03 }
 set_variable = { HSR_revolution_democratic_drift = -0.03 }
+set_variable = { HSR_revolution_surrender_limit = -0.1 }
 
 ## CHARACTERS ##
 recruit_character = HSR_Bela_Kun
