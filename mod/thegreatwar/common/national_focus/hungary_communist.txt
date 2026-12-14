@@ -1950,4 +1950,43 @@ focus_tree = {
 			army_experience = 25
 		}
 	}
+	focus = {
+		id = HSR_declare_Greater_Hungary_achieved
+		icon = GFX_focus_HUN_a_revolutionary_greater_hungary
+		x = 6
+		y = 7
+		cost = 10
+
+		available = {
+			43 = { OR = { is_fully_controlled_by = ROOT controller = { is_subject_of = ROOT } } }
+			154 = { OR = { is_fully_controlled_by = ROOT controller = { is_subject_of = ROOT } } }
+			83 = { OR = { is_fully_controlled_by = ROOT controller = { is_subject_of = ROOT } } }
+			76 = { OR = { is_fully_controlled_by = ROOT controller = { is_subject_of = ROOT } } }
+			84 = { OR = { is_fully_controlled_by = ROOT controller = { is_subject_of = ROOT } } }
+			82 = { OR = { is_fully_controlled_by = ROOT controller = { is_subject_of = ROOT } } }
+			45 = { OR = { is_fully_controlled_by = ROOT controller = { is_subject_of = ROOT } } }
+			764 = { OR = { is_fully_controlled_by = ROOT controller = { is_subject_of = ROOT } } }
+			109 = { OR = { is_fully_controlled_by = ROOT controller = { is_subject_of = ROOT } } }
+			1108 = { OR = { is_fully_controlled_by = ROOT controller = { is_subject_of = ROOT } } }
+			973 = { OR = { is_fully_controlled_by = ROOT controller = { is_subject_of = ROOT } } }
+			155 = { OR = { is_fully_controlled_by = ROOT controller = { is_subject_of = ROOT } } }
+			974 = { OR = { is_fully_controlled_by = ROOT controller = { is_subject_of = ROOT } } }
+			975 = { OR = { is_fully_controlled_by = ROOT controller = { is_subject_of = ROOT } } }
+			664 = { OR = { is_fully_controlled_by = ROOT controller = { is_subject_of = ROOT } } }
+			70 = { OR = { is_fully_controlled_by = ROOT controller = { is_subject_of = ROOT } } }
+			71 = { OR = { is_fully_controlled_by = ROOT controller = { is_subject_of = ROOT } } }
+			73 = { OR = { is_fully_controlled_by = ROOT controller = { is_subject_of = ROOT } } }
+		}
+
+		completion_reward = {
+			set_cosmetic_tag = HSR_GREATER_HUNGARY
+			add_stability = 0.10
+			add_war_support = 0.10
+			add_political_power = 150
+
+			news_event = {
+				id = int_communist_hungary.14
+			}
+		}
+	}
 }

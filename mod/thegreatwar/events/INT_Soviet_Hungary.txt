@@ -399,4 +399,16 @@ country_event = {
 			add_ideas = HSR_front_collapse
 	}
 }
+news_event = {
+	id = int_communist_hungary.14
+	title = int_communist_hungary.14.t
+	desc = int_communist_hungary.14.d
+	picture = GFX_news_event_HUN_bela_kun
 
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = int_communist_hungary.14.a
+	}
+}

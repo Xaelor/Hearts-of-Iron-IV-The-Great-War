@@ -1,3 +1,7 @@
+HSR_GREATER_HUNGARY = {
+	color = { 126 0 0 }
+	color_ui = { 200 60 60 }
+}
 MAL_UK = {
     color = rgb { 201 56 93 }
     color_ui = rgb { 255 73 121 }
@@ -132,6 +136,7 @@ HRE_UNIFIED = {
 	color = rgb { 128 128 128 }
 	color_ui = rgb { 128 128 128 }
 }
+
 
 NOR_reichskommissariat = {
 	color = rgb { 115 115 115 }

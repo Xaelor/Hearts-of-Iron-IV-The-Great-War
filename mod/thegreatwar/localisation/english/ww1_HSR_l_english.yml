@@ -205,6 +205,10 @@
  int_communist_hungary.11.t: "Terrorist attack in Budapest"
  int_communist_hungary.11.d: "Romanian spy operation has succeded in Budapest: a mill was partially destroyed by a bomb and some civilians were killed."
  int_communist_hungary.11.a: "Cowards!"
+
+ int_communist_hungary.14.t:0 "[HSR.GetLeader] Unifies Hungary"
+ int_communist_hungary.14.d:0 "[HSR.GetLeader] has announced that the lands taken from the Hungarian people by the interventionists have been taken back, and that the old kingdom stands united once more, under new and more left-wing leadership, of course.\n\nThis is a turning point for the continent: A vast new power in Central Europe has upset the balance of power, and the capitals of Europe are now asking whether the peace can survive it.\n\nIn Moscow, the [SOV.GetName] is celebrating a great victory in Europe, and is toasting the Hungarian triumph alongside its comrades."
+ int_communist_hungary.14.a:0 "Interesting."
 #Tooltips
  HSR_modify_2nd_home_of_revolution_tt: "Modify §Y[Get2ndHomeOfRevolutionName]§! by\n"
  HSR_backup_effect_tt: "We will §Rsurrender§! to the §YLittle Entente§!."
