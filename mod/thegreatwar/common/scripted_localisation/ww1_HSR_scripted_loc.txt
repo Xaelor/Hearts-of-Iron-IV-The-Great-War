@@ -11,3 +11,17 @@ defined_text = {
 		localization_key = HSR_ww1_second_home_of_revolution
 	}
 }
+
+#Correct Hungarian Army Name
+defined_text = {
+	name = GetHungarianArmyName
+	text = {
+		trigger = {
+			has_dynamic_modifier = HSR_ww1_hungarian_red_army
+		}
+		localization_key = HSR_ww1_hungarian_red_army
+	}
+	text = {
+		localization_key = HSR_ww1_hungarian_army
+	}
+}

@@ -127,58 +127,6 @@ HSR_home_defense = {
 			}
 		}
 	}
-	HSR_renew_army = {
-		icon = GFX_decision_generic_army_support
-
-		allowed = {
-			original_tag = HSR
-		}
-
-		available = {
-			NOT = {
-				has_idea = HSR_millitary_disaster_4
-			}
-		}
-
-		cost = 100
-		fire_only_once = no
-
-		complete_effect = {
-			if = {
-				limit = {
-					has_idea = HSR_millitary_disaster_1
-				}
-
-				remove_ideas = HSR_millitary_disaster_1
-				add_ideas = HSR_millitary_disaster_2
-			}
-			else_if = {
-				limit = {
-					has_idea = HSR_millitary_disaster_2
-				}
-
-				remove_ideas = HSR_millitary_disaster_2
-				add_ideas = HSR_millitary_disaster_3
-			}
-			else_if = {
-				limit = {
-					has_idea = HSR_millitary_disaster_3
-				}
-
-				remove_ideas = HSR_millitary_disaster_3
-				add_ideas = HSR_millitary_disaster_4
-			}
-		}
-
-		ai_will_do = {
-			base = 1
-
-			modifier = {
-				add = 100
-				has_political_power > 29
-			}
-		}
-	}
 	HSR_nationalize_state_FROM = {
 		icon = GFX_decision_generic_construct_civilian
 

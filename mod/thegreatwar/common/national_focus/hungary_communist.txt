@@ -1329,6 +1329,7 @@ focus_tree = {
 					type = steel
 					amount = 4
 				}
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex 
 					level = 1
@@ -1523,33 +1524,11 @@ focus_tree = {
 		y = 0
 		cost = 5
 		completion_reward = {
-			if = {
-				limit = {
-					has_idea = volunteer_only
-				}
-				swap_ideas = {
-					remove_idea = volunteer_only
-					add_idea = limited_conscription
-				}
-			}
-			else_if = {
-				limit = {
-					has_idea = limited_conscription
-				}
-				swap_ideas = {
-					remove_idea = limited_conscription
-					add_idea = extensive_conscription
-				}
-			}
-			else_if = {
-				limit = {
-					has_idea = extensive_conscription
-				}
-				swap_ideas = {
-					remove_idea = extensive_conscription
-					add_idea = service_by_requirement
-				}
-			}
+			ww1_upgrade_mobilization_law = yes
+		}
+
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
 		}
 	}
 
@@ -1557,399 +1536,383 @@ focus_tree = {
 		id = HSR_economic_mobilization
 		icon = GFX_focus_INS_economic_integration
 		relative_position_id = HSR_mobilization
-		x = 0
-		y = 1
-		cost = 5.9
-		prerequisite = {
-			focus = HSR_mobilization
-		}
+		x = 2
+		y = 0
+		cost = 7.2
 		completion_reward = {
 			upgrade_economy_law = yes
 		}
+
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
 	}
+
 	focus = {
 		id = HSR_reorganize_army
 		icon = GFX_focus_HUN_officialize_the_rakosi_battalion
 		relative_position_id = HSR_mobilization
-		x = 0
-		y = 2
+		x = 1
+		y = 1
 		cost = 5
 
+		prerequisite = {
+			focus = HSR_mobilization
+		}
 		prerequisite = {
 			focus = HSR_economic_mobilization
 		}
-		available = {
-			has_idea = HSR_millitary_disaster_4
-		}
 
 		completion_reward = {
-			add_ideas = {
-				HSR_reorganized_army_1
+			custom_effect_tooltip = HSR_modify_hungarian_army_tt
+			add_to_variable = {
+				HSR_army_army_org_factor = 0.05
+				tooltip = army_org_factor_tt
 			}
-			add_stability = 0.05
-			add_political_power = 50
-		}
-	}
-	focus = {
-		id = HSR_maneuver_focus
-		icon = GFX_focus_generic_motor_cycle
-		relative_position_id = HSR_reorganize_army
-		x = 2
-		y = 1
-		cost = 5
-
-		prerequisite = {
-			focus = HSR_reorganize_army
-		}
-		mutually_exclusive = {
-			focus = HSR_quality_focus_1
-			focus = HSR_quantity_focus_1
-		}
-		completion_reward = {
-			add_political_power = 100
-			add_tech_bonus = {
-				name = HSR_truck_production_bonus
-				bonus = 2
-				uses = 1
-				category = motorized_equipment
+			add_to_variable = {
+				HSR_army_training_time_factor = -0.15
+				tooltip = training_time_factor_tt
 			}
 		}
 	}
 
 	focus = {
-		id = HSR_maneuver_focus_2
-		icon = GFX_focus_generic_truck
-		relative_position_id = HSR_maneuver_focus
-		x = 0
-		y = 1
-		cost = 5
-
-		prerequisite = {
-			focus = HSR_maneuver_focus
-		}
-
-		completion_reward = {
-			add_doctrine_cost_reduction = {
-			name = HSR_motorised_doctrine_bonus
-			cost_reduction = 0.5
-			uses = 1
-			category = land_doctrine
-			}
-			swap_ideas = {
-				remove_idea = HSR_reorganized_army_1
-				add_idea = HSR_reorganized_army_2_maneuver
-			}
-			army_experience = 15
-		}
-	}
-	focus = {
-		id = HSR_maneuver_focus_3
-		icon = GFX_focus_FIN_motti_tactics 
-		relative_position_id = HSR_maneuver_focus
-		x = 0
-		y = 2
-		cost = 7
-
-		prerequisite = {
-			focus = HSR_maneuver_focus_2
-		}
-
-		completion_reward = {
-			swap_ideas = {
-				remove_idea = HSR_reorganized_army_2_maneuver
-				add_idea = HSR_reorganized_army_3_maneuver
-			}
-			army_experience = 25
-		}
-	}
-	focus = {
-		id = HSR_maneuver_focus_4
-		icon = GFX_focus_ARG_march_to_la_casa_rosada
-		relative_position_id = HSR_maneuver_focus
-		x = 0
-		y = 3
-		cost = 8
-
-		prerequisite = {
-			focus = HSR_maneuver_focus_3
-		}
-
-		completion_reward = {
-			swap_ideas = {
-				remove_idea = HSR_reorganized_army_3_maneuver
-				add_idea = HSR_reorganized_army_4_maneuver
-			}
-			army_experience = 25
-		}
-	}
-
-	focus = {
-		id = HSR_maneuver_focus_5
-		icon = GFX_focus_generic_horse_studs
-		relative_position_id = HSR_maneuver_focus
-		x = 0
-		y = 4
-		cost = 7.2
-
-		prerequisite = {
-			focus = HSR_maneuver_focus_4
-		}
-
-		completion_reward = {
-			army_experience = 25
-
-			create_unit = {
-				division = "name = \"Experienced Cavalry Division\" division_template = \"Cavalry Division\" start_experience_factor = 0.6 start_equipment_factor = 1"
-				owner = ROOT
-				location = 9660
-			}
-		}
-	}
-	focus = {
-		id = HSR_quality_focus_1
-		icon = GFX_focus_AUS_raid_military_storages
-		relative_position_id = HSR_reorganize_army
-		x = 0
-		y = 1
-		cost = 5
-
-		prerequisite = {
-			focus = HSR_reorganize_army
-		}
-		mutually_exclusive = {
-			focus = HSR_maneuver_focus
-			focus = HSR_quantity_focus_1
-		}
-
-		completion_reward = {
-		add_political_power = 100
-		add_tech_bonus = {
-			name = HSR_infantry_artillery_bonus
-			bonus = 0.5
-			uses = 2
-			category = infantry_weapons
-			category = artillery
-		}
-		add_war_support = 0.05
-	}
-
-	}
-	focus = {
-		id = HSR_quality_focus_2 #learnfromthepast
-		icon = GFX_focus_proclaim_the_restauration_of_Austria_Hungary
-		relative_position_id = HSR_reorganize_army
-		x = 0
-		y = 2
-		cost = 7.2.8
-
-		prerequisite = {
-			focus = HSR_quality_focus_1
-		}
-
-		completion_reward = {
-		add_political_power = 250
-		add_tech_bonus = {
-			name = HSR_infantry_artillery_bonus
-			bonus = 0.10
-			uses = 10
-			category = infantry_weapons
-			category = artillery
-		}
-		army_experience = 25
-		add_war_support = 0.05
-		add_stability = 0.05
-		add_popularity = {
-					ideology = neutrality
-					popularity = 0.05
-		}
-		swap_ideas = {
-			remove_idea = HSR_reorganized_army_1
-			add_idea = HSR_reorganized_army_1_quality
-		}
-		
-
-	}
-
-	}
-	focus = {
-		id = HSR_quality_focus_3 #buynewbullets
-		icon = GFX_focus_PRC_equipment_from_copper_coins
-		relative_position_id = HSR_reorganize_army
-		x = 0
-		y = 3
-		cost = 5
-
-		prerequisite = {
-			focus = HSR_quality_focus_2
-		}
-
-		completion_reward = {
-		add_political_power = 50
-		army_experience = 25
-		swap_ideas = {
-			remove_idea = HSR_reorganized_army_1_quality
-			add_idea = HSR_reorganized_army_2_quality
-		}
-		
-
-	}
-
-	}
-	focus = {
-		id = HSR_quality_focus_4 #homeproduction
-		icon = GFX_focus_SWE_lynx_armored_car
-		relative_position_id = HSR_reorganize_army
-		x = 0
-		y = 4
-		cost = 5
-
-		prerequisite = {
-			focus = HSR_quality_focus_3
-		}
-
-		completion_reward = {
-			army_experience = 35
-		add_political_power = 50
-		swap_ideas = {
-			remove_idea = HSR_reorganized_army_2_quality
-			add_idea = HSR_reorganized_army_3_quality
-		}
-		
-
-	}
-
-	}
-	focus = {
-		id = HSR_quality_focus_5
-		icon = GFX_focus_generic_combined_arms
-		relative_position_id = HSR_quality_focus_1
-		x = 0
-		y = 4
-		cost = 7.2
-
-		prerequisite = {
-			focus = HSR_quality_focus_4
-		}
-
-		completion_reward = {
-			create_unit = {
-				division = "name = \"Experienced Infantry Division\" division_template = \"Infantry Division\" start_experience_factor = 0.6 start_equipment_factor = 1"
-				owner = ROOT
-				location = 9660
-			}
-			army_experience = 10
-		}
-	}
-	focus = {
-		id = HSR_quantity_focus_1
+		id = HSR_too_big_to_lose
 		icon = GFX_focus_SOV_mobilization_plan
 		relative_position_id = HSR_reorganize_army
-		x = -2
+		x = -1
 		y = 1
 		cost = 5
 
 		prerequisite = {
 			focus = HSR_reorganize_army
 		}
-		mutually_exclusive = {
-			focus = HSR_quality_focus_1
-			focus = HSR_maneuver_focus
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HSR_too_big_to_lose_trigger_tt
+				OR = {
+					NOT = {
+						has_completed_focus = HSR_learn_from_the_great_war
+					}
+					has_completed_focus = HSR_reinvent_our_doctrines
+				}
+			}
 		}
 
 		completion_reward = {
-			army_experience = 10
-			add_war_support = -0.05
-			add_tech_bonus = {
-				name = HSR_infantry_support_bonus
-				bonus = 0.5
-				uses = 4
-				category = infantry_weapons
-				category = support_tech
+			custom_effect_tooltip = HSR_modify_hungarian_army_tt
+			add_to_variable = {
+				HSR_army_recruitable_population_factor = 0.1
+				tooltip = recruitable_population_factor_tt
 			}
+			add_to_variable = {
+				HSR_army_training_time_factor = -0.05
+				tooltip = training_time_factor_tt
+			}
+		}
+
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
 		}
 	}
 
 	focus = {
-		id = HSR_quantity_focus_2
-		icon = GFX_goal_generic_small_arms
-		relative_position_id = HSR_quantity_focus_1
-		x = 0
+		id = HSR_declare_a_peoples_war
+		icon = GFX_focus_PRC_revolutionary_war_of_the_masses
+		relative_position_id = HSR_too_big_to_lose
+		x = -1
 		y = 1
 		cost = 5
 
 		prerequisite = {
-			focus = HSR_quantity_focus_1
+			focus = HSR_too_big_to_lose
 		}
 
 		completion_reward = {
-			swap_ideas = {
-				remove_idea = HSR_reorganized_army_1
-				add_idea = HSR_reorganized_army_1_quantity
+			custom_effect_tooltip = HSR_modify_hungarian_army_tt
+			add_to_variable = {
+				HSR_army_recruitable_population_factor = 0.05
+				tooltip = recruitable_population_factor_tt
 			}
-			army_experience = 15
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
+			add_to_variable = {
+				HSR_revolution_war_support_factor = 0.05
+				tooltip = war_support_factor_tt
+			}
+		}
+
+		search_filters = {
+			FOCUS_FILTER_MANPOWER FOCUS_FILTER_WAR_SUPPORT
 		}
 	}
 
 	focus = {
-		id = HSR_quantity_focus_3
-		icon = GFX_focus_NORDIC_com_selector_army
-		relative_position_id = HSR_quantity_focus_1
-		x = 0
-		y = 2
-		cost = 5
+		id = HSR_mass_mobilization_efforts
+		icon = GFX_goal_generic_army_mass_assault
+		relative_position_id = HSR_declare_a_peoples_war
+		x = -1
+		y = 1
+		cost = 10
 
 		prerequisite = {
-			focus = HSR_quantity_focus_2
+			focus = HSR_declare_a_peoples_war
 		}
 
 		completion_reward = {
-			swap_ideas = {
-				remove_idea = HSR_reorganized_army_1_quantity
-				add_idea = HSR_reorganized_army_2_quantity
+			custom_effect_tooltip = HSR_modify_hungarian_army_tt
+			add_to_variable = {
+				HSR_army_recruitable_population_factor = 0.1
+				tooltip = recruitable_population_factor_tt
 			}
-			army_experience = 20
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			ww1_upgrade_mobilization_law = yes
+		}
+
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
 		}
 	}
+
 	focus = {
-		id = HSR_quantity_focus_4
-		icon = GFX_focus_generic_soldier_salute
-		relative_position_id = HSR_quantity_focus_1
-		x = 0
-		y = 3
+		id = HSR_bring_in_the_peasants
+		icon = GFX_focus_ITA_peasants_rise
+		relative_position_id = HSR_declare_a_peoples_war
+		x = 1
+		y = 1
 		cost = 5
 
 		prerequisite = {
-			focus = HSR_quantity_focus_3
+			focus = HSR_declare_a_peoples_war
 		}
 
 		completion_reward = {
-			swap_ideas = {
-				remove_idea = HSR_reorganized_army_2_quantity
-				add_idea = HSR_reorganized_army_3_quantity
+			random_owned_controlled_state = {
+				create_unit = {
+					division = "name = \"Peasants\" division_template = \"Communist Partisans\" start_experience_factor = 0.2" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"Peasants\" division_template = \"Communist Partisans\" start_experience_factor = 0.2" 
+					owner = ROOT
+				}
 			}
-			army_experience = 25
 		}
 	}
+
 	focus = {
-		id = HSR_quantity_focus_5
-		icon = GFX_focus_generic_workers_and_farmers_rise 
-		relative_position_id = HSR_quantity_focus_1
-		x = 0
-		y = 4
+		id = HSR_gun_per_soldier
+		icon = GFX_focus_ETH_freedom_at_gunpoint
+		relative_position_id = HSR_mass_mobilization_efforts
+		x = 1
+		y = 1
 		cost = 5
 
 		prerequisite = {
-			focus = HSR_quantity_focus_4
+			focus = HSR_mass_mobilization_efforts
+		}
+		prerequisite = {
+			focus = HSR_bring_in_the_peasants
 		}
 
 		completion_reward = {
-			swap_ideas = {
-				remove_idea = HSR_reorganized_army_3_quantity
-				add_idea = HSR_reorganized_army_4_quantity
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 10000
 			}
-			army_experience = 25
 		}
 	}
+
+	focus = {
+		id = HSR_learn_from_the_great_war
+		icon = GFX_focus_BEL_legacy_of_the_great_war
+		relative_position_id = HSR_reorganize_army
+		x = 1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_reorganize_army
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HSR_learn_from_the_great_war_trigger_tt
+				OR = {
+					NOT = {
+						has_completed_focus = HSR_too_big_to_lose
+					}
+					has_completed_focus = HSR_gun_per_soldier
+				}
+			}
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = HSR_modify_hungarian_army_tt
+			add_to_variable = {
+				HSR_army_army_attack_factor = 0.05
+				tooltip = army_attack_factor_tt
+			}
+			add_to_variable = {
+				HSR_army_army_defence_factor = 0.05
+				tooltip = army_defence_factor_tt
+			}
+			add_to_variable = {
+				HSR_army_training_time_factor = 0.05
+				tooltip = training_time_factor_tt
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_ramp_up_domestic_military_production
+		icon = GFX_focus_generic_military_industry
+		relative_position_id = HSR_learn_from_the_great_war
+		x = -1
+		y = 1
+		cost = 7.2
+
+		prerequisite = {
+			focus = HSR_learn_from_the_great_war focus = HSR_too_big_to_lose
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+	}
+
+	focus = {
+		id = HSR_design_new_equipment
+		icon = GFX_goal_generic_design_equipment_standards
+		relative_position_id = HSR_ramp_up_domestic_military_production
+		x = 1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_ramp_up_domestic_military_production
+		}
+		prerequisite = {
+			focus = HSR_learn_from_the_great_war
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 2.5
+				uses = 1
+				category = infantry_tech
+			}
+		}
+
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+	}
+
+	focus = {
+		id = HSR_regroup_our_divisions
+		icon = GFX_focus_PRC_reorganize_divisions
+		relative_position_id = HSR_learn_from_the_great_war
+		x = 1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_learn_from_the_great_war
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = HSR_modify_hungarian_army_tt
+			add_to_variable = {
+				HSR_army_army_org_factor = 0.1
+				tooltip = army_org_factor_tt
+			}
+			add_to_variable = {
+				HSR_army_experience_gain_army_factor = 0.05
+				tooltip = experience_gain_army_factor_tt
+			}
+		}
+
+		search_filters = {
+			FOCUS_FILTER_ARMY_XP
+		}
+	}
+
+	focus = {
+		id = HSR_reinvent_our_doctrines
+		icon = GFX_focus_generic_army_doctrines_2
+		relative_position_id = HSR_design_new_equipment
+		x = 1
+		y = 1
+		cost = 10
+
+		prerequisite = {
+			focus = HSR_design_new_equipment
+		}
+		prerequisite = {
+			focus = HSR_regroup_our_divisions
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = HSR_modify_hungarian_army_tt
+			add_to_variable = {
+				HSR_army_army_attack_factor = 0.1
+				tooltip = army_attack_factor_tt
+			}
+			add_to_variable = {
+				HSR_army_army_defence_factor = 0.1
+				tooltip = army_defence_factor_tt
+			}
+			add_to_variable = {
+				HSR_army_experience_gain_army_factor = 0.05
+				tooltip = experience_gain_army_factor_tt
+			}
+		}
+
+		search_filters = {
+			FOCUS_FILTER_ARMY_XP
+		}
+	}
+
 	focus = {
 		id = HSR_declare_Greater_Hungary_achieved
 		icon = GFX_focus_HUN_a_revolutionary_greater_hungary

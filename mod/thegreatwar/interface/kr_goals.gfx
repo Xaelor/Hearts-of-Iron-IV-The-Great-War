@@ -220,4 +220,9 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/kr_import/ideology_national_populist.png"
 	}
 
+	spriteType = {
+		name = "GFX_goal_generic_design_equipment_standards"
+		texturefile = "gfx/interface/goals/kr_import/generic_design_equipment_standards.png"
+	}
+
 }
