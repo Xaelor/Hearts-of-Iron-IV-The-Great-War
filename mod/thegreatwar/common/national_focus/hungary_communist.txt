@@ -317,7 +317,7 @@ focus_tree = {
 		relative_position_id = HSR_end
 		x = 5
 		y = 1
-		cost = 5.3
+		cost = 5
 
 		prerequisite = {
 			focus = HSR_end
@@ -326,7 +326,7 @@ focus_tree = {
 		completion_reward = {
 			add_equipment_to_stockpile = {
 				type = infantry_equipment
-				amount = 350
+				amount = 3500
 				producer = SOV
 			}
 			army_experience = 50
@@ -824,7 +824,7 @@ focus_tree = {
 		relative_position_id = HSR_a_balanced_technique
 		x = 2
 		y = 1
-		cost = 5.8
+		cost = 5
 
 		prerequisite = {
 			focus = HSR_a_balanced_technique
@@ -1607,7 +1607,7 @@ focus_tree = {
 				tooltip = recruitable_population_factor_tt
 			}
 			add_to_variable = {
-				HSR_army_training_time_factor = -0.05
+				HSR_army_training_time_factor = -0.1
 				tooltip = training_time_factor_tt
 			}
 		}
@@ -1623,7 +1623,7 @@ focus_tree = {
 		relative_position_id = HSR_too_big_to_lose
 		x = -1
 		y = 1
-		cost = 5
+		cost = 7.2
 
 		prerequisite = {
 			focus = HSR_too_big_to_lose
@@ -1634,6 +1634,10 @@ focus_tree = {
 			add_to_variable = {
 				HSR_army_recruitable_population_factor = 0.05
 				tooltip = recruitable_population_factor_tt
+			}
+			add_to_variable = {
+				HSR_army_training_time_factor = -0.05
+				tooltip = training_time_factor_tt
 			}
 
 			custom_effect_tooltip = generic_skip_one_line_tt
@@ -1668,6 +1672,10 @@ focus_tree = {
 				HSR_army_recruitable_population_factor = 0.1
 				tooltip = recruitable_population_factor_tt
 			}
+			add_to_variable = {
+				HSR_army_training_time_factor = -0.05
+				tooltip = training_time_factor_tt
+			}
 
 			custom_effect_tooltip = generic_skip_one_line_tt
 
@@ -1692,6 +1700,14 @@ focus_tree = {
 		}
 
 		completion_reward = {
+			custom_effect_tooltip = HSR_modify_hungarian_army_tt
+			add_to_variable = {
+				HSR_army_training_time_factor = -0.15
+				tooltip = training_time_factor_tt
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
 			random_owned_controlled_state = {
 				create_unit = {
 					division = "name = \"Peasants\" division_template = \"Communist Partisans\" start_experience_factor = 0.2" 
@@ -1761,6 +1777,10 @@ focus_tree = {
 			add_to_variable = {
 				HSR_army_army_defence_factor = 0.05
 				tooltip = army_defence_factor_tt
+			}
+			add_to_variable = {
+				HSR_army_experience_gain_army_factor = 0.1
+				tooltip = experience_gain_army_factor_tt
 			}
 			add_to_variable = {
 				HSR_army_training_time_factor = 0.05
@@ -1850,11 +1870,11 @@ focus_tree = {
 
 	focus = {
 		id = HSR_regroup_our_divisions
-		icon = GFX_focus_PRC_reorganize_divisions
+		icon = GFX_focus_PRC_develop_the_army
 		relative_position_id = HSR_learn_from_the_great_war
 		x = 1
 		y = 1
-		cost = 5
+		cost = 10
 
 		prerequisite = {
 			focus = HSR_learn_from_the_great_war
@@ -1865,6 +1885,10 @@ focus_tree = {
 			add_to_variable = {
 				HSR_army_army_org_factor = 0.1
 				tooltip = army_org_factor_tt
+			}
+			add_to_variable = {
+				HSR_army_land_reinforce_rate = 0.1
+				tooltip = land_reinforce_rate_tt
 			}
 			add_to_variable = {
 				HSR_army_experience_gain_army_factor = 0.05
@@ -1903,7 +1927,7 @@ focus_tree = {
 				tooltip = army_defence_factor_tt
 			}
 			add_to_variable = {
-				HSR_army_experience_gain_army_factor = 0.05
+				HSR_army_experience_gain_army_factor = 0.15
 				tooltip = experience_gain_army_factor_tt
 			}
 		}

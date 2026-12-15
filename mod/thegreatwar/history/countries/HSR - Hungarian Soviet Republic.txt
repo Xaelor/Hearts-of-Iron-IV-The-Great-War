@@ -56,13 +56,8 @@ add_ideas = {
 	ww1_revolutionary_republic
 	HSR_economic_blockade_1
     HSR_economy_1
-	HSR_defend_the_republic
 
 	HSR_tibor_szamuely
-}
-add_timed_idea = {
-	idea = HSR_millitary_chaos
-	days = 45
 }
 
 ## SECOND HOME OF REVOLUTION ##
@@ -85,10 +80,10 @@ set_variable = { HSR_army_army_attack_factor = -0.05 }
 set_variable = { HSR_army_army_defence_factor = -0.15 }
 set_variable = { HSR_army_land_reinforce_rate = -0.1 }
 set_variable = { HSR_army_experience_gain_army_factor = -0.25 }
-set_variable = { HSR_army_training_time_factor = -0.4 }
+set_variable = { HSR_army_training_time_factor = 0.4 }
 set_variable = { HSR_army_army_org_factor = -0.1 }
 set_variable = { HSR_army_army_speed_factor = 0 }
-set_variable = { HSR_army_recruitable_population_factor = 0 }
+set_variable = { HSR_army_recruitable_population_factor = -0.1 }
 
 ## CHARACTERS ##
 recruit_character = HSR_Bela_Kun
