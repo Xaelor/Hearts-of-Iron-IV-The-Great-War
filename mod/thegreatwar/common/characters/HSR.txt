@@ -17,7 +17,7 @@ characters = {
 				has_country_flag = HSR_hire_vilmos_bohm_flag
 			}
 			traits = {
-				war_industrialist
+				HSR_war_industrialist_bohm
 			}
 			cost = 150
 			ai_will_do = {
