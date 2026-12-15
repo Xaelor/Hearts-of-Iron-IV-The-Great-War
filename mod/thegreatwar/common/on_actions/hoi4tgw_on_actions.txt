@@ -244,6 +244,10 @@ on_actions = {
 						target = CHI
 						transfer_troops = no
 					}
+					add_timed_idea = {
+						idea = QIN_aftermath_of_xinhai
+						days = 720
+					}
 				}
 				set_global_flag = kis_xinhai_revolution_ended
 				news_event = { id = kis_news.123 hours = 6 }
@@ -260,9 +264,23 @@ on_actions = {
 					}
 				}
 				FROM = {
+					set_autonomy = {
+						target = KUM
+						autonomy_state = autonomy_ww1_integrated_protectorate
+					}
 					annex_country = {
 						target = QIN
 						transfer_troops = no
+					}
+					add_ideas = {
+						CHI_nine_power_treaty
+						QIN_massive_debt_burden_2
+						QIN_low_literacy_rate
+						CHI_beiyang_army
+					}
+					add_timed_idea = {
+						idea = QIN_aftermath_of_xinhai
+						days = 720
 					}
 				}
 				set_global_flag = kis_xinhai_revolution_ended
@@ -413,6 +431,12 @@ on_actions = {
 							original_tag = HUN
 							original_tag = HSR
 						}
+					}
+				}
+				ROM = {
+					set_autonomy = {
+						target = HUN
+						autonomy_state = autonomy_free
 					}
 				}
 				ROOT = {

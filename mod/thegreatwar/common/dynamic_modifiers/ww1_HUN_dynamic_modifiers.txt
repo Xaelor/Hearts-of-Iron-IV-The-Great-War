@@ -1,0 +1,53 @@
+HSR_ww1_second_home_of_revolution = {
+	enable = { always = yes }
+	icon = GFX_idea_socialist_science_focus
+
+	political_power_factor = HSR_revolution_political_power_factor
+	consumer_goods_factor = HSR_revolution_consumer_goods_factor
+	stability_factor = HSR_revolution_stability_factor
+	war_support_factor = HSR_revolution_war_support_factor
+	communism_drift = HSR_revolution_communism_drift
+	democratic_drift = HSR_revolution_democratic_drift
+	surrender_limit = HSR_revolution_surrender_limit
+}
+
+HSR_ww1_legacy_of_1919 = {
+	enable = { always = yes }
+	icon = GFX_idea_SPR_crush_the_revolution
+
+	political_power_factor = HSR_revolution_political_power_factor
+	consumer_goods_factor = HSR_revolution_consumer_goods_factor
+	stability_factor = HSR_revolution_stability_factor
+	war_support_factor = HSR_revolution_war_support_factor
+	communism_drift = HSR_revolution_communism_drift
+	democratic_drift = HSR_revolution_democratic_drift
+	surrender_limit = HSR_revolution_surrender_limit
+}
+
+HSR_ww1_hungarian_red_army = {
+	enable = { always = yes }
+	icon = GFX_idea_generic_communist_army
+
+	army_attack_factor = HSR_army_army_attack_factor
+	army_defence_factor = HSR_army_army_defence_factor
+	land_reinforce_rate = HSR_army_land_reinforce_rate
+	experience_gain_army_factor = HSR_army_experience_gain_army_factor
+	training_time_factor = HSR_army_training_time_factor
+	army_org_factor = HSR_army_army_org_factor
+	army_speed_factor = HSR_army_army_speed_factor
+	recruitable_population_factor = HSR_army_recruitable_population_factor
+}
+
+HSR_ww1_hungarian_army = {
+	enable = { always = yes }
+	icon = GFX_idea_HUN_rapid_army_expansion
+
+	army_attack_factor = HSR_army_army_attack_factor
+	army_defence_factor = HSR_army_army_defence_factor
+	land_reinforce_rate = HSR_army_land_reinforce_rate
+	experience_gain_army_factor = HSR_army_experience_gain_army_factor
+	training_time_factor = HSR_army_training_time_factor
+	army_org_factor = HSR_army_army_org_factor
+	army_speed_factor = HSR_army_army_speed_factor
+	recruitable_population_factor = HSR_army_recruitable_population_factor
+}

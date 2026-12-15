@@ -1,0 +1,89 @@
+foreign_affairs = {
+
+	ww1_form_greater_hungary = {
+
+		icon = GFX_decision_generic_form_nation
+
+		allowed = {
+			OR = {
+				original_tag = HUN
+				original_tag = HSR
+			}
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 70
+				state = 71
+				state = 73
+				state = 664
+				state = 975
+				state = 155
+				state = 974
+				state = 973
+				state = 43
+				state = 154
+				state = 76
+				state = 82
+				state = 83
+				state = 84
+				state = 45
+				state = 764
+			}
+		}
+
+		visible = {
+			foreign_affairs_formable_nations_visible = yes
+		}
+		cancel_if_not_visible = no
+
+		on_map_mode = map_and_decisions_view
+
+		fire_only_once = yes
+
+		complete_effect = {
+			every_state = {
+				limit = {
+					OR = {
+						state = 70
+						state = 71
+						state = 73
+						state = 664
+						state = 975
+						state = 155
+						state = 974
+						state = 973
+						state = 43
+						state = 154
+						state = 76
+						state = 82
+						state = 83
+						state = 84
+						state = 45
+						state = 764
+					}
+					NOT = {
+						is_core_of = ROOT
+					}
+				}
+				add_core_of = ROOT
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			if = {
+				limit = {
+					has_government = communism
+				}
+				set_cosmetic_tag = HSR_GREATER_HUNGARY
+				news_event = { id = int_communist_hungary.14 hours = 3 }
+				else = {
+					set_cosmetic_tag = HUN_GREATER
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 100
+		}
+	}
+
+}

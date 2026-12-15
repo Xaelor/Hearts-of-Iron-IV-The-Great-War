@@ -1,4 +1,5 @@
 ﻿capital = 112
+set_cosmetic_tag = KOP_kingdom_portugal
 
 #-------------------------------------------------------
 #					GENERIC VALUES
@@ -153,17 +154,18 @@ set_technology = {
 	    ruling_party = neutrality
 	    last_election = "1908.4.5"
 	    election_frequency = 48
-	    elections_allowed = yes
+	    elections_allowed = no
 	}
 	set_popularities = {
-	    democratic = 5
+	    democratic = 34
 	    fascism = 5
-	    communism = 4
-	    neutrality = 86
+	    communism = 5
+	    neutrality = 56
 	}
 
 	add_ideas = {
 		ww1_legacy_of_the_scramble_for_africa
+		POR_unstable_monarchy
 		neutrality_idea
 		limited_conscription
 	}

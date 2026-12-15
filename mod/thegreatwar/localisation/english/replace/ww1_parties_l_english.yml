@@ -109,10 +109,13 @@
  SPR_neutrality_party:0 "PLC"
  SPR_neutrality_party_long:0 "Partido Liberal-Conservador"
 
- POR_neutrality_party:0 "Partido Republicano Português"
- POR_neutrality_party_long:0 "Partido Republicano Português"
+ POR_neutrality_party:0 "Bragança Dynasty"
+ POR_neutrality_party_long:0 "Bragança Dynasty"
  POR_democratic_party:0 "PD"
  POR_democratic_party_long:0 "Partido Democrático"
+ 
+ POR_revolution_n:0 "Partido Republicano Português"
+ POR_revolution_n_long:0 "Partido Republicano Português"
 
  GRE_neutrality_party:0 "Monarchists"
  GRE_neutrality_party_long:0 "Monarchists"

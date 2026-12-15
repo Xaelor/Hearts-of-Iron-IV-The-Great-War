@@ -248,7 +248,7 @@
  TUR_ww1_forceful_greek_integration_desc: ""
  #Diplomatic
  TUR_ww1_healing_the_sick_man: "Healing the Sick Man"
- TUR_ww1_healing_the_sick_man_desc: "Healing the Sick Man"
+ TUR_ww1_healing_the_sick_man_desc: ""
  TUR_ww1_stop_ottoman_isolation: "End Ottoman Isolation"
  TUR_ww1_stop_ottoman_isolation_desc: ""
  TUR_ww1_protect_the_empire: "Protect the Emprie"
@@ -499,7 +499,7 @@
  TUR_lower_illiteracy: "Local Literacy Campaigns in [From.GetName]"
  TUR_Elections: "Ottoman Elections"
  TUR_election_timer: "Countdown for Ottoman Elections"
- TUR_Turkic_Integration: "Integration of the Turkish Nations"
+ TUR_Turkic_Integration: "Integration of the Turkic Nations"
  TUR_integrate_turkic_nation_azr: "Integrate Azerbaijan"
  TUR_integrate_turkic_nation_per: "Integrate Persia"
  TUR_integrate_turkic_nation_buk: "Integrate Bukhara"

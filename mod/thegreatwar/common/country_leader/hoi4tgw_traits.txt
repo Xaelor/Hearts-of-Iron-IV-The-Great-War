@@ -233,6 +233,17 @@ leader_traits = {
 		}
 	}
 
+	BUL_ww1_tolstoist_populist = {
+		random = no
+		sprite = 13
+		stability_factor = 0.05
+		political_power_factor = -0.05
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
 	regency_council = {
 		random = no
 		sprite = 13
@@ -302,7 +313,7 @@ leader_traits = {
 		sprite = 13
 		political_power_factor = 0.1
 		war_support_factor = 0.05
-		paternal_autocrat_drift = 0.05
+		neutrality_drift = 0.05
 		autonomy_gain = -0.05
 
 		ai_will_do = {

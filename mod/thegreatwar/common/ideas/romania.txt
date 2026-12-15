@@ -144,6 +144,28 @@ ideas = {
 				stability_weekly = 0.005
 			}
 		}
+
+		ROM_minor_sanctions = {
+			removal_cost = -1
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = CHI_inefficient_economy
+
+			modifier = {
+				industrial_capacity_factory = -0.05
+				industrial_capacity_dockyard = -0.05
+				production_speed_buildings_factor = -0.05
+				army_attack_factor = -0.05
+				army_defence_factor = -0.05
+			}
+		}
 	}
 
 	naval_manufacturer = {

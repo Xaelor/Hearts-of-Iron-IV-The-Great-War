@@ -914,11 +914,13 @@ focus_tree = {
 				add_state_core = 152
 				add_state_core = 153
 				add_state_core = 102
+				add_state_core = 39
+				add_state_core = 975
 			}
 			RUS = {
-				add_state_claim = 88
-				add_state_claim = 89
-				add_state_claim = 91
+				add_state_core = 88
+				add_state_core = 89
+				add_state_core = 91
 			}
 			GER = { 
 				add_to_faction = ITA
@@ -1365,9 +1367,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GER_ww1_turkey_friend
-		prerequisite = {
-			focus = GER_ww1_send_advisor
-		}
+		prerequisite = { focus = GER_ww1_send_advisor focus = GER_ww1_second_bruderkrieg }
 		icon = GFX_focus_generic_befriend_turkey
 		available = {
 			has_war_with = FRA

@@ -50,6 +50,9 @@ characters = {
 		}
 		country_leader = {
 			ideology = conservatism
+			traits = {
+				armaments_organizer
+			}
 			expire = 1924.3.11
 			id = -1
 		}
@@ -64,6 +67,39 @@ characters = {
 			}
 			traits = {
 				armaments_organizer
+			}
+			ai_will_do = {
+				base = 1
+			}
+		}
+	}
+	BUL_dimitar_dragiev = {
+		name = BUL_dimitar_dragiev
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_BUL_dimitar_dragiev
+				small = GFX_idea_BUL_dimitar_dragiev
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = {
+				BUL_ww1_tolstoist_populist
+			}
+			expire = 1943.3.24
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = BUL_dimitar_dragiev
+			allowed = {
+				original_tag = BUL
+			}
+			available = {
+				is_country_leader = no
+			}
+			traits = {
+				BUL_ww1_tolstoist_populist
 			}
 			ai_will_do = {
 				base = 1

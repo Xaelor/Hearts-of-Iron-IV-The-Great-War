@@ -1,5 +1,65 @@
 ideas = {
 
+    country = {
+	
+	    POR_unstable_republic = {
+			picture = por_unstable_republic
+			allowed = {
+				original_tag = POR
+			}
+
+			allowed_civil_war = {
+				tag = POR
+			}
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = -0.5
+				stability_weekly = -0.005
+				production_speed_buildings_factor = -0.20	
+			}
+		}
+
+		POR_unstable_monarchy = {
+			picture = por_monarchist_uprising
+			allowed = {
+				original_tag = POR
+			}
+
+			allowed_civil_war = {
+				tag = POR
+			}
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = -0.5
+				stability_weekly = -0.003
+				production_speed_buildings_factor = -0.10	
+			}
+		}
+
+		POR_portuguese_empire_ns = {
+
+			picture = por_empire
+
+			allowed = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = 0.2
+				weekly_manpower = 1000
+				war_support_factor = 0.2
+			}
+		}
+	}
+
 	naval_manufacturer = {
 		designer = yes 
 		lisbon_dockyard={

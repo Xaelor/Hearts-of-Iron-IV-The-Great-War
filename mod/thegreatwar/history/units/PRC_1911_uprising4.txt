@@ -33,54 +33,56 @@ division_template = {
 
 units = {
 	division= { 
-			name = "1. Zhejiang Revolutionary Army"
-			location=7191 # Hangzhou
-			division_template="Infantry Division"
-			start_experience_factor = 0.5
-			}
-	
-	
-	division= { 
-			name = "1. Anhui Revolutionary Army"
-			location=3992 # Nanchang
-			division_template="Infantry Division"
-			start_experience_factor = 0.5
-			}
-	
-	
-	division= { 
-			name = "1. Jiangsu Revolutionary Army"
-			location=11913 # Nanjing
-			division_template="Infantry Division"
-			start_experience_factor = 0.5
-			}
-	
-	
-	division= { 
-			name = "1. Shanghai Revolutionary Army"
-			location=7014 # Shanghai
-			division_template="Infantry Division"
-			start_experience_factor = 0.5
-			}
-	
-	
-	division= { 
-			name = "2. Shanghai Revolutionary Army"
-			location=7014 # Shanghai
-			division_template="Infantry Division"
-			start_experience_factor = 0.5
-			}
-	
-	
-	division= { 
-			name = "3. Shanghai Revolutionary Army"
-			location=7014 # Shanghai
-			division_template="Infantry Division"
-			start_experience_factor = 0.5
-			}
-	
+		name = "1. Fujian Revolutionary Army"
+		location=4196 # Fuzhou
+		division_template="Infantry Division"
+		start_experience_factor = 0.5
 	}
+	
+	
+	division= { 
+		name = "1. Nanning Revolutionary Army"
+		location=7137 # Nanning
+		division_template="Infantry Division"
+		start_experience_factor = 0.5
+	}
+	
+	
+	division= { 
+		name = "1. Guangxi Revolutionary Army"
+		location=10404 # Gulin
+		division_template="Infantry Division"
+		start_experience_factor = 0.5
+	}
+	
+	
+	division= { 
+		name = "1. Guangdong Revolutionary Army"
+		location=9970 # Kukong
+		division_template="Infantry Division"
+		start_experience_factor = 0.5
+	}
+	
+	
+	division= { 
+		name = "2. Guangdong Revolutionary Army"
+		location=9970 # Kukong
+		division_template="Infantry Division"
+		start_experience_factor = 0.5
+	}
+	
+	
+	division= { 
+		name = "3. Guangdong Revolutionary Army"
+		location=9970 # Kukong
+		division_template="Infantry Division"
+		start_experience_factor = 0.5
+	}
+	
+}
+
 air_wings = { 
-	}
+}
+
 instant_effect = {
-	}
+}

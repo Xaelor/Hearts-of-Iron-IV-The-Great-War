@@ -116,6 +116,9 @@
  GER_orgnaize_white_ruthenia: "$foreign_affairs_second_smuta_button_tt$: Organize White Ruthenia"
  GER_offer_protection_to_ukraine: "$foreign_affairs_second_smuta_button_tt$: Offer Protection tho Ukraine"
  GER_the_crimean_question: "$foreign_affairs_second_smuta_button_tt$: The Crimean Question"
+ # HSR #
+ HSR_conscript_neporseg_in_FROM: "$foreign_affairs_second_smuta_button_tt$: Conscript Népőrség In [FROM.GetName]"
+ HSR_nationalize_state_FROM: "$foreign_affairs_second_smuta_button_tt$: Reintegrate [FROM.GetName]"
 
  ## The Century of Humiliation ##
  foreign_affairs_century_of_humiliation_button_tt: "§YThe Century of Humiliation§!"
@@ -125,3 +128,12 @@
  # QIN #
  QIN_infiltrating_the_tongmenghui: "$foreign_affairs_century_of_humiliation_button_tt$: Infiltrating the Tóngménghuì"
  QIN_xinhai_revolution: "$foreign_affairs_century_of_humiliation_button_tt$: Revoliton Brewing in Wuchang"
+
+ ## Formable Nations ##
+ foreign_affairs_formable_nations_button_tt: "§YFormable Nations§!"
+ foreign_affairs_formable_nations_button_tt_fake: "§YForm Nation§!"
+ foreign_affairs_formable_nations_button_delayed_tt: ""
+ # TEMPLATE #
+ foreign_affairs_formable_nations_template: "$foreign_affairs_formable_nations_button_tt_fake$: InsertText"
+ # GENERIC #
+ ww1_form_greater_hungary: "$foreign_affairs_formable_nations_button_tt_fake$: Greater Hunagry"

@@ -1,0 +1,130 @@
+foreign_affairs = {
+
+	HSR_conscript_neporseg_in_FROM = {
+		icon = GFX_decision_POL_looming_peasants_strike
+
+		allowed = {
+			original_tag = HSR
+		}
+
+		visible = {
+			foreign_affairs_second_smuta_visible = yes
+		}
+		cancel_if_not_visible = no
+
+		state_target = yes
+
+		targets = {
+			73 664 76 45
+		}
+
+		on_map_mode = map_and_decisions_view
+
+		custom_cost_trigger = {
+			command_power > 24
+		}
+
+		custom_cost_text = decision_cost_CP_25
+
+		fire_only_once = yes
+
+		complete_effect = {
+			hidden_effect = {
+				add_command_power = -25
+			}
+			FROM = {
+				create_unit = {
+					division = "name = \"Népőrség\" division_template = \"Népőrség\" start_experience_factor = 0.3"
+					owner = HSR
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 1
+
+			modifier = {
+				add = 100
+				command_power > 49
+			}
+		}
+	} 
+
+	HSR_nationalize_state_FROM = {
+		icon = GFX_decision_generic_construct_civilian
+
+		allowed = {
+			original_tag = HSR
+		}
+
+		visible = {
+			foreign_affairs_second_smuta_visible = yes
+		}
+		cancel_if_not_visible = no
+
+		state_target = yes
+
+		targets = {
+			83 764
+		}
+
+		on_map_mode = map_and_decisions_view
+
+		target_root_trigger = {
+			controls_state = FROM
+			has_equipment = {
+				infantry_equipment > 99
+			}
+		}
+
+		custom_cost_trigger = {
+			command_power > 14
+			has_political_power > 14
+		}
+
+		custom_cost_text = decision_cost_CP_15_pp_15
+
+		fire_only_once = yes
+
+		complete_effect = {
+			hidden_effect = {
+				add_command_power = -15
+				add_political_power = -15
+			}
+			add_state_core = FROM
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -100
+			}
+		}
+
+		ai_will_do = {
+			base = 100
+		}
+	}
+}
+
+political_actions = {
+
+	HSR_hire_vilmos_bohm = {
+		icon = GFX_decision_generic_political_discourse
+
+		allowed = {
+			original_tag = HSR
+		}
+
+		cost = 15
+
+		fire_only_once = yes
+
+		complete_effect = {
+			set_country_flag = HSR_hire_vilmos_bohm_flag
+			activate_advisor = HSR_vilmos_bohm
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+
+}

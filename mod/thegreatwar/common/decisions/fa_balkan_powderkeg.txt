@@ -257,7 +257,7 @@ foreign_affairs = {
 				OR = {
 					has_completed_focus = BUL_ww1_improve_relations_with_germany
 					has_completed_focus = BUL_ww1_join_the_central_powers
-					has_completed_focus = TUR_ww1_join_centralpowers
+					has_completed_focus = TUR_ww1_secret_attack_on_russian_ports
 					has_completed_focus = ww1_embargo_france
 					has_completed_focus = ww1_joingermany
 				}

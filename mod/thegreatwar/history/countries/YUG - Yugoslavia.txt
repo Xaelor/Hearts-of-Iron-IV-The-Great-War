@@ -136,4 +136,7 @@ create_country_leader = {
 
 1919.1.1 = {
 	oob = "YUG_1919"
+	add_ideas = {
+		YUG_int_ckj_on_the_rise
+	}
 }

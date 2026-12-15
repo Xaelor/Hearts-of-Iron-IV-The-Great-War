@@ -1,0 +1,28 @@
+TUR_crush_albanian_revolt = {
+	allowed = {
+		original_tag = TUR
+	}
+	enable = {
+		has_country_flag = TUR_albanian_revolt_cflg
+	}
+	abort = {
+		has_country_flag = TUR_albanion_revolt_ended_cflg
+	}
+
+	ai_strategy = {
+		type = put_unit_buffers
+		ratio = 0.3
+		states = {
+			44
+		}
+		subtract_fronts_from_need = yes 
+	}
+	ai_strategy = {
+		type = put_unit_buffers
+		ratio = 0.3
+		states = {
+			970
+		}
+		subtract_fronts_from_need = yes
+	}
+}

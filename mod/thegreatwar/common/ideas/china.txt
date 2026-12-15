@@ -19,6 +19,27 @@ ideas = {
 			}
 		}
 
+		CHI_beiyang_army = {
+
+			picture = chi_army_corruption
+
+			allowed = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				conscription = -0.005
+				army_org_factor = -0.1
+				army_attack_factor = -0.5
+				army_defence_factor = -0.5
+				army_speed_factor = -0.9
+				naval_coordination = -0.15
+			}
+
+		}
+
 		CHI_civil_war_deserters = {
 
 			picture = generic_morale_bonus
@@ -567,7 +588,7 @@ ideas = {
 				stability_factor = -0.07
 			}
 		}
-
+		
 	}
 
 	political_advisor = {

@@ -38,7 +38,7 @@ country_event = {
 		    	}
 		    }
 			news_event = {
-				id = ww1_news.1
+				id = kis_news.4
 				days = 1
 			}
 		}
@@ -50,6 +50,7 @@ country_event = {
 	id = ww1_ottoman.2
 	title = ww1_ottoman.2.t
 	desc = ww1_ottoman.2.d
+	picture = ww1_ottoman_2
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -90,6 +91,7 @@ country_event = {
 	id = ww1_ottoman.3
 	title = ww1_ottoman.3.t
 	desc = ww1_ottoman.3.d
+	picture = ww1_ottoman_2
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -165,7 +167,7 @@ country_event = {
 	id = ww1_ottoman.23
 	title = ww1_ottoman.23.t
 	desc = ww1_ottoman.23.d
-	picture = ww1_chile_1
+	picture = GFX_report_event_SOV_mongolia_cavalry
 	
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -201,7 +203,8 @@ country_event = {
 	id = ww1_ottoman.24
 	title = ww1_ottoman.24.t
 	desc = ww1_ottoman.24.d
-
+    picture = GFX_report_event_SOV_mongolia_cavalry
+	
 	fire_only_once = yes
 	is_triggered_only = yes
 
@@ -232,7 +235,8 @@ country_event = {
 	id = ww1_ottoman.25
 	title = ww1_ottoman.25.t
 	desc = ww1_ottoman.25.d
-
+    picture = GFX_report_event_generic_troops_at_rivier_in_iraq
+	
 	fire_only_once = yes
 	is_triggered_only = yes
 
@@ -259,7 +263,8 @@ country_event = {
 	id = ww1_ottoman.30
 	title = ww1_ottoman.30.t
 	desc = ww1_ottoman.30.d
-
+    picture = GFX_report_event_tur_sultan_and_pashas
+	
 	fire_only_once = yes
 	is_triggered_only = yes
 
@@ -289,7 +294,8 @@ country_event = {
 	id = ww1_ottoman.29
 	title = ww1_ottoman.29.t
 	desc = ww1_ottoman.29.d
-
+    picture = GFX_report_event_tur_machine_gunners
+	
 	fire_only_once = yes
 	is_triggered_only = yes
 
@@ -383,6 +389,7 @@ country_event = {
 	id = ww1_ottoman.32
 	title = ww1_ottoman.32.t
 	desc = ww1_ottoman.32.d
+	picture = GFX_report_event_tur_sultan_in_istanbul
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -545,7 +552,7 @@ country_event = {
 	id = ww1_ottoman.37
 	title = ww1_ottoman.37.t
 	desc = ww1_ottoman.37.d
-	picture = GFX_report_event_tur_soviets
+	picture = ww1_ottoman_4
 
 	fire_only_once = yes
 	
@@ -559,7 +566,10 @@ country_event = {
 		
 		#Code that prevents this event from firing in 1919 start date 
 		NOT = {
-			has_global_flag = kis_treaty_of_versailles
+		    OR = { 
+			    has_completed_focus = TUR_ww1_power_the_sultan
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		}
 	}
 
@@ -571,6 +581,7 @@ country_event = {
 		add_political_power = -50
 		add_stability = -0.03
 		add_war_support = -0.03
+		retire_character = TUR_ibrahim_hakki_pasha
 		create_country_leader = {
 			name = "Mehmed Said Pasha"
 			picture = "gfx/hoi4tgw_portraits/TUR/country_leaders/TUR_Said_Pasha.dds"
@@ -579,9 +590,6 @@ country_event = {
 			traits = {
 				TUR_ww1_grand_vizier
 			}
-		}
-		hidden_effect = {
-			kill_country_leader = yes
 		}
 	}
 	
@@ -592,7 +600,7 @@ country_event = {
 	id = ww1_ottoman.38
 	title = ww1_ottoman.38.t
 	desc = ww1_ottoman.38.d
-	picture = GFX_report_event_tur_soviets
+	picture = ww1_ottoman_6
 
 	fire_only_once = yes
 	
@@ -606,7 +614,10 @@ country_event = {
 		
 		#Code that prevents this event from firing in 1919 start date 
 		NOT = {
-			has_global_flag = kis_treaty_of_versailles
+		    OR = { 
+			    has_completed_focus = TUR_ww1_power_the_sultan
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		}
 	}
 	
@@ -618,6 +629,7 @@ country_event = {
 		add_political_power = -50
 		add_stability = -0.03
 		add_war_support = -0.03
+		kill_country_leader = yes
 		create_country_leader = {
 			name = "Ahmed Muhtar Pasha"
 			picture = "gfx/hoi4tgw_portraits/TUR/country_leaders/TUR_Ahmed_Pasha.dds"
@@ -626,9 +638,6 @@ country_event = {
 			traits = {
 				TUR_ww1_grand_vizier
 			}
-		}
-		hidden_effect = {
-			kill_country_leader = yes
 		}
 	}
 	
@@ -639,7 +648,7 @@ country_event = {
 	id = ww1_ottoman.39
 	title = ww1_ottoman.39.t
 	desc = ww1_ottoman.39.d
-	picture = GFX_report_event_tur_soviets
+	picture = ww1_ottoman_7
 
 	fire_only_once = yes
 	
@@ -653,7 +662,10 @@ country_event = {
 		
 		#Code that prevents this event from firing in 1919 start date 
 		NOT = {
-			has_global_flag = kis_treaty_of_versailles
+		    OR = { 
+			    has_completed_focus = TUR_ww1_power_the_sultan
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		}
 	}
 	
@@ -665,6 +677,7 @@ country_event = {
 		add_political_power = -50
 		add_stability = -0.03
 		add_war_support = -0.03
+		kill_country_leader = yes
 		create_country_leader = {
 			name = "Mehmed Kamil Pasha"
 			picture = "gfx/hoi4tgw_portraits/TUR/country_leaders/TUR_Kamil_Pasha.dds"
@@ -673,9 +686,6 @@ country_event = {
 			traits = {
 				TUR_ww1_grand_vizier
 			}
-		}
-		hidden_effect = {
-			kill_country_leader = yes
 		}
 	}
 	
@@ -686,17 +696,14 @@ country_event = {
 	id = ww1_ottoman.40
 	title = ww1_ottoman.40.t
 	desc = ww1_ottoman.40.d
-	picture = GFX_report_event_tur_soviets
+	picture = ww1_ottoman_8
 
 	fire_only_once = yes
 	
 	trigger = {
 		tag = TUR
 
-		has_war = yes
 		date > 1913.1.1
-		
-		has_civil_war = no
 		
 		NOT = {
 			has_country_flag = TUR_young_turk_rebellion_cflg
@@ -704,7 +711,10 @@ country_event = {
 		
 		#Code that prevents this event from firing in 1919 start date 
 		NOT = {
-			has_global_flag = kis_treaty_of_versailles
+		    OR = { 
+			    has_completed_focus = TUR_ww1_power_the_sultan
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		}
 	}
 	
@@ -717,6 +727,8 @@ country_event = {
 		add_stability = -0.03
 		add_war_support = -0.03
 		
+		kill_country_leader = yes
+		promote_character = TUR_Shevket
 		TUR_Shevket = {
 			add_country_leader_role = {
 			  	promote_leader = yes
@@ -732,7 +744,6 @@ country_event = {
 		}
 		
 		hidden_effect = {
-		    kill_country_leader = yes
 			news_event = {
 				id = ww1_news.4
 				days = 1
@@ -760,7 +771,7 @@ country_event = {
 	id = ww1_ottoman.41
 	title = ww1_ottoman.41.t
 	desc = ww1_ottoman.41.d
-	picture = GFX_report_event_tur_soviets
+	picture = ww1_ottoman_9
 
 	fire_only_once = yes
 	
@@ -778,7 +789,10 @@ country_event = {
 		
 		#Code that prevents this event from firing in 1919 start date 
 		NOT = {
-			has_global_flag = kis_treaty_of_versailles
+		    OR = { 
+			    has_completed_focus = TUR_ww1_power_the_sultan
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		}
 	}
 	
@@ -790,6 +804,7 @@ country_event = {
 		add_political_power = -50
 		add_stability = -0.03
 		add_war_support = -0.03
+		kill_country_leader = yes
 		create_country_leader = {
 			name = "Said Halim Pasha"
 			picture = "gfx/hoi4tgw_portraits/TUR/country_leaders/TUR_Said_Halim_Pasha.dds"
@@ -798,9 +813,6 @@ country_event = {
 			traits = {
 				TUR_ww1_grand_vizier
 			}
-		}
-		hidden_effect = {
-			kill_country_leader = yes
 		}
 		set_party_name = {
 			ideology = neutrality
@@ -821,7 +833,7 @@ country_event = {
 	id = ww1_ottoman.42
 	title = ww1_ottoman.42.t
 	desc = ww1_ottoman.42.d
-	picture = GFX_report_event_tur_soviets
+	picture = ww1_ottoman_10
 
 	fire_only_once = yes
 	
@@ -839,7 +851,10 @@ country_event = {
 		
 		#Code that prevents this event from firing in 1919 start date 
 		NOT = {
-			has_global_flag = kis_treaty_of_versailles
+		    OR = { 
+			    has_completed_focus = TUR_ww1_power_the_sultan
+			    has_global_flag = kis_treaty_of_versailles
+			}
 		}
 	}
 	
@@ -851,6 +866,7 @@ country_event = {
 		add_political_power = -50
 		add_stability = -0.03
 		add_war_support = -0.03
+		kill_country_leader = yes
 		create_country_leader = {
 			name = "Mehmed Talaat Pasha"
 			picture = "gfx/hoi4tgw_portraits/TUR/country_leaders/TUR_talaat_pasa.dds"
@@ -859,9 +875,6 @@ country_event = {
 			traits = {
 				TUR_ww1_grand_vizier
 			}
-		}
-		hidden_effect = {
-			kill_country_leader = yes
 		}
 		set_country_flag = said_halim_pasha_has_resigned_cflg
 	}
@@ -873,7 +886,6 @@ country_event = {
 	id = ww1_ottoman.43
 	title = ww1_ottoman.43.t
 	desc = ww1_ottoman.43.d
-	picture = GFX_report_event_tur_soviets
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -909,7 +921,7 @@ country_event = {
 	id = ww1_ottoman.44
 	title = ww1_ottoman.44.t
 	desc = ww1_ottoman.44.d
-	picture = GFX_report_event_tur_soviets
+	picture = GFX_report_event_gre_rural_rebels
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -945,7 +957,7 @@ country_event = {
 	id = ww1_ottoman.45
 	title = ww1_ottoman.45.t
 	desc = ww1_ottoman.45.d
-	picture = GFX_report_event_tur_soviets
+	picture = GFX_report_event_albanian_partisans
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -1047,7 +1059,7 @@ country_event = {
 	id = ww1_ottoman.46
 	title = ww1_ottoman.46.t
 	desc = ww1_ottoman.46.d
-	picture = GFX_report_event_tur_soviets
+	picture = GFX_report_event_generic_sign_treaty3
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -1081,8 +1093,8 @@ country_event = {
 	id = ww1_ottoman.48
 	title = ww1_ottoman.48.t
 	desc = ww1_ottoman.48.d
-	picture = GFX_report_event_tur_soviets
-
+    picture = GFX_report_event_yugoslavia_partisans
+	
 	fire_only_once = yes
 	is_triggered_only = yes
 
@@ -1100,7 +1112,7 @@ country_event = {
 	id = ww1_ottoman.49
 	title = ww1_ottoman.49.t
 	desc = ww1_ottoman.49.d
-	picture = GFX_report_event_tur_soviets
+	picture = GFX_report_event_election_vote
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -1126,7 +1138,7 @@ country_event = {
 	id = ww1_ottoman.50
 	title = ww1_ottoman.50.t
 	desc = ww1_ottoman.50.d
-	picture = GFX_report_event_tur_soviets
+	picture = ww1_ottoman_5
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -1144,7 +1156,7 @@ country_event = {
 	id = ww1_ottoman.51
 	title = ww1_ottoman.51.t
 	desc = ww1_ottoman.51.d
-	picture = GFX_report_event_tur_soviets
+	picture = ww1_ottoman_12
 
 	fire_only_once = yes
 	
@@ -1178,7 +1190,7 @@ country_event = {
 	id = ww1_ottoman.52
 	title = ww1_ottoman.52.t
 	desc = ww1_ottoman.52.d
-	picture = GFX_report_event_tur_soviets
+	picture = GFX_report_event_generic_conference
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -1220,7 +1232,7 @@ country_event = {
 	id = ww1_ottoman.53
 	title = ww1_ottoman.53.t
 	desc = ww1_ottoman.53.d
-	picture = GFX_report_event_tur_soviets
+	picture = GFX_report_event_tur_kurdish_guerillas
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -1243,7 +1255,7 @@ country_event = {
 	id = ww1_ottoman.54
 	title = ww1_ottoman.54.t
 	desc = ww1_ottoman.54.d
-	picture = GFX_report_event_tur_soviets
+	picture = GFX_report_event_generic_sign_treaty1
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -1262,7 +1274,7 @@ country_event = {
 	id = ww1_ottoman.55
 	title = ww1_ottoman.55.t
 	desc = ww1_ottoman.55.d
-	picture = GFX_report_event_tur_soviets
+	picture = GFX_report_event_generic_sign_treaty1
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -1283,7 +1295,7 @@ country_event = {
 	id = ww1_ottoman.56
 	title = ww1_ottoman.56.t
 	desc = ww1_ottoman.56.d
-	picture = GFX_report_event_tur_soviets
+	picture = GFX_report_event_generic_sign_treaty1
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -1302,7 +1314,7 @@ country_event = {
 	id = ww1_ottoman.57
 	title = ww1_ottoman.57.t
 	desc = ww1_ottoman.57.d
-	picture = GFX_report_event_tur_soviets
+	picture = GFX_report_event_generic_sign_treaty1
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -1321,7 +1333,7 @@ country_event = {
 	id = ww1_ottoman.58
 	title = ww1_ottoman.58.t
 	desc = ww1_ottoman.58.d
-	picture = GFX_report_event_tur_soviets
+	picture = GFX_report_event_generic_sign_treaty1
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -1340,7 +1352,7 @@ country_event = {
 	id = ww1_ottoman.59
 	title = ww1_ottoman.59.t
 	desc = ww1_ottoman.59.d
-	picture = GFX_report_event_tur_soviets
+	picture = GFX_report_event_generic_sign_treaty1
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -1361,7 +1373,7 @@ country_event = {
 	id = ww1_ottoman.60
 	title = ww1_ottoman.60.t
 	desc = ww1_ottoman.60.d
-	picture = GFX_report_event_tur_soviets
+	picture = ww1_ottoman_13
 	
 	trigger = {
 		tag = TUR
@@ -1421,7 +1433,7 @@ country_event = {
 	id = ww1_ottoman.61
 	title = ww1_ottoman.61.t
 	desc = ww1_ottoman.61.d
-	picture = GFX_report_event_tur_soviets
+	picture = GFX_report_event_generic_read_write
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -1447,7 +1459,7 @@ country_event = {
 	id = ww1_ottoman.62
 	title = ww1_ottoman.62.t
 	desc = ww1_ottoman.62.d
-	picture = GFX_report_event_tur_soviets
+	picture = GFX_report_event_generic_read_write
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -1464,7 +1476,7 @@ country_event = {
 	id = ww1_ottoman.63
 	title = ww1_ottoman.63.t
 	desc = ww1_ottoman.63.d
-	picture = GFX_report_event_tur_soviets
+	picture = GFX_report_event_generic_read_write
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -1482,7 +1494,7 @@ country_event = {
 	id = ww1_ottoman.64
 	title = ww1_ottoman.64.t
 	desc = ww1_ottoman.64.d
-	picture = GFX_report_event_tur_soviets
+	picture = GFX_report_event_generic_read_write
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -1504,7 +1516,7 @@ country_event = {
 	id = ww1_ottoman.65
 	title = ww1_ottoman.65.t
 	desc = ww1_ottoman.65.d
-	picture = GFX_report_event_tur_soviets
+	picture = ww1_ottoman_14
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -1531,7 +1543,7 @@ country_event = {
 	id = ww1_ottoman.66
 	title = ww1_ottoman.66.t
 	desc = ww1_ottoman.66.d
-	picture = GFX_report_event_tur_soviets
+	picture = ww1_ottoman_14
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -1553,7 +1565,7 @@ country_event = {
 	id = ww1_ottoman.67
 	title = ww1_ottoman.67.t
 	desc = ww1_ottoman.67.d
-	picture = GFX_report_event_tur_soviets
+	picture = ww1_ottoman_14
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -1569,7 +1581,7 @@ country_event = {
 	id = ww1_ottoman.68
 	title = ww1_ottoman.68.t
 	desc = ww1_ottoman.68.d
-	picture = GFX_report_event_tur_soviets
+	picture = GFX_report_event_merchant_ship_01
 
 	fire_only_once = yes
 	is_triggered_only = yes
@@ -1603,7 +1615,7 @@ country_event = {
 	id = ww1_ottoman.69
 	title = ww1_ottoman.69.t
 	desc = ww1_ottoman.69.d
-	picture = GFX_report_event_tur_soviets
+	picture = ww1_ottoman_14
 
 	fire_only_once = yes
 	is_triggered_only = yes

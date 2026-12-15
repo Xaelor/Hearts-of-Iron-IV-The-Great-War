@@ -1,0 +1,299 @@
+ideas = {
+
+	country = {
+
+		HSR_eastern_offensive = {
+			picture = PRC_hundred_regiments_offensive
+
+			allowed = {
+				always = no
+			}
+
+			targeted_modifier = {
+				tag = ROM
+				attack_bonus_against = 0.30
+				breakthrough_bonus_against = 0.05
+				defense_bonus_against = -0.30
+
+			}
+			targeted_modifier = {
+				tag = HUN
+				attack_bonus_against = 0.35
+				breakthrough_bonus_against = 0.05
+				defense_bonus_against = -0.25
+
+			}
+
+		}
+
+		HSR_northern_offensive = {
+			picture = PRC_hundred_regiments_offensive
+
+			allowed = {
+				always = no
+			}
+
+			targeted_modifier = {
+				tag = CZE
+				attack_bonus_against = 0.2
+				breakthrough_bonus_against = 0.05
+				defense_bonus_against = -0.10
+			}
+		}
+
+		HSR_economic_blockade_0 = {
+
+			name = HSR_economic_blockade
+
+			picture = generic_economic_crisis
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				production_factory_efficiency_gain_factor = -0.20
+				industrial_capacity_factory = -0.25
+				production_speed_buildings_factor = -0.25
+
+				war_support_factor = -0.10
+				stability_factor = -0.10
+			}
+		}
+		HSR_economic_blockade_1 = {
+
+			name = HSR_economic_blockade
+
+			picture = generic_economic_crisis
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				production_factory_efficiency_gain_factor = -0.10
+				industrial_capacity_factory = -0.15
+				production_speed_buildings_factor = -0.15
+
+				war_support_factor = -0.05
+				stability_factor = -0.05
+			}
+		}
+
+		HSR_economic_blockade_2 = {
+
+			name = HSR_economic_blockade
+
+			picture = generic_economic_recovery
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				production_factory_efficiency_gain_factor = -0.10
+				industrial_capacity_factory = -0.10
+				production_speed_buildings_factor = -0.15
+				war_support_factor = -0.05
+				stability_factor = -0.025
+			}
+		}
+
+		HSR_economic_blockade_3 = {
+
+			name = HSR_economic_blockade
+
+			picture = generic_mild_economic_recovery
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				production_factory_efficiency_gain_factor = -0.05
+				industrial_capacity_factory = -0.05
+				production_speed_buildings_factor = -0.10
+				war_support_factor = -0.05
+				stability_factor = -0.01
+			}
+		}
+
+		HSR_economic_blockade_4 = {
+
+			name = HSR_economic_blockade
+
+			picture = generic_economic_growth
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.03
+				industrial_capacity_factory = 0.04
+				production_speed_buildings_factor = 0.01
+				war_support_factor = 0.01
+				stability_factor = 0.01
+			}
+		}
+
+		HSR_economy_1 = {
+
+			name = HSR_economy
+
+			picture = GER_recovering_economy
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				stability_factor = -0.15
+				war_support_factor = -0.05
+				consumer_goods_factor = -0.05
+				production_factory_efficiency_gain_factor = -0.10
+				industrial_capacity_factory = -0.10
+				production_speed_buildings_factor = 0.05
+				army_attack_factor = 0.05
+				army_defence_factor = -0.05
+			}
+		}
+		HSR_economy_2 = {
+
+			name = HSR_economy
+
+			picture = GER_recovering_economy
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				stability_factor = -0.07
+				war_support_factor = 0.03
+				consumer_goods_factor = 0.10
+				production_factory_efficiency_gain_factor = -0.07
+				industrial_capacity_factory = -0.05
+				production_speed_buildings_factor = 0.04
+				army_attack_factor = 0.04
+				army_defence_factor = 0.075
+			}
+		}
+		HSR_economy_3 = {
+
+			name = HSR_economy
+
+			picture = ARG_civilian_economy_boost
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				stability_factor = -0.03
+				war_support_factor = 0.05
+				consumer_goods_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.04
+				industrial_capacity_factory = 0.03
+				production_speed_buildings_factor = 0.05
+				army_defence_factor = 0.05
+			}
+		}
+		HSR_economy_0 = {
+
+			name = HSR_economy
+
+			picture = ARG_economic_reactivation
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				stability_factor = -0.25
+				consumer_goods_factor = -0.10
+				production_factory_efficiency_gain_factor = -0.23
+				industrial_capacity_factory = -0.25
+				production_speed_buildings_factor = 0.10
+				army_attack_factor = 0.075
+				army_defence_factor = -0.125
+				communism_drift = -0.05
+			}
+		}
+		HSR_total_war = {
+			picture = PRC_hundred_regiments_offensive
+
+			allowed = {
+				always = no
+			}
+
+			targeted_modifier = {
+				tag = ROM
+				attack_bonus_against = 0.30
+				defense_bonus_against = 0.25
+				breakthrough_bonus_against = 0.05
+			}
+
+			targeted_modifier = {
+				tag = CZE
+				attack_bonus_against = 0.30
+				defense_bonus_against = 0.25
+				breakthrough_bonus_against = 0.05
+			}
+		}
+		HSR_state_reanimation = {
+			picture = JAP_free_asia_pacific
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = 0.05
+				army_defence_factor = 0.1
+				army_attack_factor = -0.1
+			}
+
+		}
+		HSR_Fruits_of_reforms = {
+			picture = generic_agrarian_reform
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				communism_drift = 0.01
+				democratic_drift = 0.01
+				army_org_regain = 0.05
+				production_speed_buildings_factor = 0.05
+				stability_factor = 0.05
+				consumer_goods_factor = -0.05
+			}
+		}
+		HSR_front_collapse = {
+			picture = generic_army_problems
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				army_org_factor = -0.60
+			}
+		}
+		HSR_workers_councils = {
+			picture = generic_agrarian_reform
+
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.04
+				production_factory_max_efficiency_factor = 0.04
+				industrial_capacity_factory = 0.02
+				production_speed_buildings_factor = 0.03
+				consumer_goods_factor = -0.02
+				stability_factor = 0.10
+			}
+		}
+	}
+}

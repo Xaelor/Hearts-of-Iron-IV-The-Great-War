@@ -422,15 +422,15 @@ country_event = {
 				transfer_state = 207
 			}
 			if = {
-			    limit = {
-				    SOV = {
-				    	controls_state = 88
-				    	controls_state = 89
-				    	controls_state = 91
-				    }
+				limit = {
+					SOV = {
+						controls_state = 88
+						controls_state = 89
+						controls_state = 91
+					}
 				}
 				GER = {
-				    transfer_state = 88
+					transfer_state = 88
 					transfer_state = 89
 					transfer_state = 91
 				}
@@ -442,8 +442,8 @@ country_event = {
 					}
 				}
 				TUR = {
-				    transfer_state = 1105
-				    transfer_state = 230
+					transfer_state = 1105
+					transfer_state = 230
 				}
 				else = {
 					ARM = {
@@ -1221,25 +1221,8 @@ country_event = {
 	desc = ww1_russia.30.d
 	picture = GFX_report_event_generic_read_write
 
+	is_triggered_only = yes
 	fire_only_once = yes
-
-	trigger = {
-		RUS = {
-			OR = {
-				has_war_with = GER
-				has_war_with = AUH
-			}
-			NOT = {
-				has_country_flag = dual_power
-				has_government = communism
-			}
-			NOT = {	controls_state = 98 }
-			NOT = {	controls_state = 10 }
-			NOT = {	controls_state = 90 }
-			NOT = { controls_state = 87 }
-			NOT = { controls_state = 92 }
-		}
-	}
 
 	option = {
 		name = ww1_russia.30.a
@@ -1445,7 +1428,7 @@ country_event = {
 	desc = ww1_russia.35.d
 	picture = ww1_russia_2
 
-    fire_only_once = yes
+	fire_only_once = yes
 	is_triggered_only = yes
 
 	option = {
@@ -1454,7 +1437,7 @@ country_event = {
 		add_stability = -0.01
 		add_war_support = -0.01
 		TUR = {
-		    transfer_state = 815
+			transfer_state = 815
 		}
 	}
 	
@@ -1464,7 +1447,7 @@ country_event = {
 		add_stability = 0.01
 		add_war_support = 0.02
 		TUR = {
-		    country_event = { id = ww1_russia.36 hours = 10 }
+			country_event = { id = ww1_russia.36 hours = 10 }
 		}
 	}
 }
@@ -1476,7 +1459,7 @@ country_event = {
 	desc = ww1_russia.36.d
 	picture = ww1_russia_2
 
-    fire_only_once = yes
+	fire_only_once = yes
 	is_triggered_only = yes
 
 	option = {
@@ -1494,7 +1477,7 @@ country_event = {
 	desc = ww1_russia.37.d
 	picture = ww1_russia_2
 
-    fire_only_once = yes
+	fire_only_once = yes
 	is_triggered_only = yes
 
 	option = {

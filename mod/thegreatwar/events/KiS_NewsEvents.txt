@@ -6,16 +6,10 @@ news_event = {
 	title = kis_news.4.t
 	desc = kis_news.4.d
 	picture = EVENT_hoi4tgw_albanian_revolt
+	
 	major = yes
-	trigger = {
-		date > 1910.5.17
-		NOT = {
-			has_global_flag = albanian_revolt_1910
-		}
-	}
-	mean_time_to_happen = {
-		days = 2
-	}
+	is_triggered_only = yes
+	
 	immediate = {
 		set_global_flag = albanian_revolt_1910
 	}

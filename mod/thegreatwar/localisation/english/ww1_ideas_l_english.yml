@@ -72,6 +72,7 @@
  YUG_int_a_divided_kingdom_desc: "Our new Kingdom struggles to unite its diverse peoples under a single banner."
  YUG_int_scars_of_the_great_war: "Scars of the Great War"
  YUG_int_scars_of_the_great_war_desc: "The Great War has left devastation, casualties and shortages across the new state."
+ YUG_int_ckj_on_the_rise: "CKJ On the Rise"
 #British Raj
  RAJ_defense_of_india_law_ns: "Defence of India Act"
  RAJ_indian_expeditionary_forces_ns: "Indian Expeditionary Forces"
@@ -773,5 +774,10 @@
  Army_collapse: "Army Collapse"
  Army_collapse_desc: "After suffering major loses in both land and manpower our army collapsed and now in a abysmal state.If we want to win this war a major organization is needed."
  RUS_ww1_tsushima_humiliation_counter: "Avenging the Tsushima Humiliation"
+
+ #--------------------------------------------------------------
+ #--------------------------------------------------------------
+ # China
+ CHI_beiyang_army: "Beiyang Army"
 
  #--------------------------------------------------------------

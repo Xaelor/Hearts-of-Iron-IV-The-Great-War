@@ -23,6 +23,8 @@
  TUR_accepted_the_german_secret_treaty_tt: "Accepted the secret friendship treaty with Germany"
  TUR_has_bought_german_ships_tt: "Has bought the German ships of §YGoben§! and §YBreslau§!."
  TUR_beated_the_second_action_army_tt: "Won against the §YSecond Action Army§!."
+ TUR_get_central_albania_tt: "Has §Y2§! divisions in §YCentral Albania§!"
+ TUR_get_western_macedonia_tt: "Has §Y2§! divisions in §YWestern Macedonia§!"
 #Effect Tooltips
  historical_tt: "§GThis is the historical choice.§!"
  no_scripted_peace_deal_tt: "§RNo Scripted Peace Deal Will Occur!§!"
@@ -58,3 +60,5 @@
  TUR_goben_and_breslau_tt: "§YGoben§! and §YBreslau§! will be renamed and become Ottoman Ships."
  TUR_british_ships_have_constructed_tt: "After §Y4 years§! our order of §Y2 Dreadnoughts§! will be ready\n§R[ENG.GetName] can seize the ships after they constructed them!§!"
  TUR_dealing_with_albanians_tt: "§RIf we cant control the uprising fast, it can spread further and lead to a full blown war!§!"
+ POR_revolution_will_be_avoided_tt: "§YPortugese Revolution§! will not happen."
+ RAJ_princely_states_gone_tt: "§YPrincely State§! modifiers will be gone"

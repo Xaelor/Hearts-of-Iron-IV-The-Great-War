@@ -95,6 +95,7 @@ foreign_affairs_any = {
 		has_country_flag = foreign_affairs_sick_man_of_europe_button_enabled_cflg
 		has_country_flag = foreign_affairs_second_smuta_button_enabled_cflg
 		has_country_flag = foreign_affairs_century_of_humiliation_button_enabled_cflg
+		has_country_flag = foreign_affairs_formable_nations_button_enabled_cflg
 	}
 }
 
@@ -107,6 +108,7 @@ foreign_affairs_all = {
 		has_country_flag = foreign_affairs_sick_man_of_europe_button_enabled_cflg
 		has_country_flag = foreign_affairs_second_smuta_button_enabled_cflg
 		has_country_flag = foreign_affairs_century_of_humiliation_button_enabled_cflg
+		has_country_flag = foreign_affairs_formable_nations_button_enabled_cflg
 	}
 }
 
@@ -161,6 +163,14 @@ foreign_affairs_second_smuta_visible = {
 foreign_affairs_century_of_humiliation_visible = {
 	OR = {
 		has_country_flag = foreign_affairs_century_of_humiliation_button_enabled_cflg
+		foreign_affairs_all = no
+		is_ai = yes
+	}
+}
+
+foreign_affairs_formable_nations_visible = {
+	OR = {
+		has_country_flag = foreign_affairs_formable_nations_button_enabled_cflg
 		foreign_affairs_all = no
 		is_ai = yes
 	}

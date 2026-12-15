@@ -1,0 +1,1939 @@
+focus_tree = {
+	id = communist_hungarian_focus
+
+	country = {
+		base = 0
+		modifier = {
+			add = 10
+			tag = HSR
+		}
+	} 
+
+	### POLITICS ###
+
+	focus = {
+		id = HSR_social_democracy
+		icon = GFX_focus_generic_social_democracy
+		x = 1
+		y = 0
+		cost = 5
+
+		mutually_exclusive = {
+			focus = HSR_politic_maintain_curse
+		}
+
+		available = {
+			NOT = {
+				has_completed_focus = HSR_maintain_gov
+			}
+		}
+
+		completion_reward = {
+			add_country_leader_role = {
+				character = HSR_vilmos_bohm
+				promote_leader = yes
+				country_leader = {
+					ideology = leninism
+					expire = "1935.1.1"
+					id = -1
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
+			add_to_variable = {
+				HSR_revolution_political_power_factor = 0.3
+				tooltip = political_power_factor_tt
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_New_reforms
+		icon = GFX_focus_generic_currency_reforms
+		relative_position_id = HSR_social_democracy
+		x = 0
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_social_democracy
+		}
+
+		completion_reward = {
+			add_ideas = {
+				HSR_Fruits_of_reforms
+			}
+			add_war_support = 0.03
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = HSR_disband_red_guard
+		icon = GFX_focus_spr_crush_the_revolution
+		relative_position_id = HSR_social_democracy
+		x = -1
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_New_reforms
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
+			add_to_variable = {
+				HSR_revolution_war_support_factor = -0.05
+				tooltip = war_support_factor_tt
+			}
+			add_to_variable = {
+				HSR_revolution_stability_factor = 0.05
+				tooltip = stability_factor_tt
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			if = {
+				limit = { has_character = HSR_jozsef_cserny }
+				retire_character = HSR_jozsef_cserny
+			}
+			if = {
+				limit = { has_character = HSR_tibor_szamuely }
+				retire_character = HSR_tibor_szamuely
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_restorereligeon
+		icon = GFX_focus_ARG_liberation_theology
+		relative_position_id = HSR_social_democracy
+		x = 1
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_New_reforms
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
+			add_to_variable = {
+				HSR_revolution_stability_factor = 0.1
+				tooltip = stability_factor_tt
+			}
+			add_to_variable = {
+				HSR_revolution_war_support_factor = 0.05
+				tooltip = war_support_factor_tt
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_freepress
+		icon = GFX_focus_generic_printing_press
+		relative_position_id = HSR_social_democracy
+		x = 0
+		y = 3
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_restorereligeon
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
+			add_to_variable = {
+				HSR_revolution_stability_factor = 0.05
+				tooltip = stability_factor_tt
+			}
+			add_to_variable = {
+				HSR_revolution_political_power_factor = 0.05
+				tooltip = political_power_factor_tt
+			}
+			add_to_variable = {
+				HSR_revolution_democratic_drift = 0.02
+				tooltip = democratic_drift_tt
+			}
+			add_to_variable = {
+				HSR_revolution_communism_drift = -0.01
+				tooltip = communism_drift_tt
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.20
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_politic_maintain_curse
+		icon = GFX_goal_support_communism
+		relative_position_id = HSR_social_democracy
+		x = 4
+		y = 0
+		cost = 5
+
+		mutually_exclusive = {
+			focus = HSR_social_democracy
+		}
+		ai_will_do = {
+			base = 3
+		}
+
+		available = {
+			NOT = {
+				has_completed_focus = HSR_democratic_government
+			}
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
+			add_to_variable = {
+				HSR_revolution_communism_drift = 0.03
+				tooltip = communism_drift_tt
+			}
+			add_to_variable = {
+				HSR_revolution_democratic_drift = -0.05
+				tooltip = democratic_drift_tt
+			}
+			add_to_variable = {
+				HSR_revolution_stability_factor = 0.05
+				tooltip = stability_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = HSR_workers_councils
+		icon = GFX_focus_generic_workers
+		relative_position_id = HSR_politic_maintain_curse
+		x = 0
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_politic_maintain_curse
+		}
+		completion_reward = {
+			add_political_power = -100
+			add_stability = 0.10
+			add_ideas = {
+				HSR_workers_councils
+			}
+			HUN = {
+				add_popularity = {
+					ideology = communism
+					popularity = 0.03
+				}
+			}
+		}
+	}
+	focus = {
+		id = HSR_end_democratic_compromise
+		icon = GFX_focus_generic_strike_at_democracy2
+		relative_position_id = HSR_workers_councils
+		x = 0
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_workers_councils
+		}
+		completion_reward = {
+			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
+			add_to_variable = {
+				HSR_revolution_political_power_factor = 0.1
+				tooltip = political_power_factor_tt
+			}
+			add_to_variable = {
+				HSR_revolution_democratic_drift = -0.05
+				tooltip = democratic_drift_tt
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_all_power_to_soviets
+		icon = GFX_focus_generic_communist_asia
+		relative_position_id = HSR_end_democratic_compromise
+		x = 0
+		y = 1
+		cost = 7.2
+
+		prerequisite = {
+			focus = HSR_end_democratic_compromise
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
+			add_to_variable = {
+				HSR_revolution_communism_drift = 0.05
+				tooltip = communism_drift_tt
+			}
+			add_to_variable = {
+				HSR_revolution_war_support_factor = 0.1
+				tooltip = war_support_factor_tt
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_restore_public_view
+		icon = GFX_focus_GER_the_peoples_victory
+		relative_position_id = HSR_freepress
+		x = 2
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = HSR_freepress
+			focus = HSR_all_power_to_soviets
+		}
+		completion_reward = {
+			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
+			add_to_variable = {
+				HSR_revolution_surrender_limit = 0.1
+				tooltip = surrender_limit_tt
+			}
+		}
+	}
+
+	### DIPLOMACY ###
+
+	focus = {
+		id = HSR_end
+		icon = GFX_focus_GER_end_european_communism
+		x = 13
+		y = 0
+		cost = 4
+
+		completion_reward = {
+			country_event = int_communist_hungary.3
+		}
+	}
+
+	focus = {
+		id = HSR_aid_from_sov
+		icon = GFX_focus_PRC_a_modern_army
+		relative_position_id = HSR_end
+		x = 5
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_end
+		}
+
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 3500
+				producer = SOV
+			}
+			army_experience = 50
+		}
+	}
+
+	# BACKUP BRANCH
+
+	focus = {
+		id = HSR_backup
+		icon = GFX_focus_generic_surrender
+		relative_position_id = HSR_end
+		x = -3
+		y = 1
+		cost = 0
+
+		prerequisite = {
+			focus = HSR_end
+		}
+
+		mutually_exclusive = {
+			focus = HSR_tisa_offensive
+			focus = HSR_a_balanced_technique
+		}
+
+		available = {
+			hidden_trigger = {
+				always = no
+			}
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = focus_unlocked_event_tt
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = HSR_backup_effect_tt
+			hidden_effect = {
+				white_peace = ROM
+				white_peace = YUG
+				white_peace = CZE
+
+				annex_country = {
+					target = HUN
+					transfer_troops = no
+				}
+
+				CZE = {
+					annex_country = {
+						target = SLO
+						transfer_troops = yes
+					}
+				}
+
+				154 = {
+					set_demilitarized_zone = yes
+				}
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			if = {
+				limit = {
+					has_idea = HSR_economic_blockade_1
+				}
+				remove_ideas = HSR_economic_blockade_1
+				else_if = {
+					limit = {
+						has_idea = HSR_economic_blockade_2
+					}
+					remove_ideas = HSR_economic_blockade_2
+				}
+				else_if = {
+					limit = {
+						has_idea = HSR_economic_blockade_3
+					}
+					remove_ideas = HSR_economic_blockade_3
+				}
+			}
+		}
+
+		search_filters = {
+			FOCUS_FILTER_COMPLETED_BY_EVENT
+		}
+	}
+	focus = {
+		id = HSR_democratic_government
+		icon = GFX_focus_generic_democratic_europe
+		relative_position_id = HSR_backup
+		x = -1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_backup
+		}
+		mutually_exclusive = {
+			focus = HSR_maintain_gov
+		}
+
+		available = {
+			NOT = {
+				has_completed_focus = HSR_politic_maintain_curse
+			}
+		}
+
+		completion_reward = {
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.25
+			}
+			set_politics = {
+				ruling_party = democratic
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
+			add_to_variable = {
+				HSR_revolution_communism_drift = -0.05
+				tooltip = communism_drift_tt
+			}
+			hidden_effect = {
+				remove_dynamic_modifier = {
+					modifier = HSR_ww1_second_home_of_revolution
+				}
+				add_dynamic_modifier = {
+					modifier = HSR_ww1_legacy_of_1919
+				}
+			}
+		}
+	}
+	focus = {
+		id = HSR_ensure_peace_and_stability
+		icon = GFX_focus_generic_world_peace
+		relative_position_id = HSR_democratic_government
+		x = 0
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_democratic_government
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
+			add_to_variable = {
+				HSR_revolution_political_power_factor = 0.1
+				tooltip = political_power_factor_tt
+			}
+			add_to_variable = {
+				HSR_revolution_stability_factor = 0.05
+				tooltip = stability_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = HSR_rebuild_the_country
+		icon = GFX_goal_generic_construct_civilian
+		relative_position_id = HSR_ensure_peace_and_stability
+		x = -1
+		y = 1
+		cost = 10
+
+		prerequisite = {
+			focus = HSR_ensure_peace_and_stability
+			focus = HSR_remilitarise_tisantul
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 43 }
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				prioritize = { 155 }
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				prioritize = { 155 }
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_maintain_gov
+		icon = GFX_focus_generic_join_comintern
+		relative_position_id = HSR_backup
+		x = 1
+		y = 1
+		cost = 7.2
+
+		prerequisite = {
+			focus = HSR_backup
+		}
+
+		mutually_exclusive = {
+			focus = HSR_democratic_government
+		}
+
+		available = {
+			NOT = {
+				has_completed_focus = HSR_social_democracy
+			}
+		}
+
+		completion_reward = {
+			add_political_power = 100
+		}
+	}
+
+	focus = {
+		id = HSR_remilitarise_tisantul
+		icon = GFX_focus_HUN_kadars_hussars
+		relative_position_id = HSR_backup
+		x = 1
+		y = 2
+		cost = 7.2
+
+		prerequisite = {
+			focus = HSR_maintain_gov
+		}
+		available = {
+			has_army_manpower = {
+				size > 150000
+			}
+		}
+
+		completion_reward = {
+			154 = {
+				set_demilitarized_zone = no
+			}
+			#TODO: Add Remilitarize the Rhineland style reaction from Romania
+		}
+	}
+
+	focus = {
+		id = HSR_alone_victor
+		icon = GFX_focus_CZE_german_puppet
+		relative_position_id = HSR_backup
+		x = 0
+		y = 3
+		cost = 10
+
+		prerequisite = {
+			focus = HSR_remilitarise_tisantul
+		}
+
+		mutually_exclusive = {
+			focus = HSR_how_the_turn_tables
+		}
+
+		completion_reward = {
+			add_political_power = 250
+			add_stability = 0.15
+			add_war_support = 0.25
+
+			add_timed_idea = {
+				idea = HSR_total_war
+				days = 100
+			}
+
+			declare_war_on = {
+				target = ROM
+				type = annex_everything
+			}
+
+			declare_war_on = {
+				target = CZE
+				type = annex_everything
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_how_the_turn_tables
+		icon = GFX_focus_generic_total_war
+		relative_position_id = HSR_remilitarise_tisantul
+		x = 1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_remilitarise_tisantul
+		}
+		mutually_exclusive = {
+			focus = HSR_alone_victor
+		}
+		available = {
+			is_neighbor_of = SOV
+		}
+		will_lead_to_war_with = CZE
+		will_lead_to_war_with = ROM
+		completion_reward = {
+			SOV = {
+				country_event = generic.2
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			create_wargoal = {
+				target = CZE
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = ROM
+				type = annex_everything
+			}
+		}
+	}
+
+	# TISA OFFENSIVE BRANCH
+
+	focus = {
+		id = HSR_tisa_offensive
+		icon = GFX_focus_focus_fra_revolution_utmost
+		relative_position_id = HSR_end
+		x = 0
+		y = 1
+		cost = 0
+
+		prerequisite = {
+			focus = HSR_end
+		}
+
+		mutually_exclusive = {
+			focus = HSR_backup
+			focus = HSR_a_balanced_technique
+		}
+
+		available = {
+			hidden_trigger = {
+				always = no
+			}
+		}
+
+		ai_will_do = {
+			base = 100
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = focus_unlocked_event_tt
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
+			add_to_variable = {
+				HSR_revolution_war_support_factor = 0.05
+				tooltip = war_support_factor_tt
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_timed_idea = {
+				idea = HSR_eastern_offensive
+				days = 60
+			}
+		}
+
+		search_filters = {
+			FOCUS_FILTER_COMPLETED_BY_EVENT
+		}
+	}
+
+	focus = {
+		id = HSR_seek_peace_on_our_terms
+		icon = GFX_focus_SOV_builder_of_the_red_army
+		relative_position_id = HSR_tisa_offensive
+		x = 0
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_tisa_offensive
+		}
+
+		mutually_exclusive = {
+			focus = HSR_freeze_front_CZE
+			focus = HSR_continue_summer_offensive
+		}
+
+		ai_will_do = {
+			base = 1000
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = HSR_seek_peace_on_our_terms_effect_tt
+			hidden_effect = {
+				white_peace = ROM
+				white_peace = YUG
+				white_peace = CZE
+
+				annex_country = {
+					target = HUN
+					transfer_troops = no
+				}
+
+				every_core_state = {
+					limit = {
+						is_controlled_by = ROOT
+					}
+					transfer_state_to = ROOT
+				}
+				if = {
+					limit = {
+						has_subject = SLO
+					}
+					SLO = {
+						every_core_state = {
+							limit = {
+								is_controlled_by = ROOT
+							}
+							transfer_state_to = PREV
+						}
+					}
+				}
+			}
+		}
+	}
+
+	# BALANCED STRATEGY BRANCH
+
+	focus = {
+		id = HSR_a_balanced_technique
+		icon = GFX_focus_por_workers_of_iberia
+		relative_position_id = HSR_tisa_offensive
+		x = 3
+		y = 0
+		cost = 0
+
+		prerequisite = {
+			focus = HSR_end
+		}
+
+		mutually_exclusive = {
+			focus = HSR_backup
+			focus = HSR_tisa_offensive
+		}
+
+		available = {
+			hidden_trigger = {
+				always = no
+			}
+		}
+
+		completion_reward = {
+			add_timed_idea = {
+				idea = HSR_state_reanimation
+				days = 130
+			}
+
+			add_stability = 0.05
+		}
+
+		search_filters = {
+			FOCUS_FILTER_COMPLETED_BY_EVENT
+		}
+	}
+
+	focus = {
+		id = HSR_seek_peace_with_ROM
+		icon = GFX_focus_invite_romania
+		relative_position_id = HSR_a_balanced_technique
+		x = 2
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_a_balanced_technique
+		}
+
+		mutually_exclusive = {
+			focus = HSR_all_on_forts
+		}
+
+		bypass = {
+			has_completed_focus = HSR_tisa_offensive
+		}
+
+		available = {
+			has_war_with = ROM
+		}
+
+		completion_reward = {
+			white_peace = ROM
+
+			annex_country = {
+				target = HUN
+				transfer_troops = no
+			}
+
+			add_war_support = -0.05
+			add_stability = 0.10
+		}
+	}
+
+	focus = {
+		id = HSR_all_on_forts
+		icon = GFX_goal_fortify_the_westwall
+		relative_position_id = HSR_a_balanced_technique
+		x = 0
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_a_balanced_technique
+		}
+
+		mutually_exclusive = {
+			focus = HSR_seek_peace_with_ROM
+		}
+
+		bypass = {
+			has_completed_focus = HSR_tisa_offensive
+		}
+
+		available = {
+			has_war_with = ROM
+		}
+
+		completion_reward = {
+			43 = {
+				add_building_construction = {
+					type = trench
+					level = 1
+					province = 6716
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = trench
+					level = 1
+					province = 684
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = trench
+					level = 1
+					province = 11520
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = trench
+					level = 1
+					province = 3713
+					instant_build = yes
+				}
+			}
+			973 = {
+				add_building_construction = {
+					type = trench
+					level = 1
+					province = 6700
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_freeze_front_CZE
+		icon = GFX_focus_generic_befriend_czechoslovakia
+		relative_position_id = HSR_a_balanced_technique
+		x = 1
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_all_on_forts
+			focus = HSR_seek_peace_with_ROM
+		}
+
+		mutually_exclusive = {
+			focus = HSR_continue_summer_offensive
+			focus = HSR_seek_peace_on_our_terms
+		}
+
+		completion_reward = {
+			white_peace = CZE
+
+			73 = {
+				transfer_state_to = HSR
+			}
+		}
+	}
+
+	# SUMMER OFFENSIVE
+
+	focus = {
+		id = HSR_continue_summer_offensive
+		icon = GFX_focus_generic_communist_attack_czechoslovakia
+		relative_position_id = HSR_a_balanced_technique
+		x = -1
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_all_on_forts
+			focus = HSR_seek_peace_with_ROM
+			focus = HSR_tisa_offensive
+		}
+
+		mutually_exclusive = {
+			focus = HSR_freeze_front_CZE
+			focus = HSR_seek_peace_on_our_terms
+		}
+
+		completion_reward = {
+			add_war_support = 0.05
+
+			add_timed_idea = {
+				idea = HSR_northern_offensive
+				days = 70
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_accuse_of_war_crimes_rom
+		icon = GFX_focus_RAJ_burn_down_the_cellular_jail
+		x = 1
+		y = 1
+		relative_position_id = HSR_seek_peace_on_our_terms
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_continue_summer_offensive
+			focus = hsr_alone_victor
+			focus = hsr_how_the_turn_tables
+			focus = HSR_seek_peace_on_our_terms
+		}
+
+		completion_reward = {
+			ROM = {
+				add_ideas = ROM_minor_sanctions
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_burgenland_question
+		icon = GFX_focus_HUN_stage_an_uprising_in_leitha
+		relative_position_id = HSR_continue_summer_offensive
+		x = -2
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_continue_summer_offensive
+			focus = HSR_alone_victor
+			focus = HSR_how_the_turn_tables
+			focus = HSR_seek_peace_on_our_terms
+		}
+
+		available = {
+			SLO = {
+				controls_state = 71
+			}
+		}
+
+		completion_reward = {
+			country_event = int_communist_hungary.4
+		}
+	}
+	focus = {
+		id = HSR_the_south_problem
+		icon = GFX_goal_generic_demand_territory
+		relative_position_id = HSR_continue_summer_offensive
+		x = -2
+		y = 3
+		cost = 7.2
+
+		prerequisite = {
+			focus = HSR_burgenland_question
+		}
+
+		completion_reward = {
+			country_event = int_communist_hungary.7
+		}
+	}
+
+	focus = {
+		id = HSR_alliance_with_soviet
+		icon = GFX_focus_generic_join_comintern
+		relative_position_id = HSR_the_south_problem
+		x = -2
+		y = 1
+		cost = 7.2
+
+		prerequisite = {
+			focus = HSR_the_south_problem
+			focus = HSR_alone_victor
+			focus = HSR_how_the_turn_tables
+		}
+
+		available = {
+			has_government = communism
+			has_civil_war = no
+
+			SOV = {
+				exists = yes
+				is_faction_leader = yes
+			}
+			NOT = { has_war_with = ROM }
+			NOT = { has_war_with = CZE }
+
+			OR = {
+				controls_state = 76
+				any_neighbor_country = {
+					original_tag = SOV
+				}
+			}
+		}
+
+		bypass = {
+			is_in_faction_with = SOV
+		}
+
+		completion_reward = {
+			SOV = {
+				country_event = generic.2
+			}
+		}
+	}
+
+	### ECONOMY
+
+	focus = {
+		id = HSR_economic_stuff1
+		icon = GFX_goal_generic_production2
+		x = 24
+		y = 0
+		cost = 7.2
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_maintain_curse
+		icon = GFX_focus_generic_communist
+		relative_position_id = HSR_economic_stuff1
+		x = -3
+		y = 1
+		cost = 10
+
+		prerequisite = {
+			focus = HSR_economic_stuff1
+		}
+
+		mutually_exclusive = {
+			focus = HSR_abolish_nationalisation
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = HSR_economy_0
+				add_idea = HSR_economy_1
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_heavy_industry1
+		icon = GFX_focus_generic_industry_1
+		relative_position_id = HSR_maintain_curse
+		x = 0
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_maintain_curse
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = HSR_heavy_industry2
+		icon = GFX_focus_generic_industry_2
+		relative_position_id = HSR_maintain_curse
+		x = 0
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_heavy_industry1
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_heavy_industry3
+		icon = GFX_focus_generic_industry_3
+		relative_position_id = HSR_maintain_curse
+		x = 0
+		y = 3
+		cost = 7.2
+
+		prerequisite = {
+			focus = HSR_heavy_industry2
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_abolish_nationalisation
+		icon = GFX_focus_AST_abolition_of_private_property
+		relative_position_id = HSR_economic_stuff1
+		x = 0
+		y = 1
+		cost = 10
+
+		prerequisite = {
+			focus = HSR_economic_stuff1
+		}
+
+		mutually_exclusive = {
+			focus = HSR_maintain_curse
+		}
+
+		completion_reward = {
+			add_stability = 0.10
+			add_war_support = 0.05
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = HSR_land_to_Peasants
+		icon = GFX_focus_ARG_women_in_industry
+		relative_position_id = HSR_abolish_nationalisation
+		x = -1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_abolish_nationalisation
+		}
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = HSR_economy_1
+				add_idea = HSR_economy_2
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_motivatetheworkers
+		icon = GFX_focus_HUN_reinstate_the_lenin_boys
+		relative_position_id = HSR_land_to_Peasants
+		x = 0
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_land_to_Peasants
+			focus = HSR_revive_czespel
+		}
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = HSR_economy_2
+				add_idea = HSR_economy_3
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_revive_czespel
+		icon = GFX_focus_generic_modernize_industry
+		relative_position_id = HSR_abolish_nationalisation
+		x = 1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_abolish_nationalisation
+		}
+
+		available = {
+			controls_state = 43
+		}
+
+		completion_reward = {
+			43 = {
+				add_resource = {
+					type = steel
+					amount = 4
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex 
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_invite_foreign_investors
+		icon = GFX_focus_RAJ_special_economic_zones
+		relative_position_id = HSR_abolish_nationalisation
+		x = 1
+		y = 2
+		cost = 7.2
+
+		prerequisite = {
+			focus = HSR_revive_czespel
+			focus = HSR_land_to_Peasants
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_further_invest_poor_regions
+		icon = GFX_focus_generic_industry_investment
+		relative_position_id = HSR_abolish_nationalisation
+		x = 0
+		y = 3
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_motivatetheworkers
+		}
+		prerequisite = {
+			focus = HSR_invite_foreign_investors
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1
+				uses = 1
+				category = industry
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_first_airport
+		icon = GFX_goal_generic_air_fighter2
+		relative_position_id = HSR_further_invest_poor_regions
+		x = 0
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_further_invest_poor_regions
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 43 }
+				limit = {
+					free_building_slots = {
+						building = air_base
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = air_base
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_Open_new_routes_to_AUS
+		icon = GFX_focus_generic_befriend_austria
+		relative_position_id = HSR_economic_stuff1
+		x = 3
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_economic_stuff1
+		}
+		bypass = {
+			has_completed_focus = HSR_backup
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = HSR_economic_blockade_1
+				add_idea = HSR_economic_blockade_2
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_invest_in_soc_construction
+		icon = GFX_goal_generic_construct_civilian
+		relative_position_id = HSR_Open_new_routes_to_AUS
+		x = 0
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_Open_new_routes_to_AUS
+		}
+		bypass = {
+			has_completed_focus = HSR_backup
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = HSR_economic_blockade_2
+				add_idea = HSR_economic_blockade_3
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_negotiate_YUG
+		icon = GFX_focus_invite_yugoslavia
+		relative_position_id = HSR_invest_in_soc_construction
+		x = 0
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_invest_in_soc_construction
+		}
+		bypass = {
+			has_completed_focus = HSR_backup
+		}
+		completion_reward = {
+			country_event = int_communist_hungary.2
+		}
+	}
+	focus = {
+		id = HSR_mobilization
+		icon = GFX_focus_generic_full_social_mobilization
+		x = 32
+		y = 0
+		cost = 5
+		completion_reward = {
+			ww1_upgrade_mobilization_law = yes
+		}
+
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+	}
+
+	focus = {
+		id = HSR_economic_mobilization
+		icon = GFX_focus_INS_economic_integration
+		relative_position_id = HSR_mobilization
+		x = 2
+		y = 0
+		cost = 7.2
+		completion_reward = {
+			upgrade_economy_law = yes
+		}
+
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+	}
+
+	focus = {
+		id = HSR_reorganize_army
+		icon = GFX_focus_HUN_officialize_the_rakosi_battalion
+		relative_position_id = HSR_mobilization
+		x = 1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_mobilization
+		}
+		prerequisite = {
+			focus = HSR_economic_mobilization
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = HSR_modify_hungarian_army_tt
+			add_to_variable = {
+				HSR_army_army_org_factor = 0.05
+				tooltip = army_org_factor_tt
+			}
+			add_to_variable = {
+				HSR_army_training_time_factor = -0.15
+				tooltip = training_time_factor_tt
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_too_big_to_lose
+		icon = GFX_focus_SOV_mobilization_plan
+		relative_position_id = HSR_reorganize_army
+		x = -1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_reorganize_army
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HSR_too_big_to_lose_trigger_tt
+				OR = {
+					NOT = {
+						has_completed_focus = HSR_learn_from_the_great_war
+					}
+					has_completed_focus = HSR_reinvent_our_doctrines
+				}
+			}
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = HSR_modify_hungarian_army_tt
+			add_to_variable = {
+				HSR_army_recruitable_population_factor = 0.1
+				tooltip = recruitable_population_factor_tt
+			}
+			add_to_variable = {
+				HSR_army_training_time_factor = -0.1
+				tooltip = training_time_factor_tt
+			}
+		}
+
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+	}
+
+	focus = {
+		id = HSR_declare_a_peoples_war
+		icon = GFX_focus_PRC_revolutionary_war_of_the_masses
+		relative_position_id = HSR_too_big_to_lose
+		x = -1
+		y = 1
+		cost = 7.2
+
+		prerequisite = {
+			focus = HSR_too_big_to_lose
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = HSR_modify_hungarian_army_tt
+			add_to_variable = {
+				HSR_army_recruitable_population_factor = 0.05
+				tooltip = recruitable_population_factor_tt
+			}
+			add_to_variable = {
+				HSR_army_training_time_factor = -0.05
+				tooltip = training_time_factor_tt
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
+			add_to_variable = {
+				HSR_revolution_war_support_factor = 0.05
+				tooltip = war_support_factor_tt
+			}
+		}
+
+		search_filters = {
+			FOCUS_FILTER_MANPOWER FOCUS_FILTER_WAR_SUPPORT
+		}
+	}
+
+	focus = {
+		id = HSR_mass_mobilization_efforts
+		icon = GFX_goal_generic_army_mass_assault
+		relative_position_id = HSR_declare_a_peoples_war
+		x = -1
+		y = 1
+		cost = 10
+
+		prerequisite = {
+			focus = HSR_declare_a_peoples_war
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = HSR_modify_hungarian_army_tt
+			add_to_variable = {
+				HSR_army_recruitable_population_factor = 0.1
+				tooltip = recruitable_population_factor_tt
+			}
+			add_to_variable = {
+				HSR_army_training_time_factor = -0.05
+				tooltip = training_time_factor_tt
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			ww1_upgrade_mobilization_law = yes
+		}
+
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+	}
+
+	focus = {
+		id = HSR_bring_in_the_peasants
+		icon = GFX_focus_ITA_peasants_rise
+		relative_position_id = HSR_declare_a_peoples_war
+		x = 1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_declare_a_peoples_war
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = HSR_modify_hungarian_army_tt
+			add_to_variable = {
+				HSR_army_training_time_factor = -0.15
+				tooltip = training_time_factor_tt
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			random_owned_controlled_state = {
+				create_unit = {
+					division = "name = \"Peasants\" division_template = \"Communist Partisans\" start_experience_factor = 0.2" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"Peasants\" division_template = \"Communist Partisans\" start_experience_factor = 0.2" 
+					owner = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_gun_per_soldier
+		icon = GFX_focus_ETH_freedom_at_gunpoint
+		relative_position_id = HSR_mass_mobilization_efforts
+		x = 1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_mass_mobilization_efforts
+		}
+		prerequisite = {
+			focus = HSR_bring_in_the_peasants
+		}
+
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 10000
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_learn_from_the_great_war
+		icon = GFX_focus_BEL_legacy_of_the_great_war
+		relative_position_id = HSR_reorganize_army
+		x = 1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_reorganize_army
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HSR_learn_from_the_great_war_trigger_tt
+				OR = {
+					NOT = {
+						has_completed_focus = HSR_too_big_to_lose
+					}
+					has_completed_focus = HSR_gun_per_soldier
+				}
+			}
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = HSR_modify_hungarian_army_tt
+			add_to_variable = {
+				HSR_army_army_attack_factor = 0.05
+				tooltip = army_attack_factor_tt
+			}
+			add_to_variable = {
+				HSR_army_army_defence_factor = 0.05
+				tooltip = army_defence_factor_tt
+			}
+			add_to_variable = {
+				HSR_army_experience_gain_army_factor = 0.1
+				tooltip = experience_gain_army_factor_tt
+			}
+			add_to_variable = {
+				HSR_army_training_time_factor = 0.05
+				tooltip = training_time_factor_tt
+			}
+		}
+	}
+
+	focus = {
+		id = HSR_ramp_up_domestic_military_production
+		icon = GFX_focus_generic_military_industry
+		relative_position_id = HSR_learn_from_the_great_war
+		x = -1
+		y = 1
+		cost = 7.2
+
+		prerequisite = {
+			focus = HSR_learn_from_the_great_war focus = HSR_too_big_to_lose
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+	}
+
+	focus = {
+		id = HSR_design_new_equipment
+		icon = GFX_goal_generic_design_equipment_standards
+		relative_position_id = HSR_ramp_up_domestic_military_production
+		x = 1
+		y = 1
+		cost = 5
+
+		prerequisite = {
+			focus = HSR_ramp_up_domestic_military_production
+		}
+		prerequisite = {
+			focus = HSR_learn_from_the_great_war
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 2.5
+				uses = 1
+				category = infantry_tech
+			}
+		}
+
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+	}
+
+	focus = {
+		id = HSR_regroup_our_divisions
+		icon = GFX_focus_PRC_develop_the_army
+		relative_position_id = HSR_learn_from_the_great_war
+		x = 1
+		y = 1
+		cost = 10
+
+		prerequisite = {
+			focus = HSR_learn_from_the_great_war
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = HSR_modify_hungarian_army_tt
+			add_to_variable = {
+				HSR_army_army_org_factor = 0.1
+				tooltip = army_org_factor_tt
+			}
+			add_to_variable = {
+				HSR_army_land_reinforce_rate = 0.1
+				tooltip = land_reinforce_rate_tt
+			}
+			add_to_variable = {
+				HSR_army_experience_gain_army_factor = 0.05
+				tooltip = experience_gain_army_factor_tt
+			}
+		}
+
+		search_filters = {
+			FOCUS_FILTER_ARMY_XP
+		}
+	}
+
+	focus = {
+		id = HSR_reinvent_our_doctrines
+		icon = GFX_focus_generic_army_doctrines_2
+		relative_position_id = HSR_design_new_equipment
+		x = 1
+		y = 1
+		cost = 10
+
+		prerequisite = {
+			focus = HSR_design_new_equipment
+		}
+		prerequisite = {
+			focus = HSR_regroup_our_divisions
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = HSR_modify_hungarian_army_tt
+			add_to_variable = {
+				HSR_army_army_attack_factor = 0.1
+				tooltip = army_attack_factor_tt
+			}
+			add_to_variable = {
+				HSR_army_army_defence_factor = 0.1
+				tooltip = army_defence_factor_tt
+			}
+			add_to_variable = {
+				HSR_army_experience_gain_army_factor = 0.15
+				tooltip = experience_gain_army_factor_tt
+			}
+		}
+
+		search_filters = {
+			FOCUS_FILTER_ARMY_XP
+		}
+	}
+}

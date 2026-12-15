@@ -96,37 +96,52 @@ spriteTypes = {
 	#--------------------------------------------------------------------------------------------------------------
 	# ALBANIA
 	spriteType = {
-        name = "GFX_idea_ALB_legacy_of_skanderbeg"
-        texturefile = "gfx/interface/ideas/alb/ALB_legacy_of_skanderbeg.dds"
-    }
+		name = "GFX_idea_ALB_legacy_of_skanderbeg"
+		texturefile = "gfx/interface/ideas/alb/ALB_legacy_of_skanderbeg.dds"
+	}
 	#--------------------------------------------------------------------------------------------------------------
 
 	#--------------------------------------------------------------------------------------------------------------
 	# TURKEY
 	spriteType = {
-        name = "GFX_idea_TUR_abdulmejid_ii"
-        texturefile = "gfx/interface/ideas/TUR/TUR_abdulmejid_ii.dds"
-    }
+		name = "GFX_idea_TUR_abdulmejid_ii"
+		texturefile = "gfx/interface/ideas/TUR/TUR_abdulmejid_ii.dds"
+	}
 	spriteType = {
-        name = "GFX_idea_TUR_istimalet_policy"
-        texturefile = "gfx/interface/ideas/TUR/TUR_istimalet_policy.dds"
-    }
+		name = "GFX_idea_TUR_istimalet_policy"
+		texturefile = "gfx/interface/ideas/TUR/TUR_istimalet_policy.dds"
+	}
 	spriteType = {
-        name = "GFX_idea_TUR_Mehmed_V"
-        texturefile = "gfx/interface/ideas/TUR/TUR_Mehmed_V.dds"
-    }
+		name = "GFX_idea_TUR_Mehmed_V"
+		texturefile = "gfx/interface/ideas/TUR/TUR_Mehmed_V.dds"
+	}
 	spriteType = {
-        name = "GFX_idea_TUR_Mehmed_VI"
-        texturefile = "gfx/interface/ideas/TUR/TUR_Mehmed_VI.dds"
-    }
+		name = "GFX_idea_TUR_Mehmed_VI"
+		texturefile = "gfx/interface/ideas/TUR/TUR_Mehmed_VI.dds"
+	}
+	#--------------------------------------------------------------------------------------------------------------
+
+	#--------------------------------------------------------------------------------------------------------------
+	#UKRAINE
+	spriteType = {
+		name = "GFX_idea_UKR_ruthenians_ukrainians"
+		texturefile = "gfx/interface/ideas/UKR/UKR_ruthenians_ukrainians.dds"
+	}
 	#--------------------------------------------------------------------------------------------------------------
 
 	#--------------------------------------------------------------------------------------------------------------
 	#CENTRAL AMERICA
 	spriteType = {
-        name = "GFX_idea_ww1_banana_republic"
-        texturefile = "gfx/interface/ideas/Central_America/ww1_banana_republics.dds"
-    }
+		name = "GFX_idea_ww1_banana_republic"
+		texturefile = "gfx/interface/ideas/Central_America/ww1_banana_republics.dds"
+	}
+	#--------------------------------------------------------------------------------------------------------------
+	#--------------------------------------------------------------------------------------------------------------
+	#China and Qinq Empire
+	spriteType = {
+		name = "GFX_idea_CHI_beiyang_army"
+		texturefile = "gfx/interface/ideas/CHI_QIN/idea_CHI_beiyang_army.dds"
+	}
 	#--------------------------------------------------------------------------------------------------------------
 	spriteType = { name = "GFX_idea_AFG_muhammad_sulaiman_khan" texturefile = "gfx/interface/ideas/idea_AFG_muhammad_sulaiman_khan.dds" }
 	spriteType = { name = "GFX_idea_AFG_nadir_shah" texturefile = "gfx/interface/ideas/idea_AFG_nadir_shah.dds" }
@@ -383,6 +398,7 @@ spriteTypes = {
 	spriteType = { name = "GFX_idea_BUL_stoyan_danev" texturefile = "gfx/interface/ideas/idea_BUL_stoyan_danev.dds" }
 	spriteType = { name = "GFX_idea_BUL_nikola_genadiev" texturefile = "gfx/interface/ideas/idea_BUL_nikola_genadiev.dds" }
 	spriteType = { name = "GFX_idea_BUL_ivan_evstratiev_geshov" texturefile = "gfx/interface/ideas/idea_BUL_ivan_evstratiev_geshov.dds" }
+	spriteType = { name = "GFX_idea_BUL_dimitar_dragiev" texturefile = "gfx/interface/ideas/BUL/BUL_dimitar_dragiev.dds" }
 	spriteType = { name = "GFX_idea_BUL_mikhail_madzharov" texturefile = "gfx/interface/ideas/idea_BUL_mikhail_madzharov.dds" }
 	spriteType = { name = "GFX_idea_BUL_aleksandar_malinov" texturefile = "gfx/interface/ideas/idea_BUL_aleksandar_malinov.dds" }
 	spriteType = { name = "GFX_idea_BUL_racho_petrov" texturefile = "gfx/interface/ideas/idea_BUL_racho_petrov.dds" }

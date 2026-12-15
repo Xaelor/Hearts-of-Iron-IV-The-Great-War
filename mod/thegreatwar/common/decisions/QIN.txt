@@ -2,6 +2,8 @@ foreign_affairs = {
 
 	QIN_infiltrating_the_tongmenghui = {
 
+		icon = GFX_decisions_generic_infiltration
+		
 		allowed = {
 			original_tag = QIN
 		}
@@ -32,6 +34,8 @@ foreign_affairs = {
 	}
 
 	QIN_xinhai_revolution = {
+	
+		icon = GFX_decision_revolt
 
 		allowed = {
 			original_tag = QIN
@@ -58,6 +62,7 @@ foreign_affairs = {
 		highlight_states = {
 			highlight_state_targets = {
 				state = 620
+				state = 1036
 			}
 		}
 
@@ -79,10 +84,6 @@ foreign_affairs = {
 		timeout_effect = {
 			country_event = ww1_xinhai.2
 			remove_ideas = QIN_revolutionary_woes
-			add_timed_idea = {
-				idea = QIN_aftermath_of_xinhai
-				days = 720
-			}
 			hidden_effect = {
 				load_oob = "QIN_Civil_War"
 				set_global_flag = kis_xinhai_revolution
@@ -102,13 +103,24 @@ foreign_affairs = {
 					target = KUM
 					autonomy_state = autonomy_free
 				}
-				RUS = {
-					set_autonomy = {
-						target = TAN
-						autonomy_state = autonomy_dominion
+				1036 = {
+					teleport_armies = {
+						limit = {
+							original_tag = QIN
+						}
+						to_state = 608
+					}
+				}
+				620 = {
+					teleport_armies = {
+						limit = {
+							original_tag = QIN
+						}
+						to_state = 608
 					}
 				}
 				CHI = {
+					transfer_state = 1036
 					transfer_state = 620
 
 					declare_war_on = {
@@ -231,11 +243,6 @@ foreign_affairs = {
 					country_event = {
 						id = ww1_xinhai.3
 						days = 10
-					}
-
-					add_timed_idea = {
-						idea = ww1_revolution
-						days = 250
 					}
 
 					add_manpower = 500000

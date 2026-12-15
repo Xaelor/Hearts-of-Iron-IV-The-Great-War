@@ -99,20 +99,20 @@ foreign_affairs = {
 		}
 		
 		cancel_effect = {
-		    remove_ideas = {
-			    TUR_ship_purchase_ns
+			remove_ideas = {
+				TUR_ship_purchase_ns
 			}
 		}
 
 		timeout_effect = {
-		    remove_ideas = {
-			    TUR_ship_purchase_ns
+			remove_ideas = {
+				TUR_ship_purchase_ns
 			}
 			custom_effect_tooltip = TUR_british_ships_have_constructed_tt
 			hidden_effect = {
-			    ENG = {
-			        country_event = { id = ww1_ottoman.68 }
-		        }
+				ENG = {
+					country_event = { id = ww1_ottoman.68 }
+				}
 			}
 		}
 	}
@@ -197,6 +197,7 @@ foreign_affairs = {
 		}
 
 		ai_will_do = {
+			factor = 100
 		}
 
 		visible = {
@@ -204,40 +205,52 @@ foreign_affairs = {
 		}
 
 		cancel_trigger = {
-			divisions_in_state = {
-                type = infantry
-                size > 1
-                state = 44
-            }
-			divisions_in_state = {
-                type = infantry
-                size > 1
-                state = 970
-            }
+			custom_trigger_tooltip = {
+				tooltip = TUR_get_central_albania_tt
+				num_divisions_in_states = {
+					count > 1
+					states = { 44 }
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = TUR_get_western_macedonia_tt
+				num_divisions_in_states = {
+					count > 1
+					states = { 970 }
+				}
+			}
 		}
 		
 		cancel_effect = {
-		    add_stability = 0.1
+			add_stability = 0.05
 			add_political_power = 70
+			set_country_flag = TUR_albanion_revolt_ended_cflg
+			802 = {
+				set_demilitarized_zone = no
+			}
+			934 = {
+				set_demilitarized_zone = no
+			}
 		}
 
 		timeout_effect = {
-		    ALB = {
-			    transfer_state = 44
+			ALB = {
+				transfer_state = 44
 				transfer_state = 934
 				transfer_state = 802
 				transfer_state = 970
 				transfer_state = 805
 				hidden_effect = {
-				    load_oob = "ALB_Revolt"
+					load_oob = "ALB_Revolt"
 				}
 			}
 			TUR = {
-			    declare_war_on = {
+				declare_war_on = {
 					target = ALB
-					type = annex_country
+					type = annex_everything
 				}
 			}
+			set_country_flag = TUR_albanion_revolt_ended_cflg
 		}
 	}
 
@@ -249,7 +262,7 @@ TUR_the_opda = {
 
 		icon = hol_attract_foreign_investors
 
-        priority = 3
+		priority = 3
 
 		allowed = {
 			original_tag = TUR
@@ -260,7 +273,7 @@ TUR_the_opda = {
 				has_country_flag = TUR_paying_debt_cflg
 			}
 			OR = {
-			    has_completed_focus = TUR_ww1_pay_debts
+				has_completed_focus = TUR_ww1_pay_debts
 				has_completed_focus = TUR_ww1_trade_focused_policy
 			}
 		}
@@ -307,21 +320,21 @@ TUR_the_opda = {
 			remove_ideas = TUR_small_debt_payment_ns
 			clr_country_flag = TUR_paying_debt_cflg
 			if = {
-			    limit = {
-				    check_variable = { var = TUR_opda_debt_var value = 80 compare = less_than }
+				limit = {
+					check_variable = { var = TUR_opda_debt_var value = 80 compare = less_than }
 				}
 				swap_ideas = {
-				    remove_idea = TUR_ottoman_public_debt_administration_ns
-			        add_idea =  TUR_ottoman_public_debt_administration_1_ns
-			    }
+					remove_idea = TUR_ottoman_public_debt_administration_ns
+					add_idea =  TUR_ottoman_public_debt_administration_1_ns
+				}
 				else_if = {
-				    limit = {
-				        check_variable = { var = TUR_opda_debt_var value = 45 compare = less_than }
-				    }
+					limit = {
+						check_variable = { var = TUR_opda_debt_var value = 45 compare = less_than }
+					}
 					swap_ideas = {
-				        remove_idea = TUR_ottoman_public_debt_administration_1_ns
-			            add_idea =  TUR_ottoman_public_debt_administration_2_ns
-			        }
+						remove_idea = TUR_ottoman_public_debt_administration_1_ns
+						add_idea =  TUR_ottoman_public_debt_administration_2_ns
+					}
 				}
 				else = {
 				}
@@ -388,21 +401,21 @@ TUR_the_opda = {
 			remove_ideas = TUR_large_debt_payment_ns
 			clr_country_flag = TUR_paying_debt_cflg
 			if = {
-			    limit = {
-				    check_variable = { var = TUR_opda_debt_var value = 80 compare = less_than }
+				limit = {
+					check_variable = { var = TUR_opda_debt_var value = 80 compare = less_than }
 				}
 				swap_ideas = {
-				    remove_idea = TUR_ottoman_public_debt_administration_ns
-			        add_idea =  TUR_ottoman_public_debt_administration_1_ns
-			    }
+					remove_idea = TUR_ottoman_public_debt_administration_ns
+					add_idea =  TUR_ottoman_public_debt_administration_1_ns
+				}
 				else_if = {
-				    limit = {
-				        check_variable = { var = TUR_opda_debt_var value = 45 compare = less_than }
-				    }
+					limit = {
+						check_variable = { var = TUR_opda_debt_var value = 45 compare = less_than }
+					}
 					swap_ideas = {
-				        remove_idea = TUR_ottoman_public_debt_administration_1_ns
-			            add_idea =  TUR_ottoman_public_debt_administration_2_ns
-			        }
+						remove_idea = TUR_ottoman_public_debt_administration_1_ns
+						add_idea =  TUR_ottoman_public_debt_administration_2_ns
+					}
 				}
 				else = {
 				}
@@ -413,7 +426,7 @@ TUR_the_opda = {
 
 		icon = hol_attract_foreign_investors
 
-        priority = 	4
+		priority = 	4
 
 		allowed = {
 			original_tag = TUR
@@ -447,7 +460,7 @@ TUR_the_opda = {
 		}
 
 		visible = {
-		    is_in_faction_with = GER
+			is_in_faction_with = GER
 			OR = {
 				has_idea = TUR_ottoman_public_debt_administration_ns
 				has_idea = TUR_ottoman_public_debt_administration_1_ns
@@ -463,23 +476,23 @@ TUR_the_opda = {
 				TUR_opda_debt_var = -40
 				tooltip = debt_balance_tt
 			}
-		    FROM = { add_political_power = 100 }
+			FROM = { add_political_power = 100 }
 			if = {
-			    limit = {
-				    check_variable = { var = TUR_opda_debt_var value = 80 compare = less_than }
+				limit = {
+					check_variable = { var = TUR_opda_debt_var value = 80 compare = less_than }
 				}
 				swap_ideas = {
-				    remove_idea = TUR_ottoman_public_debt_administration_ns
-			        add_idea =  TUR_ottoman_public_debt_administration_1_ns
-			    }
+					remove_idea = TUR_ottoman_public_debt_administration_ns
+					add_idea =  TUR_ottoman_public_debt_administration_1_ns
+				}
 				else_if = {
-				    limit = {
-				        check_variable = { var = TUR_opda_debt_var value = 45 compare = less_than }
-				    }
+					limit = {
+						check_variable = { var = TUR_opda_debt_var value = 45 compare = less_than }
+					}
 					swap_ideas = {
-				        remove_idea = TUR_ottoman_public_debt_administration_1_ns
-			            add_idea =  TUR_ottoman_public_debt_administration_2_ns
-			        }
+						remove_idea = TUR_ottoman_public_debt_administration_1_ns
+						add_idea =  TUR_ottoman_public_debt_administration_2_ns
+					}
 				}
 				else = {
 				}
@@ -516,7 +529,7 @@ TUR_the_opda = {
 			modifier = {
 				factor = 100
 				has_war_with = ENG
-			    has_war_with = FRA
+				has_war_with = FRA
 			}
 			modifier = {
 				factor = 30
@@ -550,7 +563,7 @@ TUR_the_opda = {
 			set_country_flag = OPDA_dissolved_cflg
 		}
 	}
-    TUR_illegally_dissolve_the_opda = {
+	TUR_illegally_dissolve_the_opda = {
 
 		icon = generic_break_treaty
 
@@ -582,7 +595,7 @@ TUR_the_opda = {
 			modifier = {
 				factor = 100
 				has_war_with = ENG
-			    has_war_with = FRA
+				has_war_with = FRA
 			}
 			modifier = {
 				factor = 30
@@ -624,11 +637,11 @@ TUR_the_opda = {
 TUR_illiteracy = {
 
 	
-    TUR_lower_illiteracy = {
+	TUR_lower_illiteracy = {
 
 		icon = GFX_decision_generic_research
 
-        priority = 3
+		priority = 3
 
 		allowed = {
 			original_tag = TUR
@@ -640,9 +653,9 @@ TUR_illiteracy = {
 			}
 			num_of_civilian_factories_available_for_projects > 0
 			custom_trigger_tooltip = { 
-			    tooltip = TUR_not_lowering_illeteracy_tt
+				tooltip = TUR_not_lowering_illeteracy_tt
 				NOT = {
-				    has_country_flag = TUR_lowering_illeteracy_cflg
+					has_country_flag = TUR_lowering_illeteracy_cflg
 				}
 			}
 		}
@@ -650,7 +663,7 @@ TUR_illiteracy = {
 		visible = {
 			has_dynamic_modifier = TUR_illitirate_population
 			NOT = {
-			    check_variable = { TUR_illitirate_population_research_speed_factor = 0 compare = equals }
+				check_variable = { TUR_illitirate_population_research_speed_factor = 0 compare = equals }
 			}
 		}
 		
@@ -730,11 +743,11 @@ TUR_illiteracy = {
 			}
 		}
 
-        complete_effect = {
+		complete_effect = {
 			set_country_flag = TUR_lowering_illeteracy_cflg
 		}
 
-        modifier = {
+		modifier = {
 			civilian_factory_use = 2
 		}
 
@@ -742,11 +755,11 @@ TUR_illiteracy = {
 			add_to_variable = { TUR_illitirate_population_research_speed_factor = 0.02 tooltip = research_speed_factor_tt }
 			clr_country_flag = TUR_lowering_illeteracy_cflg
 			if = {
-			    limit = {
-				    check_variable = { TUR_illitirate_population_research_speed_factor = 0 compare = equals }
+				limit = {
+					check_variable = { TUR_illitirate_population_research_speed_factor = 0 compare = equals }
 				}
 				remove_dynamic_modifier = {
-				    modifier = TUR_illitirate_population
+					modifier = TUR_illitirate_population
 				}
 				else = {
 				}
@@ -757,7 +770,7 @@ TUR_illiteracy = {
 
 TUR_Elections = {
 
-    TUR_election_timer = {
+	TUR_election_timer = {
 
 		icon = GFX_decision_generic_political_address
 
@@ -795,11 +808,11 @@ TUR_Elections = {
 
 TUR_Turkic_Integration = {
 
-    TUR_integrate_turkic_nation_azr = {
+	TUR_integrate_turkic_nation_azr = {
 
 		icon = GFX_decision_generic_confiscation
 
-        priority = 3
+		priority = 3
 
 		allowed = {
 			original_tag = TUR
@@ -807,13 +820,13 @@ TUR_Turkic_Integration = {
 		
 		available = {
 			OR = {
-			    AZR = {
-				    is_subject_of = TUR
-			        exists = yes
-			    }
+				AZR = {
+					is_subject_of = TUR
+					exists = yes
+				}
 			}
 			NOT = {
-			    has_country_flag = TUR_integrating_nation_cflg
+				has_country_flag = TUR_integrating_nation_cflg
 			}
 		}
 		
@@ -824,11 +837,11 @@ TUR_Turkic_Integration = {
 		}
 
 		visible = {
-		    OR = {
-			    AZR = {
-				    is_subject_of = TUR
-				    exists = yes
-			    }
+			OR = {
+				AZR = {
+					is_subject_of = TUR
+					exists = yes
+				}
 			}
 		}
 
@@ -845,15 +858,15 @@ TUR_Turkic_Integration = {
 			}
 		}
 
-        complete_effect = {
+		complete_effect = {
 			set_country_flag = TUR_integrating_nation_cflg
 		}
 
-        modifier = {
+		modifier = {
 		}
 
 		remove_effect = {
-		    clr_country_flag = TUR_integrating_nation_cflg
+			clr_country_flag = TUR_integrating_nation_cflg
 			annex_country = {
 				target = AZR
 				transfer_troops = yes
@@ -864,7 +877,7 @@ TUR_Turkic_Integration = {
 
 		icon = GFX_decision_generic_confiscation
 
-        priority = 3
+		priority = 3
 
 		allowed = {
 			original_tag = TUR
@@ -872,13 +885,13 @@ TUR_Turkic_Integration = {
 		
 		available = {
 			OR = {
-			    PER = {
-				    is_subject_of = TUR
-				    exists = yes
-			    }
+				PER = {
+					is_subject_of = TUR
+					exists = yes
+				}
 			}
 			NOT = {
-			    has_country_flag = TUR_integrating_nation_cflg
+				has_country_flag = TUR_integrating_nation_cflg
 			}
 		}
 		
@@ -889,11 +902,11 @@ TUR_Turkic_Integration = {
 		}
 
 		visible = {
-		    OR = {
-			    PER = {
-				    is_subject_of = TUR
-				    exists = yes
-			    }
+			OR = {
+				PER = {
+					is_subject_of = TUR
+					exists = yes
+				}
 			}
 		}
 
@@ -910,15 +923,15 @@ TUR_Turkic_Integration = {
 			}
 		}
 
-        complete_effect = {
+		complete_effect = {
 			set_country_flag = TUR_integrating_nation_cflg
 		}
 
-        modifier = {
+		modifier = {
 		}
 
 		remove_effect = {
-		    clr_country_flag = TUR_integrating_nation_cflg
+			clr_country_flag = TUR_integrating_nation_cflg
 			annex_country = {
 				target = PER
 				transfer_troops = yes
@@ -929,7 +942,7 @@ TUR_Turkic_Integration = {
 
 		icon = GFX_decision_generic_confiscation
 
-        priority = 3
+		priority = 3
 
 		allowed = {
 			original_tag = TUR
@@ -937,13 +950,13 @@ TUR_Turkic_Integration = {
 		
 		available = {
 			OR = {
-			    BUK = {
-				    is_subject_of = TUR
-				    exists = yes
-			    }
+				BUK = {
+					is_subject_of = TUR
+					exists = yes
+				}
 			}
 			NOT = {
-			    has_country_flag = TUR_integrating_nation_cflg
+				has_country_flag = TUR_integrating_nation_cflg
 			}
 		}
 		
@@ -954,11 +967,11 @@ TUR_Turkic_Integration = {
 		}
 
 		visible = {
-		    OR = {
-			    BUK = {
-				    is_subject_of = TUR
-				    exists = yes
-			    }
+			OR = {
+				BUK = {
+					is_subject_of = TUR
+					exists = yes
+				}
 			}
 		}
 
@@ -975,15 +988,15 @@ TUR_Turkic_Integration = {
 			}
 		}
 
-        complete_effect = {
+		complete_effect = {
 			set_country_flag = TUR_integrating_nation_cflg
 		}
 
-        modifier = {
+		modifier = {
 		}
 
 		remove_effect = {
-		    clr_country_flag = TUR_integrating_nation_cflg
+			clr_country_flag = TUR_integrating_nation_cflg
 			annex_country = {
 				target = BUK
 				transfer_troops = yes
@@ -994,7 +1007,7 @@ TUR_Turkic_Integration = {
 
 		icon = GFX_decision_generic_confiscation
 
-        priority = 3
+		priority = 3
 
 		allowed = {
 			original_tag = TUR
@@ -1002,13 +1015,13 @@ TUR_Turkic_Integration = {
 		
 		available = {
 			OR = {
-			    KHI = {
-				    is_subject_of = TUR
-				    exists = yes
-			    }
+				KHI = {
+					is_subject_of = TUR
+					exists = yes
+				}
 			}
 			NOT = {
-			    has_country_flag = TUR_integrating_nation_cflg
+				has_country_flag = TUR_integrating_nation_cflg
 			}
 		}
 		
@@ -1019,11 +1032,11 @@ TUR_Turkic_Integration = {
 		}
 
 		visible = {
-		    OR = {
-			    KHI = {
-				    is_subject_of = TUR
-				    exists = yes
-			    }
+			OR = {
+				KHI = {
+					is_subject_of = TUR
+					exists = yes
+				}
 			}
 		}
 
@@ -1040,15 +1053,15 @@ TUR_Turkic_Integration = {
 			}
 		}
 
-        complete_effect = {
+		complete_effect = {
 			set_country_flag = TUR_integrating_nation_cflg
 		}
 
-        modifier = {
+		modifier = {
 		}
 
 		remove_effect = {
-		    clr_country_flag = TUR_integrating_nation_cflg
+			clr_country_flag = TUR_integrating_nation_cflg
 			annex_country = {
 				target = KHI
 				transfer_troops = yes
