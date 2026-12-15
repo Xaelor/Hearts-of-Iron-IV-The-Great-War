@@ -24,6 +24,7 @@ on_actions = {
 						TUR_yemen_campaign_ns
 						TUR_sarikamish_operation_ns
 						TUR_turkish_refugees_ns
+						TUR_german_training_ns
 					}
 					
 					add_political_power = -700
@@ -78,6 +79,41 @@ on_actions = {
 						}
 					}
 					remove_core_of = AUH
+				}
+			}
+		}
+		
+		#Removing the Cosmetic Tag of POR
+		effect = {
+			IF = {
+				limit = {
+					date > 1914.1.1
+				}
+				POR = {
+				    drop_cosmetic_tag = yes
+				}
+			}
+		}
+		
+		#Giving Saudis Wargoals on Other Arab Nationd
+		effect = {
+			IF = {
+				limit = {
+					date > 1919.1.1
+				}
+				SAU = {
+				    create_wargoal = {
+				        type = annex_everything
+				        target = ASR
+			        }
+					create_wargoal = {
+				        type = annex_everything
+				        target = HJZ
+			        }
+					create_wargoal = {
+				        type = annex_everything
+				        target = JBS
+			        }
 				}
 			}
 		}

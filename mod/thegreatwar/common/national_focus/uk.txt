@@ -2234,12 +2234,14 @@ focus_tree = {
 			}
 		}
 		completion_reward = {
-			JBS = {
-				country_event = {
-					days = 3
-					id = int_england.1
-				}
-			}
+			1092 = {
+                controller = {
+                    country_event = {
+					    id = int_england.1
+						hours = 10
+					}
+                }
+            }
 		}
 	}
 	#Treaty of Lausanne
