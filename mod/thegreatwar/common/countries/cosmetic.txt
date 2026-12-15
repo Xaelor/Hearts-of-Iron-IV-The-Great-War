@@ -729,3 +729,8 @@ RAJ_INDEPENDENCE_WAR = {
 	color = rgb { 226  135  40 }
 	color_ui = rgb { 226  135  40 }
 }
+
+HSR_GREATER_HUNGARY = {
+	color = { 126 0 0 }
+	color_ui = { 200 60 60 }
+}

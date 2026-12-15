@@ -42,4 +42,10 @@ spriteTypes = {
 		noOfFrames = 2
 	}
 
+	spriteType = {
+		name = GFX_foreign_affairs_formable_nations
+		textureFile = "gfx/interface/decisions/foreign_affairs/foreign_affairs_formable_nations.png"
+		noOfFrames = 2
+	}
+
 }

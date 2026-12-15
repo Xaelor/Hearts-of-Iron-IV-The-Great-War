@@ -4,6 +4,41 @@ division_template = {
 	regiments = {
 		infantry = { x = 0 y = 0 }
 		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+}
+division_template = {
+	name = "Népőrség"
+	is_locked = yes
+	regiments = {
+		militia = { x = 0 y = 0 }
+		militia = { x = 0 y = 1 }
+		militia = { x = 0 y = 2 }
+	}
+}
+division_template = {
+	name = "Cavalry Division"
+
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 0 y = 1 }
+		cavalry = { x = 1 y = 0 }
+		cavalry = { x = 1 y = 1 }
+		cavalry = { x = 2 y = 0 }
+		cavalry = { x = 2 y = 1 }
+	}
+}
+division_template = {
+	name = "Infantry Division"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		artillery_brigade = { x = 3 y = 0 }
 	}
 }
 ###################################################################
@@ -14,10 +49,20 @@ units = {
 			is_name_ordered = yes 
 			name_order = 1 
 		}
+		location = 3700
+		division_template = "Communist Partisans"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	division = {
+		division_name = { 
+			is_name_ordered = yes 
+			name_order = 1 
+		}
 		location = 3716
 		division_template = "Communist Partisans"
 		start_experience_factor = 0.1
-		start_equipment_factor = 0.47
+		start_equipment_factor = 0.8
 	}
 	division = {
 		division_name = { 
@@ -26,88 +71,8 @@ units = {
 		}
 		location = 11679
 		division_template = "Communist Partisans"
-		start_experience_factor = 0.1
-		start_equipment_factor = 0.47
-	}
-	division = {
-		division_name = { 
-			is_name_ordered = yes 
-			name_order = 1 
-		}
-		location = 6561
-		division_template = "Communist Partisans"
-		start_experience_factor = 0.1
-		start_equipment_factor = 0.47
-	}
-	division = {
-		division_name = { 
-			is_name_ordered = yes 
-			name_order = 1 
-		}
-		location = 9537
-		division_template = "Communist Partisans"
-		start_experience_factor = 0.1
-		start_equipment_factor = 0.47
-	}
-	division = {
-		division_name = { 
-			is_name_ordered = yes 
-			name_order = 1 
-		}
-		location = 3565
-		division_template = "Communist Partisans"
-		start_experience_factor = 0.1
-		start_equipment_factor = 0.47
-	}
-	division = {
-		division_name = { 
-			is_name_ordered = yes 
-			name_order = 1 
-		}
-		location = 6751
-		division_template = "Communist Partisans"
-		start_experience_factor = 0.1
-		start_equipment_factor = 0.47
-	}
-	division = {
-		division_name = { 
-			is_name_ordered = yes 
-			name_order = 1 
-		}
-		location = 11520
-		division_template = "Communist Partisans"
-		start_experience_factor = 0.1
-		start_equipment_factor = 0.47
-	}
-	division = {
-		division_name = { 
-			is_name_ordered = yes 
-			name_order = 1 
-		}
-		location = 3713
-		division_template = "Communist Partisans"
-		start_experience_factor = 0.1
-		start_equipment_factor = 0.47
-	}
-	division = {
-		division_name = { 
-			is_name_ordered = yes 
-			name_order = 1 
-		}
-		location = 684
-		division_template = "Communist Partisans"
-		start_experience_factor = 0.1
-		start_equipment_factor = 0.47
-	}
-	division = {
-		division_name = { 
-			is_name_ordered = yes 
-			name_order = 1 
-		}
-		location = 6716
-		division_template = "Communist Partisans"
-		start_experience_factor = 0.1
-		start_equipment_factor = 0.47
+		start_experience_factor = 0.6
+		start_equipment_factor = 0.1
 	}
 	division = {
 		division_name = { 
@@ -117,6 +82,142 @@ units = {
 		location = 6700
 		division_template = "Communist Partisans"
 		start_experience_factor = 0.1
-		start_equipment_factor = 0.47
+		start_equipment_factor = 0.8
 	}
+	division = {
+		division_name = { 
+			is_name_ordered = yes 
+			name_order = 1 
+		}
+		location = 9537
+		division_template = "Communist Partisans"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	division = {
+		division_name = { 
+			is_name_ordered = yes 
+			name_order = 1 
+		}
+		location = 3565
+		division_template = "Communist Partisans"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "10th Workers' Rifle Division"
+		location = 6751
+		division_template = "Communist Partisans"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "2nd Budapest Rifle Division"
+		location = 6751
+		division_template = "Communist Partisans"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	division = {
+		division_name = { 
+			is_name_ordered = yes 
+			name_order = 1 
+		}
+		location = 11520
+		division_template = "Communist Partisans"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		division_name = { 
+			is_name_ordered = yes 
+			name_order = 1 
+		}
+		location = 3713
+		division_template = "Communist Partisans"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	division = {
+		division_name = { 
+			is_name_ordered = yes 
+			name_order = 1 
+		}
+		location = 3713
+		division_template = "Communist Partisans"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	division = {
+		division_name = { 
+			is_name_ordered = yes 
+			name_order = 1 
+		}
+		location = 684
+		division_template = "Communist Partisans"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	division = {
+		division_name = { 
+			is_name_ordered = yes 
+			name_order = 1 
+		}
+		location = 6716
+		division_template = "Communist Partisans"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	division = {
+		division_name = { 
+			is_name_ordered = yes 
+			name_order = 1 
+		}
+		location = 6700
+		division_template = "Communist Partisans"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	division = {
+		division_name = { 
+			is_name_ordered = yes 
+			name_order = 1 
+		}
+		location = 3537
+		division_template = "Communist Partisans"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+		
+	}
+	division = {
+		division_name = { 
+			is_name_ordered = yes 
+			name_order = 1 
+		}
+		location = 11610
+		division_template = "Communist Partisans"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	division = {
+		division_name = { 
+			is_name_ordered = yes 
+			name_order = 1 
+		}
+		location = 9624
+		division_template = "Communist Partisans"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	division = {
+		division_name = { 
+			is_name_ordered = yes 
+			name_order = 1 
+		}
+		location = 6573
+		division_template = "Communist Partisans"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+	}
+	
 }

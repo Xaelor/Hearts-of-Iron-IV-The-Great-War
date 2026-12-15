@@ -19,9 +19,10 @@ state = {
 		}
 
 		1919.1.1 = {
-			owner = AUS
-			controller = AUS
+			owner = HSR
+			controller = HSR
 			add_core_of = AUS
+			add_core_of = HSR 
 		}
 		1936.1.1 = {
 			buildings = {
