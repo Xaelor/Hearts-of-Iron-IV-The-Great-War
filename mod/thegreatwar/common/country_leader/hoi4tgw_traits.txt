@@ -310,4 +310,17 @@ leader_traits = {
 		}
 	}
 
+	HSR_war_industrialist_bohm = {
+		sprite = 10
+		random = no
+		production_speed_arms_factory_factor = 0.1
+		production_speed_dockyard_factor = 0.1
+		production_speed_fuel_silo_factor = 0.1
+		democratic_drift = 0.02
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
 }
