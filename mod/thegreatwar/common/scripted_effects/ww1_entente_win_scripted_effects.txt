@@ -1528,6 +1528,38 @@ ww1_versailles_setup_palestine = {
 	}
 }
 
+# Qatar Script
+ww1_versailles_setup_qatar = {
+	if = {
+		limit = {
+			QAT = {
+				has_country_flag = great_war_loser
+			}
+		}
+		if = {
+			limit = {
+				ENG = {
+					has_country_flag = great_war_winner
+				}
+			}
+			ENG = {
+				set_autonomy = {
+					target = QAT
+					autonomous_state = autonomy_ww1_protectorate
+				}
+			}
+			else = {
+				TUR = {
+					set_autonomy = {
+						target = QAT
+						autonomous_state = autonomy_free
+					}
+				}
+			}
+		}
+	}
+}
+
 ################################
 #### RUSSIA RELATED SCRIPTS ####
 ################################
