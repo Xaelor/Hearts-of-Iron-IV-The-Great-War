@@ -13,6 +13,9 @@ characters = {
 			allowed = {
 				original_tag = HSR
 			}
+			available = {
+				has_country_flag = HSR_hire_vilmos_bohm_flag
+			}
 			traits = {
 				war_industrialist
 			}

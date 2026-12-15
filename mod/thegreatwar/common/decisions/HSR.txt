@@ -1,138 +1,66 @@
-HSR_home_defense = {
+foreign_affairs = {
 
-	HSR_conscripts_carpat = {
+	HSR_conscript_neporseg_in_FROM = {
 		icon = GFX_decision_POL_looming_peasants_strike
 
 		allowed = {
 			original_tag = HSR
 		}
 
-		available = {
-			controls_state = 73
+		visible = {
+			foreign_affairs_second_smuta_visible = yes
+		}
+		cancel_if_not_visible = no
+
+		state_target = yes
+
+		targets = {
+			73 664 76 45
 		}
 
-		cost = 10
+		on_map_mode = map_and_decisions_view
+
+		custom_cost_trigger = {
+			command_power > 24
+		}
+
+		custom_cost_text = decision_cost_CP_25
+
 		fire_only_once = yes
 
 		complete_effect = {
-			73 = {
+			hidden_effect = {
+				add_command_power = -25
+			}
+			FROM = {
 				create_unit = {
 					division = "name = \"Népőrség\" division_template = \"Népőrség\" start_experience_factor = 0.3"
 					owner = HSR
-					prioritize_location = 11691
 				}
+			}
+		}
+
+		ai_will_do = {
+			base = 1
+
+			modifier = {
+				add = 100
+				command_power > 49
 			}
 		}
 	} 
-		
-	HSR_conscripts_slovakia = {
-		icon = GFX_decision_POL_looming_peasants_strike
 
-		allowed = {
-			original_tag = HSR
-		}
-
-		available = {
-			664 = {
-				is_controlled_by = SLO
-			}
-		}
-
-		cost = 10
-		fire_only_once = yes
-
-		complete_effect = {
-			664 = {
-				create_unit = {
-					division = "name = \"Népőrség\" division_template = \"Népőrség\" start_experience_factor = 0.3"
-					owner = HSR
-					prioritize_location = 6573
-				}
-			}
-		}
-
-		ai_will_do = {
-			base = 1
-
-			modifier = {
-				add = 100
-				has_political_power > 29
-			}
-		}
-	}
-	HSR_conscripts_translylvania = {
-		icon = GFX_decision_POL_looming_peasants_strike
-
-		allowed = {
-			original_tag = HSR
-		}
-
-		available = {
-			controls_state = 76
-		}
-
-		cost = 10
-		fire_only_once = yes
-
-		complete_effect = {
-			76 = {
-				create_unit = {
-					division = "name = \"Népőrség\" division_template = \"Népőrség\" start_experience_factor = 0.3"
-					owner = SLO 
-					prioritize_location = 9687
-				}
-			}
-		}
-
-		ai_will_do = {
-			base = 1
-
-			modifier = {
-				add = 100
-				has_political_power > 9
-			}
-		}
-	}
-
-	HSR_conscripts_backa = {
-		icon = GFX_decision_POL_looming_peasants_strike
-
-		allowed = {
-			original_tag = HSR
-		}
-
-		available = {
-			controls_state = 45
-		}
-
-		cost = 10
-		fire_only_once = yes
-
-		complete_effect = {
-			45 = {
-				create_unit = {
-					division = "name = \"Népőrség\" division_template = \"Népőrség\" start_experience_factor = 0.3"
-					owner = HSR
-					prioritize_location = 3617
-				}
-			}
-		}
-
-		ai_will_do = {
-			base = 1
-
-			modifier = {
-				add = 100
-				has_political_power > 9
-			}
-		}
-	}
 	HSR_nationalize_state_FROM = {
 		icon = GFX_decision_generic_construct_civilian
 
 		allowed = {
 			original_tag = HSR
 		}
+
+		visible = {
+			foreign_affairs_second_smuta_visible = yes
+		}
+		cancel_if_not_visible = no
 
 		state_target = yes
 
@@ -148,7 +76,7 @@ HSR_home_defense = {
 				infantry_equipment > 99
 			}
 		}
-		
+
 		custom_cost_trigger = {
 			command_power > 14
 			has_political_power > 14
@@ -159,17 +87,24 @@ HSR_home_defense = {
 		fire_only_once = yes
 
 		complete_effect = {
+			hidden_effect = {
+				add_command_power = -15
+				add_political_power = -15
+			}
 			add_state_core = FROM
 			add_equipment_to_stockpile = {
 				type = infantry_equipment
-				amount = -500
+				amount = -100
 			}
 		}
 
 		ai_will_do = {
-			base = 1
+			base = 100
 		}
 	}
+}
+
+political_actions = {
 
 	HSR_hire_vilmos_bohm = {
 		icon = GFX_decision_generic_political_discourse
@@ -177,21 +112,19 @@ HSR_home_defense = {
 		allowed = {
 			original_tag = HSR
 		}
-		cost = 0
+
+		cost = 15
+
 		fire_only_once = yes
 
 		complete_effect = {
-			recruit_character = HSR_vilmos_bohm
+			set_country_flag = HSR_hire_vilmos_bohm_flag
 			activate_advisor = HSR_vilmos_bohm
-
-			add_popularity = {
-				ideology = democratic
-				popularity = 0.05
-			}
 		}
 
 		ai_will_do = {
 			base = 1
 		}
 	}
+
 }

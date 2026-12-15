@@ -131,6 +131,8 @@
  HSR_regroup_our_divisions_desc: ""
  HSR_reinvent_our_doctrines: "Re-Invent Our Doctrines"
  HSR_reinvent_our_doctrines_desc: ""
+#Decisions
+ HSR_hire_vilmos_bohm: "Hire §Y$HSR_vilmos_bohm$§!"
 #Events
  int_communist_hungary.1.t: "Entente Demand for Burgenland"
  int_communist_hungary.1.d: "On 20 July 1919, representatives of the Entente Powers informed the Hungarian government of their demands concerning the western Hungarian territories. During the Paris Peace Conference of 1919, Britain, France, Italy and the United States discussed the new territorial order in Central Europe following the collapse of the Austro-Hungarian Monarchy. The Austrian government had laid claim to territories in western Hungary, particularly those inhabited by a significant German-speaking population. The victorious Allied Powers considered the transfer of these territories to Austria necessary for establishing the new border between the two countries. On 10 September 1919, Austria's new territorial arrangements would be formally established by the Treaty of Saint-Germain. The Entente now demands that Hungary accept the transfer of Burgenland to Austria. If we do not accept, we risk further isolation and potential military action."
@@ -197,6 +199,8 @@
  int_communist_hungary.14.t: "[HSR.GetLeader] Unifies Hungary"
  int_communist_hungary.14.d: "[HSR.GetLeader] has announced that the lands taken from the Hungarian people by the interventionists have been taken back, and that the old kingdom stands united once more, under new and more left-wing leadership, of course.\n\nThis is a turning point for the continent: A vast new power in Central Europe has upset the balance of power, and the capitals of Europe are now asking whether the peace can survive it.\n\nIn Moscow, the [SOV.GetName] is celebrating a great victory in Europe, and is toasting the Hungarian triumph alongside its comrades."
  int_communist_hungary.14.a: "Interesting."
+#Flags
+ HSR_hire_vilmos_bohm_flag: "Hired §Y$HSR_vilmos_bohm$§!."
 #Tooltips
  HSR_modify_2nd_home_of_revolution_tt: "Modify §Y[Get2ndHomeOfRevolutionName]§! by\n"
  HSR_modify_hungarian_army_tt: "Modify §Y[GetHungarianArmyName]§! by\n"

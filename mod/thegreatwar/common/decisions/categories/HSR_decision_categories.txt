@@ -1,7 +1,0 @@
-HSR_home_defense = {
-	icon = GFX_decision_SOV_secure_the_administration
-
-	allowed = {
-		original_tag = HSR
-	}
-}
