@@ -125,3 +125,12 @@
  # QIN #
  QIN_infiltrating_the_tongmenghui: "$foreign_affairs_century_of_humiliation_button_tt$: Infiltrating the Tóngménghuì"
  QIN_xinhai_revolution: "$foreign_affairs_century_of_humiliation_button_tt$: Revoliton Brewing in Wuchang"
+
+ ## Formable Nations ##
+ foreign_affairs_formable_nations_button_tt: "§YFormable Nations§!"
+ foreign_affairs_formable_nations_button_tt_fake: "§YFormable Nation§!"
+ foreign_affairs_formable_nations_button_delayed_tt: ""
+ # TEMPLATE #
+ foreign_affairs_formable_nations_template: "$foreign_affairs_formable_nations_button_tt_fake$: InsertText"
+ # GENERIC #
+ ww1_form_greater_hungary: "$foreign_affairs_formable_nations_button_tt_fake$: Greater Hunagry"

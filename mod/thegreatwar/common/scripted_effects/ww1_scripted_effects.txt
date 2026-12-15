@@ -6,6 +6,7 @@ ww1_clear_foreign_affairs_flags = {
 	clr_country_flag = foreign_affairs_sick_man_of_europe_button_enabled_cflg
 	clr_country_flag = foreign_affairs_second_smuta_button_enabled_cflg
 	clr_country_flag = foreign_affairs_century_of_humiliation_button_enabled_cflg
+	clr_country_flag = foreign_affairs_formable_nations_button_enabled_cflg
 }
 
 ww1_upgrade_mobilization_law = {
