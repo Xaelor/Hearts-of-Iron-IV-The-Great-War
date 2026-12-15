@@ -22,8 +22,8 @@ characters = {
 			}
 		}
 	}
-	HSR_Bela_Kun = {
-		name = HSR_Bela_Kun
+	HSR_bela_kun = {
+		name = HSR_bela_kun
 		portraits = {
 			civilian = {
 				large = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_bela_kun.dds"
@@ -85,7 +85,7 @@ characters = {
 			}
 		}
 	}
-		HSR_jeno_landler = {
+	HSR_jeno_landler = {
 		name = HSR_jeno_landler
 		portraits = {
 			army = {
@@ -301,7 +301,7 @@ characters = {
 			}
 		}
 	}
-		HSR_jozsef_kerekes = {
+	HSR_jozsef_kerekes = {
 		name = HSR_jozsef_kerekes
 		portraits = {
 			army = {
@@ -318,22 +318,26 @@ characters = {
 		}
 	}
 	HSR_jozsef_haubrich = {
-    name = HSR_jozsef_haubrich
-    portraits = {
-        army = {
-            small = gfx/hoi4tgw_portraits/HSR/generals/HSR_jozsef_haubrich.dds
-        }
-    }
-    advisor = {
-        idea_token = HSR_jozsef_haubrich
-        slot = high_command
-        ledger = army
-        traits = {
-            army_infantry_1
-        }
-        ai_will_do = {
-            factor = 1
-        }
-    }
-}
+		name = HSR_jozsef_haubrich
+		portraits = {
+			army = {
+				small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_jozsef_haubrich.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = HSR_jozsef_haubrich
+			ledger = army
+			allowed = {
+				original_tag = HSR
+			}
+			traits = {
+				army_infantry_1
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
 }
