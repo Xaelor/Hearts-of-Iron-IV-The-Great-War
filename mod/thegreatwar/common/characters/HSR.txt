@@ -343,4 +343,24 @@ characters = {
 			}
 		}
 	}
+		HSR_ferenc_julier = {
+		name = HSR_ferenc_julier
+		portraits = {
+			army = {
+				small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_ferenc_julier_small.dds"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = HSR_ferenc_julier
+			
+			traits = {
+				army_chief_offensive_1
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
 }

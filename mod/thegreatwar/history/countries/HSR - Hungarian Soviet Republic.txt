@@ -70,6 +70,7 @@ recruit_character = HSR_bela_szanto
 recruit_character = HSR_jeno_varga
 recruit_character = HSR_jozsef_kerekes
 recruit_character = HSR_jozsef_haubrich
+recruit_character = HSR_ferenc_julier
 
 add_ideas = {
 	ww1_revolutionary_republic
