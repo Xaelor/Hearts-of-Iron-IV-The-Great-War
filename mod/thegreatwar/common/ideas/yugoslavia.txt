@@ -78,7 +78,7 @@ ideas = {
 		}
 
 		YUG_int_ckj_on_the_rise = {
-			picture = YUG_local_militias
+			picture = generic_communism_drift_bonus
 			allowed = {
 				always = no
 			}

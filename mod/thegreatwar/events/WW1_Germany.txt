@@ -441,7 +441,6 @@ country_event = {
 				transfer_state = 72
 				transfer_state = 972
 				load_oob = "CZE_brothers_war"
-				set_cosmetic_tag = czech_republic
 			}
 			SER = {
 				transfer_state = 764
