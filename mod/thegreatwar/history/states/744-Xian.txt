@@ -29,15 +29,14 @@ state = {
 			controller = CHI
 			remove_core_of = QIN
 		}
-
-		1936.1.1 = {
+		
+		1919.1.1 = {
 			owner = XIC
-			controller = XIC
+			add_core_of = XIC
 		}
 
 		1938.10.25 = {
 			owner = CHI
-			controller = CHI
 		}
 
 	}

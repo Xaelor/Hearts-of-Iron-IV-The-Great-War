@@ -10,23 +10,12 @@ state={
 		add_core_of = CHI
 		buildings = {
 			infrastructure = 1
-
 		}
 		victory_points = {
 			1010 3
 		}
 
 		1912.2.12 = {
-			owner = CHI
-			controller = CHI
-		}
-
-		1919.1.1 = {
-			owner = CPM
-			add_core_of = CPM
-		}
-
-		1936.1.1 = {
 			owner = CHI
 			controller = CHI
 		}

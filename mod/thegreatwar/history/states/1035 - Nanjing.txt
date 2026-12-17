@@ -22,6 +22,11 @@ state = {
 			owner = CHI
 			controller = CHI
 		}
+		
+		1919.1.1 = {
+			owner = ZHC
+			controller = ZHC
+		}
 
 		1936.1.1 = {
 			buildings = {

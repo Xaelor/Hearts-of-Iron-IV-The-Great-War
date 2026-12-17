@@ -24,6 +24,11 @@ state = {
 			owner = CHI
 			controller = CHI
 		}
+		
+		1919.1.1 = {
+			owner = ZHC
+			controller = ZHC
+		}
 
 		1938.10.25 = {
 			controller = JAP

@@ -31,15 +31,9 @@ state = {
 			owner = CHI
 			controller = CHI
 		}
-
+		
 		1919.1.1 = {
-			owner = CPM
-			add_core_of = CPM
-		}
-
-		1936.1.1 = {
 			owner = GXC
-			controller = GXC
 			add_core_of = GXC
 		}
 	}

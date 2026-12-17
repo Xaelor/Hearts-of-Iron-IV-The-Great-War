@@ -479,6 +479,11 @@ set_technology = {
 		TUR_Mehmed_VI_ns
 	    ww1_shame_of_defeat
 	}
+	
+	set_truce = {
+        target = BUL
+        days = 1000
+    }
 
 	set_country_flag = said_halim_pasha_has_resigned_cflg
 
@@ -503,9 +508,7 @@ set_technology = {
 	complete_national_focus = TUR_ww1_question_of_capitulations
 	complete_national_focus = TUR_ww1_talat_pasha_as_grand_vizier
 	complete_national_focus = TUR_ww1_embrace_pan_turkism
-	complete_national_focus = TUR_ww1_centralize_the_empire
 	complete_national_focus = TUR_ww1_ethnic_consolidation
-	complete_national_focus = TUR_ww1_support_the_sharia_law
 	
 	#Diplomatic
 	complete_national_focus = TUR_ww1_healing_the_sick_man
@@ -515,7 +518,6 @@ set_technology = {
 	complete_national_focus = TUR_ww1_prepare_defence_lines
 	complete_national_focus = TUR_ww1_defeat_in_the_balkan_war
 	complete_national_focus = TUR_ww1_retake_edirne
-	complete_national_focus = TUR_ww1_stop_ottoman_isolation
 	complete_national_focus = TUR_ww1_stop_ottoman_isolation
 	complete_national_focus = TUR_ww1_new_german_allies
 	complete_national_focus = TUR_ww1_berlin_baghdad_railway

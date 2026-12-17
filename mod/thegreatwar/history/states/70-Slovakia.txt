@@ -18,7 +18,6 @@ state = {
     history = {
         victory_points = { 9692 10 }
         owner = AUH
-        add_core_of = CZE
         add_core_of = AUH
         add_core_of = HUN
 		add_core_of = SLO
@@ -40,6 +39,8 @@ state = {
         1919.1.1 = {
             owner = CZE
             controller = CZE
+			add_core_of = CZE
+			remove_core_of = HUN
             HSR = {
                 set_province_controller = 3537
             }

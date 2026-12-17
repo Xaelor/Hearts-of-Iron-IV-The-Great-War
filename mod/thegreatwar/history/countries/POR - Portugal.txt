@@ -263,9 +263,14 @@ create_equipment_variant={ name="Dom Carlos I Class" type=light_cruiser_1890 par
 	    communism = 4
 	    neutrality = 86
 	}
+	
+	remove_ideas = {
+	    POR_unstable_monarchy
+	}
 
 	add_ideas = {
 		ww1_legacy_of_the_scramble_for_africa
+		POR_unstable_republic
 		neutrality_idea
 		limited_conscription
 	}

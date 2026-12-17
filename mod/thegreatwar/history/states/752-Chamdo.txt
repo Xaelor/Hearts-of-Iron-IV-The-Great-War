@@ -27,24 +27,14 @@ state = {
 			owner = CHI
 			controller = CHI
 		}
-
-		1936.1.1 = {
+		
+		1919.1.1 = {
 			owner = SIC
-			controller = SIC
 			add_core_of = SIC
 		}
 
 		1938.10.25 = {
 			owner = CHI
-			controller = CHI
-		}
-
-		1939.1.1 = {
-			buildings = {
-				industrial_complex = 1
-				infrastructure = 1
-
-			}
 		}
 
 	}

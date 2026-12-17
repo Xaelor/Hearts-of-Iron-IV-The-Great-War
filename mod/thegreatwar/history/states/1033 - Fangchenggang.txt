@@ -29,14 +29,8 @@ state = {
 		}
 
 		1919.1.1 = {
-			owner = CPM
-			add_core_of = CPM
-		}
-
-		1936.1.1 = {
-			owner = GDC
-			controller = GDC
-			add_core_of = GDC
+			owner = GXC
+			add_core_of = GXC
 		}
 
 		1938.10.25 = {

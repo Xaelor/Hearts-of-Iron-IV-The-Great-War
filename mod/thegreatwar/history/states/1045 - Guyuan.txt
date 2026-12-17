@@ -24,6 +24,11 @@ state = {
 			owner = CHI
 			controller = CHI
 		}
+		
+		1919.1.1 = {
+			owner = GSM
+			add_core_of = GSM
+		}
 
 		1936.1.1 = {
 			owner = NXM
