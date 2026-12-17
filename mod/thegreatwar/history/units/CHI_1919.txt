@@ -83,7 +83,7 @@ units = {
 	
 	division = {
 		name = "1. Jun"
-		location = 11913		# Nanjing
+		location = 9843		# Beiping
 		division_template = "Infantry Division"
 		start_experience_factor = 0.05
 	}
@@ -107,49 +107,49 @@ units = {
 	}
 	division = {
 		name = "30. Jun"
-		location = 7508		# Luoyang
+		location = 4120		# Mienyang
 		division_template = "Infantry Division"
 		start_experience_factor = 0.05
 	}
 	division = {
 		name = "38. Jun"
-		location = 11913		# Nanjing
+		location = 9843		# Beiping
 		division_template = "Infantry Division"
 		start_experience_factor = 0.05
 	}
 	division = {
 		name = "1. Xin Jun"
-		location = 11913		# Nanjing
+		location = 9843		# Beiping
 		division_template = "Infantry Division"
 		start_experience_factor = 0.05
 	}
 	division = {
 		name = "20. Lujun"
-		location = 3992		# Nanchang
+		location = 4619		# Wuhan
 		division_template = "Infantry Division"
 		start_experience_factor = 0.05
 	}
 	division = {
 		name = "26. Lujun"
-		location = 12015		# Jiawang
+		location = 9843		# Beiping
 		division_template = "Infantry Division"
 		start_experience_factor = 0.05
 	}
 	division = {
 		name = "2. Bubing Shi"
-		location = 11913		# Nanjing
+		location = 9843		# Beiping
 		division_template = "Infantry Division"
 		start_experience_factor = 0.05
 	}
 	division = {
 		name = "21. Bubing Shi"
-		location = 12076		# Songjiang
+		location = 7191		# Hangzhou
 		division_template = "Infantry Division"
 		start_experience_factor = 0.05
 	}
 	division = {
 		name = "51. Bubing Shi"
-		location = 4091		# Nantong
+		location = 7191		# Hangzhou
 		division_template = "Infantry Division"
 		start_experience_factor = 0.05
 	}
@@ -172,8 +172,8 @@ units = {
 		start_experience_factor = 0.05
 	}
 	division = {
-		name = "Henan Silingbu"
-		location = 7656		# Kaifeng
+		name = "Beiping Silingbu"
+		location = 9843		# Beiping
 		division_template = "Infantry Division"
 		start_experience_factor = 0.05
 	}
@@ -191,37 +191,37 @@ units = {
 	}
 	division = {
 		name = "Jiaodao Zongdui"
-		location = 11913		# Nanjing
+		location = 9843		# Beiping
 		division_template = "Infantry Division"
 		start_experience_factor = 0.05
 	}
 	division = {
 		name = "Customs Police 1st Detachment"
-		location = 1076		# Huaiyin
+		location = 9843		# Beiping
 		division_template = "Infantry Division"
 		start_experience_factor = 0.05
 	}
 	division = {
 		name = "Customs Police 2nd Detachment"
-		location = 1076		# Huaiyin
+		location = 9843		# Beiping
 		division_template = "Infantry Division"
 		start_experience_factor = 0.05
 	}
 	division = {
-		name = "Shanghai Jingbei"
-		location = 7014		# Shanghai
+		name = "Hangzhou Jingbei"
+		location = 7191		# Hangzhou
 		division_template = "Infantry Division"
 		start_experience_factor = 0.05
 	}
 	division = {
 		name = "Marine Brigade"
-		location = 7014		# Shanghai
+		location = 7191		# Hangzhou
 		division_template = "Infantry Brigade"
 		start_experience_factor = 0.05
 	}
 	division = {
 		name = "Jiangsu Baoantui"
-		location = 11913		# Nanjing
+		location = 9843		# Beiping
 		division_template = "Infantry Brigade"
 		start_experience_factor = 0.05
 	}
@@ -233,7 +233,7 @@ units = {
 	}
 	division = {
 		name = "Zhejiang Baoantui"
-		location = 12076		# Songjiang
+		location = 7191		# Hangzhou
 		division_template = "Infantry Brigade"
 		start_experience_factor = 0.05
 	}
@@ -250,20 +250,20 @@ units = {
 		start_experience_factor = 0.05
 	}
 	division = {
-		name = "Henan Baoantui"
-		location = 7656		# Kaifeng
+		name = "Beiping Baoantui"
+		location = 9843		# Beiping
 		division_template = "Infantry Brigade"
 		start_experience_factor = 0.05
 	}
 	division = {
 		name = "Gansu Baoantui"
-		location = 11913		# Nanjing
+		location = 9843		# Beiping
 		division_template = "Infantry Brigade"
 		start_experience_factor = 0.05
 	}
 	division = {
 		name = "Jiangxi Baoantui"
-		location = 3992		# Nanchang
+		location = 4619	# Wuhan
 		division_template = "Infantry Brigade"
 		start_experience_factor = 0.05
 	}

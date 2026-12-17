@@ -131,18 +131,18 @@
  FIN_RUS_neutrality_subject: "Grand Duchy of Finland"
  FIN_RUS_neutrality_subject_DEF: "the Grand Duchy of Finland"
  
- FEC_democratic: "Republic of the Three Eastern Provinces"
- FEC_neutrality: "Autonomous Three Eastern Provinces"
+ FEC_democratic: "Fengtian Free State"
+ FEC_neutrality: "Fengtian Clique"
  FEC_fascism: "Fengtian Military Government"
  FEC_communism: "Manchurian People's Republic"
- FEC_democratic_DEF: "the Republic of the Three Eastern Provinces"
- FEC_neutrality_DEF: "the Autonomous Three Eastern Provinces"
+ FEC_democratic_DEF: "the Fengtian Free State"
+ FEC_neutrality_DEF: "the Fengtian Clique"
  FEC_fascism_DEF: "the Fengtian Military Government"
  FEC_communism_DEF: "the Manchurian People's Republic"
- FEC_democratic_ADJ: "Chinese"
- FEC_neutrality_ADJ: "Chinese"
- FEC_fascism_ADJ: "Chinese"
- FEC_communism_ADJ: "Chinese"
+ FEC_democratic_ADJ: "Fengtian"
+ FEC_neutrality_ADJ: "Fengtian"
+ FEC_fascism_ADJ: "Fengtian"
+ FEC_communism_ADJ: "Manchu"
  # ===================================================================================================
  # G
  GBL_neutrality: "United Kingdom of the Low Countries"
@@ -186,6 +186,19 @@
  
  GRE_democratic: "Hellenic Republic"
  GRE_democratic_DEF: "the Hellenic Republic"
+ 
+ GZC_democratic: "Guiyang Free State"
+ GZC_neutrality: "Guizhou Clique"
+ GZC_fascism: "Guizhou Military Government"
+ GZC_communism: "Guizhou People's Republic"
+ GZC_democratic_DEF: "the Guiyang Free State"
+ GZC_neutrality_DEF: "the Guizhou Clique"
+ GZC_fascism_DEF: "the Guzihou Military Government"
+ GZC_communism_DEF: "the Guizhou People's Republic"
+ GZC_democratic_ADJ: "Guiyang"
+ GZC_neutrality_ADJ: "Guizhou"
+ GZC_fascism_ADJ: "Guizhou"
+ GZC_communism_ADJ: "Guizhou"
  # ===================================================================================================
  # H
  HJZ_neutrality: "Hashemite Kingdom of Hejaz"

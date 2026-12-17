@@ -316,19 +316,24 @@ PRC = {
 	color_ui = rgb { 255 255 122 }
 }
 
-XSM = {
-	color = rgb { 105 90 132 }
-	color_ui = rgb { 105 90 132 }
-}
-
 SHX = {
 	color = rgb { 82  2  15 }
 	color_ui = rgb { 255 255 122 }
 }
 
 XSM = {
-	color = rgb { 152 130 191 }
-	color_ui = rgb { 255 255 122 }
+	color = rgb { 105 90 132 }
+	color_ui = rgb { 105 90 132 }
+}
+
+GSM = {
+	color = rgb { 105 60 100 } 
+	color_ui = rgb { 12 26 39 }
+}
+
+GXC = {
+	color = rgb { 71 113 97 }
+	color_ui = rgb { 71 113 97 }
 }
 
 BOS = {
