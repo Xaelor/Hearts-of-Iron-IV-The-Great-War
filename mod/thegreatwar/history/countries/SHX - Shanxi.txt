@@ -2,6 +2,10 @@
 
 # Constitutional Protection Movement
 
+add_ideas = {
+	CHI_warlord_state_idea
+}
+
 1919.1.1 = {
 
 	set_politics = {

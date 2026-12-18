@@ -228,6 +228,14 @@ set_popularities = {
     capital = 608
 	
 	oob = "CHI_1914"
+	
+	add_ideas = {
+		CHI_nine_power_treaty
+		QIN_massive_debt_burden_2
+		QIN_low_literacy_rate
+		CHI_beiyang_army
+	}
+	
 	#-------------------------------------------------------
 	#							NF
 	#-------------------------------------------------------
@@ -284,14 +292,15 @@ set_popularities = {
 		electronic_mechanical_engineering = 1
 		# Industry
 	}
-	add_ideas = {
-	}
 }
 
 1919.1.1 = {
 	set_cosmetic_tag = CHI_Beiyang
 	promote_character = CHI_duan_qirui
-	puppet = FEC	# Fengtian Clique (Zhang Zuolin)
-	puppet = ZHC	# Zhili Clique (Feng Guozhang)
 	oob = "CHI_1919"
+	
+	set_autonomy = {
+		target = KUM
+		autonomy_state = autonomy_free
+	}
 }

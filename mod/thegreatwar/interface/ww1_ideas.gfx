@@ -142,6 +142,10 @@ spriteTypes = {
 		name = "GFX_idea_CHI_beiyang_army"
 		texturefile = "gfx/interface/ideas/CHI_QIN/idea_CHI_beiyang_army.dds"
 	}
+	spriteType = {
+		name = "GFX_idea_CHI_warlord"
+		texturefile = "gfx/interface/ideas/CHI_QIN/idea_CHI_warlord.dds"
+	}
 	#--------------------------------------------------------------------------------------------------------------
 	spriteType = { name = "GFX_idea_AFG_muhammad_sulaiman_khan" texturefile = "gfx/interface/ideas/idea_AFG_muhammad_sulaiman_khan.dds" }
 	spriteType = { name = "GFX_idea_AFG_nadir_shah" texturefile = "gfx/interface/ideas/idea_AFG_nadir_shah.dds" }

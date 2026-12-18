@@ -64,6 +64,11 @@ set_autonomy = {
 	autonomous_state = autonomy_colony
 	freedom_level = 0.7
 }
+set_autonomy = {
+	target = BHR
+	autonomous_state = autonomy_ww1_integrated_protectorate
+	freedom_level = 0.7
+}
 
 if = {
 	limit = {

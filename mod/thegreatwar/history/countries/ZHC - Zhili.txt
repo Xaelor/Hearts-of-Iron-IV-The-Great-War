@@ -1,5 +1,9 @@
 ﻿capital = 1035
 
+add_ideas = {
+	CHI_warlord_state_idea
+}
+
 # Zhili Clique (Feng Guozhang)
 1919.1.1 = {
 
@@ -9,5 +13,12 @@
 	    elections_allowed = no
 	}
 
-	create_country_leader={ name = ZHC_Feng_Guozhang picture="gfx/hoi4tgw_portraits/WarlordEra/Feng_Guozhang.dds" expire="1935.1.1" ideology=despotism traits = { } }
+	create_country_leader={ 
+	    name = ZHC_Feng_Guozhang 
+	    picture="gfx/hoi4tgw_portraits/WarlordEra/Feng_Guozhang.dds" 
+	    expire="1935.1.1" 
+	    ideology=despotism 
+	    traits = { 
+	    } 
+	}
 }

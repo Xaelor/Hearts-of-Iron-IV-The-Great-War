@@ -15,23 +15,15 @@ state={
 		victory_points = {
 			9517 20 #Stuttgart
 		}
+		
+		victory_points = {
+			11499 3 #Ulm
+		}
 
 		buildings = {
 			infrastructure = 3
 			arms_factory = 2
 			industrial_complex = 1
-			11640 = {
-				trench = 3
-			}
-			6712 = {
-				trench = 3
-			}
-			6542 = {
-				trench = 3
-			}
-			3530 = {
-				trench = 3
-			}
 		}
 
 		1919.1.1 = {
