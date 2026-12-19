@@ -38,8 +38,8 @@ ideas = {
 			}
 
 			modifier = {
-			    stability_factor = 0.05
-			    war_support_factor = 0.05
+				stability_factor = 0.05
+				war_support_factor = 0.05
 				army_org_factor = 0.03
 				conscription = 0.001
 				communism_drift = -0.03
@@ -168,9 +168,9 @@ ideas = {
 			}
 
 			modifier = {
-			    stability_factor = -0.1
+				stability_factor = -0.1
 				war_support_factor = -0.1
-			    stability_weekly = -0.03
+				stability_weekly = -0.03
 				war_support_weekly = -0.03
 				political_power_gain = -1.0
 			}
@@ -322,7 +322,7 @@ ideas = {
 				consumer_goods_factor = 0.1
 			}
 		}
-		
+
 		ww1_banana_republic_ns = {
 
 			picture = ww1_banana_republic
@@ -338,7 +338,7 @@ ideas = {
 			}
 
 			modifier = {
-			    stability_factor = -0.15
+				stability_factor = -0.15
 				war_support_factor = -0.1
 				political_power_gain = -0.1
 				local_resources_factor = 0.25
@@ -351,6 +351,54 @@ ideas = {
 				trade_cost_for_target_factor = -0.2
 				cic_to_target_factor = 0.15
 				mic_to_target_factor = 0.15
+			}
+		}
+
+		ww1_entente_investments = {
+
+			picture = RAJ_external_investments
+
+			allowed = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			modifier = {
+				consumer_goods_factor = -0.1
+			}
+
+			targeted_modifier = {
+				tag = ENT
+				trade_opinion_factor = 0.25
+			}
+		}
+
+		ww1_central_powers_investments = {
+
+			picture = RAJ_external_investments
+
+			allowed = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			modifier = {
+				consumer_goods_factor = -0.1
+			}
+
+			targeted_modifier = {
+				tag = CPL
+				trade_opinion_factor = 0.25
 			}
 		}
 
