@@ -363,4 +363,43 @@ characters = {
 			}
 		}
 	}
+		HSR_jeno_tombor = {
+	name = HSR_jeno_tombor
+	portraits = {
+		civilian = {
+			small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_jeno_tombor_small.dds"
+		}
+	}
+	advisor = {
+		slot = theorist
+		idea_token = HSR_jeno_tombor
+		ledger = army
+		allowed = {
+			original_tag = HSR
+		}
+		traits = {
+			military_theorist
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}
+	HSR_ferenc_munnich = {
+		name = HSR_ferenc_munnich
+		portraits = {
+			army = {
+				small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_ferenc_munnich_small.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = HSR_ferenc_munnich
+			allowed = {
+				original_tag = HSR
+			}
+			traits = { army_regrouping_2 }
+			cost = 100
+		}
+	}
 }

@@ -71,6 +71,16 @@ recruit_character = HSR_jeno_varga
 recruit_character = HSR_jozsef_kerekes
 recruit_character = HSR_jozsef_haubrich
 recruit_character = HSR_ferenc_julier
+recruit_character = HSR_jeno_tombor
+#recruit_character = #
+#recruit_character = #
+#recruit_character = #
+#recruit_character = #
+#recruit_character = #
+#recruit_character = # 
+#recruit_character = #
+
+
 
 add_ideas = {
 	ww1_revolutionary_republic
