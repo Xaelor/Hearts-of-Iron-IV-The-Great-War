@@ -15,8 +15,8 @@ add_ideas = {
 }
 
 create_country_leader={ 
-	name = "Bai Chongxi"
-	picture="gfx/hoi4tgw_portraits/WarlordEra/Shaanxi_leader.dds" 
+	name = "Chen Shufan"
+	picture="gfx/hoi4tgw_portraits/WarlordEra/Chen_shufan.dds" 
 	expire="1935.1.1" 
 	ideology=despotism 
 	traits = { 

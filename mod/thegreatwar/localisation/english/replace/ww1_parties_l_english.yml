@@ -262,3 +262,70 @@
  PER_neutrality_party: "Qajar Dynasty"
  
  KHI_neutrality_party: "Qunqrat Dynasty"
+ 
+ SIK_neutrality_party: "Xinjiang Clique"
+ SIK_fascism_party: "Xinjiang Clique"
+ SIK_fascism_party_long: "Xinjiang Clique"
+ 
+ SND_neutrality_party: "Shandong Clique"
+ SND_fascism_party: "Shandong Clique"
+ SND_fascism_party_long: "Shandong Clique"
+ 
+ SIC_neutrality_party: "Sichuan Clique"
+ SIC_fascism_party: "Sichuan Clique"
+ SIC_fascism_party_long: "Sichuan Clique"
+ 
+ SHX_fascism_party: "Independent Shanxi"
+ SHX_fascism_party_long: "Independent Shanxi"
+ 
+ GXC_neutrality_party: "Kuomintang"
+ GXC_neutrality_party_long: "Kuomintang"
+ GXC_fascism_party: "Old Guangxi Clique"
+ GXC_fascism_party_long: "Old Guangxi Clique"
+ 
+ XIC_neutrality_party: "Shaanxi Clique"
+ XIC_fascism_party: "Shaanxi Clique"
+ XIC_fascism_party_long: "Shaanxi Clique"
+ 
+ GSM_fascism_party: "Ma Clique"
+ GSM_fascism_party_long: "Ma Clique"
+ 
+ XSM_fascism_party: "Ma Clique"
+ XSM_fascism_party_long: "Ma Clique"
+ 
+ GZC_neutrality_party: "Kuomintang"
+ GZC_communism_party: "CPC"
+ GZC_communism_party_long: "Communist Party of China"
+ GZC_democratic_party: "CDL"
+ GZC_democratic_party_long: "China Democratic League"
+ GZC_fascism_party: "Guizhou Clique"
+ GZC_fascism_party_long: "Guizhou Clique"
+ 
+ GZC_neutrality_party: "Kuomintang"
+ GZC_communism_party: "CPC"
+ GZC_communism_party_long: "Communist Party of China"
+ GZC_democratic_party: "CDL"
+ GZC_democratic_party_long: "China Democratic League"
+ GZC_fascism_party: "Guizhou Clique"
+ 
+ FEC_neutrality_party: "Fengtian Clique"
+ FEC_communism_party: "CPC"
+ FEC_communism_party_long: "Communist Party of China"
+ FEC_democratic_party: "CDL"
+ FEC_democratic_party_long: "China Democratic League"
+ FEC_fascism_party: "Fengtian Clique"
+ 
+ ZHC_neutrality_party: "Zhili Clique"
+ ZHC_communism_party: "CPC"
+ ZHC_communism_party_long: "Communist Party of China"
+ ZHC_democratic_party: "CDL"
+ ZHC_democratic_party_long: "China Democratic League"
+ ZHC_fascism_party: "Zhili Clique"
+ 
+ CPM_neutrality_party: "Kuomintang"
+ CPM_communism_party: "CPC"
+ CPM_communism_party_long: "Communist Party of China"
+ CPM_democratic_party: "CDL"
+ CPM_democratic_party_long: "China Democratic League"
+ CPM_fascism_party: "BSS"
+ CPM_fascism_party_long: "Blue Shirt Society"

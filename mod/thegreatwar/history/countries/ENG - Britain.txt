@@ -649,6 +649,8 @@ recruit_character = ENG_percy_zachariah_cox
 	remove_ideas = {
 		ww1_legacy_of_the_scramble_for_africa
 	}
+	
+	create_faction_from_template = faction_template_allies
 
 	set_technology = {
 		# Infantry

@@ -1,5 +1,5 @@
 ﻿capital = 1035
-# Constitutional Protection Movement
+
 1919.1.1 = {
 	set_politics = {
 		ruling_party = neutrality
@@ -15,7 +15,16 @@
 		expire = "1935.1.1"
 		ideology = despotism
 		traits = {
+			CHI_father_of_the_republic
 		}
 	}
 	oob = "CPM_1919"
+}
+
+if = {
+	limit = {
+		has_start_date > 1919.01.01
+	}
+	create_faction_from_template = faction_template_constitutional_protection_movement
+	#Code that adds GXC YUN and GZC in to the faction are in the on_actions
 }
