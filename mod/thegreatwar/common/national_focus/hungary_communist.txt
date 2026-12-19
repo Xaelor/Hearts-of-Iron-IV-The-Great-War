@@ -18,6 +18,9 @@ focus_tree = {
 		y = 0
 		cost = 5
 
+		available = {
+		has_completed_focus = HSR_end
+	}
 		mutually_exclusive = {
 			focus = HSR_politic_maintain_curse
 		}
@@ -173,7 +176,9 @@ focus_tree = {
 		x = 4
 		y = 0
 		cost = 5
-
+		available = {
+		has_completed_focus = HSR_end
+	}
 		mutually_exclusive = {
 			focus = HSR_social_democracy
 		}
@@ -304,7 +309,7 @@ focus_tree = {
 		icon = GFX_focus_GER_end_european_communism
 		x = 13
 		y = 0
-		cost = 4
+		cost = 2.9
 
 		completion_reward = {
 			country_event = int_communist_hungary.3
@@ -1091,7 +1096,9 @@ focus_tree = {
 		x = 24
 		y = 0
 		cost = 7.2
-
+		available = {
+		has_completed_focus = HSR_end
+	}
 		completion_reward = {
 			random_owned_controlled_state = {
 				limit = {
@@ -1523,6 +1530,9 @@ focus_tree = {
 		x = 32
 		y = 0
 		cost = 5
+		available = {
+		has_completed_focus = HSR_end
+	}
 		completion_reward = {
 			ww1_upgrade_mobilization_law = yes
 		}
@@ -1539,6 +1549,9 @@ focus_tree = {
 		x = 2
 		y = 0
 		cost = 7.2
+		available = {
+		has_completed_focus = HSR_end
+	}
 		completion_reward = {
 			upgrade_economy_law = yes
 		}

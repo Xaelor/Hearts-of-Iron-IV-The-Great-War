@@ -402,4 +402,26 @@ characters = {
 			cost = 100
 		}
 	}
+	
+HSR_rezso_fiedler = {
+    name = HSR_rezso_fiedler
+    portraits = {
+        army = {
+            small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_rezso_fiedler_small.dds"
+        }
+    }
+    advisor = {
+        slot = high_command
+        idea_token = HSR_rezso_fiedler
+        ledger = army
+        allowed = {
+            original_tag = HSR
+        }
+        traits = {
+            army_logistics_2
+        }
+        cost = 100
+    }
+}
+
 }
