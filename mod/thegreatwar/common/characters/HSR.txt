@@ -1,10 +1,26 @@
 characters = {
+	HSR_bela_kun = {
+		name = HSR_bela_kun
+		portraits = {
+			civilian = {
+				large = "GFX_Portrait_HSR_bela_kun"
+			}
+		}
+		country_leader = {
+			ideology = leninism
+			traits = {
+				expert_unifier
+			}
+			expire = "1935.1.1"
+			id = -1
+		}
+	}
 	HSR_vilmos_bohm = {
 		name = HSR_vilmos_bohm
 		portraits = {
 			civilian = {
-				large = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_vilmos_bohm.dds"
-				small = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_vilmos_bohm_small.dds"
+				large = "GFX_Portrait_HSR_vilmos_bohm"
+				small = "GFX_idea_HSR_vilmos_bohm"
 			}
 		}
 		advisor = {
@@ -25,27 +41,11 @@ characters = {
 			}
 		}
 	}
-	HSR_bela_kun = {
-		name = HSR_bela_kun
-		portraits = {
-			civilian = {
-				large = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_bela_kun.dds"
-			}
-		}
-		country_leader = {
-			ideology = leninism
-			traits = {
-				expert_unifier
-			}
-			expire = "1935.1.1"
-			id = -1
-		}
-	}
 	HSR_mihaly_karolyi = {
 		name = HSR_mihaly_karolyi
 		portraits = {
 			civilian = {
-				large = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_mihaly_karolyi.dds"
+				large = "GFX_Portrait_HSR_mihaly_karolyi"
 			}
 		}
 		country_leader = {
@@ -61,8 +61,8 @@ characters = {
 		name = HSR_aurel_stromfeld
 		portraits = {
 			army = {
-				large = "gfx/hoi4tgw_portraits/HSR/generals/HSR_aurel_stromfeld.dds"
-				small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_aurel_stromfeld_small.dds"
+				large = "GFX_Portrait_HSR_aurel_stromfeld"
+				small = "GFX_idea_HSR_aurel_stromfeld"
 			}
 		}
 		field_marshal = {
@@ -92,8 +92,8 @@ characters = {
 		name = HSR_jeno_landler
 		portraits = {
 			army = {
-				large = "gfx/hoi4tgw_portraits/HSR/generals/HSR_jeno_landler.dds"
-				small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_jeno_landler_small.dds"
+				large = "GFX_Portrait_HSR_jeno_landler"
+				small = "GFX_idea_HSR_jeno_landler"
 			}
 		}
 		corps_commander = {
@@ -109,8 +109,8 @@ characters = {
 		name = HSR_jozsef_cserny
 		portraits = {
 			army = {
-				large = "gfx/hoi4tgw_portraits/HSR/generals/HSR_jozsef_cserny.dds"
-				small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_jozsef_cserny_small.dds"
+				large = "GFX_Portrait_HSR_jozsef_cserny"
+				small = "GFX_idea_HSR_jozsef_cserny"
 			}
 		}
 		corps_commander = {
@@ -122,11 +122,75 @@ characters = {
 			logistics_skill = 2
 		}
 	}
+	HSR_ferenc_szombathelyi = {
+		name = HSR_ferenc_szombathelyi
+		portraits = {
+			army = {
+				large = "GFX_Portrait_HSR_ferenc_szombathelyi"
+			}
+		}
+		corps_commander = {
+			traits = { }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	HSR_bela_vago = {
+		name = HSR_bela_vago
+		portraits = {
+			army = {
+				large = "GFX_Portrait_HSR_bela_vago"
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected defensive_doctrine }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+	HSR_henrik_werth = {
+		name = HSR_henrik_werth
+		portraits = {
+			army = {
+				large = "GFX_Portrait_HSR_henrik_werth"
+			}
+		}
+		corps_commander = {
+			traits = { organizer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 2
+		}
+	}
+	HSR_jozsef_kerekes = {
+		name = HSR_jozsef_kerekes
+		portraits = {
+			army = {
+				large = "GFX_Portrait_HSR_jozsef_kerekes"
+			}
+		}
+		corps_commander = {
+			traits = { }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
 	HSR_tibor_szamuely = {
 		name = HSR_tibor_szamuely
 		portraits = {
 			civilian = {
-				small = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_tibor_szamuely_small.dds"
+				small = "GFX_idea_HSR_tibor_szamuely"
 			}
 		}
 		advisor = {
@@ -144,27 +208,11 @@ characters = {
 			}
 		}
 	}
-	HSR_ferenc_szombathelyi = {
-		name = HSR_ferenc_szombathelyi
-		portraits = {
-			army = {
-				large = "gfx/hoi4tgw_portraits/HSR/generals/HSR_ferenc_szombathelyi.dds"
-			}
-		}
-		corps_commander = {
-			traits = { }
-			skill = 2
-			attack_skill = 2
-			defense_skill = 2
-			planning_skill = 2
-			logistics_skill = 2
-		}
-	}
 	HSR_sandor_garbai = {
 		name = HSR_sandor_garbai
 		portraits = {
 			civilian = {
-				small = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_sandor_garbai.dds"
+				small = "GFX_idea_HSR_sandor_garbai"
 			}
 		}
 		advisor = {
@@ -182,44 +230,11 @@ characters = {
 			}
 		}
 	}
-	HSR_bela_vago = {
-		name = HSR_bela_vago
-		portraits = {
-			army = {
-				large = "gfx/hoi4tgw_portraits/HSR/generals/HSR_bela_vago.dds"
-			}
-		}
-		corps_commander = {
-			traits = { politically_connected defensive_doctrine }
-			skill = 3
-			attack_skill = 3
-			defense_skill = 2
-			planning_skill = 1
-			logistics_skill = 2
-		}
-	}
-	HSR_henrik_werth = {
-		name = HSR_henrik_werth
-		portraits = {
-			army = {
-				large = "gfx/hoi4tgw_portraits/HSR/generals/HSR_henrik_werth.dds"
-				
-			}
-		}
-		corps_commander = {
-			traits = { organizer }
-			skill = 3
-			attack_skill = 2
-			defense_skill = 3
-			planning_skill = 4
-			logistics_skill = 2
-		}
-	}
 	HSR_dezso_bokanyi = {
 		name = HSR_dezso_bokanyi
 		portraits = {
 			civilian = {
-				small = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_dezso_bokanyi.dds"
+				small = "GFX_idea_HSR_dezso_bokanyi"
 			}
 		}
 		advisor = {
@@ -242,7 +257,7 @@ characters = {
 		name = HSR_matyas_rakosi
 		portraits = {
 			civilian = {
-				small = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_matyas_rakosi.dds"
+				small = "GFX_idea_HSR_matyas_rakosi"
 			}
 		}
 		advisor = {
@@ -264,7 +279,7 @@ characters = {
 		name = HSR_bela_szanto
 		portraits = {
 			civilian = {
-				small = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_bela_szanto.dds"
+				small = "GFX_idea_HSR_bela_szanto"
 			}
 		}
 		advisor = {
@@ -286,7 +301,7 @@ characters = {
 		name = HSR_jeno_varga
 		portraits = {
 			civilian = {
-				small = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_jeno_varga.dds"
+				small = "GFX_idea_HSR_jeno_varga"
 			}
 		}
 		advisor = {
@@ -304,27 +319,11 @@ characters = {
 			}
 		}
 	}
-	HSR_jozsef_kerekes = {
-		name = HSR_jozsef_kerekes
-		portraits = {
-			army = {
-				large = "gfx/hoi4tgw_portraits/HSR/generals/HSR_jozsef_kerekes.dds"
-			}
-		}
-		corps_commander = {
-			traits = { }
-			skill = 1
-			attack_skill = 1
-			defense_skill = 2
-			planning_skill = 1
-			logistics_skill = 1
-		}
-	}
 	HSR_jozsef_haubrich = {
 		name = HSR_jozsef_haubrich
 		portraits = {
 			army = {
-				small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_jozsef_haubrich.dds"
+				small = "GFX_idea_HSR_jozsef_haubrich"
 			}
 		}
 		advisor = {
@@ -340,6 +339,28 @@ characters = {
 			cost = 100
 			ai_will_do = {
 				factor = 1
+			}
+		}
+	}
+	HSR_ferenc_julier = {
+		name = HSR_ferenc_julier
+		portraits = {
+			army = {
+				small = "GFX_idea_HSR_ferenc_julier"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = HSR_ferenc_julier
+			allowed = {
+				original_tag = HSR
+			}
+			traits = {
+				army_chief_offensive_1
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 3
 			}
 		}
 	}

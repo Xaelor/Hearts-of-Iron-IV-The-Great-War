@@ -11,6 +11,8 @@
  HSR_economic_blockade_desc: "Little Entente, composed of Czechoslovaks, Romanians and Yugoslavs, have imposed major sanctions on us since we try to take at least some of our land back."
  HSR_economy: "Planned Economy"
 #Focuses
+ communist_hungarian_focus: "Hungarian Soviet Republic Focus Tree"
+
  HSR_social_democracy: "Social Democracy"
  HSR_social_democracy_desc: ""
  HSR_New_reforms: "New Reforms"

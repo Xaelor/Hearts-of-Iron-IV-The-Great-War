@@ -59,17 +59,18 @@ recruit_character = HSR_mihaly_karolyi
 recruit_character = HSR_aurel_stromfeld
 recruit_character = HSR_jeno_landler
 recruit_character = HSR_jozsef_cserny
-recruit_character = HSR_tibor_szamuely
-recruit_character = HSR_sandor_garbai
 recruit_character = HSR_ferenc_szombathelyi
 recruit_character = HSR_bela_vago
 recruit_character = HSR_henrik_werth
+recruit_character = HSR_jozsef_kerekes
+recruit_character = HSR_tibor_szamuely
+recruit_character = HSR_sandor_garbai
 recruit_character = HSR_dezso_bokanyi
 recruit_character = HSR_matyas_rakosi
 recruit_character = HSR_bela_szanto
 recruit_character = HSR_jeno_varga
-recruit_character = HSR_jozsef_kerekes
 recruit_character = HSR_jozsef_haubrich
+recruit_character = HSR_ferenc_julier
 
 add_ideas = {
 	ww1_revolutionary_republic
