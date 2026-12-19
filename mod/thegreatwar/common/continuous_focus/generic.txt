@@ -17,6 +17,7 @@ continuous_focus_palette = {
 		icon = GFX_goal_continuous_naval_production
 		
 		available = {
+			is_disabled = no
 		}
 		
 		idea = continuous_naval_production
@@ -38,6 +39,7 @@ continuous_focus_palette = {
 		icon = GFX_goal_continuous_air_production
 		
 		available = {
+			is_disabled = no
 		}
 		
 		idea = continuous_air_production
@@ -59,6 +61,7 @@ continuous_focus_palette = {
 		icon = GFX_goal_continuous_non_factory_construct
 		
 		available = {
+			is_disabled = no
 		}
 		
 		
@@ -94,6 +97,7 @@ continuous_focus_palette = {
 		icon = GFX_goal_continuous_reduce_training_time
 		
 		available = {
+			is_disabled = no
 		}
 		
 		modifier = {
@@ -117,6 +121,7 @@ continuous_focus_palette = {
 		icon = GFX_goal_continuous_suppression
 		
 		available = {
+			is_disabled = no
 		}
 		
 		modifier = {
@@ -145,6 +150,7 @@ continuous_focus_palette = {
 		icon = GFX_goal_continuous_repairments
 		
 		available = {
+			is_disabled = no
 		}
 				
 		modifier = {
@@ -174,6 +180,7 @@ continuous_focus_palette = {
 		icon = GFX_goal_continuous_boost_freedom
 		
 		available = {
+			is_disabled = no
 			is_subject = yes			
 		}
 		
@@ -198,6 +205,7 @@ continuous_focus_palette = {
 		icon = GFX_goal_continuous_restrict_freedom
 		
 		available = {
+			is_disabled = no
 		}
 
 		enable = {

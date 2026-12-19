@@ -730,7 +730,21 @@ UKR_ai_behavior = {
 #  # #  # #   # #         # #    #  #  # #    
  ##  #  # #   # ###     ##  ###  #   ##  #     
 
-#RULE_GROUP_GAME_SETUP
+disable_tags = {
+	name = "RULE_DISABLE_IRRELEVANT_COUNTRIES"
+	group = "RULE_GROUP_GAME_SETUP"
+	default = {
+		name = DISABLE
+		text = "RULE_OPTION_DISABLE"
+		desc = "RULE_OPTION_DISABLE_IRRELEVANT_COUNTRIES_DESC"
+	}
+	option = {
+		name = ENABLE
+		text = "RULE_OPTION_ENABLE"
+		desc = "RULE_OPTION_ENABLE_IRRELEVANT_COUNTRIES_DESC"
+		allow_achievements = yes
+	}
+}
 
  #     #  ###       #####   #######  #######  #######  ###  #     #   #####    #####  
  #     #   #       #     #  #           #        #      #   ##    #  #     #  #     # 

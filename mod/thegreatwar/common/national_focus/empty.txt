@@ -1,0 +1,18 @@
+focus_tree = {
+	id = empty_focus
+	country = {
+		base = 0
+		modifier = {
+			add = 100
+			is_disabled_tag = yes
+			has_game_rule = {
+				rule = disable_tags
+				option = DISABLE
+			}
+		}
+	}
+	continuous_focus_position = {
+		x = -10000
+		y = 0
+	}
+}

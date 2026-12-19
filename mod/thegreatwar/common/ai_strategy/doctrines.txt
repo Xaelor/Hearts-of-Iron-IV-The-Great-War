@@ -17,6 +17,7 @@
 
 DOCTRINE_stop_making_horsies = {
 	enable = {
+		is_disabled = no
 		num_of_factories > 20
 		date > 1938.1.1
 	}
@@ -34,6 +35,7 @@ DOCTRINE_stop_making_horsies = {
 # No cav if we have motor inf
 DOCTRINE_no_cavalry = {
 	enable = {
+		is_disabled = no
 		has_tech = motorised_infantry
 	}
 	abort = {
@@ -52,6 +54,7 @@ DOCTRINE_no_cavalry = {
 
 DOCTRINE_MW_mobile_warfare_ratios = {
 	enable = {
+		is_disabled = no
 		has_doctrine = new_mobile_warfare
 	}
 	abort = {
@@ -76,6 +79,7 @@ DOCTRINE_MW_mobile_warfare_ratios = {
 
 DOCTRINE_MW_aifc_mobile_warfare = {
 	enable = {
+		is_disabled = no
 		has_doctrine = new_mobile_warfare
 	}
 	abort_when_not_enabled = yes
@@ -88,6 +92,7 @@ DOCTRINE_MW_aifc_mobile_warfare = {
 
 DOCTRINE_MW_aifc_mobile_infantry_or_armored_spearhead = {
 	enable = {
+		is_disabled = no
 		has_completed_track = infantry
 	}
 	abort_when_not_enabled = yes
@@ -100,6 +105,7 @@ DOCTRINE_MW_aifc_mobile_infantry_or_armored_spearhead = {
 
 DOCTRINE_MW_aifc_mechanised_offensive_or_blitzkrieg = {
 	enable = {
+		is_disabled = no
 		has_completed_track = armor
 	}
 	abort_when_not_enabled = yes
@@ -112,6 +118,7 @@ DOCTRINE_MW_aifc_mechanised_offensive_or_blitzkrieg = {
 
 DOCTRINE_MW_aifc_modern_blitzkrieg = {
 	enable = {
+		is_disabled = no
 		has_completed_track = operations
 	}
 	abort_when_not_enabled = yes
@@ -127,6 +134,7 @@ DOCTRINE_MW_aifc_modern_blitzkrieg = {
 
 DOCTRINE_SF_superior_firepower_ratios = {
 	enable = {
+		is_disabled = no
 		has_doctrine = superior_firepower
 	}
 	abort = {
@@ -149,6 +157,7 @@ DOCTRINE_SF_superior_firepower_ratios = {
 
 DOCTRINE_SF_concentrated_fire_plans_ratios = {
 	enable = {
+		is_disabled = no
 		has_completed_subdoctrine = fire_concentration
 	}
 	abort = {
@@ -179,6 +188,7 @@ DOCTRINE_SF_concentrated_fire_plans_ratios = {
 
 DOCTRINE_SF_aifc_superior_firepower = {
 	enable = {
+		is_disabled = no
 		has_doctrine = superior_firepower
 	}
 	abort_when_not_enabled = yes
@@ -191,6 +201,7 @@ DOCTRINE_SF_aifc_superior_firepower = {
 
 DOCTRINE_SF_aifc_mechanized_offensive = {
 	enable = {
+		is_disabled = no
 		has_completed_track = armor
 	}
 	abort_when_not_enabled = yes
@@ -203,6 +214,7 @@ DOCTRINE_SF_aifc_mechanized_offensive = {
 
 DOCTRINE_SF_aifc_shock_and_awe = {
 	enable = {
+		is_disabled = no
 		has_completed_track = operations
 	}
 	abort_when_not_enabled = yes
@@ -218,6 +230,7 @@ DOCTRINE_SF_aifc_shock_and_awe = {
 
 DOCTRINE_GB_grand_battle_plan_ratios = {
 	enable = {
+		is_disabled = no
 		has_doctrine = grand_battleplan
 	}
 	abort = {
@@ -242,6 +255,7 @@ DOCTRINE_GB_grand_battle_plan_ratios = {
 
 DOCTRINE_GB_aifc_grand_assault = {
 	enable = {
+		is_disabled = no
 		has_doctrine = grand_battleplan
 	}
 	abort_when_not_enabled = yes
@@ -254,6 +268,7 @@ DOCTRINE_GB_aifc_grand_assault = {
 
 DOCTRINE_GB_aifc_mechanized_offensive = {
 	enable = {
+		is_disabled = no
 		has_completed_track = armor
 	}
 	abort_when_not_enabled = yes
@@ -266,6 +281,7 @@ DOCTRINE_GB_aifc_mechanized_offensive = {
 
 DOCTRINE_GB_aifc_assault_concentration = {
 	enable = {
+		is_disabled = no
 		has_doctrine = grand_assault
 	}
 	abort_when_not_enabled = yes
@@ -278,6 +294,7 @@ DOCTRINE_GB_aifc_assault_concentration = {
 
 DOCTRINE_GB_aifc_assault_breakthrough = {
 	enable = {
+		is_disabled = no
 		has_completed_subdoctrine = grand_assault
 	}
 	abort_when_not_enabled = yes
@@ -290,6 +307,7 @@ DOCTRINE_GB_aifc_assault_breakthrough = {
 
 DOCTRINE_GB_aifc_armored_operations = {
 	enable = {
+		is_disabled = no
 		has_doctrine = infiltration_tactics
 	}
 	abort_when_not_enabled = yes
@@ -302,6 +320,7 @@ DOCTRINE_GB_aifc_armored_operations = {
 
 DOCTRINE_GB_aifc_infiltration_in_depth = {
 	enable = {
+		is_disabled = no
 		has_completed_subdoctrine = infiltration_tactics
 	}
 	abort_when_not_enabled = yes
@@ -317,6 +336,7 @@ DOCTRINE_GB_aifc_infiltration_in_depth = {
 
 DOCTRINE_MA_mass_assault_ratios = {
 	enable = {
+		is_disabled = no
 		has_doctrine = deep_battle
 	}
 	abort = {
@@ -338,6 +358,7 @@ DOCTRINE_MA_mass_assault_ratios = {
 
 DOCTRINE_MA_large_front_operations_ratios = {
 	enable = {
+		is_disabled = no
 		has_completed_subdoctrine = deep_battle
 	}
 	abort = {
@@ -362,6 +383,7 @@ DOCTRINE_MA_large_front_operations_ratios = {
 
 DOCTRINE_MA_aifc_mass_assault = {
 	enable = {
+		is_disabled = no
 		has_doctrine = mass_assault
 	}
 	abort_when_not_enabled = yes
@@ -374,6 +396,7 @@ DOCTRINE_MA_aifc_mass_assault = {
 
 DOCTRINE_MA_aifc_operational_concentration = {
 	enable = {
+		is_disabled = no
 		has_completed_track = armor
 	}
 	abort_when_not_enabled = yes
@@ -386,6 +409,7 @@ DOCTRINE_MA_aifc_operational_concentration = {
 
 DOCTRINE_MA_aifc_breakthrough_priority = {
 	enable = {
+		is_disabled = no
 		has_completed_track = operations
 	}
 	abort_when_not_enabled = yes
@@ -398,6 +422,7 @@ DOCTRINE_MA_aifc_breakthrough_priority = {
 
 DOCTRINE_MA_aifc_human_infantry_offensive = {
 	enable = {
+		is_disabled = no
 		has_completed_track = infantry
 	}
 	abort_when_not_enabled = yes
@@ -422,6 +447,7 @@ DOCTRINE_MA_aifc_human_infantry_offensive = {
 #Fleet in being tree
 DOCTRINE_fleet_in_being_ratios = {
 	enable = {
+		is_disabled = no
 		has_doctrine = new_fleet_in_being
 	}
 	abort = {
@@ -438,6 +464,7 @@ DOCTRINE_fleet_in_being_ratios = {
 #Trade Interdiction tree
 DOCTRINE_trade_interdiction_ratios = {
 	enable = {
+		is_disabled = no
 		has_doctrine = new_convoy_raiding
 	}
 	abort = {
@@ -455,6 +482,7 @@ DOCTRINE_trade_interdiction_ratios = {
 #Base Strike tree
 DOCTRINE_base_strike_ratios = {
 	enable = {
+		is_disabled = no
 		has_doctrine = new_base_strike
 	}
 	abort = {
@@ -488,6 +516,7 @@ DOCTRINE_base_strike_ratios = {
 #Strategic Destruction tree
 DOCTRINE_air_superiority_ratios = {
 	enable = {
+		is_disabled = no
 		has_doctrine = new_strategic_destruction
 	}
 	abort = {
@@ -503,6 +532,7 @@ DOCTRINE_air_superiority_ratios = {
 
 DOCTRINE_air_night_day_bombing_ratios = {
 	enable = {
+		is_disabled = no
 		has_doctrine = new_strategic_destruction
 	}
 	abort = {
@@ -519,6 +549,7 @@ DOCTRINE_air_night_day_bombing_ratios = {
 #Battlefield Support tree
 DOCTRINE_formation_flying = {
 	enable = {
+		is_disabled = no
 		has_doctrine = new_battlefield_support
 	}
 	abort = {
@@ -541,6 +572,7 @@ DOCTRINE_formation_flying = {
 #Operational Integrity tree
 DOCTRINE_force_rotation = {
 	enable = {
+		is_disabled = no
 		has_doctrine = new_operational_integrity
 	}
 	abort = {

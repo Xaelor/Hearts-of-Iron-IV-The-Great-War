@@ -1,7 +1,7 @@
 default_unit_production = {
 	# If adding country-unique ones, bear in mind that they STACK unless excluding countries in the enable
 	enable = {
-		always = yes
+		is_disabled = no
 		NOT = {
 			original_tag = GER
 			original_tag = RUS
@@ -137,6 +137,7 @@ default_unit_production = {
 
 default_unit_production_super_heavies = {
 	enable = {
+		is_disabled = no
 		is_major = yes
 		num_of_military_factories > 150 # nly if we have loads of factories
 		date > 1943.6.1 # Lets wait until late war
@@ -165,40 +166,7 @@ default_unit_production_land_cruiser = {
 
 default_role_ratios = {
 	enable = {
-		not = {
-			has_dlc = "Man the Guns"
-		}
-	}
-	abort_when_not_enabled = yes
-
-	ai_strategy = {
-		type = role_ratio
-		id = naval_capital
-		value = 100
-	}
-
-	ai_strategy = {
-		type = role_ratio
-		id = naval_carrier
-		value = 100
-	}
-
-	ai_strategy = {
-		type = role_ratio
-		id = naval_sub
-		value = 100
-	}
-
-	ai_strategy = {
-		type = role_ratio
-		id = naval_screen
-		value = 100
-	}
-}
-
-default_role_ratios = {
-	enable = {
-		has_dlc = "Man the Guns"
+		is_disabled = no
 	}
 	abort_when_not_enabled = yes
 
@@ -266,7 +234,7 @@ default_role_ratios = {
 default_surplus_management = {
 	# If we manage to get all equipment we want, keep producing more stuff according to this
 	enable = {
-		always = yes  # For now, applies to everyone
+		is_disabled = no  # For now, applies to everyone
 	}
 	abort_when_not_enabled = yes
 
@@ -311,7 +279,7 @@ bba_air_prod_1 = {
 	# TODO BFW: this was moved from germany's strats
 
 	enable = {
-		always = yes
+		is_disabled = no
 	}
 
 	abort_when_not_enabled = yes
@@ -418,6 +386,7 @@ bba_air_prod_1 = {
 bba_support_boosts = {
 
 	enable = {
+		is_disabled = no
 		is_historical_focus_on = yes
 		date < 1939.1.1
 	}
@@ -432,7 +401,7 @@ bba_support_boosts = {
 
 convoy_voy_voy_voy = {
 	enable = {
-		has_dlc = "Man the Guns"
+		is_disabled = no
 		convoy_threat > 0.2
 	}
 	abort = {
@@ -477,12 +446,10 @@ convoy_voy_voy_voy = {
 
 ill_show_you_mine = {
 	enable = {
-		has_dlc = "Man the Guns"
+		is_disabled = no
 		mine_threat > 0.2
 	}
-	abort = {
-		mine_threat < 0.2
-	}
+	abort_when_not_enabled = yes
 
 	ai_strategy = {
 		type = role_ratio
@@ -505,12 +472,10 @@ ill_show_you_mine = {
 
 ill_show_you_mine_2 = {
 	enable = {
-		has_dlc = "Man the Guns"
+		is_disabled = no
 		mine_threat > 0.5
 	}
-	abort = {
-		mine_threat < 0.5
-	}
+	abort_when_not_enabled = yes
 
 	ai_strategy = {
 		type = role_ratio
@@ -533,7 +498,7 @@ ill_show_you_mine_2 = {
 
 default_pp_spend_amount = {
 	enable = {
-		always = yes
+		is_disabled = no
 	}
 	abort_when_not_enabled = yes
 
@@ -552,14 +517,13 @@ default_pp_spend_amount = {
 
 default_paratroopers_production = {
 	enable = {
+		is_disabled = no
 		NOT = {
 			original_tag = GER
 		}
 		ai_wants_divisions >  12 #Massively decreasing the amount of paratroopers the AI wants
 	}
-	abort = {
-		ai_wants_divisions < 13 #Massively decreasing the amount of paratroopers the AI wants
-	}
+	abort_when_not_enabled = yes
 
 	ai_strategy = {
 		type = role_ratio
@@ -570,6 +534,7 @@ default_paratroopers_production = {
 
 default_major_SF_para = {
 	enable = {
+		is_disabled = no
 		is_major = yes
 		OR = {
 			has_doctrine = paratroopers_1
@@ -586,6 +551,7 @@ default_major_SF_para = {
 
 default_major_SF_marines = {
 	enable = {
+		is_disabled = no
 		is_major = yes
 		OR = {
 			has_doctrine = marines_1
@@ -602,6 +568,7 @@ default_major_SF_marines = {
 
 build_patrol_bombers = {
 	enable = {
+		is_disabled = no
 		has_dlc = "By Blood Alone"
 		has_navy_size = {
 			size > 1
@@ -618,16 +585,14 @@ build_patrol_bombers = {
 
 default_garrison_production = {
 	enable = {
+		is_disabled = no
 		NOT = {
 			original_tag = GER
 		}
 		ai_wants_divisions >  12 #Massively decreasing the amount of garrison and suppression the AI wants
 		is_major = yes
 	}
-	abort = {
-		ai_wants_divisions < 13 #Massively decreasing the amount of garrison and suppression the AI wants
-		is_major = no
-	}
+	abort_when_not_enabled = yes
 
 	ai_strategy = {
 		type = role_ratio
@@ -638,14 +603,13 @@ default_garrison_production = {
 
 default_mountaineers_production = {
 	enable = {
+		is_disabled = no
 		NOT = {
 			original_tag = GER
 		}
 		ai_wants_divisions > 11 #Decreasing the amount of mountaineers the AI wants
 	}
-	abort = {
-		ai_wants_divisions < 12 #Decreasing the amount of mountaineers the AI wants
-	}
+	abort_when_not_enabled = yes
 
 	ai_strategy = {
 		type = role_ratio
@@ -656,14 +620,13 @@ default_mountaineers_production = {
 
 default_marines_production = {
 	enable = {
+		is_disabled = no
 		NOT = {
 			original_tag = GER
 		}
 		ai_wants_divisions > 49
 	}
-	abort = {
-		ai_wants_divisions < 50
-	}
+	abort_when_not_enabled = yes
 
 	ai_strategy = {
 		type = role_ratio
@@ -680,15 +643,14 @@ default_marines_production = {
 
 default_mobile_production = {
 	enable = {
+		is_disabled = no
 		NOT = {
 			original_tag = GER
 		}
 		ai_wants_divisions > 11
 		has_tech = motorised_infantry
 	}
-	abort = {
-		ai_wants_divisions < 12
-	}
+	abort_when_not_enabled = yes
 
 	ai_strategy = {
 		type = role_ratio
@@ -699,14 +661,13 @@ default_mobile_production = {
 
 default_armored_production = {
 	enable = {
+		is_disabled = no
 		NOT = {
 			original_tag = GER
 		}
 		ai_wants_divisions > 49
 	}
-	abort = {
-		ai_wants_divisions < 50
-	}
+	abort_when_not_enabled = yes
 
 	ai_strategy = {
 		type = role_ratio
@@ -717,14 +678,13 @@ default_armored_production = {
 
 highered_armored_production = {
 	enable = {
+		is_disabled = no
 		NOT = {
 			original_tag = GER
 		}
 		num_of_military_factories > 69
 	}
-	abort = {
-		num_of_military_factories < 70
-	}
+	abort_when_not_enabled = yes
 
 	ai_strategy = {
 		type = role_ratio
@@ -735,6 +695,7 @@ highered_armored_production = {
 
 slightly_naval_focused_nation = {
 	enable = {
+		is_disabled = no
 		OR = {
 			tag = JAP
 			tag = USA
@@ -772,6 +733,7 @@ slightly_naval_focused_nation = {
 
 more_naval_focused_nation = {
 	enable = {
+		is_disabled = no
 		OR = {
 			tag = JAP
 			tag = USA
@@ -809,6 +771,7 @@ more_naval_focused_nation = {
 
 default_area_priority = {
 	enable = {
+		is_disabled = no
 		NOT = {
 			original_tag = GER
 		}
@@ -879,6 +842,7 @@ default_area_priority = {
 
 default_area_priority_non_africa = {
     enable = {
+		is_disabled = no
 		NOT = {
 			original_tag = ITA
 			original_tag = FRA
@@ -906,6 +870,7 @@ default_area_priority_non_africa = {
 
 default_railway_gun_management = {
 	enable = {
+		is_disabled = no
 		num_divisions > 150
 		is_major = yes
 		has_dlc = "No Step Back"
@@ -923,6 +888,7 @@ default_railway_gun_management = {
 
 default_stockpile_management = {
 	enable = {
+		is_disabled = no
 		num_divisions > 150
 	}
 
@@ -938,7 +904,7 @@ default_stockpile_management = {
 
 default_market_stockpile_management = {
 	enable = {
-		always = yes
+		is_disabled = no
 		# NOT = { original_tag = GER } # commented until actually needs override
 	}
 	abort_when_not_enabled = yes
@@ -1008,6 +974,7 @@ default_market_stockpile_management = {
 
 default_market_stockpile_management_if_at_war = {
 	enable = {
+		is_disabled = no
 		has_war = yes
 		# something something preparing for war?
 		# NOT = { original_tag = GER } # commented until actually needs override
@@ -1054,6 +1021,7 @@ default_market_stockpile_management_if_at_war = {
 
 default_market_convoy_purchases = {
 	enable = {
+		is_disabled = no
 		naval_base > 0  # not land-locked
 	}
 	abort_when_not_enabled = yes
@@ -1067,6 +1035,7 @@ default_market_convoy_purchases = {
 
 dont_build_capitals_if_on_treaty = {
 	enable = {
+		is_disabled = no
 		has_idea = MTG_naval_treaty_adherent
 	}
 
@@ -1098,6 +1067,7 @@ dont_build_capitals_if_on_treaty = {
 
 DEFAULT_early_template_design = {
 	enable = {
+		is_disabled = no
 		NOT = {
 			original_tag = GER
 		}
@@ -1152,6 +1122,7 @@ DEFAULT_early_template_design = {
 
 DEFAULT_midlate_template_design = {
 	enable = {
+		is_disabled = no
 		NOT = {
 			original_tag = GER
 		}
@@ -1210,6 +1181,7 @@ DEFAULT_midlate_template_design = {
 
 save_admiral_pp_for_later = {
 	enable = {
+		is_disabled = no
 		has_war = no
 		threat < 0.3
 		has_political_power < 200
@@ -1232,6 +1204,7 @@ save_admiral_pp_for_later = {
 do_not_waste_pp_if_saving_for_manpower_laws = {
 
 	enable = {
+		is_disabled = no
 		manpower_per_military_factory < 500
 		has_war = yes
 	}
@@ -1257,10 +1230,11 @@ do_not_waste_pp_if_saving_for_manpower_laws = {
 
 build_intelligence_agency_as_major = {
 	enable = {
+		is_disabled = no
 		is_major = yes
 		OR = {
 			has_war = yes
-			date > 1938.1.1
+			date > 1912.1.1
 		}
 	}
 	abort_when_not_enabled = yes
@@ -1274,7 +1248,8 @@ build_intelligence_agency_as_major = {
 
 build_intelligence_agency = {
 	enable = {
-		date > 1940.1.1
+		is_disabled = no
+		date > 1914.1.1
 		has_war = no
 		num_of_civilian_factories > 25
 	}
@@ -1294,7 +1269,8 @@ build_intelligence_agency = {
 
 upgrade_intelligence_agency = {
 	enable = {
-		date > 1940.1.1
+		is_disabled = no
+		date > 1914.1.1
 		num_of_civilian_factories > 50
 	}
 	abort = {
@@ -1311,6 +1287,7 @@ upgrade_intelligence_agency = {
 
 upgrade_intelligence_agency_as_spy_master = {
 	enable = {
+		is_disabled = no
 		is_spymaster = yes
 		OR = {
 			has_war = no
@@ -1330,7 +1307,7 @@ upgrade_intelligence_agency_as_spy_master = {
 
 add_intelligence_agency_normal_upgrade_prio = {
 	enable = {
-		always = yes
+		is_disabled = no
 	}
 	abort_when_not_enabled = yes
 
@@ -1363,6 +1340,7 @@ add_intelligence_agency_normal_upgrade_prio = {
 
 ask_foreign_manpower_as_major = {
 	enable = {
+		is_disabled = no
 		is_major = yes
 		garrison_manpower_need > 200000
 	}
@@ -1381,12 +1359,11 @@ ask_foreign_manpower_as_major = {
 more_upgrades_as_spymaster = {
 
 	enable = {
+		is_disabled = no
 		is_spymaster = yes
 	}
 
-	abort = {
-		is_spymaster = no
-	}
+	abort_when_not_enabled = yes
 
 	ai_strategy = {
 		type = agency_ai_base_num_factories_factor
@@ -1402,7 +1379,7 @@ more_upgrades_as_spymaster = {
 
 put_garrisons_on_high_prio = {
 	enable = {
-		always = yes
+		is_disabled = no
 	}
 	abort_when_not_enabled = yes
 
@@ -1474,6 +1451,7 @@ minors_dont_spy = {
 ### SPECIAL PROJECT STRATEGIES
 default_build_a_nl_facility = {
 	enable = {
+		is_disabled = no
 		has_tech = atomic_research
 		num_of_civilian_factories > 25
 		num_of_military_factories > 25 # Even if we have the base tech, let's wait until we have some kind of capacity
@@ -1494,6 +1472,7 @@ default_build_a_nl_facility = {
 
 default_build_a_nav_facility = {
 	enable = {
+		is_disabled = no
 		num_of_naval_factories > 25 # Only Naval Powers should bother with these unless specifically told to do otherwise
 		naval_facility < 1 # one is enough
 		NOT = {
@@ -1513,6 +1492,7 @@ default_build_a_nav_facility = {
 # TODO MANU or THOMAS
 default_build_a_gun_emplacement = {
 	enable = {
+		is_disabled = no
 		is_major = yes
 		has_tech = land_multi_charge_large_caliber_gun_tech
 		num_of_military_factories > 50
@@ -1533,6 +1513,7 @@ default_build_a_gun_emplacement = {
 
 default_build_a_lw_facility = {
 	enable = {
+		is_disabled = no
 		is_major = yes
 		num_of_civilian_factories > 40
 		num_of_military_factories > 40
@@ -1561,6 +1542,7 @@ default_build_an_air_facility = {
 		NOT = { original_tag = GER } # Germany uses own strat
 	}
 	enable = {
+		is_disabled = no
 
 		is_major = yes # Minors don't bother until strong enough to be considered major
 		num_of_military_factories > 40 # We should first build up our military industry
@@ -1590,6 +1572,7 @@ default_become_spymaster_major = {
 		has_dlc = "La Resistance"
 	}
 	enable = {
+		is_disabled = no
 		is_major = yes 
 	}
 	abort_when_not_enabled = yes
@@ -1618,7 +1601,7 @@ default_become_head_of_crypto = {
 		has_dlc = "La Resistance"
 	}
 	enable = {
-		always = yes
+		is_disabled = no
 	}
 	abort_when_not_enabled = yes
 	ai_strategy = {
@@ -1633,7 +1616,7 @@ default_become_head_of_operations = {
 		has_dlc = "La Resistance"
 	}
 	enable = {
-		always = yes
+		is_disabled = no
 	}
 	abort_when_not_enabled = yes
 	ai_strategy = {
@@ -1648,7 +1631,7 @@ default_become_counter_intel = {
 		has_dlc = "La Resistance"
 	}
 	enable = {
-		always = yes
+		is_disabled = no
 	}
 	abort_when_not_enabled = yes
 	ai_strategy = {
@@ -1663,7 +1646,7 @@ default_become_supreme_commander = {
 		has_dlc = "La Resistance"
 	}
 	enable = {
-		always = yes
+		is_disabled = no
 	}
 	abort_when_not_enabled = yes
 	ai_strategy = {
@@ -1675,7 +1658,7 @@ default_become_supreme_commander = {
 
 default_become_faction_leader = {
 	enable = {
-		always = yes
+		is_disabled = no
 	}
 	abort_when_not_enabled = yes
 	ai_strategy = {
@@ -1688,7 +1671,7 @@ default_become_faction_leader = {
 
 default_add_faction_facility = {
 	enable = {
-		always = yes
+		is_disabled = no
 	}
 	abort_when_not_enabled = yes
 	ai_strategy = {
@@ -1700,7 +1683,7 @@ default_add_faction_facility = {
 
 default_unlock_doctrine_sharing = {
 	enable = {
-		always = yes
+		is_disabled = no
 	}
 	abort_when_not_enabled = yes
 	ai_strategy = {
@@ -1713,6 +1696,7 @@ default_unlock_doctrine_sharing = {
 default_assign_supportive_scientist = {
 
 	enable = {
+		is_disabled = no
 		OR = { 
 			can_assign_supportive_scientist_to_faction = specialization_land
 			can_assign_supportive_scientist_to_faction = specialization_nuclear
@@ -1732,6 +1716,7 @@ default_assign_supportive_scientist = {
 
 default_recruit_land_scientist = {
 	enable = {
+		is_disabled = no
 		OR = {
 			can_assign_supportive_scientist_to_faction = specialization_land
 			land_facility > 0
@@ -1747,6 +1732,7 @@ default_recruit_land_scientist = {
 
 default_recruit_nuclear_scientist = {
 	enable = {
+		is_disabled = no
 		OR = {
 			can_assign_supportive_scientist_to_faction = specialization_nuclear
 			nuclear_facility > 0
@@ -1762,6 +1748,7 @@ default_recruit_nuclear_scientist = {
 
 default_recruit_naval_scientist = {
 	enable = {
+		is_disabled = no
 		OR = {
 			can_assign_supportive_scientist_to_faction = specialization_naval
 			naval_facility > 0
@@ -1777,6 +1764,7 @@ default_recruit_naval_scientist = {
 
 default_recruit_air_scientist = {
 	enable = {
+		is_disabled = no
 		OR = {
 			can_assign_supportive_scientist_to_faction = specialization_air
 			air_facility > 0
@@ -1792,6 +1780,7 @@ default_recruit_air_scientist = {
 
 default_produce_some_trucks_for_buffer = {
 	enable = {
+		is_disabled = no
 		num_of_military_factories > 12
 		has_tech = motorised_infantry2
 		has_equipment = { motorized_equipment < 3000 }
@@ -1807,6 +1796,7 @@ default_produce_some_trucks_for_buffer = {
 
 default_produce_floating_harbors = {
 	enable = {
+		is_disabled = no
 		is_historical_focus_on = no
 		has_war = yes
 		num_of_naval_factories > 25
@@ -1911,6 +1901,7 @@ allies_avoid_starting_wars_during_endgame = { #Allies should avoid attacking.. w
 
 we_dont_believe_in_mountain_tanks = {
 	enable = {
+		is_disabled = no
 		is_historical_focus_on = yes
 	}
 	abort_when_not_enabled = yes
@@ -1931,6 +1922,7 @@ we_dont_believe_in_mountain_tanks = {
 # Build some rockets (simple strats to have a minimum production at least )
 if_we_can_build_v1_rockets_we_want_rockets = {
 	enable = {
+		is_disabled = no
 		is_special_project_completed = sp:sp_rockets_flying_bomb
 	}
 	abort_when_not_enabled = yes
@@ -1944,6 +1936,7 @@ if_we_can_build_v1_rockets_we_want_rockets = {
 
 if_we_can_build_v2_rockets_we_want_v2_rockets = {
 	enable = {
+		is_disabled = no
 		is_special_project_completed = sp:sp_rockets_ballistic_missile
 	}
 	abort_when_not_enabled = yes
@@ -1956,6 +1949,7 @@ if_we_can_build_v2_rockets_we_want_v2_rockets = {
 }
 if_we_can_build_sams_we_want_sams = {
 	enable = {
+		is_disabled = no
 		is_special_project_completed = sp:sp_rockets_ground_to_air_missile
 	}
 	abort_when_not_enabled = yes
@@ -1968,6 +1962,7 @@ if_we_can_build_sams_we_want_sams = {
 }
 if_we_can_build_nuclear_missiles_we_want_nuclear_missiles = {
 	enable = {
+		is_disabled = no
 		is_special_project_completed = sp:sp_nuclear_warheads
 	}
 	abort_when_not_enabled = yes

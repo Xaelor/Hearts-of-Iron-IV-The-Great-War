@@ -1,6 +1,62 @@
-is_disabled_tag = { #Unused
+is_disabled_tag = {
 	OR = {
 		original_tag = AFA
+		original_tag = GOB
+		original_tag = BHR
+		original_tag = QAT
+		original_tag = KUW
+		original_tag = KHI
+		original_tag = BUK
+		original_tag = TAN
+		original_tag = KUM
+		original_tag = GUA
+		original_tag = ELS
+		original_tag = HON
+		original_tag = NIC
+		original_tag = HAI
+		original_tag = DOM
+		original_tag = LIB
+		original_tag = ASR
+		if = {
+			limit = {
+				is_subject_of = RUS
+			}
+			original_tag = FIN
+		}
+	}
+}
+
+is_disabled = {
+	AND = {
+		has_game_rule = {
+			rule = disable_tags
+			option = DISABLE
+		}
+		OR = {
+			original_tag = AFA
+			original_tag = GOB
+			original_tag = BHR
+			original_tag = QAT
+			original_tag = KUW
+			original_tag = KHI
+			original_tag = BUK
+			original_tag = TAN
+			original_tag = KUM
+			original_tag = GUA
+			original_tag = ELS
+			original_tag = HON
+			original_tag = NIC
+			original_tag = HAI
+			original_tag = DOM
+			original_tag = LIB
+			original_tag = ASR
+			if = {
+				limit = {
+					is_subject_of = RUS
+				}
+				original_tag = FIN
+			}
+		}
 	}
 }
 
