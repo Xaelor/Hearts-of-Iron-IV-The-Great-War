@@ -74,7 +74,8 @@ recruit_character = HSR_ferenc_julier
 recruit_character = HSR_jeno_tombor
 recruit_character = HSR_ferenc_munnich
 recruit_character = HSR_rezso_fiedler
-#recruit_character = #
+recruit_character = HSR_denes_deak_horvath
+
 #recruit_character = #
 #recruit_character = #
 #recruit_character = # 
