@@ -166,6 +166,9 @@ focus_tree = {
 				ideology = democratic
 				popularity = 0.23
 			}
+			add_ideas = {
+				HSR_social_democratic_coop_achieved
+			}
 		}
 	}
 
@@ -220,7 +223,7 @@ focus_tree = {
 			focus = HSR_politic_maintain_curse
 		}
 		completion_reward = {
-			add_political_power = -100
+			add_political_power = 100
 			add_stability = 0.10
 			add_ideas = {
 				HSR_workers_councils

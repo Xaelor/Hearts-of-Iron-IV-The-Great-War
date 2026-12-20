@@ -68,6 +68,9 @@ country_event = {
 	option = {
 		name = int_communist_hungary.3.a
 		complete_national_focus = HSR_tisa_offensive
+		ai_chance = {
+			base = 100
+		}
 	}
 
 	option = {
