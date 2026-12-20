@@ -24,6 +24,14 @@ characters = {
 				factor = 1
 			}
 		}
+		country_leader = {
+			ideology = leninism
+			traits = {
+				retired_officer
+			}
+			expire = "1935.1.1"
+			id = -1
+		}
 	}
 	HSR_bela_kun = {
 		name = HSR_bela_kun
@@ -229,7 +237,7 @@ characters = {
 				original_tag = HSR
 			}
 			traits = {
-				popular_figurehead
+				editor
 			}
 			cost = 150
 			ai_will_do = {
@@ -437,6 +445,92 @@ HSR_denes_deak_horvath = {
 			defense_skill = 1
 			planning_skill = 1
 			logistics_skill = 1
+		}
+	}
+		HSR_otto_steinbruck = {
+		name = HSR_otto_steinbruck
+		portraits = {
+			army = {
+				small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_otto_steinbruck_small.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = HSR_otto_steinbruck
+			traits = { army_artillery_2 }
+			cost = 100
+		}
+	}
+		HSR_teofil_haszala = {
+		name = HSR_teofil_haszala
+		portraits = {
+			army = {
+				small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_teofil_haszala_small.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = HSR_teofil_haszala
+			traits = { army_entrenchment_1 }
+			cost = 100
+		}
+	}
+		HSR_kalman_szakall = {
+		name = HSR_kalman_szakall
+		portraits = {
+			army = {
+				small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_kalman_szakall_small.dds"
+			}
+		}
+		corps_commander = {
+			traits = {defensive_doctrine }
+			skill = 3
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = HSR_kalman_szakall
+			traits = { army_commando_2 }
+			cost = 100
+		}
+	}
+		HSR_jozsef_pogany = {
+		name = HSR_jozsef_pogany
+		portraits = {
+			civilian = {
+				small = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_jozsef_pogany_small.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = HSR_jozsef_pogany
+			traits = {
+				popular_figurehead
+			}
+			cost = 150
+		}
+	}
+		HSR_otto_ferjentsik = {
+		name = HSR_otto_ferjentsik
+		portraits = {
+			army = {
+				small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_otto_ferjentsik_small.dds"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = HSR_otto_ferjentsik
+			allowed = {
+				original_tag = HSR
+			}
+			traits = { army_chief_defensive_1 }
+			cost = 90
+			ai_will_do = {
+				factor = 1
+			}
 		}
 	}
 }

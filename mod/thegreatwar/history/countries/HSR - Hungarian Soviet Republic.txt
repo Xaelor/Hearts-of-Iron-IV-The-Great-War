@@ -75,10 +75,11 @@ recruit_character = HSR_jeno_tombor
 recruit_character = HSR_ferenc_munnich
 recruit_character = HSR_rezso_fiedler
 recruit_character = HSR_denes_deak_horvath
-#recruit_character = #
-#recruit_character = #
-#recruit_character = # 
-#recruit_character = #
+recruit_character = HSR_teofil_haszala
+recruit_character = HSR_otto_steinbruck
+recruit_character = HSR_kalman_szakall
+recruit_character = HSR_jozsef_pogany
+recruit_character = HSR_otto_ferjentsik
 
 
 
@@ -93,7 +94,7 @@ activate_advisor = HSR_tibor_szamuely
 add_dynamic_modifier = {
 	modifier = HSR_ww1_second_home_of_revolution
 }
-set_variable = { HSR_revolution_political_power_factor = -0.5 }
+set_variable = { HSR_revolution_political_power_factor = -0.45 }
 set_variable = { HSR_revolution_consumer_goods_factor = 0.1 }
 set_variable = { HSR_revolution_stability_factor = -0.25 }
 set_variable = { HSR_revolution_war_support_factor = -0.1 }

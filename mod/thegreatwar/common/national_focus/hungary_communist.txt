@@ -1908,6 +1908,10 @@ focus_tree = {
 				HSR_army_experience_gain_army_factor = 0.05
 				tooltip = experience_gain_army_factor_tt
 			}
+			add_to_variable = {
+				HSR_army_army_defence_factor = 0.05
+				tooltip = army_defence_factor_tt
+			}
 		}
 
 		search_filters = {
