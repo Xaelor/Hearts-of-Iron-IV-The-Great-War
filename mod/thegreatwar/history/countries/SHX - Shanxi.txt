@@ -4,6 +4,7 @@
 
 add_ideas = {
 	CHI_warlord_state_idea
+	CHI_warlord_looting_idea
 }
 
 1919.1.1 = {

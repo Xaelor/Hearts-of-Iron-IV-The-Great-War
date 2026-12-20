@@ -2,6 +2,7 @@
 
 add_ideas = {
 	CHI_warlord_state_idea
+	CHI_warlord_looting_idea
 }
 
 # Zhili Clique (Feng Guozhang)

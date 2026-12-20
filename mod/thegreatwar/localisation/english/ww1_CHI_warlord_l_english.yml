@@ -1,4 +1,8 @@
 ﻿l_english:
- CHI_warlord_state_idea: "Warlord State"
- CHI_warlord_state_idea_desc: "Our state is far from the definition of the word. It's a region and people living their daily lives, under the protection of an independent army who swears loyalty to no state. This leads to very little we can do as a government, but it also has its upsides."
- CHI_warlord_state_idea_tt: "" #TT is here because i am too lazy to change the idea name
+ #Ideas
+ CHI_warlord_strenghtened_the_authority_ns: "Strenghtened the Warlord Authority"
+ CHI_warlord_infantry_effort_ns: "Infantry Effort"
+ CHI_warlord_brigade_specialization_ns: "Brigade Specialization"
+ CHI_warlord_army_spirit_ns: "[ROOT.GetAdjective] Army"
+ #Focuses
+ CHI_warlord_focus_on_infantry: "Focus on Infantry Regiments"

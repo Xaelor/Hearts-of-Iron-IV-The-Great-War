@@ -12,6 +12,7 @@ set_popularities = {
 
 add_ideas = {
 	CHI_warlord_state_idea
+	CHI_warlord_looting_idea
 }
 create_country_leader={ 
 	name = "Lu Rongting"

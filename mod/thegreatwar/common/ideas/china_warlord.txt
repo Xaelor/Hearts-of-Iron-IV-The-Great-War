@@ -22,8 +22,218 @@ ideas = {
 				attrition = -0.05
 				supply_consumption_factor = -0.03
 				production_factory_max_efficiency_factor = -0.1
-				custom_modifier_tooltip = CHI_warlord_state_idea_tt
 			}
 		}
+		
+		CHI_warlord_looting_idea = {
+			allowed = { always = no }
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = CHI_neglected_countryside
+
+			removal_cost = -1
+
+			modifier = {
+				consumer_goods_factor = 0.1 
+				production_speed_buildings_factor = -0.05
+				army_morale_factor = 0.05
+			}
+
+		}
+		
+		CHI_warlord_state_idea_2 = {
+			allowed = { always = no }
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			name = CHI_warlord_state_idea
+
+			picture = CHI_warlord
+
+			allowed = {  }
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = -0.05
+				research_speed_factor = -0.03
+				conscription_factor = 0.05
+				attrition = -0.05
+				supply_consumption_factor = -0.05
+				production_factory_max_efficiency_factor = -0.1
+			}
+		}
+
+		CHI_warlord_state_idea_cav = {
+			allowed = { always = no }
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			name = CHI_warlord_state_idea
+
+			picture = CHI_warlord
+
+			allowed = {  }
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = -0.05
+				research_speed_factor = -0.03
+				conscription_factor = 0.06
+				attrition = -0.07
+				supply_consumption_factor = -0.05
+				modifier_army_sub_unit_cavalry_defence_factor = 0.05
+				modifier_army_sub_unit_cavalry_attack_factor = 0.1
+				production_factory_max_efficiency_factor = -0.1
+			}
+		}
+
+		CHI_warlord_state_idea_mnt = {
+			allowed = { always = no }
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			name = CHI_warlord_state_idea
+
+			picture = CHI_warlord
+
+			allowed = {  }
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = -0.05
+				research_speed_factor = -0.03
+				army_core_attack_factor = 0.05
+				conscription_factor = 0.06
+				attrition = -0.05
+				supply_consumption_factor = -0.07
+				production_factory_max_efficiency_factor = -0.1
+			}
+		}
+		
+		CHI_warlord_strenghtened_the_authority_ns = {
+			allowed = { always = no }
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = CHI_warlord
+
+			allowed = {  }
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = 0.05
+				command_power_gain_mult = 0.15
+				consumer_goods_factories_factor = -0.1
+			}
+		}
+		
+		CHI_warlord_infantry_effort_ns = {
+			allowed = { always = no }
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = CHI_warlord
+
+			allowed = {  }
+
+			removal_cost = -1
+
+			modifier = {
+				army_attack_factor = 0.08
+				army_defence_factor = 0.08
+			}
+		}
+		
+		CHI_warlord_brigade_specialization_ns = {
+			allowed = { always = no }
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = CHI_warlord
+
+			allowed = {  }
+
+			removal_cost = -1
+
+			modifier = {
+				special_forces_cap = 0.05
+				special_forces_out_of_supply_factor = -0.05
+			}
+		}
+		
+		CHI_warlord_army_spirit_ns = {
+			allowed = { always = no }
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = CHI_warlord
+
+			allowed = {  }
+
+			removal_cost = -1
+
+			modifier = {
+			    army_core_attack_factor = 0.05
+				army_core_defence_factor = 0.025
+			} 
+		}
+		
+		CHI_tsr_funding_public_research = {
+			allowed = { always = no }
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture =  generic_research_bonus
+
+			removal_cost = -1
+
+			modifier = {
+				research_speed_factor = 0.05
+				consumer_goods_factor = -0.05
+			}
+		}
+		
+		CHI_long_term_economic_planning = {
+			allowed = { always = no }
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture =  generic_central_management
+
+			removal_cost = -1
+
+			modifier = {
+				production_speed_industrial_complex_factor = 0.05
+				production_speed_arms_factory_factor = 0.05
+				production_speed_supply_node_factor = 0.1
+			}
+		}
+		
     }
 }
