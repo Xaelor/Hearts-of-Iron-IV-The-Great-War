@@ -295,5 +295,13 @@ ideas = {
 				stability_factor = 0.10
 			}
 		}
+		HSR_hungarian_spirit = {
+			picture = HUN_wuw_HUN_hungarian_national_defense_association
+
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+			}
+		}
 	}
 }

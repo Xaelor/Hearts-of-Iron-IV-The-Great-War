@@ -86,11 +86,11 @@ focus_tree = {
 		completion_reward = {
 			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
 			add_to_variable = {
-				HSR_revolution_war_support_factor = -0.05
+				HSR_revolution_political_power_factor = 0.1
 				tooltip = war_support_factor_tt
 			}
 			add_to_variable = {
-				HSR_revolution_stability_factor = 0.05
+				HSR_revolution_stability_factor = 0.10
 				tooltip = stability_factor_tt
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt
@@ -154,17 +154,17 @@ focus_tree = {
 				tooltip = political_power_factor_tt
 			}
 			add_to_variable = {
-				HSR_revolution_democratic_drift = 0.02
+				HSR_revolution_democratic_drift = 0.04
 				tooltip = democratic_drift_tt
 			}
 			add_to_variable = {
-				HSR_revolution_communism_drift = -0.01
+				HSR_revolution_communism_drift = -0.02
 				tooltip = communism_drift_tt
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt
 			add_popularity = {
 				ideology = democratic
-				popularity = 0.20
+				popularity = 0.23
 			}
 		}
 	}
@@ -1658,6 +1658,7 @@ focus_tree = {
 			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
 			add_to_variable = {
 				HSR_revolution_war_support_factor = 0.05
+				HSR_revolution_stability_factor = 0.05
 				tooltip = war_support_factor_tt
 			}
 		}
