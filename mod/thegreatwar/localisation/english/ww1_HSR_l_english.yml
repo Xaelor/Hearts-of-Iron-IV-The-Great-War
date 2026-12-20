@@ -13,13 +13,15 @@
  HSR_state_reanimation: "State Reanimation"
  HSR_Fruits_of_reforms: "Fruits of Reforms"
 #Focuses
+ communist_hungarian_focus: "Hungarian Soviet Republic Focus Tree"
+
  HSR_social_democracy: "Social Democracy"
  HSR_social_democracy_desc: ""
  HSR_New_reforms: "New Reforms"
  HSR_New_reforms_desc: "New reforms from the new soc-dem government has arrived."
  HSR_disband_red_guard: "Disband Red Guard"
  HSR_disband_red_guard_desc: ""
- HSR_restorereligeon: "Restore Religeon"
+ HSR_restorereligeon: "Restore Religion"
  HSR_restorereligeon_desc: ""
  HSR_freepress: "Free Press"
  HSR_freepress_desc: "We can restore free press for some support from Magyars."

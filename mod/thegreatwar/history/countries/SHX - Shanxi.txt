@@ -2,6 +2,11 @@
 
 # Constitutional Protection Movement
 
+add_ideas = {
+	CHI_warlord_state_idea
+	CHI_warlord_looting_idea
+}
+
 1919.1.1 = {
 
 	set_politics = {
@@ -9,8 +14,18 @@
 	    last_election = "1910.1.1"
 	    elections_allowed = no
 	}
+	
+	set_popularities = {
+    	neutrality = 100
+    }
 
-	create_country_leader={ name = SHX_Yan_Xishan picture="gfx/hoi4tgw_portraits/WarlordEra/Yan_Xishan.dds" expire="1935.1.1" ideology=despotism traits = { } }
+	create_country_leader = { 
+	    name = SHX_Yan_Xishan 
+	    picture="gfx/hoi4tgw_portraits/WarlordEra/Yan_Xishan.dds" 
+	    expire="1935.1.1" 
+	    ideology = despotism 
+	    traits = { } 
+	}
 
 	oob = "SHX_1919"
 }

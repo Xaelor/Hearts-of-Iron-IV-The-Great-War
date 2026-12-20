@@ -8,10 +8,6 @@ state = {
 		add_core_of = QIN
 		add_core_of = CHI
 
-		#victory_points = {
-		#	7940 10 # Goldmud was not ofunded until in the late fifties
-		#}
-
 		victory_points = {
 			8018 1 # Yushu
 		}
@@ -22,15 +18,16 @@ state = {
 
 		1912.2.12 = {
 			owner = CHI
-			controller = CHI
+		}
+		
+		1919.1.1 = {
+			owner = XSM
+			add_core_of = XSM
 		}
 
 		1936.1.1 = {
-			owner = XSM
-			controller = XSM
-			add_core_of = XSM
 			buildings = {
-				industrial_complex = 2
+				industrial_complex = 1
 			}
 		}
 

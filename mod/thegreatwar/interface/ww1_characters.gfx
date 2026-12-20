@@ -468,6 +468,17 @@ spriteTypes = {
 	# HON
 	spriteType = { name = "GFX_Portrait_HON_rafael_lopez_gutierrez" texturefile = "gfx/leaders/HON_rafael_lopez_gutierrez.dds" }
 	spriteType = { name = "GFX_Portrait_HON_miguel_r_davila" texturefile = "gfx/hoi4tgw_portraits/HON/country_leaders/HON_miguel_r_davila.dds" }
+	# HSR
+	spriteType = { name = "GFX_Portrait_HSR_bela_kun" texturefile = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_bela_kun.dds" }
+	spriteType = { name = "GFX_Portrait_HSR_vilmos_bohm" texturefile = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_vilmos_bohm.dds" }
+	spriteType = { name = "GFX_Portrait_HSR_mihaly_karolyi" texturefile = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_mihaly_karolyi.dds" }
+	spriteType = { name = "GFX_Portrait_HSR_aurel_stromfeld" texturefile = "gfx/hoi4tgw_portraits/HSR/army_generals/HSR_aurel_stromfeld.dds" }
+	spriteType = { name = "GFX_Portrait_HSR_jeno_landler" texturefile = "gfx/hoi4tgw_portraits/HSR/army_generals/HSR_jeno_landler.dds" }
+	spriteType = { name = "GFX_Portrait_HSR_jozsef_cserny" texturefile = "gfx/hoi4tgw_portraits/HSR/army_generals/HSR_jozsef_cserny.dds" }
+	spriteType = { name = "GFX_Portrait_HSR_ferenc_szombathelyi" texturefile = "gfx/hoi4tgw_portraits/HSR/army_generals/HSR_ferenc_szombathelyi.dds" }
+	spriteType = { name = "GFX_Portrait_HSR_bela_vago" texturefile = "gfx/hoi4tgw_portraits/HSR/army_generals/HSR_bela_vago.dds" }
+	spriteType = { name = "GFX_Portrait_HSR_henrik_werth" texturefile = "gfx/hoi4tgw_portraits/HSR/army_generals/HSR_henrik_werth.dds" }
+	spriteType = { name = "GFX_Portrait_HSR_jozsef_kerekes" texturefile = "gfx/hoi4tgw_portraits/HSR/army_generals/HSR_jozsef_kerekes.dds" }
 	# HUN
 	spriteType = { name = "GFX_Portrait_HUN_tersztyanszky_von_nadas" texturefile = "gfx/generals/HUN_tersztyanszky_von_nadas.dds" }
 	spriteType = { name = "GFX_Portrait_HUN_kolossvary_de_kolosvar" texturefile = "gfx/generals/HUN_kolossvary_de_kolosvar.dds" }

@@ -257,7 +257,7 @@ focus_tree = {
 			factor = 10
 		}
 		completion_reward = {
-			#add_ideas = UBD_allied_investments_idea
+			add_ideas = ww1_entente_investments
 		}
 	}
 	focus = {

@@ -174,3 +174,10 @@ set_popularities = {
 	communism = 0
 	neutrality = 75
 }
+
+1919.1.1 = {
+    add_ideas = {
+	    CHI_warlord_state_idea
+	    CHI_warlord_looting_idea
+	}
+}

@@ -30,14 +30,11 @@ state = {
 		}
 
 		1919.1.1 = {
-			owner = ZHC
-			add_core_of = ZHC
+			owner = SND
+			add_core_of = SND
 		}
 
 		1936.1.1 = {
-			owner = SND
-			controller = SND
-			add_core_of = SND
 			buildings = {
 				air_base = 3
 			}

@@ -92,6 +92,9 @@ bookmarks = {
 				ww1_shame_of_defeat
 			}
 			focuses = {
+			    TUR_interwar_allow_for_british_landings
+			    TUR_interwar_question_of_eastern_vilayets
+			    TUR_interwar_disarm_the_resistance
 			}
 		}
 
@@ -178,12 +181,12 @@ bookmarks = {
 			}
 		}
 
-		"UKR" = {
+		UKR = {
 			minor = yes
 			history = "UKR_THE_AFTERMATH_OF_VERSAILLES_DESC"
 			ideology = democratic
 			version = base_game
-			label = { new_content }
+			label = { ww1_new_content }
 			ideas = {
 				UKR_cossacks_1
 				UKR_crap_economy_2

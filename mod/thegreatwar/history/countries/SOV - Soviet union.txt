@@ -330,6 +330,7 @@ if = {
 1919.7.1 = {
 
 	oob = "SOV_1919"
+	
 	add_ideas = {
 		SOV_interwar_spirit_LeninRedArmy
 	}

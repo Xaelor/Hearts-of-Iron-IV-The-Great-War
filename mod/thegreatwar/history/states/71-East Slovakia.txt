@@ -1,42 +1,53 @@
 state = {
-    id = 71
-    name = "STATE_71"
-    local_supplies = 1.0
-    manpower = 1197800
-    state_category = rural
+	id = 71
+	name = "STATE_71"
+	manpower = 1197800
+	
+	resources = {
+		coal = 4
+		wood = 11
+		steel = 9
+	}
 
-    provinces = {
-        555 581 3550 3581 6586 6604 11554
-    }
-    resources = {
-        wood = 10
-        steel = 30
-    }
-    history = {
-        owner = AUH
-        add_core_of = CZE
-        add_core_of = AUH
-        add_core_of = HUN
+
+	state_category = town
+	
+	history = {
+		
+		owner = AUH
+
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+		}
+
+		add_core_of = HUN
+		add_core_of = AUH
 		add_core_of = SLO
-        buildings = {
-            infrastructure=3
-            industrial_complex = 2
-        }
-        1919.1.1 = {
-            owner = CZE
-            controller = CZE
-            HSR = {
+
+		victory_points = {
+			3581 3 # Presov
+		}
+
+		1919.1.1 = {
+			owner = CZE
+			controller = CZE
+			add_core_of = CZE
+			remove_core_of = HUN
+			HSR = {
 				set_province_controller = 555
 			}
-        }
-        1936.1.1 = {
-            buildings = {
-                infrastructure=2
-                industrial_complex = 2
-            }
-        }
-        1939.3.14 = {
-            owner = SLO
-        }
-    }
+		}
+
+		1939.3.14 = {
+			owner = SLO
+			controller = SLO
+		}
+	}
+
+	provinces = {
+		555 581 3550 3581 6586 6604 11554
+	}
+
+	local_supplies = 1.0 
 }

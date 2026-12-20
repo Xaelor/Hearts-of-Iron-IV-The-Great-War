@@ -354,6 +354,47 @@ country_event = {
 			target = TIB
 			autonomy_state = autonomy_free
 		}
+		CHI = {
+		    if = {
+			    limit = {
+				    controls_state = 757
+				}
+			    annex_country = {
+				    target = TIB
+				    transfer_troops = no
+			    }
+			}
+			else = {
+			    white_peace = TIB
+			}
+			
+			if = {
+			    limit = {
+				    controls_state = 330
+				}
+			    annex_country = {
+				    target = MON
+				    transfer_troops = no
+			    }
+			}
+			else = {
+			    white_peace = MON
+			}
+			
+			if = {
+			    limit = {
+				    controls_state = 329
+				}
+			    annex_country = {
+				    target = TAN
+				    transfer_troops = no
+			    }
+			}
+			else = {
+			    white_peace = TAN
+			}
+		    
+		}
 		random_country_with_original_tag = {
 			original_tag_to_check = QIN
 			limit = {

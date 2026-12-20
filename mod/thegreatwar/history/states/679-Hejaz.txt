@@ -16,6 +16,7 @@ state={
 		
 		1919.1.1 = {
 			owner = HJZ
+			add_core_of = SAU
 		}
 		
 		owner = TUR
@@ -29,7 +30,6 @@ state={
 			12883 = {
 				naval_base = 5
 			}
-
 		}
 
 	}

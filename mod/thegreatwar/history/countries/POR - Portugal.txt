@@ -177,6 +177,8 @@ create_equipment_variant={ name="Dom Carlos I Class" type=light_cruiser_1890 par
 
 1914.1.1 = {
 	oob = "POR_1914"
+	
+	drop_cosmetic_tag = yes
 
 	#-------------------------------------------------------
 	#							NF
@@ -252,20 +254,24 @@ create_equipment_variant={ name="Dom Carlos I Class" type=light_cruiser_1890 par
 	}
 
 	set_politics = {
-	    ruling_party = neutrality
-	    last_election = "1911.5.28"
-	    election_frequency = 48
-	    elections_allowed = yes
+		ruling_party = democratic
+		elections_allowed = yes
+		last_election = "1918.12.16"
 	}
 	set_popularities = {
-	    democratic = 5
-	    fascism = 5
-	    communism = 4
-	    neutrality = 86
+		neutrality = 15
+		fascism = 5
+		democratic = 75
+		communism = 5
+	}
+	
+	remove_ideas = {
+	    POR_unstable_monarchy
 	}
 
 	add_ideas = {
 		ww1_legacy_of_the_scramble_for_africa
+		POR_unstable_republic
 		neutrality_idea
 		limited_conscription
 	}

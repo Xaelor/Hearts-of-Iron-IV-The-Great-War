@@ -316,19 +316,24 @@ PRC = {
 	color_ui = rgb { 255 255 122 }
 }
 
-GXC = {
-	color = rgb { 71 113 97 }
-	color_ui = rgb { 255 255 122 }
-}
-
 SHX = {
 	color = rgb { 82  2  15 }
 	color_ui = rgb { 255 255 122 }
 }
 
 XSM = {
-	color = rgb { 152 130 191 }
-	color_ui = rgb { 255 255 122 }
+	color = rgb { 105 90 132 }
+	color_ui = rgb { 105 90 132 }
+}
+
+GSM = {
+	color = rgb { 105 60 100 } 
+	color_ui = rgb { 12 26 39 }
+}
+
+GXC = {
+	color = rgb { 71 113 97 }
+	color_ui = rgb { 71 113 97 }
 }
 
 BOS = {
@@ -1165,8 +1170,23 @@ GDC = {
 }
 
 SIC = {
-	color = rgb { 255 244 190 }
-	color_ui = rgb { 255 255 209 }
+	color = rgb { 0 96 128 }
+	color_ui = rgb { 0 77 102 } 
+}
+
+XIC = {
+	color = rgb { 43 92 181 }
+	color_ui = rgb { 45 100 190 } 
+}
+
+SND = {
+	color = rgb { 230 92 0 }
+	color_ui = rgb { 153 61 0 } 
+}
+
+GSM = {
+	color = rgb { 105 60 100 } 
+	color_ui = rgb { 12 26 39 }
 }
 
 GZC = {
