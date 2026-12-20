@@ -80,6 +80,7 @@ recruit_character = HSR_otto_steinbruck
 recruit_character = HSR_kalman_szakall
 recruit_character = HSR_jozsef_pogany
 recruit_character = HSR_otto_ferjentsik
+recruit_character = HSR_jozsef_steiner
 
 
 

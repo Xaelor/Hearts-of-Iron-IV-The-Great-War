@@ -533,4 +533,20 @@ HSR_denes_deak_horvath = {
 			}
 		}
 	}
+    HSR_jozsef_steiner = {
+        name = HSR_jozsef_steiner
+        portraits = {
+            army = {
+                small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_teofil_haszala_small.dds"
+            }
+        }
+        advisor = {
+            slot = air_chief
+            idea_token = HSR_jozsef_steiner_air_chief
+            traits = {
+                air_air_superiority_2
+            }
+            cost = 100
+        }
+    }
 }
