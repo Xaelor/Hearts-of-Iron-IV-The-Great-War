@@ -18,9 +18,6 @@ focus_tree = {
 		y = 0
 		cost = 5
 
-		available = {
-		has_completed_focus = HSR_end
-	}
 		mutually_exclusive = {
 			focus = HSR_politic_maintain_curse
 		}
@@ -86,11 +83,11 @@ focus_tree = {
 		completion_reward = {
 			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
 			add_to_variable = {
-				HSR_revolution_political_power_factor = 0.1
+				HSR_revolution_war_support_factor = -0.05
 				tooltip = war_support_factor_tt
 			}
 			add_to_variable = {
-				HSR_revolution_stability_factor = 0.10
+				HSR_revolution_stability_factor = 0.05
 				tooltip = stability_factor_tt
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt
@@ -154,17 +151,17 @@ focus_tree = {
 				tooltip = political_power_factor_tt
 			}
 			add_to_variable = {
-				HSR_revolution_democratic_drift = 0.04
+				HSR_revolution_democratic_drift = 0.02
 				tooltip = democratic_drift_tt
 			}
 			add_to_variable = {
-				HSR_revolution_communism_drift = -0.02
+				HSR_revolution_communism_drift = -0.01
 				tooltip = communism_drift_tt
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt
 			add_popularity = {
 				ideology = democratic
-				popularity = 0.23
+				popularity = 0.2
 			}
 		}
 	}
@@ -176,9 +173,7 @@ focus_tree = {
 		x = 4
 		y = 0
 		cost = 5
-		available = {
-		has_completed_focus = HSR_end
-	}
+
 		mutually_exclusive = {
 			focus = HSR_social_democracy
 		}
@@ -309,7 +304,7 @@ focus_tree = {
 		icon = GFX_focus_GER_end_european_communism
 		x = 13
 		y = 0
-		cost = 2.9
+		cost = 4
 
 		completion_reward = {
 			country_event = int_communist_hungary.3
@@ -1096,9 +1091,7 @@ focus_tree = {
 		x = 24
 		y = 0
 		cost = 7.2
-		available = {
-		has_completed_focus = HSR_end
-	}
+
 		completion_reward = {
 			random_owned_controlled_state = {
 				limit = {
@@ -1530,9 +1523,7 @@ focus_tree = {
 		x = 32
 		y = 0
 		cost = 5
-		available = {
-		has_completed_focus = HSR_end
-	}
+
 		completion_reward = {
 			ww1_upgrade_mobilization_law = yes
 		}
@@ -1549,9 +1540,7 @@ focus_tree = {
 		x = 2
 		y = 0
 		cost = 7.2
-		available = {
-		has_completed_focus = HSR_end
-	}
+
 		completion_reward = {
 			upgrade_economy_law = yes
 		}
@@ -1658,7 +1647,6 @@ focus_tree = {
 			custom_effect_tooltip = HSR_modify_2nd_home_of_revolution_tt
 			add_to_variable = {
 				HSR_revolution_war_support_factor = 0.05
-				HSR_revolution_stability_factor = 0.05
 				tooltip = war_support_factor_tt
 			}
 		}
@@ -1907,10 +1895,6 @@ focus_tree = {
 			add_to_variable = {
 				HSR_army_experience_gain_army_factor = 0.05
 				tooltip = experience_gain_army_factor_tt
-			}
-			add_to_variable = {
-				HSR_army_army_defence_factor = 0.05
-				tooltip = army_defence_factor_tt
 			}
 		}
 
