@@ -163,9 +163,6 @@ focus_tree = {
 				ideology = democratic
 				popularity = 0.2
 			}
-			add_ideas = {
-				HSR_social_democratic_coop_achieved
-			}
 		}
 	}
 
