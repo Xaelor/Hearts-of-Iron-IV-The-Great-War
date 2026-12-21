@@ -1,32 +1,27 @@
 state = {
-    id = 70
-    name = "STATE_70"
-    local_supplies = 1.0
-    manpower = 1230500
 
-    state_category = city
+	id = 70
 
-    provinces = {
-        541 3484 3537 9539 9692 11522 11539
-    }
+	name = "STATE_70"
 
-    resources = {
-        wood = 24
-        tungsten = 14
-    }
+	manpower = 1230500
+	
+	state_category = city
+	
+	resources = {
+		tungsten = 5
+		wood = 19
+	}
 
-    history = {
-        victory_points = { 9692 10 }
-        owner = AUH
-        add_core_of = CZE
-        add_core_of = AUH
-        add_core_of = HUN
-		add_core_of = SLO
+	history = {
 
-        buildings = {
-            infrastructure=2
-            industrial_complex = 3
-			
+		owner = AUH
+		
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 3
+			arms_factory = 2
+			air_base = 3
 			3484 = {
 				landmark_bojnice_castle = {
 					level = 1
@@ -35,14 +30,44 @@ state = {
 					}
 				}
 			}
-        }
 
-        1919.1.1 = {
-            owner = CZE
-            controller = CZE
-            HSR = {
-                set_province_controller = 3537
-            }
-        }
-    }
+		}
+
+		victory_points = {
+			9692 10 # Bratislava
+		}
+
+		victory_points = {
+			11539 5 # Zilina
+		}
+
+		victory_points = {
+			541 2 # Nitra
+		}
+
+		add_core_of = AUH
+		add_core_of = HUN
+		add_core_of = SLO
+
+		1919.1.1 = {
+			owner = CZE
+			controller = CZE
+			add_core_of = CZE
+			HSR = {
+				set_province_controller = 3537
+			}
+		}
+
+		1939.3.14 = {
+			owner = SLO
+			controller = SLO
+		}
+		
+	}
+
+	provinces = {
+		541 3484 3537 9539 9692 11522 11539 
+	}
+
+	local_supplies = 3.0 
 }

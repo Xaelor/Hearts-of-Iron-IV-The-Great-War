@@ -9,6 +9,7 @@ state={
 		
 		1919.1.1 = {
 			owner = HJZ
+			add_core_of = SAU
 		}
 	}
 	provinces={

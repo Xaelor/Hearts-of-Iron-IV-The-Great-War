@@ -24,13 +24,14 @@ state={
 
 		1912.2.12 = {
 			owner = CHI
-			controller = CHI
+		}
+		
+		1919.1.1 = {
+			owner = XSM
+			add_core_of = XSM
 		}
 
 		1936.1.1 = {
-			owner = XSM
-			controller = XSM
-			add_core_of = XSM
 			buildings = {
 				industrial_complex = 1
 			}

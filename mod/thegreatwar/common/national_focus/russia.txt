@@ -903,7 +903,7 @@ focus_tree = {
 	}
 	focus = {
 		id = RUS_ww1_add_fuel_to_the_fire
-		icon = GFX_goal_generic_major_alliance
+		icon = GFX_focus_invite_yugoslavia
 		available = {
 			OR = {
 				has_global_flag = kis_franzferdinand_murdered
@@ -1484,7 +1484,7 @@ focus_tree = {
 			focus = RUS_ww1_add_fuel_to_the_fire
 			focus = RUS_ww1_ApeasementBalkans
 		}
-		icon = GFX_goal_tripartite_pact
+		icon = GFX_focus_invite_romania
 		available = {
 			NOT = {
 				has_war_with = ROM

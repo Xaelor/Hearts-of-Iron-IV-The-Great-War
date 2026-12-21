@@ -15,7 +15,7 @@
 units = {
 	division= { 
 		name = "1. Czech Militia"
-		location = 9
+		location = 11542
 		division_template="Czech Militia"
 		start_experience_factor = 0.4
 	}
@@ -28,28 +28,28 @@ units = {
 
 	division= { 
 		name = "3. Czech Militia"
-		location = 9 
-		division_template="Ruthenian Militia"
+		location = 11542
+		division_template="Czech Militia"
 		start_experience_factor = 0.3
 	}	
 
 	division= { 
 		name = "4. Czech Militia"
-		location = 9 
-		division_template="Ruthenian Militia"
+		location = 11542
+		division_template="Czech Militia"
 		start_experience_factor = 0.3
 	}	
 
 	division= { 
 		name = "5. Czech Militia"
-		location = 9 
+		location = 11542 
 		division_template="Czech Militia"
 		start_experience_factor = 0.3
 	}
 
 	division= { 
 		name = "6. Czech Militia"
-		location = 9 
+		location = 11542
 		division_template="Czech Militia"
 		start_experience_factor = 0.4
 	}	

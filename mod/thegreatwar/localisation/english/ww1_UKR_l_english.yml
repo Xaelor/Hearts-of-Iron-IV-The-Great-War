@@ -2,6 +2,8 @@
 #Leader Descriptions
  POLITICS_NESTOR_MAKHNO_DESC: "Nestor Makhno a great military strategist and anarchist political leader of Makhnovshchina movement."
 #Focuses
+ ukraine_focus: "Ukraine Focus Tree"
+
  UKR_go_hetamate: "Preserve the Hetamate"
  UKR_go_hetamate_desc: ""
  UKR_conscripts: "Regional Conscripts"

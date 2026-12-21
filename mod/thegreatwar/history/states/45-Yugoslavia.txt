@@ -24,6 +24,7 @@ state = {
 			owner = YUG
 			add_core_of = YUG
 			add_core_of = HSR
+			remove_core_of = HUN
 		}
 	}
 }

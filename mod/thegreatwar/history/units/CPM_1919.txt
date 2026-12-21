@@ -39,7 +39,7 @@ units = {
 			is_name_ordered = yes 
 			name_order = 1 
 		}
-		location = 1319
+		location = 1047
 		division_template = "Infantry Division"
 		start_experience_factor = 0.5
 		start_equipment_factor = 1
@@ -50,7 +50,7 @@ units = {
 			is_name_ordered = yes 
 			name_order = 1 
 		}
-		location = 1319
+		location = 1047
 		division_template = "Infantry Division"
 		start_experience_factor = 0.5
 		start_equipment_factor = 1
@@ -61,7 +61,7 @@ units = {
 			is_name_ordered = yes 
 			name_order = 1 
 		}
-		location = 10404
+		location = 1047
 		division_template = "Infantry Brigade"
 		start_experience_factor = 0.5
 		start_equipment_factor = 1
@@ -83,7 +83,7 @@ units = {
 			is_name_ordered = yes 
 			name_order = 1 
 		}
-		location = 9974
+		location = 1047
 		division_template = "Infantry Division"
 		start_experience_factor = 0.5
 		start_equipment_factor = 1

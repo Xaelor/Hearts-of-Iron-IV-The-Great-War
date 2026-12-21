@@ -21,7 +21,7 @@ ideas = {
 
 		CHI_beiyang_army = {
 
-			picture = chi_army_corruption
+			picture = CHI_beiyang_army
 
 			allowed = {
 				always = no

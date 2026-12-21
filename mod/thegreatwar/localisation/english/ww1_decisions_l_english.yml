@@ -136,4 +136,6 @@
  # TEMPLATE #
  foreign_affairs_formable_nations_template: "$foreign_affairs_formable_nations_button_tt_fake$: InsertText"
  # GENERIC #
+ ww1_form_highlighted_states_trigger_tt: "Controls all §Yhighlighted§! states."
+
  ww1_form_greater_hungary: "$foreign_affairs_formable_nations_button_tt_fake$: Greater Hunagry"

@@ -19,13 +19,16 @@ state={
 
 		1912.2.12 = {
 			owner = CHI
-			controller = CHI
 			remove_core_of = QIN
+		}
+		
+		1919.1.1 = {
+			owner = XIC
+			add_core_of = XIC
 		}
 
 		1936.1.1 = {
 			owner = PRC
-			controller = PRC
 			add_core_of = PRC
 		}
 	}

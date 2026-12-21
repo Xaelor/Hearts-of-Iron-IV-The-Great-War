@@ -4,7 +4,7 @@ state = {
 	manpower = 340000
 
 	resources = {
-		oil = 3.000
+		oil = 3
 	}
 
 	history = {
@@ -19,13 +19,12 @@ state = {
 		buildings = {
 			infrastructure = 1
 			12702 = {
-				naval_base = 6
+				naval_base = 2
 			}
 		}
 
 		1914.1.1 = {
 			owner = SAU
-			controller = SAU
 		}
 	}
 	

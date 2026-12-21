@@ -3489,7 +3489,7 @@ focus_tree = {
 	}
 	focus = {
 		id = TUR_ww1_caucasian_campaign
-		icon = GFX_hoi4tgw_ww1_tur_caucasian_campaign
+		icon = GFX_focus_generic_mountain_troops
 		prerequisite = { focus = TUR_ww1_call_for_jihad }
 		available = {
 		    NOT = {

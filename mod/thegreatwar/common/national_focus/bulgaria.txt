@@ -2175,8 +2175,9 @@ focus_tree = {
 		icon = GFX_goal_generic_construct_infrastructure
 		cost = 4
 
-		x = 45
+		x = 4
 		y = 0
+		relative_position_id = BUL_ww1_start_naval_armament
 
 		completion_reward = {
 			random_owned_controlled_state = {

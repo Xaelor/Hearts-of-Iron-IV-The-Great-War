@@ -24,6 +24,7 @@ on_actions = {
 						TUR_yemen_campaign_ns
 						TUR_sarikamish_operation_ns
 						TUR_turkish_refugees_ns
+						TUR_german_training_ns
 					}
 					
 					add_political_power = -700
@@ -78,6 +79,70 @@ on_actions = {
 						}
 					}
 					remove_core_of = AUH
+				}
+			}
+		}
+		
+		#Removing the Cosmetic Tag of POR
+		effect = {
+			IF = {
+				limit = {
+					date > 1914.1.1
+				}
+				POR = {
+				    drop_cosmetic_tag = yes
+				}
+			}
+		}
+		
+		#Giving Saudis Wargoals on Other Arab Nations
+		effect = {
+			IF = {
+				limit = {
+					date > 1919.1.1
+				}
+				SAU = {
+				    create_wargoal = {
+				        type = annex_everything
+				        target = ASR
+			        }
+					create_wargoal = {
+				        type = annex_everything
+				        target = HJZ
+			        }
+					create_wargoal = {
+				        type = annex_everything
+				        target = JBS
+			        }
+				}
+			}
+		}
+		
+		#Adding GXC YUN and GZC to CPM alliance
+		effect = {
+			IF = {
+				limit = {
+					date > 1919.1.1
+				}
+				CPM = {
+				    add_to_faction = GXC
+					add_to_faction = YUN
+					add_to_faction = GZC
+				}
+			}
+		}
+		
+		#Removing the Cores of QIN
+		effect = {
+			IF = {
+				limit = {
+					date > 1914.1.1
+				}
+				every_state = {
+					limit = {
+						is_core_of = QIN
+					}
+					remove_core_of = QIN
 				}
 			}
 		}
@@ -245,6 +310,12 @@ on_actions = {
 				}
 				set_global_flag = kis_xinhai_revolution_ended
 				news_event = { id = kis_news.123 hours = 6 }
+				every_state = {
+					limit = {
+						is_core_of = CHI
+					}
+					remove_core_of = CHI
+				}
 			}
 			if = {
 				limit = {
@@ -276,6 +347,15 @@ on_actions = {
 						idea = QIN_aftermath_of_xinhai
 						days = 720
 					}
+					CHI_sun_yat_sen = {
+						add_country_leader_trait = CHI_father_of_the_republic
+		            }
+				}
+				every_state = {
+					limit = {
+						is_core_of = QIN
+					}
+					remove_core_of = QIN
 				}
 				set_global_flag = kis_xinhai_revolution_ended
 				news_event = { id = kis_news.119 hours = 6 }

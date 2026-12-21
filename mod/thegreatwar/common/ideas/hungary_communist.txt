@@ -286,6 +286,10 @@ ideas = {
 		HSR_workers_councils = {
 			picture = generic_agrarian_reform
 
+			allowed = {
+				always = no
+			}
+
 			modifier = {
 				production_factory_efficiency_gain_factor = 0.04
 				production_factory_max_efficiency_factor = 0.04
@@ -303,16 +307,5 @@ ideas = {
 				army_defence_factor = 0.05
 			}
 		}
-
-
-        HSR_social_democratic_coop_achieved = {
-            picture = GER_limited_democratic_principles
-
-            allowed_civil_war = {
-                always = no
-			}
-            modifier = {
-                drift_defence_factor = 0.10
-            }
-        }
-    }
+	}
+}

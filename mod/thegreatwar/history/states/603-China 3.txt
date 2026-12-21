@@ -19,23 +19,21 @@ state={
 			owner = CHI
 			controller = CHI
 		}
-
+		
 		1919.1.1 = {
-			owner = CPM
-			add_core_of = CPM
+			owner = GZC
+			add_core_of = GZC
 		}
 
 		1936.1.1 = {
-			owner = CHI
-			controller = CHI
 			buildings = {
-				arms_factory = 2
+				arms_factory = 1
 			}
 		}
 
 		1939.1.1 = {
 			buildings = {
-				industrial_complex = 4
+				industrial_complex = 2
 				infrastructure = 2
 				air_base = 1
 			}

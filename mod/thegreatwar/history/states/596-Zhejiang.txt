@@ -10,19 +10,14 @@ state = {
 	}
 	history={
 		victory_points={ 9974 1 }
-		victory_points={ 7191 1 }
+		victory_points={ 7191 3 }
 		owner=QIN
 		add_core_of=CHI
 		add_core_of=QIN
 		1912.2.12={ owner=CHI }
-
-		1919.1.1 = {
-			owner = CPM
-			add_core_of = CPM
-		}
 		
 		buildings={
-			infrastructure=3
+			infrastructure=2
 			7191={ naval_base=1 coastal_bunker=1 bunker=1 }
 			9974={ naval_base=3 coastal_bunker=1 bunker=1 }
 			1055={ naval_base=3 coastal_bunker=1 bunker=1 }
