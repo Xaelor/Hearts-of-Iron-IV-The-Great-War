@@ -1,0 +1,105 @@
+foreign_affairs = {
+
+	CHI_warlord_collapse_of_the_cpm = {
+
+		icon = GFX_decisions_generic_infiltration
+		
+		allowed = {
+			original_tag = CPM
+		}
+
+		activation = {
+			always = yes
+		}
+
+		available = {
+			hidden_trigger = {
+				always = no
+			}
+		}
+		
+		cancel_trigger = {
+		    has_global_flag = CHI_warlord_cpm_saved_gflg
+		}
+
+		is_good = no
+
+		days_mission_timeout = 204
+
+		ai_will_do = {
+			base = 0
+		}
+
+		fire_only_once = yes
+
+		timeout_effect = {
+			country_event = int_warlords.1
+		}
+	}
+
+}
+
+CHI_warlord_retake_lost_lands_dec_cat = {
+
+	CHI_warlord_retake_lost_lands_ports = {
+
+		icon = GFX_decision_generic_political_discourse
+
+		priority = 10
+
+		allowed = {
+			original_tag = GXC
+			original_tag = YUN
+			original_tag = GZC
+			original_tag = SIC
+			original_tag = GSM
+			original_tag = XSM
+			original_tag = SIK
+			original_tag = KUM
+			original_tag = SHX
+			original_tag = XIC
+			original_tag = SND
+		}
+
+		visible = {
+			has_completed_focus = CHI_warlord_retake_lost_lands
+		}
+
+		available = {
+			NOT = {
+				OR = {
+				    controls_state = 326
+					controls_state = 729
+					controls_state = 728
+					controls_state = 745
+					controls_state = 1083
+					controls_state = 743
+				}
+			}
+		}
+
+		days_remove = 70
+
+		cost = 75
+
+		fire_only_once = no
+
+		ai_will_do = {
+			factor = 0
+			modifier = {
+				factor = 10
+				is_historical_focus_on = no
+			}
+		}
+
+		visible = {
+		}
+
+		remove_effect = {
+			add_to_variable = {
+				TUR_monarchy_support_var = 5
+				tooltip = sultan_support_tt
+			}
+		}
+	}
+}
