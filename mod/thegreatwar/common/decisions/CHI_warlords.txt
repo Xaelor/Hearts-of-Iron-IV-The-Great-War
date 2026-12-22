@@ -48,17 +48,19 @@ CHI_warlord_retake_lost_lands_dec_cat = {
 		priority = 10
 
 		allowed = {
-			original_tag = GXC
-			original_tag = YUN
-			original_tag = GZC
-			original_tag = SIC
-			original_tag = GSM
-			original_tag = XSM
-			original_tag = SIK
-			original_tag = KUM
-			original_tag = SHX
-			original_tag = XIC
-			original_tag = SND
+		    OR = {
+			    original_tag = GXC
+			    original_tag = YUN
+			    original_tag = GZC
+			    original_tag = SIC
+			    original_tag = GSM
+			    original_tag = XSM
+			    original_tag = SIK
+			    original_tag = KUM
+			    original_tag = SHX
+			    original_tag = XIC
+			    original_tag = SND
+		    }
 		}
 
 		visible = {
@@ -96,10 +98,6 @@ CHI_warlord_retake_lost_lands_dec_cat = {
 		}
 
 		remove_effect = {
-			add_to_variable = {
-				TUR_monarchy_support_var = 5
-				tooltip = sultan_support_tt
-			}
 		}
 	}
 }
