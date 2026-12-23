@@ -22,6 +22,10 @@ HUN_EMPIRE = {
 	color = rgb { 194 198 215 }
 	color_ui = rgb { 255 255 255 }
 }
+CZE_czech_republic = {
+	color = rgb { 54 167 156 }
+	color_ui = rgb { 70 217 203 }
+}
 
 AUS_NOT_WHITE = {	
 	color = rgb { 249 126 98 }
