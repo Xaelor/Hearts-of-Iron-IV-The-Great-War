@@ -41,7 +41,7 @@ foreign_affairs = {
 
 CHI_warlord_retake_lost_lands_dec_cat = {
 
-	CHI_warlord_retake_lost_lands_ports = {
+	CHI_warlord_retake_lost_lands_TIB = {
 
 		icon = GFX_decision_generic_political_discourse
 
@@ -68,36 +68,467 @@ CHI_warlord_retake_lost_lands_dec_cat = {
 		}
 
 		available = {
-			NOT = {
-				OR = {
-				    controls_state = 326
-					controls_state = 729
-					controls_state = 728
-					controls_state = 745
-					controls_state = 1083
-					controls_state = 743
+			TIB = {
+			    exists = yes
+				NOT = {
+					is_puppet_of = ROOT
 				}
 			}
 		}
 
-		days_remove = 70
+		days_remove = 30
 
-		cost = 75
+		cost = 50
 
-		fire_only_once = no
+		fire_only_once = yes
 
 		ai_will_do = {
-			factor = 0
-			modifier = {
-				factor = 10
-				is_historical_focus_on = no
-			}
+			factor = 10
 		}
 
 		visible = {
 		}
 
 		remove_effect = {
+		    TIB = {
+			    country_event = { id = int_warlords.4 }
+			}
+		}
+	}
+	
+	CHI_warlord_retake_lost_lands_MON = {
+
+		icon = GFX_decision_generic_political_discourse
+
+		priority = 10
+
+		allowed = {
+		    OR = {
+			    original_tag = GXC
+			    original_tag = YUN
+			    original_tag = GZC
+			    original_tag = SIC
+			    original_tag = GSM
+			    original_tag = XSM
+			    original_tag = SIK
+			    original_tag = KUM
+			    original_tag = SHX
+			    original_tag = XIC
+			    original_tag = SND
+		    }
+		}
+
+		visible = {
+			has_completed_focus = CHI_warlord_retake_lost_lands
+		}
+
+		available = {
+			TIB = {
+			    exists = yes
+				NOT = {
+					is_puppet_of = ROOT
+				}
+			}
+		}
+
+		days_remove = 30
+
+		cost = 50
+
+		fire_only_once = yes
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		visible = {
+		}
+
+		remove_effect = {
+		    MON = {
+			    country_event = { id = int_warlords.4 }
+			}
+		}
+	}
+	
+	CHI_warlord_retake_lost_lands_TAN = {
+
+		icon = GFX_decision_generic_political_discourse
+
+		priority = 10
+
+		allowed = {
+		    OR = {
+			    original_tag = GXC
+			    original_tag = YUN
+			    original_tag = GZC
+			    original_tag = SIC
+			    original_tag = GSM
+			    original_tag = XSM
+			    original_tag = SIK
+			    original_tag = KUM
+			    original_tag = SHX
+			    original_tag = XIC
+			    original_tag = SND
+		    }
+		}
+
+		visible = {
+			has_completed_focus = CHI_warlord_retake_lost_lands
+		}
+
+		available = {
+			TAN = {
+			    exists = yes
+				NOT = {
+					is_puppet_of = ROOT
+				}
+			}
+		}
+
+		days_remove = 30
+
+		cost = 50
+
+		fire_only_once = yes
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		visible = {
+		}
+
+		remove_effect = {
+		    TIB = {
+			    country_event = { id = int_warlords.4 }
+			}
+		}
+	}
+}
+
+CHI_warlord_recruit_foreign_mercenaries_dec_cat = {
+	CHI_warlord_recruit_foreign_mercenaries_dec = {
+
+		icon = GFX_decision_generic_political_discourse
+
+		priority = 10
+
+		allowed = {
+		    OR = {
+			    original_tag = GXC
+			    original_tag = YUN
+			    original_tag = GZC
+			    original_tag = SIC
+			    original_tag = GSM
+			    original_tag = XSM
+			    original_tag = SIK
+			    original_tag = KUM
+			    original_tag = SHX
+			    original_tag = XIC
+			    original_tag = SND
+		    }
+		}
+
+		visible = {
+			has_completed_focus = CHI_warlord_foreign_mercenaries
+		}
+
+		available = {
+		}
+
+		days_remove = 30
+
+		cost = 100
+
+		fire_only_once = no
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		visible = {
+		}
+
+		remove_effect = {
+		    add_manpower = 10000
+			hidden_effect = {
+                if = {
+				    limit = {
+					    NOT = {
+						    has_country_flag = CHI_warlord_created_mercenaries_cflg
+						}
+					}
+					division_template = {
+					    name = "Foreign Mercenaries"
+					    division_names_group = CHI_INF_01
+					    role = infantry
+					    template_counter = 3
+					    priority = 1
+					    is_locked = no
+					    regiments = {
+					    	infantry = { x = 0 y = 0 }
+					    	infantry = { x = 0 y = 1 }
+					    	infantry = { x = 0 y = 2 }
+					    	infantry = { x = 1 y = 0 }
+					    	infantry = { x = 1 y = 1 }
+					    	infantry = { x = 1 y = 2 }
+					    	cavalry = { x = 2 y = 0 }
+					    	cavalry = { x = 2 y = 1 }
+					    	cavalry = { x = 2 y = 2 }
+					    }
+					    support = {
+		                    recon = { x = 0 y = 1 }
+	                    }
+				    }
+					set_country_flag = CHI_warlord_created_mercenaries_cflg
+				}
+			}
+			random_controlled_state = {
+				create_unit = {
+				    division = "name = \"Foreign Mercenaries\" division_template = \"Foreign Mercenaries\" start_experience_factor = 0.7 start_equipment_factor = 0.9"
+				    owner = ROOT
+				}
+				create_unit = {
+				    division = "name = \"Foreign Mercenaries\" division_template = \"Foreign Mercenaries\" start_experience_factor = 0.7 start_equipment_factor = 0.9"
+				    owner = ROOT
+				}create_unit = {
+				    division = "name = \"Foreign Mercenaries\" division_template = \"Foreign Mercenaries\" start_experience_factor = 0.7 start_equipment_factor = 0.9"
+				    owner = ROOT
+				}
+				create_unit = {
+				    division = "name = \"Foreign Mercenaries\" division_template = \"Foreign Mercenaries\" start_experience_factor = 0.7 start_equipment_factor = 0.9"
+				    owner = ROOT
+				}
+				create_unit = {
+				    division = "name = \"Foreign Mercenaries\" division_template = \"Foreign Mercenaries\" start_experience_factor = 0.7 start_equipment_factor = 0.9"
+				    owner = ROOT
+				}
+			}
+		}
+	}
+}
+
+CHI_warlord_assasinate_warlord_leader_dec_cat = {
+
+	CHI_warlord_gather_support_for_assasination_dec = {
+
+		icon = GFX_decision_generic_political_discourse
+
+		priority = 10
+
+		allowed = {
+		    OR = {
+			    original_tag = GXC
+			    original_tag = YUN
+			    original_tag = GZC
+			    original_tag = SIC
+			    original_tag = GSM
+			    original_tag = XSM
+			    original_tag = SIK
+			    original_tag = KUM
+			    original_tag = SHX
+			    original_tag = XIC
+			    original_tag = SND
+		    }
+		}
+
+		visible = {
+			has_completed_focus = CHI_warlord_assasinate_warlord_leader
+		}
+
+		available = {
+			check_variable = { var = CHI_warlord_assasination_support_var value = 100 compare = less_than }
+		}
+
+		days_remove = 15
+
+		cost = 50
+
+		fire_only_once = no
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		visible = {
+		}
+
+		remove_effect = {
+		    add_to_variable = {
+				CHI_warlord_assasination_support_var = 10
+				tooltip = CHI_warlord_assasination_tt
+			}
+			if = {
+				limit = {
+					check_variable = { var = CHI_warlord_assasination_support_var value = 100 compare = greater_than_or_equals }
+				}
+				set_variable = { var = CHI_warlord_assasination_support_var value = 100 }
+			}
+		}
+	}
+	
+	CHI_warlord_bribe_overlords_advisors_dec = {
+
+		icon = GFX_decision_generic_political_discourse
+
+		priority = 10
+
+		allowed = {
+		    OR = {
+			    original_tag = GXC
+			    original_tag = YUN
+			    original_tag = GZC
+			    original_tag = SIC
+			    original_tag = GSM
+			    original_tag = XSM
+			    original_tag = SIK
+			    original_tag = KUM
+			    original_tag = SHX
+			    original_tag = XIC
+			    original_tag = SND
+		    }
+		}
+
+		visible = {
+			has_completed_focus = CHI_warlord_assasinate_warlord_leader
+		}
+
+		available = {
+			check_variable = { var = CHI_warlord_assasination_support_var value = 100 compare = less_than }
+		}
+
+		days_remove = 30
+
+		cost = 125
+
+		fire_only_once = no
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		visible = {
+		}
+
+		remove_effect = {
+		    add_to_variable = {
+				CHI_warlord_assasination_support_var = 20
+				tooltip = CHI_warlord_assasination_tt
+			}
+			if = {
+				limit = {
+					check_variable = { var = CHI_warlord_assasination_support_var value = 100 compare = greater_than_or_equals }
+				}
+				set_variable = { var = CHI_warlord_assasination_support_var value = 100 }
+			}
+		}
+	}
+	
+	CHI_warlord_bribe_overlords_guards_dec = {
+
+		icon = GFX_decision_generic_political_discourse
+
+		priority = 10
+
+		allowed = {
+		    OR = {
+			    original_tag = GXC
+			    original_tag = YUN
+			    original_tag = GZC
+			    original_tag = SIC
+			    original_tag = GSM
+			    original_tag = XSM
+			    original_tag = SIK
+			    original_tag = KUM
+			    original_tag = SHX
+			    original_tag = XIC
+			    original_tag = SND
+		    }
+		}
+
+		visible = {
+			has_completed_focus = CHI_warlord_assasinate_warlord_leader
+		}
+
+		available = {
+			check_variable = { var = CHI_warlord_assasination_support_var value = 100 compare = less_than }
+		}
+
+		days_remove = 30
+
+		cost = 150
+
+		fire_only_once = no
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		visible = {
+		}
+
+		remove_effect = {
+		    add_to_variable = {
+				CHI_warlord_assasination_support_var = 30
+				tooltip = CHI_warlord_assasination_tt
+			}
+			if = {
+				limit = {
+					check_variable = { var = CHI_warlord_assasination_support_var value = 100 compare = greater_than_or_equals }
+				}
+				set_variable = { var = CHI_warlord_assasination_support_var value = 100 }
+			}
+		}
+	}
+	
+	CHI_warlord_assasinate_warlord_leader_dec = {
+
+		icon = GFX_decision_generic_political_discourse
+
+		priority = 10
+
+		allowed = {
+		    OR = {
+			    original_tag = GXC
+			    original_tag = YUN
+			    original_tag = GZC
+			    original_tag = SIC
+			    original_tag = GSM
+			    original_tag = XSM
+			    original_tag = SIK
+			    original_tag = KUM
+			    original_tag = SHX
+			    original_tag = XIC
+			    original_tag = SND
+		    }
+		}
+
+		visible = {
+			has_completed_focus = CHI_warlord_assasinate_warlord_leader
+		}
+
+		available = {
+			check_variable = { var = CHI_warlord_assasination_support_var value = 50 compare = greater_than_or_equals }
+		}
+
+		days_remove = 10
+
+		cost = 100
+
+		fire_only_once = no
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		visible = {
+		}
+
+		remove_effect = {
+		    overlord = {
+				country_event = { id = int_warlords.7 hours = 10 }
+			}
 		}
 	}
 }

@@ -258,8 +258,29 @@ ideas = {
 				democratic_drift = 0.1
 				political_power_factor = 0.1
 			}
-
 		}
 		
+		CHI_warlord_unification_war_ns = {
+
+			picture = CHI_three_principles_of_the_people 
+
+			removal_cost = -1
+
+			allowed = {
+				original_tag = CHI
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+			
+			modifier = {
+				conscription_factor = 0.15
+				weekly_manpower = 1200
+				army_attack_factor = 0.3
+				army_defence_factor = 0.3
+			}
+
+		}
     }
 }

@@ -276,6 +276,7 @@ TUR_the_opda = {
 				has_completed_focus = TUR_ww1_pay_debts
 				has_completed_focus = TUR_ww1_trade_focused_policy
 			}
+			check_variable = { var = TUR_opda_debt_var value = 0 compare = greater_than }
 		}
 
 		days_remove = 30
@@ -301,9 +302,6 @@ TUR_the_opda = {
 				has_idea = TUR_ottoman_public_debt_administration_ns
 				has_idea = TUR_ottoman_public_debt_administration_1_ns
 				has_idea = TUR_ottoman_public_debt_administration_2_ns
-			}
-			NOT = {
-				check_variable = { var = TUR_opda_debt_var value = 0 compare = less_than }
 			}
 		}
 
@@ -339,6 +337,12 @@ TUR_the_opda = {
 				else = {
 				}
 			}
+			if = {
+				limit = {
+					check_variable = { var = TUR_opda_debt_var value = 0 compare = less_than }
+				}
+				set_variable = { var = TUR_opda_debt_var value = 0 }
+			}
 		}
 	}
 	TUR_large_debt_payment = {
@@ -356,6 +360,7 @@ TUR_the_opda = {
 				has_country_flag = TUR_paying_debt_cflg
 			}
 			has_completed_focus = TUR_ww1_fiscal_responsibilty
+			check_variable = { var = TUR_opda_debt_var value = 0 compare = greater_than }
 		}
 
 		days_remove = 60
@@ -381,9 +386,6 @@ TUR_the_opda = {
 				has_idea = TUR_ottoman_public_debt_administration_ns
 				has_idea = TUR_ottoman_public_debt_administration_1_ns
 				has_idea = TUR_ottoman_public_debt_administration_2_ns
-			}
-			NOT = {
-				check_variable = { var = TUR_opda_debt_var value = 0 compare = equals }
 			}
 			has_completed_focus = TUR_ww1_fiscal_responsibilty
 		}
@@ -419,6 +421,12 @@ TUR_the_opda = {
 				}
 				else = {
 				}
+			}
+			if = {
+				limit = {
+					check_variable = { var = TUR_opda_debt_var value = 0 compare = less_than }
+				}
+				set_variable = { var = TUR_opda_debt_var value = 0 }
 			}
 		}
 	}

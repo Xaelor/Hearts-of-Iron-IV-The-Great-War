@@ -244,6 +244,8 @@
 			        amount = 2000
 		        }
 			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = CHI_cpm_will_survive_tt
 		    set_global_flag = CHI_warlord_cpm_saved_gflg
 		}
 	}
@@ -310,7 +312,7 @@
 		}
 	
 		bypass = {
-	
+			has_completed_focus = CHI_warlord_began_the_unification_war
 		}
 	
 		cancel_if_invalid = yes
@@ -408,6 +410,8 @@
 					}
 				}
 			}
+		    set_cosmetic_tag = CHI_warlord_kuomintang
+			country_event = {id = int_warlords.3 }
 		}
 	}
 	
@@ -439,6 +443,7 @@
 	
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			unlock_decision_category_tooltip = CHI_warlord_retake_lost_lands_dec_cat
 		}
 	}
 	
@@ -471,6 +476,13 @@
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			add_opinion_modifier = {
+				target = ZHC
+				modifier = HOI4TGW_Opinion_improved_diplomatic_relations
+			}
+			ZHC = {
+				puppet = ROOT
+			}
 		}
 	}
 	
@@ -502,6 +514,9 @@
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			add_ideas = {
+				QIN_confuscianist_thought
+			}
 		}
 	}
 	
@@ -534,6 +549,13 @@
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			add_opinion_modifier = {
+				target = FEC
+				modifier = HOI4TGW_Opinion_improved_diplomatic_relations
+			}
+			FEC = {
+				puppet = ROOT
+			}
 		}
 	}
 	
@@ -565,6 +587,7 @@
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			unlock_decision_category_tooltip = CHI_warlord_recruit_foreign_mercenaries_dec_cat
 		}
 	}
 	
@@ -596,6 +619,10 @@
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			declare_war_on = {
+				target = CHI
+				type = annex_everything
+			}
 		}
 	}
 	
@@ -628,6 +655,10 @@
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			declare_war_on = {
+				target = ZHC
+				type = annex_everything
+			}
 		}
 	}
 	
@@ -660,6 +691,10 @@
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			declare_war_on = {
+				target = FEC
+				type = annex_everything
+			}
 		}
 	}
 	
@@ -691,6 +726,8 @@
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			unlock_decision_category_tooltip = CHI_warlord_assasinate_warlord_leader_dec_cat
+			set_variable = { var = CHI_warlord_assasination_support_var value = 0 }
 		}
 	}
 	
@@ -722,6 +759,32 @@
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			every_other_country = {
+			    limit = {
+					OR = {
+					    tag = GXC
+						tag = YUN
+						tag = GZC
+						tag = SIC
+						tag = GSM
+						tag = XSM
+						tag = SIK
+						tag = KUM
+						tag = SHX
+						tag = XIC
+						tag = SND
+					}
+				    exists = yes
+					NOT = {
+					    is_puppet_of = ROOT
+						is_in_faction_with = ROOT
+					}
+				}
+				create_wargoal = {
+				    type = annex_everything
+				    target = PREV
+			    }
+			}
 		}
 	}
 	
@@ -753,6 +816,39 @@
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			every_other_country = {
+			    limit = {
+				    OR = {
+					    tag = GXC
+						tag = YUN
+						tag = GZC
+						tag = SIC
+						tag = GSM
+						tag = XSM
+						tag = SIK
+						tag = KUM
+						tag = SHX
+						tag = XIC
+						tag = SND
+						tag = FEC
+						tag = CPM
+						tag = ZHC
+					}
+				    exists = yes
+					OR = {
+					    is_puppet_of = ROOT
+					    is_in_faction_with = ROOT
+					}
+				}
+				ROOT = {
+					annex_country = {
+						target = PREV
+						transfer_troops = yes
+					}
+				}
+			}
+		    set_cosmetic_tag = CHI_warlord_generic_china
+			country_event = {id = int_warlords.3 }
 		}
 	}
 	
@@ -785,6 +881,9 @@
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			add_political_power = 100
+			add_war_support = 0.1
+			add_command_power = 100
 		}
 	}
 	
@@ -816,6 +915,7 @@
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			add_country_leader_trait = CHI_warlord_head_of_the_personality_cult
 		}
 	}
 	
@@ -847,6 +947,38 @@
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			every_other_country = {
+			    limit = {
+					OR = {
+					    tag = GXC
+						tag = YUN
+						tag = GZC
+						tag = SIC
+						tag = GSM
+						tag = XSM
+						tag = SIK
+						tag = KUM
+						tag = SHX
+						tag = XIC
+						tag = SND
+						tag = FEC
+						tag = ZHC
+						tag = CPM
+					}
+				    exists = yes
+					NOT = {
+					    is_puppet_of = ROOT
+						is_in_faction_with = ROOT
+					}
+				}
+				create_wargoal = {
+				    type = annex_everything
+				    target = PREV
+			    }
+			}
+			add_ideas = {
+				CHI_warlord_unification_war_ns
+			}
 		}
 	}
 	
