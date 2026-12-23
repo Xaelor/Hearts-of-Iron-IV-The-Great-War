@@ -234,6 +234,32 @@ ideas = {
 				production_speed_supply_node_factor = 0.1
 			}
 		}
+
+		CHI_three_princpals_ns = {
+
+			name = CHI_three_princpals_idea
+
+			picture = CHI_three_principles_of_the_people 
+
+			removal_cost = -1
+
+			allowed = {
+				original_tag = CHI
+			}
+
+			allowed_civil_war = {
+				has_government = democratic
+			}
+			
+			modifier = {
+				consumer_goods_factor = 0.05
+				stability_factor = 0.08
+				war_support_factor = 0.08
+				democratic_drift = 0.1
+				political_power_factor = 0.1
+			}
+
+		}
 		
     }
 }

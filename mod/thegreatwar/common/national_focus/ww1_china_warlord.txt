@@ -62,7 +62,7 @@
 	
 	focus = {
 		id = CHI_warlord_align_with_kuomintang
-		icon = GFX_goal_generic_major_alliance
+		icon = GFX_focus_generic_china1
 		x = -3
 		y = 1
 		relative_position_id = CHI_sea_secure_internal_politics
@@ -89,12 +89,16 @@
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+		    add_opinion_modifier = {
+				target = CPM
+				modifier = HOI4TGW_Opinion_improved_diplomatic_relations
+			}
 		}
 	}
 	
 	focus = {
 		id = CHI_warlord_join_the_cpm
-		icon = GFX_goal_generic_major_alliance
+		icon = GFX_goal_generic_alliance
 		x = -3
 		y = 2
 		relative_position_id = CHI_sea_secure_internal_politics
@@ -120,12 +124,15 @@
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+		    CPM = {
+			    add_to_faction = ROOT
+			}
 		}
 	}
 	
 	focus = {
 		id = CHI_warlord_three_principles
-		icon = GFX_goal_generic_major_alliance
+		icon = GFX_focus_CHI_unify_as_the_china_democratic_league
 		x = -2
 		y = 3
 		relative_position_id = CHI_sea_secure_internal_politics
@@ -152,12 +159,15 @@
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+		    add_ideas = {
+			    CHI_three_princpals_ns
+			}
 		}
 	}
 	
 	focus = {
 		id = CHI_warlord_continue_authoritarianism
-		icon = GFX_goal_generic_major_alliance
+		icon = GFX_goal_generic_political_pressure
 		x = -4
 		y = 3
 		relative_position_id = CHI_sea_secure_internal_politics
@@ -184,12 +194,15 @@
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+		    add_ideas = {
+				authoritarianism
+			}
 		}
 	}
 	
 	focus = {
 		id = CHI_warlord_help_guangzhou_government
-		icon = GFX_goal_generic_major_alliance
+		icon = GFX_goal_generic_improve_relations
 		x = -3
 		y = 4
 		relative_position_id = CHI_sea_secure_internal_politics
@@ -202,7 +215,10 @@
 		}
 
 		available = {
-
+			has_political_power > 250
+			has_equipment = {
+                infantry_equipment_1 > 1999
+            }
 		}
 
 		bypass = {
@@ -215,13 +231,27 @@
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			add_political_power = -250
+		    add_equipment_to_stockpile = {
+			    type = infantry_equipment
+			    amount = -2000
+		    }
+			custom_effect_tooltip = generic_skip_one_line_tt
+			CPM = {
+			    add_political_power = 250
+				add_equipment_to_stockpile = {
+			        type = infantry_equipment
+			        amount = 2000
+		        }
+			}
+		    set_global_flag = CHI_warlord_cpm_saved_gflg
 		}
 	}
 	
 	focus = {
 		id = CHI_warlord_began_the_northern_expedition
-		icon = GFX_goal_generic_major_alliance
-		x = -4
+		icon = GFX_focus_attack_china
+		x = -3
 		y = 5
 		relative_position_id = CHI_sea_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_help_guangzhou_government }
@@ -246,16 +276,148 @@
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+		    declare_war_on = {
+				target = CHI
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = ZHC
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = FEC
+				type = annex_everything
+			}
 		}
 	}
 	
 	focus = {
 		id = CHI_warlord_send_ultimatoms
-		icon = GFX_goal_generic_major_alliance
-		x = -3
+		icon = GFX_goal_generic_major_war
+		x = -2
 		y = 6
 		relative_position_id = CHI_sea_secure_internal_politics
-		prerequisite = { focus = CHI_warlord_began_the_northern_expedition }
+		prerequisite = { focus = CHI_warlord_began_the_northern_expedition focus = CHI_warlord_began_the_unification_war }
+	
+		cost = 5
+	
+		ai_will_do = {
+			base = 20
+		}
+	
+		available = {
+	
+		}
+	
+		bypass = {
+	
+		}
+	
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			every_other_country = {
+			    limit = {
+					OR = {
+					    tag = GXC
+						tag = YUN
+						tag = GZC
+						tag = SIC
+						tag = GSM
+						tag = XSM
+						tag = SIK
+						tag = KUM
+						tag = SHX
+						tag = XIC
+						tag = SND
+					}
+				    exists = yes
+					NOT = {
+					    is_puppet_of = ROOT
+						is_in_faction_with = ROOT
+					}
+				}
+				country_event = { id = int_warlords.2 hours = 23 }
+			}
+		}
+	}
+	
+	focus = {
+		id = CHI_warlord_china_reunited
+		icon = GFX_focus_CHI_lay_the_foundation_for_a_united_china
+		x = -2
+		y = 7
+		relative_position_id = CHI_sea_secure_internal_politics
+		prerequisite = { focus = CHI_warlord_send_ultimatoms }
+	
+		cost = 5
+	
+		ai_will_do = {
+			base = 20
+		}
+	
+		available = {
+			controls_state = 1035
+			controls_state = 608
+			controls_state = 716
+			controls_state = 754
+			controls_state = 617
+		}
+	
+		bypass = {
+	
+		}
+	
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+		    every_other_country = {
+			    limit = {
+				    OR = {
+					    tag = GXC
+						tag = YUN
+						tag = GZC
+						tag = SIC
+						tag = GSM
+						tag = XSM
+						tag = SIK
+						tag = KUM
+						tag = SHX
+						tag = XIC
+						tag = SND
+						tag = FEC
+						tag = CPM
+						tag = ZHC
+					}
+				    exists = yes
+					OR = {
+					    is_puppet_of = ROOT
+					    is_in_faction_with = ROOT
+					}
+				}
+				ROOT = {
+					annex_country = {
+						target = PREV
+						transfer_troops = yes
+					}
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = CHI_warlord_retake_lost_lands
+		icon = GFX_focus_generic_army_doctrines_2
+		x = 0
+		y = 8
+		relative_position_id = CHI_sea_secure_internal_politics
+		prerequisite = { focus = CHI_warlord_china_reunited focus = CHI_warlord_united_china }
 	
 		cost = 5
 	
@@ -282,7 +444,7 @@
 	
 	focus = {
 		id = CHI_warlord_align_with_zhili
-		icon = GFX_goal_generic_major_alliance
+		icon = GFX_goal_QIE_zhili
 		x = 3
 		y = 1
 		relative_position_id = CHI_sea_secure_internal_politics
@@ -314,7 +476,7 @@
 	
 	focus = {
 		id = CHI_warlord_religious_schools
-		icon = GFX_goal_generic_major_alliance
+		icon = GFX_goal_QIE_confucianism
 		x = 3
 		y = 2
 		relative_position_id = CHI_sea_secure_internal_politics
@@ -345,7 +507,7 @@
 	
 	focus = {
 		id = CHI_warlord_align_with_fengtian
-		icon = GFX_goal_generic_major_alliance
+		icon = GFX_goal_generic_dangerous_deal
 		x = 1
 		y = 1
 		relative_position_id = CHI_sea_secure_internal_politics
@@ -377,7 +539,7 @@
 	
 	focus = {
 		id = CHI_warlord_foreign_mercenaries
-		icon = GFX_goal_generic_major_alliance
+		icon = GFX_focus_PRC_develop_the_army
 		x = 1
 		y = 2
 		relative_position_id = CHI_sea_secure_internal_politics
@@ -407,8 +569,196 @@
 	}
 	
 	focus = {
+		id = CHI_warlord_attack_beiyang_government
+		icon = GFX_focus_MAN_restore_the_beiyang_army
+		x = 2
+		y = 3
+		relative_position_id = CHI_sea_secure_internal_politics
+		prerequisite = { focus = CHI_warlord_align_with_fengtian focus = CHI_warlord_align_with_zhili }
+
+		cost = 5
+
+		ai_will_do = {
+			base = 20
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+		}
+	}
+	
+	focus = {
+		id = CHI_warlord_attack_zhili
+		icon = GFX_goal_generic_position_armies
+		x = 1
+		y = 4
+		relative_position_id = CHI_sea_secure_internal_politics
+		prerequisite = { focus = CHI_warlord_foreign_mercenaries }
+		prerequisite = { focus = CHI_warlord_attack_beiyang_government }
+
+		cost = 5
+
+		ai_will_do = {
+			base = 20
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+		}
+	}
+	
+	focus = {
+		id = CHI_warlord_attack_fengtian
+		icon = GFX_goal_generic_territory_or_war
+		x = 3
+		y = 4
+		relative_position_id = CHI_sea_secure_internal_politics
+		prerequisite = { focus = CHI_warlord_religious_schools }
+		prerequisite = { focus = CHI_warlord_attack_beiyang_government }
+
+		cost = 5
+
+		ai_will_do = {
+			base = 20
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+		}
+	}
+	
+	focus = {
+		id = CHI_warlord_assasinate_warlord_leader
+		icon = GFX_focus_IRQ_attempted_assasination_of_sidqi
+		x = 2
+		y = 5
+		relative_position_id = CHI_sea_secure_internal_politics
+		prerequisite = { focus = CHI_warlord_attack_fengtian focus = CHI_warlord_attack_zhili }
+
+		cost = 5
+
+		ai_will_do = {
+			base = 20
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+		}
+	}
+	
+	focus = {
+		id = CHI_warlord_destroy_warlords
+		icon = GFX_focus_chi_one_china_policy
+		x = 2
+		y = 6
+		relative_position_id = CHI_sea_secure_internal_politics
+		prerequisite = { focus = CHI_warlord_assasinate_warlord_leader }
+
+		cost = 5
+
+		ai_will_do = {
+			base = 20
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+		}
+	}
+	
+	focus = {
+		id = CHI_warlord_united_china
+		icon = GFX_focus_CHI_demonstrate_our_resolve
+		x = 2
+		y = 7
+		relative_position_id = CHI_sea_secure_internal_politics
+		prerequisite = { focus = CHI_warlord_destroy_warlords }
+
+		cost = 5
+
+		ai_will_do = {
+			base = 20
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+		}
+	}
+	
+	focus = {
 		id = CHI_warlord_on_our_own
-		icon = GFX_goal_generic_major_alliance
+		icon = GFX_focus_generic_support_the_left_right
 		x = -1
 		y = 1
 		relative_position_id = CHI_sea_secure_internal_politics
@@ -440,7 +790,7 @@
 	
 	focus = {
 		id = CHI_warlord_personality_cult
-		icon = GFX_goal_generic_major_alliance
+		icon = GFX_focus_generic_military_dictatorship
 		x = -1
 		y = 2
 		relative_position_id = CHI_sea_secure_internal_politics
@@ -471,7 +821,7 @@
 	
 	focus = {
 		id = CHI_warlord_began_the_unification_war
-		icon = GFX_goal_generic_major_alliance
+		icon = GFX_focus_CHI_decisive_battles
 		x = -1
 		y = 4
 		relative_position_id = CHI_sea_secure_internal_politics
@@ -501,71 +851,9 @@
 	}
 	
 	focus = {
-		id = CHI_warlord_give_concessions_to_japan
-		icon = GFX_goal_generic_major_alliance
-		x = -2
-		y = 5
-		relative_position_id = CHI_sea_secure_internal_politics
-		prerequisite = { focus = CHI_warlord_began_the_unification_war }
-
-		cost = 5
-
-		ai_will_do = {
-			base = 20
-		}
-
-		available = {
-
-		}
-
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		completion_reward = {
-		}
-	}
-	
-	focus = {
-		id = CHI_warlord_give_concessions_to_uk
-		icon = GFX_goal_generic_major_alliance
-		x = 0
-		y = 5
-		relative_position_id = CHI_sea_secure_internal_politics
-		prerequisite = { focus = CHI_warlord_began_the_unification_war }
-
-		cost = 5
-
-		ai_will_do = {
-			base = 20
-		}
-
-		available = {
-
-		}
-
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		completion_reward = {
-		}
-	}
-	
-	focus = {
-		id = CHI_warlord_give_concessions_to_russians
-		icon = GFX_goal_generic_major_alliance
-		x = 2
+		id = CHI_warlord_give_concessions
+		icon = GFX_focus_generic_concessions
+		x = -1
 		y = 5
 		relative_position_id = CHI_sea_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_began_the_unification_war }
