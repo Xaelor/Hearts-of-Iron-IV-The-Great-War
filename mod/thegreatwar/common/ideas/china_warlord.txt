@@ -274,11 +274,121 @@ ideas = {
 				always = no
 			}
 			
+			cancel = {
+				controls_state = 1035
+				controls_state = 608
+				controls_state = 716
+				controls_state = 754
+				controls_state = 617
+			}
+			
 			modifier = {
 				conscription_factor = 0.15
 				weekly_manpower = 1200
 				army_attack_factor = 0.3
 				army_defence_factor = 0.3
+			}
+
+		}
+		
+		CHI_warlord_concessions_1_ns = {
+
+			picture = CHI_three_principles_of_the_people 
+
+			removal_cost = -1
+
+			allowed = {
+				original_tag = CHI
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+			
+			cancel = {
+				OR = {
+					has_war_with = ENG
+					has_war_with = JAP
+					has_war_with = SOV
+				}
+			}
+			
+			modifier = {
+				stability_factor = -0.05
+				war_support_factor = -0.05
+				political_power_factor = -0.03
+				consumer_goods_factor = -0.1
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+				army_org_factor = 0.05
+			}
+
+		}
+		
+		CHI_warlord_concessions_2_ns = {
+
+			picture = CHI_three_principles_of_the_people 
+
+			removal_cost = -1
+
+			allowed = {
+				original_tag = CHI
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+			
+			cancel = {
+				OR = {
+					has_war_with = ENG
+					has_war_with = JAP
+					has_war_with = SOV
+				}
+			}
+			
+			modifier = {
+				stability_factor = -0.1
+				war_support_factor = -0.1
+				political_power_factor = -0.06
+				consumer_goods_factor = -0.2
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				army_org_factor = 0.1
+			}
+
+		}
+		
+		CHI_warlord_concessions_3_ns = {
+
+			picture = CHI_three_principles_of_the_people 
+
+			removal_cost = -1
+
+			allowed = {
+				original_tag = CHI
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+			
+			cancel = {
+				OR = {
+					has_war_with = ENG
+					has_war_with = JAP
+					has_war_with = SOV
+				}
+			}
+			
+			modifier = {
+				stability_factor = -0.15
+				war_support_factor = -0.15
+				political_power_factor = -0.1
+				consumer_goods_factor = -0.3
+				army_attack_factor = 0.15
+				army_defence_factor = 0.15
+				army_org_factor = 0.15
 			}
 
 		}

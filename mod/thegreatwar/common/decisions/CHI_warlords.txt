@@ -516,7 +516,7 @@ CHI_warlord_assasinate_warlord_leader_dec_cat = {
 
 		cost = 100
 
-		fire_only_once = no
+		fire_only_once = yes
 
 		ai_will_do = {
 			factor = 10
@@ -531,4 +531,269 @@ CHI_warlord_assasinate_warlord_leader_dec_cat = {
 			}
 		}
 	}
+}
+
+CHI_warlord_gave_concessions_to_great_powers_dec_cat = {
+	CHI_warlord_gave_concessions_to_great_powers_JAP = {
+
+		icon = GFX_decision_generic_political_discourse
+
+		priority = 10
+
+		allowed = {
+		    OR = {
+			    original_tag = GXC
+			    original_tag = YUN
+			    original_tag = GZC
+			    original_tag = SIC
+			    original_tag = GSM
+			    original_tag = XSM
+			    original_tag = SIK
+			    original_tag = KUM
+			    original_tag = SHX
+			    original_tag = XIC
+			    original_tag = SND
+		    }
+		}
+
+		visible = {
+			has_completed_focus = CHI_warlord_give_concessions
+		}
+
+		available = {
+			JAP = {
+				exists = yes
+				is_puppet = no
+			}
+		}
+
+		days_remove = 30
+
+		cost = 100
+
+		fire_only_once = yes
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		visible = {
+		}
+
+		remove_effect = {
+			diplomatic_relation = { 
+				country = JAP
+				relation = non_aggression_pact 
+			}
+		    if = {
+				limit = {
+					NOT = {
+						has_idea = CHI_warlord_concessions_1_ns
+						has_idea = CHI_warlord_concessions_2_ns
+						has_idea = CHI_warlord_concessions_3_ns
+					}
+				}
+				add_ideas = {
+					CHI_warlord_concessions_1_ns
+				}
+			}
+			else_if = {
+				limit = {
+					NOT = {
+						has_idea = CHI_warlord_concessions_2_ns
+						has_idea = CHI_warlord_concessions_3_ns
+					}
+				}
+				swap_ideas = {
+					remove_idea = CHI_warlord_concessions_1_ns
+					add_idea = CHI_warlord_concessions_2_ns
+				}
+			}
+			else_if = {
+				limit = {
+					NOT = {
+						has_idea = CHI_warlord_concessions_3_ns
+					}
+				}
+				swap_ideas = {
+					remove_idea = CHI_warlord_concessions_2_ns
+					add_idea = CHI_warlord_concessions_3_ns
+				}
+			}
+		}
+    }
+	
+	CHI_warlord_gave_concessions_to_great_powers_SOV = {
+
+		icon = GFX_decision_generic_political_discourse
+
+		priority = 10
+
+		allowed = {
+		    OR = {
+			    original_tag = GXC
+			    original_tag = YUN
+			    original_tag = GZC
+			    original_tag = SIC
+			    original_tag = GSM
+			    original_tag = XSM
+			    original_tag = SIK
+			    original_tag = KUM
+			    original_tag = SHX
+			    original_tag = XIC
+			    original_tag = SND
+		    }
+		}
+
+		visible = {
+			has_completed_focus = CHI_warlord_give_concessions
+		}
+
+		available = {
+			SOV = {
+				exists = yes
+				is_puppet = no
+			}
+		}
+
+		days_remove = 30
+
+		cost = 100
+
+		fire_only_once = yes
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		visible = {
+		}
+
+		remove_effect = {
+			diplomatic_relation = { 
+				country = SOV
+				relation = non_aggression_pact 
+			}
+		    if = {
+				limit = {
+					NOT = {
+						has_idea = CHI_warlord_concessions_1_ns
+						has_idea = CHI_warlord_concessions_2_ns
+						has_idea = CHI_warlord_concessions_3_ns
+					}
+				}
+				add_ideas = {
+					CHI_warlord_concessions_1_ns
+				}
+			}
+			else_if = {
+				limit = {
+					NOT = {
+						has_idea = CHI_warlord_concessions_2_ns
+						has_idea = CHI_warlord_concessions_3_ns
+					}
+				}
+				add_ideas = {
+					CHI_warlord_concessions_2_ns
+				}
+			}
+			else_if = {
+				limit = {
+					NOT = {
+						has_idea = CHI_warlord_concessions_3_ns
+					}
+				}
+				add_ideas = {
+					CHI_warlord_concessions_3_ns
+				}
+			}
+		}
+    }
+	
+	CHI_warlord_gave_concessions_to_great_powers_ENG = {
+
+		icon = GFX_decision_generic_political_discourse
+
+		priority = 10
+
+		allowed = {
+		    OR = {
+			    original_tag = GXC
+			    original_tag = YUN
+			    original_tag = GZC
+			    original_tag = SIC
+			    original_tag = GSM
+			    original_tag = XSM
+			    original_tag = SIK
+			    original_tag = KUM
+			    original_tag = SHX
+			    original_tag = XIC
+			    original_tag = SND
+		    }
+		}
+
+		visible = {
+			has_completed_focus = CHI_warlord_give_concessions
+		}
+
+		available = {
+			ENG = {
+				exists = yes
+				is_puppet = no
+			}
+		}
+
+		days_remove = 30
+
+		cost = 100
+
+		fire_only_once = yes
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		visible = {
+		}
+
+		remove_effect = {
+			diplomatic_relation = { 
+				country = JAP
+				relation = non_aggression_pact 
+			}
+		    if = {
+				limit = {
+					NOT = {
+						has_idea = CHI_warlord_concessions_1_ns
+						has_idea = CHI_warlord_concessions_2_ns
+						has_idea = CHI_warlord_concessions_3_ns
+					}
+				}
+				add_ideas = {
+					CHI_warlord_concessions_1_ns
+				}
+			}
+			else_if = {
+				limit = {
+					NOT = {
+						has_idea = CHI_warlord_concessions_2_ns
+						has_idea = CHI_warlord_concessions_3_ns
+					}
+				}
+				add_ideas = {
+					CHI_warlord_concessions_2_ns
+				}
+			}
+			else_if = {
+				limit = {
+					NOT = {
+						has_idea = CHI_warlord_concessions_3_ns
+					}
+				}
+				add_ideas = {
+					CHI_warlord_concessions_3_ns
+				}
+			}
+		}
+    }
 }

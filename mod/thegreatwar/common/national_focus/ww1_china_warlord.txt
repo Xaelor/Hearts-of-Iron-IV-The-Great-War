@@ -803,7 +803,11 @@
 		}
 
 		available = {
-
+			controls_state = 1035
+			controls_state = 608
+			controls_state = 716
+			controls_state = 754
+			controls_state = 617
 		}
 
 		bypass = {

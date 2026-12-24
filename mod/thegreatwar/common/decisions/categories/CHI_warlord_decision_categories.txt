@@ -69,3 +69,27 @@ CHI_warlord_assasinate_warlord_leader_dec_cat = {
 		has_completed_focus = CHI_warlord_assasinate_warlord_leader
 	}
 }
+
+#Gave Concessions to Great Powers Decisions
+CHI_warlord_gave_concessions_to_great_powers_dec_cat = {
+	icon = generic_political_actions
+	priority = 30
+	allowed = {
+	    OR = {
+			original_tag = GXC
+			original_tag = YUN
+			original_tag = GZC
+			original_tag = SIC
+			original_tag = GSM
+			original_tag = XSM
+			original_tag = SIK
+			original_tag = KUM
+			original_tag = SHX
+			original_tag = XIC
+			original_tag = SND
+		}
+	}
+	visible = {
+		has_completed_focus = CHI_warlord_give_concessions
+	}
+}
