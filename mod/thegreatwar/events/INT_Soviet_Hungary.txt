@@ -372,9 +372,7 @@ country_event = {
 			transfer_state = 664
 		}
 
-		add_political_power = 100
-		add_stability = 0.05
-		add_war_support = 0.05
+		white_peace = CZE
 
 		country_event = {
 			id = int_communist_hungary.13
@@ -399,7 +397,13 @@ country_event = {
 
 	option = {
 		name = int_communist_hungary.13.a
-			add_ideas = HSR_front_collapse
+
+		white_peace = ROM
+
+		annex_country = {
+			target = HUN
+			transfer_troops = yes
+		}
 	}
 }
 news_event = {
