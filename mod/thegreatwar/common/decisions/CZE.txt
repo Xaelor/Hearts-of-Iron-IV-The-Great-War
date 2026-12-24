@@ -7,35 +7,33 @@ foreign_affairs = {
 			original_tag = CZE
 		}
 
-	visible = {
+		visible = {
 			foreign_affairs_second_smuta_visible = yes
 		}
-	cancel_if_not_visible = no
+		cancel_if_not_visible = no
 
-	available = {
-		NOT = { controls_state = 9 }
+		available = {
+			NOT = { controls_state = 9 }
 		}
 
-	fire_only_once = yes
+		fire_only_once = yes
 
-ai_will_do = {
-	factor = 100
-}
+		ai_will_do = {
+			factor = 100
+		}
 
-	complete_effect = {
-		SLO = {
-			transfer_state = 70
-	    	transfer_state = 71
-		}
-		HSR = {
-			transfer_state = 73
-			transfer_state = 664
-		}
-		75 = {
-		set_demilitarized_zone = yes
-		}
-		capitulate = yes
-        set_cosmetic_tag = CZE_czech_republic
+		complete_effect = {
+			SLO = {
+				transfer_state = 70
+				transfer_state = 71
+			}
+			HSR = {
+				transfer_state = 73
+				transfer_state = 664
+			}
+			white_peace = HSR
+			white_peace = SLO
+			set_cosmetic_tag = CZE_czech_republic
 		}
 	}
 }
