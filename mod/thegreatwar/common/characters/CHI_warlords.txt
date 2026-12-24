@@ -1,0 +1,153 @@
+characters = {
+	CHI_warlord_Chen_shufan = {
+		name = CHI_warlord_Chen_shufan
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_CHI_warlord_Chen_shufan
+			}
+		}
+		country_leader = {
+			ideology = autocracy
+			expire = "1935.1.1.1"
+			traits = {
+			}
+			id = -1
+		}
+	}
+	CHI_warlord_Ma_fuxiang = {
+		name = CHI_warlord_Ma_fuxiang
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_CHI_warlord_Ma_fuxiang
+			}
+		}
+		country_leader = {
+			ideology = autocracy
+			expire = "1935.1.1.1"
+			traits = {
+			}
+			id = -1
+		}
+	}
+	CHI_warlord_Lu_rongting = {
+		name = CHI_warlord_Lu_rongting
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_CHI_warlord_Lu_rongting
+			}
+		}
+		country_leader = {
+			ideology = autocracy
+			expire = "1935.1.1.1"
+			traits = {
+			}
+			id = -1
+		}
+	}
+	CHI_warlord_Liu_xianshi = {
+		name = CHI_warlord_Liu_xianshi
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_CHI_warlord_Liu_xianshi
+			}
+		}
+		country_leader = {
+			ideology = autocracy
+			expire = "1935.1.1.1"
+			traits = {
+			}
+			id = -1
+		}
+	}
+	CHI_warlord_Ma_qi = {
+		name = CHI_warlord_Ma_qi
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_CHI_warlord_Ma_qi
+			}
+		}
+		country_leader = {
+			ideology = autocracy
+			expire = "1935.1.1.1"
+			traits = {
+			}
+			id = -1
+		}
+	}
+	CHI_warlord_Tang_jiayo = {
+		name = CHI_warlord_Tang_jiayo
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_CHI_warlord_Tang_jiayo
+			}
+		}
+		country_leader = {
+			ideology = autocracy
+			expire = "1935.1.1.1"
+			traits = {
+			}
+			id = -1
+		}
+	}
+	CHI_warlord_Xiong_kewu = {
+		name = CHI_warlord_Xiong_kewu
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_CHI_warlord_Xiong_kewu
+			}
+		}
+		country_leader = {
+			ideology = autocracy
+			expire = "1935.1.1.1"
+			traits = {
+			}
+			id = -1
+		}
+	}
+	CHI_warlord_Yan_Xishan = {
+		name = CHI_warlord_Yan_Xishan
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_CHI_warlord_Yan_Xishan
+			}
+		}
+		country_leader = {
+			ideology = autocracy
+			expire = "1935.1.1.1"
+			traits = {
+			}
+			id = -1
+		}
+	}
+	CHI_warlord_Yang_tseng_hsin = {
+		name = CHI_warlord_Yang_tseng_hsin
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_CHI_warlord_Yang_tseng_hsin
+			}
+		}
+		country_leader = {
+			ideology = autocracy
+			expire = "1935.1.1.1"
+			traits = {
+			}
+			id = -1
+		}
+	}
+	CHI_warlord_Zhang_zhongchang = {
+		name = CHI_warlord_Zhang_zhongchang
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_CHI_warlord_Zhang_zhongchang
+			}
+		}
+		country_leader = {
+			ideology = autocracy
+			expire = "1935.1.1.1"
+			traits = {
+				SND_dogmeat_general
+			}
+			id = -1
+		}
+	}
+}

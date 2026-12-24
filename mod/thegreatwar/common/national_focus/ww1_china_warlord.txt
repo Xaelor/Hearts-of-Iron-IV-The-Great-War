@@ -30,7 +30,7 @@
 	continuous_focus_position = { x = 50 y = 1350 }
 	
 	focus = {
-		id = CHI_sea_secure_internal_politics
+		id = CHI_secure_internal_politics
 		icon = GFX_goal_generic_major_alliance
 		x = 6
 		y = 0
@@ -49,10 +49,6 @@
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
 			add_political_power = 120
@@ -65,9 +61,9 @@
 		icon = GFX_focus_generic_china1
 		x = -3
 		y = 1
-		relative_position_id = CHI_sea_secure_internal_politics
+		relative_position_id = CHI_secure_internal_politics
 		mutually_exclusive = { focus = CHI_warlord_align_with_fengtian focus = CHI_warlord_align_with_zhili focus = CHI_warlord_on_our_own }
-		prerequisite = { focus = CHI_sea_secure_internal_politics }
+		prerequisite = { focus = CHI_secure_internal_politics }
 
 		cost = 5
 
@@ -83,10 +79,6 @@
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
 		    add_opinion_modifier = {
@@ -101,7 +93,7 @@
 		icon = GFX_goal_generic_alliance
 		x = -3
 		y = 2
-		relative_position_id = CHI_sea_secure_internal_politics
+		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_align_with_kuomintang }
 
 		cost = 5
@@ -118,10 +110,6 @@
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
 		    CPM = {
@@ -135,7 +123,7 @@
 		icon = GFX_focus_CHI_unify_as_the_china_democratic_league
 		x = -2
 		y = 3
-		relative_position_id = CHI_sea_secure_internal_politics
+		relative_position_id = CHI_secure_internal_politics
 		mutually_exclusive = { focus = CHI_warlord_continue_authoritarianism }
 		prerequisite = { focus = CHI_warlord_join_the_cpm }
 
@@ -153,10 +141,6 @@
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
 		    add_ideas = {
@@ -170,7 +154,7 @@
 		icon = GFX_goal_generic_political_pressure
 		x = -4
 		y = 3
-		relative_position_id = CHI_sea_secure_internal_politics
+		relative_position_id = CHI_secure_internal_politics
 		mutually_exclusive = { focus = CHI_warlord_three_principles }
 		prerequisite = { focus = CHI_warlord_join_the_cpm }
 
@@ -188,10 +172,6 @@
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
 		    add_ideas = {
@@ -205,7 +185,7 @@
 		icon = GFX_goal_generic_improve_relations
 		x = -3
 		y = 4
-		relative_position_id = CHI_sea_secure_internal_politics
+		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_continue_authoritarianism focus = CHI_warlord_three_principles }
 
 		cost = 5
@@ -225,10 +205,6 @@
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
 			add_political_power = -250
@@ -244,6 +220,8 @@
 			        amount = 2000
 		        }
 			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = CHI_cpm_will_survive_tt
 		    set_global_flag = CHI_warlord_cpm_saved_gflg
 		}
 	}
@@ -253,7 +231,7 @@
 		icon = GFX_focus_attack_china
 		x = -3
 		y = 5
-		relative_position_id = CHI_sea_secure_internal_politics
+		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_help_guangzhou_government }
 
 		cost = 5
@@ -269,10 +247,6 @@
 		bypass = {
 
 		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
@@ -296,7 +270,7 @@
 		icon = GFX_goal_generic_major_war
 		x = -2
 		y = 6
-		relative_position_id = CHI_sea_secure_internal_politics
+		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_began_the_northern_expedition focus = CHI_warlord_began_the_unification_war }
 	
 		cost = 5
@@ -310,12 +284,8 @@
 		}
 	
 		bypass = {
-	
+			has_completed_focus = CHI_warlord_began_the_unification_war
 		}
-	
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
 	
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
@@ -350,7 +320,7 @@
 		icon = GFX_focus_CHI_lay_the_foundation_for_a_united_china
 		x = -2
 		y = 7
-		relative_position_id = CHI_sea_secure_internal_politics
+		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_send_ultimatoms }
 	
 		cost = 5
@@ -370,10 +340,6 @@
 		bypass = {
 	
 		}
-	
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
 	
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
@@ -408,6 +374,8 @@
 					}
 				}
 			}
+		    set_cosmetic_tag = CHI_warlord_kuomintang
+			country_event = {id = int_warlords.3 }
 		}
 	}
 	
@@ -416,7 +384,7 @@
 		icon = GFX_focus_generic_army_doctrines_2
 		x = 0
 		y = 8
-		relative_position_id = CHI_sea_secure_internal_politics
+		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_china_reunited focus = CHI_warlord_united_china }
 	
 		cost = 5
@@ -433,12 +401,9 @@
 	
 		}
 	
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-	
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			unlock_decision_category_tooltip = CHI_warlord_retake_lost_lands_dec_cat
 		}
 	}
 	
@@ -447,9 +412,9 @@
 		icon = GFX_goal_QIE_zhili
 		x = 3
 		y = 1
-		relative_position_id = CHI_sea_secure_internal_politics
+		relative_position_id = CHI_secure_internal_politics
 		mutually_exclusive = { focus = CHI_warlord_align_with_fengtian focus = CHI_warlord_align_with_kuomintang focus = CHI_warlord_on_our_own }
-		prerequisite = { focus = CHI_sea_secure_internal_politics }
+		prerequisite = { focus = CHI_secure_internal_politics }
 
 		cost = 5
 
@@ -465,12 +430,15 @@
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			add_opinion_modifier = {
+				target = ZHC
+				modifier = HOI4TGW_Opinion_improved_diplomatic_relations
+			}
+			ZHC = {
+				puppet = ROOT
+			}
 		}
 	}
 	
@@ -479,7 +447,7 @@
 		icon = GFX_goal_QIE_confucianism
 		x = 3
 		y = 2
-		relative_position_id = CHI_sea_secure_internal_politics
+		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_align_with_zhili }
 
 		cost = 5
@@ -496,12 +464,11 @@
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			add_ideas = {
+				QIN_confuscianist_thought
+			}
 		}
 	}
 	
@@ -510,9 +477,9 @@
 		icon = GFX_goal_generic_dangerous_deal
 		x = 1
 		y = 1
-		relative_position_id = CHI_sea_secure_internal_politics
+		relative_position_id = CHI_secure_internal_politics
 		mutually_exclusive = { focus = CHI_warlord_align_with_kuomintang focus = CHI_warlord_align_with_zhili focus = CHI_warlord_on_our_own }
-		prerequisite = { focus = CHI_sea_secure_internal_politics }
+		prerequisite = { focus = CHI_secure_internal_politics }
 
 		cost = 5
 
@@ -528,12 +495,15 @@
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			add_opinion_modifier = {
+				target = FEC
+				modifier = HOI4TGW_Opinion_improved_diplomatic_relations
+			}
+			FEC = {
+				puppet = ROOT
+			}
 		}
 	}
 	
@@ -542,7 +512,7 @@
 		icon = GFX_focus_PRC_develop_the_army
 		x = 1
 		y = 2
-		relative_position_id = CHI_sea_secure_internal_politics
+		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_align_with_fengtian }
 
 		cost = 5
@@ -559,12 +529,9 @@
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			unlock_decision_category_tooltip = CHI_warlord_recruit_foreign_mercenaries_dec_cat
 		}
 	}
 	
@@ -573,7 +540,7 @@
 		icon = GFX_focus_MAN_restore_the_beiyang_army
 		x = 2
 		y = 3
-		relative_position_id = CHI_sea_secure_internal_politics
+		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_align_with_fengtian focus = CHI_warlord_align_with_zhili }
 
 		cost = 5
@@ -590,12 +557,12 @@
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			declare_war_on = {
+				target = CHI
+				type = annex_everything
+			}
 		}
 	}
 	
@@ -604,7 +571,7 @@
 		icon = GFX_goal_generic_position_armies
 		x = 1
 		y = 4
-		relative_position_id = CHI_sea_secure_internal_politics
+		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_foreign_mercenaries }
 		prerequisite = { focus = CHI_warlord_attack_beiyang_government }
 
@@ -622,12 +589,12 @@
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			declare_war_on = {
+				target = ZHC
+				type = annex_everything
+			}
 		}
 	}
 	
@@ -636,7 +603,7 @@
 		icon = GFX_goal_generic_territory_or_war
 		x = 3
 		y = 4
-		relative_position_id = CHI_sea_secure_internal_politics
+		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_religious_schools }
 		prerequisite = { focus = CHI_warlord_attack_beiyang_government }
 
@@ -654,12 +621,12 @@
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			declare_war_on = {
+				target = FEC
+				type = annex_everything
+			}
 		}
 	}
 	
@@ -668,7 +635,7 @@
 		icon = GFX_focus_IRQ_attempted_assasination_of_sidqi
 		x = 2
 		y = 5
-		relative_position_id = CHI_sea_secure_internal_politics
+		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_attack_fengtian focus = CHI_warlord_attack_zhili }
 
 		cost = 5
@@ -685,12 +652,10 @@
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			unlock_decision_category_tooltip = CHI_warlord_assasinate_warlord_leader_dec_cat
+			set_variable = { var = CHI_warlord_assasination_support_var value = 0 }
 		}
 	}
 	
@@ -699,7 +664,7 @@
 		icon = GFX_focus_chi_one_china_policy
 		x = 2
 		y = 6
-		relative_position_id = CHI_sea_secure_internal_politics
+		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_assasinate_warlord_leader }
 
 		cost = 5
@@ -716,12 +681,34 @@
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			every_other_country = {
+			    limit = {
+					OR = {
+					    tag = GXC
+						tag = YUN
+						tag = GZC
+						tag = SIC
+						tag = GSM
+						tag = XSM
+						tag = SIK
+						tag = KUM
+						tag = SHX
+						tag = XIC
+						tag = SND
+					}
+				    exists = yes
+					NOT = {
+					    is_puppet_of = ROOT
+						is_in_faction_with = ROOT
+					}
+				}
+				create_wargoal = {
+				    type = annex_everything
+				    target = PREV
+			    }
+			}
 		}
 	}
 	
@@ -730,7 +717,7 @@
 		icon = GFX_focus_CHI_demonstrate_our_resolve
 		x = 2
 		y = 7
-		relative_position_id = CHI_sea_secure_internal_politics
+		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_destroy_warlords }
 
 		cost = 5
@@ -740,19 +727,52 @@
 		}
 
 		available = {
-
+			controls_state = 1035
+			controls_state = 608
+			controls_state = 716
+			controls_state = 754
+			controls_state = 617
 		}
 
 		bypass = {
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			every_other_country = {
+			    limit = {
+				    OR = {
+					    tag = GXC
+						tag = YUN
+						tag = GZC
+						tag = SIC
+						tag = GSM
+						tag = XSM
+						tag = SIK
+						tag = KUM
+						tag = SHX
+						tag = XIC
+						tag = SND
+						tag = FEC
+						tag = CPM
+						tag = ZHC
+					}
+				    exists = yes
+					OR = {
+					    is_puppet_of = ROOT
+					    is_in_faction_with = ROOT
+					}
+				}
+				ROOT = {
+					annex_country = {
+						target = PREV
+						transfer_troops = yes
+					}
+				}
+			}
+		    set_cosmetic_tag = CHI_warlord_generic_china
+			country_event = {id = int_warlords.3 }
 		}
 	}
 	
@@ -761,9 +781,9 @@
 		icon = GFX_focus_generic_support_the_left_right
 		x = -1
 		y = 1
-		relative_position_id = CHI_sea_secure_internal_politics
+		relative_position_id = CHI_secure_internal_politics
 		mutually_exclusive = { focus = CHI_warlord_align_with_fengtian focus = CHI_warlord_align_with_zhili focus = CHI_warlord_align_with_kuomintang }
-		prerequisite = { focus = CHI_sea_secure_internal_politics }
+		prerequisite = { focus = CHI_secure_internal_politics }
 
 		cost = 5
 
@@ -779,12 +799,11 @@
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			add_political_power = 100
+			add_war_support = 0.1
+			add_command_power = 100
 		}
 	}
 	
@@ -793,7 +812,7 @@
 		icon = GFX_focus_generic_military_dictatorship
 		x = -1
 		y = 2
-		relative_position_id = CHI_sea_secure_internal_politics
+		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_on_our_own }
 
 		cost = 5
@@ -810,12 +829,9 @@
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			add_country_leader_trait = CHI_warlord_head_of_the_personality_cult
 		}
 	}
 	
@@ -824,7 +840,7 @@
 		icon = GFX_focus_CHI_decisive_battles
 		x = -1
 		y = 4
-		relative_position_id = CHI_sea_secure_internal_politics
+		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_personality_cult }
 
 		cost = 5
@@ -841,12 +857,40 @@
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			every_other_country = {
+			    limit = {
+					OR = {
+					    tag = GXC
+						tag = YUN
+						tag = GZC
+						tag = SIC
+						tag = GSM
+						tag = XSM
+						tag = SIK
+						tag = KUM
+						tag = SHX
+						tag = XIC
+						tag = SND
+						tag = FEC
+						tag = ZHC
+						tag = CPM
+					}
+				    exists = yes
+					NOT = {
+					    is_puppet_of = ROOT
+						is_in_faction_with = ROOT
+					}
+				}
+				create_wargoal = {
+				    type = annex_everything
+				    target = PREV
+			    }
+			}
+			add_ideas = {
+				CHI_warlord_unification_war_ns
+			}
 		}
 	}
 	
@@ -855,7 +899,7 @@
 		icon = GFX_focus_generic_concessions
 		x = -1
 		y = 5
-		relative_position_id = CHI_sea_secure_internal_politics
+		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_began_the_unification_war }
 
 		cost = 5
@@ -872,10 +916,6 @@
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
 		}
@@ -886,7 +926,8 @@
 	#####################
 
 	focus = {
-		id = CHI_sea_develop_capital
+		id = CHI_develop_capital
+		text = CHI_sea_develop_capital
 		icon = GFX_goal_generic_construct_civ_factory
 		x = 14
 		y = 0
@@ -913,10 +954,6 @@
 			}
 		}
 	
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-	
 		dynamic = yes 
 	
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -942,16 +979,17 @@
 	}
 
 	focus = {
-		id = CHI_sea_further_industrial_investment
+		id = CHI_further_industrial_investment
+		text = CHI_sea_further_industrial_investment
 		icon = GFX_goal_generic_construct_civilian
 		x = -1
 		y = 1
 
-		relative_position_id = CHI_sea_develop_capital
+		relative_position_id = CHI_develop_capital
 	
 		cost = 5
 
-		prerequisite = { focus = CHI_sea_develop_capital }
+		prerequisite = { focus = CHI_develop_capital }
 	
 		ai_will_do = {
 			base = 4
@@ -964,10 +1002,6 @@
 		bypass = {
 	
 		}
-	
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
 	
 	
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -992,16 +1026,17 @@
 	}
 
 	focus = {
-		id = CHI_sea_develop_capital_arsenal
+		id = CHI_develop_capital_arsenal
+		text = CHI_sea_develop_capital_arsenal
 		icon = GFX_goal_generic_construct_mil_factory
 		x = 1
 		y = 1
 
-		relative_position_id = CHI_sea_develop_capital
+		relative_position_id = CHI_develop_capital
 	
 		cost = 5
 
-		prerequisite = { focus = CHI_sea_develop_capital }
+		prerequisite = { focus = CHI_develop_capital }
 	
 		ai_will_do = {
 			base = 4
@@ -1014,10 +1049,6 @@
 		bypass = {
 	
 		}
-	
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
 	
 		dynamic = yes 
 	
@@ -1044,16 +1075,17 @@
 	}
 
 	focus = {
-		id = CHI_sea_small_arms_production
+		id = CHI_small_arms_production
+		text = CHI_sea_small_arms_production
 		icon = GFX_goal_generic_small_arms
 		x = 1
 		y = 1
 
-		relative_position_id = CHI_sea_develop_capital_arsenal
+		relative_position_id = CHI_develop_capital_arsenal
 	
 		cost = 10
 
-		prerequisite = { focus = CHI_sea_develop_capital_arsenal }
+		prerequisite = { focus = CHI_develop_capital_arsenal }
 	
 		ai_will_do = {
 			base = 4
@@ -1066,10 +1098,6 @@
 		bypass = {
 	
 		}
-	
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
 	
 	
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -1101,16 +1129,16 @@
 	}
 
 	focus = {
-		id = CHI_sea_heavy_weapons_development
+		id = CHI_heavy_weapons_development
 		icon = GFX_goal_generic_army_artillery
 		x = 0
 		y = 1
 
-		relative_position_id = CHI_sea_small_arms_production
+		relative_position_id = CHI_small_arms_production
 	
 		cost = 5
 
-		prerequisite = { focus = CHI_sea_small_arms_production }
+		prerequisite = { focus = CHI_small_arms_production }
 	
 		ai_will_do = {
 			base = 4
@@ -1123,10 +1151,6 @@
 		bypass = {
 	
 		}
-	
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
 	
 	
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -1141,16 +1165,16 @@
 	}
 
 	focus = {
-		id = CHI_sea_long_term_economic_planning
+		id = CHI_long_term_economic_planning
 		icon = GFX_goal_generic_production2
 		x = -1
 		y = 1
 
-		relative_position_id = CHI_sea_further_industrial_investment
+		relative_position_id = CHI_further_industrial_investment
 	
 		cost = 10
 
-		prerequisite = { focus = CHI_sea_further_industrial_investment }
+		prerequisite = { focus = CHI_further_industrial_investment }
 	
 		ai_will_do = {
 			base = 4
@@ -1164,10 +1188,6 @@
 	
 		}
 	
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-	
 	
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		completion_reward = {
@@ -1176,16 +1196,17 @@
 	}
 
 	focus = {
-		id = CHI_sea_industrial_research_projects
+		id = CHI_industrial_research_projects
+		text = CHI_sea_industrial_research_projects
 		icon = GFX_focus_generic_industrialists
 		x = 0
 		y = 1
 
-		relative_position_id = CHI_sea_long_term_economic_planning
+		relative_position_id = CHI_long_term_economic_planning
 	
 		cost = 5
 
-		prerequisite = { focus = CHI_sea_long_term_economic_planning }
+		prerequisite = { focus = CHI_long_term_economic_planning }
 	
 		ai_will_do = {
 			base = 1
@@ -1199,15 +1220,11 @@
 	
 		}
 	
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-	
 	
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		completion_reward = {
 			add_tech_bonus = {
-				name = CHI_sea_industrial_research_projects
+				name = CHI_industrial_research_projects
 				bonus = 1.0
 				uses = 2
 				category = industry
@@ -1216,16 +1233,17 @@
 	}
 
 	focus = {
-		id = CHI_sea_expand_public_education
+		id = CHI_expand_public_education
+		text = CHI_sea_expand_public_education
 		icon = GFX_focus_research
 		x = 1
 		y = 1
 
-		relative_position_id = CHI_sea_further_industrial_investment
+		relative_position_id = CHI_further_industrial_investment
 	
 		cost = 10
 
-		prerequisite = { focus = CHI_sea_further_industrial_investment focus = CHI_sea_develop_capital_arsenal }
+		prerequisite = { focus = CHI_further_industrial_investment focus = CHI_develop_capital_arsenal }
 	
 		ai_will_do = {
 			base = 4
@@ -1238,10 +1256,6 @@
 		bypass = {
 	
 		}
-	
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
 	
 	
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -1251,16 +1265,17 @@
 	}
 
 	focus = {
-		id = CHI_sea_fund_research_projects
+		id = CHI_fund_research_projects
+		text = CHI_sea_fund_research_projects
 		icon = GFX_focus_research2
 		x = 0
 		y = 1
 
-		relative_position_id = CHI_sea_expand_public_education
+		relative_position_id = CHI_expand_public_education
 	
 		cost = 5
 
-		prerequisite = { focus = CHI_sea_expand_public_education }
+		prerequisite = { focus = CHI_expand_public_education }
 	
 		ai_will_do = {
 			base = 4
@@ -1274,10 +1289,6 @@
 	
 		}
 	
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-	
 	
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		completion_reward = {
@@ -1286,16 +1297,17 @@
 	}
 
 	focus = {
-		id = CHI_sea_rely_on_our_infantry
+		id = CHI_rely_on_our_infantry
+		text = CHI_sea_rely_on_our_infantry
 		icon = GFX_focus_generic_little_entente
 		x = 0
 		y = 1
 
-		relative_position_id = CHI_sea_fund_research_projects
+		relative_position_id = CHI_fund_research_projects
 	
 		cost = 10
 
-		prerequisite = { focus = CHI_sea_fund_research_projects }
+		prerequisite = { focus = CHI_fund_research_projects }
 	
 		ai_will_do = {
 			base = 0
@@ -1309,21 +1321,17 @@
 	
 		}
 	
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-	
 	
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		completion_reward = {
 			add_tech_bonus = {
-				name = CHI_sea_rely_on_our_infantry
+				name = CHI_rely_on_our_infantry
 				bonus = 1.0
 				uses = 1
 				category = artillery
 			}
 			add_tech_bonus = {
-				name = CHI_sea_rely_on_our_infantry
+				name = CHI_rely_on_our_infantry
 				bonus = 0.75
 				uses = 2
 				category = infantry_weapons
@@ -1337,7 +1345,7 @@
 	### WARLORD NATIONAL SPIRIT-RELATED FOCUSES ###
 
 	focus = {
-		id = CHI_sea_strenghten_warlord_authority
+		id = CHI_strenghten_warlord_authority
 		icon = GFX_focus_generic_military_dictatorship
 		x = 20
 		y = 0
@@ -1356,10 +1364,6 @@
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
 		    swap_ideas = {
@@ -1374,16 +1378,16 @@
 	}
 
 	focus = {
-		id = CHI_sea_uplift_the_cavalry_regiments
+		id = CHI_uplift_the_cavalry_regiments
 		icon = GFX_goal_generic_cavalry
 		x = -1
 		y = 1
 
 		cost = 5
 
-		prerequisite = { focus = CHI_sea_strenghten_warlord_authority }
+		prerequisite = { focus = CHI_strenghten_warlord_authority }
 
-		relative_position_id = CHI_sea_strenghten_warlord_authority
+		relative_position_id = CHI_strenghten_warlord_authority
 
 		mutually_exclusive = {
 			focus = CHI_warlord_focus_on_infantry
@@ -1400,10 +1404,6 @@
 		bypass = {
 
 		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
 
 		search_filters = {  }
 		completion_reward = {
@@ -1422,12 +1422,12 @@
 
 		cost = 5
 
-		prerequisite = { focus = CHI_sea_strenghten_warlord_authority }
+		prerequisite = { focus = CHI_strenghten_warlord_authority }
 
-		relative_position_id = CHI_sea_strenghten_warlord_authority
+		relative_position_id = CHI_strenghten_warlord_authority
 
 		mutually_exclusive = {
-			focus = CHI_sea_uplift_the_cavalry_regiments
+			focus = CHI_uplift_the_cavalry_regiments
 		}
 
 		ai_will_do = {
@@ -1441,10 +1441,6 @@
 		bypass = {
 
 		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
 
 		search_filters = {  }
 		completion_reward = {
@@ -1464,14 +1460,15 @@
 	}
 
 	focus = {
-		id = CHI_sea_consolidate_our_rule
+		id = CHI_consolidate_our_rule
+		text = CHI_sea_consolidate_our_rule
 		icon = GFX_goal_generic_demand_territory
 		x = -1
 		y = 1
 
 		cost = 10
 
-		prerequisite = { focus = CHI_warlord_focus_on_infantry focus = CHI_sea_uplift_the_cavalry_regiments }
+		prerequisite = { focus = CHI_warlord_focus_on_infantry focus = CHI_uplift_the_cavalry_regiments }
 
 		relative_position_id = CHI_warlord_focus_on_infantry
 
@@ -1487,10 +1484,6 @@
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
 		search_filters = {  }
 
 		completion_reward = {
@@ -1500,16 +1493,17 @@
 	}
 
 	focus = {
-		id = CHI_sea_fortification_efforts
+		id = CHI_fortification_efforts
+		text = CHI_sea_fortification_efforts
 		icon = GFX_goal_fortify_the_westwall
 		x = 0
 		y = 1
 
 		cost = 10
 
-		prerequisite = { focus = CHI_sea_consolidate_our_rule }
+		prerequisite = { focus = CHI_consolidate_our_rule }
 
-		relative_position_id = CHI_sea_consolidate_our_rule
+		relative_position_id = CHI_consolidate_our_rule
 
 		ai_will_do = {
 			base = 0
@@ -1521,10 +1515,6 @@
 		bypass = {
 
 		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
 
 		search_filters = {  }
 		completion_reward = {
@@ -1547,16 +1537,17 @@
 	}
 
 	focus = {
-		id = CHI_sea_infantry_efforts
+		id = CHI_infantry_efforts
+		text = CHI_sea_infantry_efforts
 		icon = GFX_focus_CHI_popular_army
 		x = -2
 		y = 1
 
 		cost = 5
 
-		prerequisite = { focus = CHI_sea_consolidate_our_rule }
+		prerequisite = { focus = CHI_consolidate_our_rule }
 
-		relative_position_id = CHI_sea_consolidate_our_rule
+		relative_position_id = CHI_consolidate_our_rule
 
 		ai_will_do = {
 			base = 1
@@ -1569,10 +1560,6 @@
 		bypass = {
 
 		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
 
 		search_filters = {  }
 		completion_reward = {
@@ -1583,16 +1570,17 @@
 	}
 
 	focus = {
-		id = CHI_sea_brigade_specialization
+		id = CHI_brigade_specialization
+		text = CHI_sea_brigade_specialization
 		icon = GFX_focus_CHI_tongzi_jun
 		x = 2
 		y = 1
 
 		cost = 5
 
-		prerequisite = { focus = CHI_sea_consolidate_our_rule }
+		prerequisite = { focus = CHI_consolidate_our_rule }
 
-		relative_position_id = CHI_sea_consolidate_our_rule
+		relative_position_id = CHI_consolidate_our_rule
 
 		ai_will_do = {
 			base = 1
@@ -1605,10 +1593,6 @@
 		bypass = {
 
 		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
 
 		search_filters = {  }
 		completion_reward = {
@@ -1619,7 +1603,8 @@
 	}
 
 	focus = {
-		id = CHI_sea_the_army
+		id = CHI_the_army
+		text = CHI_sea_the_army
 		icon = GFX_goal_generic_military_sphere
 		x = 0
 		y = 1
@@ -1628,10 +1613,10 @@
 
 		cost = 10
 
-		prerequisite = { focus = CHI_sea_brigade_specialization }
-		prerequisite = { focus = CHI_sea_infantry_efforts }
+		prerequisite = { focus = CHI_brigade_specialization }
+		prerequisite = { focus = CHI_infantry_efforts }
 
-		relative_position_id = CHI_sea_fortification_efforts
+		relative_position_id = CHI_fortification_efforts
 
 		ai_will_do = {
 			base = 1
@@ -1644,10 +1629,6 @@
 		bypass = {
 
 		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
 
 		search_filters = {  }
 		completion_reward = {
@@ -1668,9 +1649,9 @@
 
 		cost = 5
 
-		prerequisite = { focus = CHI_sea_the_army }
+		prerequisite = { focus = CHI_the_army }
 
-		relative_position_id = CHI_sea_the_army
+		relative_position_id = CHI_the_army
 
 		ai_will_do = {
 			base = 1
@@ -1683,10 +1664,6 @@
 		bypass = {
 
 		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
 
 		search_filters = {  }
 

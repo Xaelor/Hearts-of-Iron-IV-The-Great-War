@@ -1054,4 +1054,45 @@ spriteTypes = {
 	spriteType = { name = "GFX_Portrait_VEN_cipriano_castro" texturefile = "gfx/hoi4tgw_portraits/VEN/country_leaders/VEN_cipriano_castro.dds" }
 	spriteType = { name = "GFX_Portrait_VEN_victorino_marquez_bustillos" texturefile = "gfx/hoi4tgw_portraits/VEN/country_leaders/VEN_victorino_marquez_bustillos.dds" }
 	spriteType = { name = "GFX_Portrait_VEN_juan_vicente_gomez" texturefile = "gfx/hoi4tgw_portraits/VEN/country_leaders/VEN_juan_vicente_gomez.dds" }
+	# CHI Warlords
+	spriteType = { 
+		name = "GFX_Portrait_CHI_warlord_Chen_shufan" 
+		texturefile = "gfx/hoi4tgw_portraits/WarlordEra/Chen_shufan.dds" 
+	}
+	spriteType = { 
+		name = "GFX_Portrait_CHI_warlord_Ma_fuxiang" 
+		texturefile = "gfx/hoi4tgw_portraits/WarlordEra/Ma_fuxiang.dds" 
+	}
+	spriteType = { 
+		name = "GFX_Portrait_CHI_warlord_Lu_rongting" 
+		texturefile = "gfx/hoi4tgw_portraits/WarlordEra/Lu_rongting.dds" 
+	}
+	spriteType = { 
+		name = "GFX_Portrait_CHI_warlord_Liu_xianshi" 
+		texturefile = "gfx/hoi4tgw_portraits/WarlordEra/Liu_xianshi.dds" 
+	}
+	spriteType = { 
+		name = "GFX_Portrait_CHI_warlord_Ma_qi" 
+		texturefile = "gfx/hoi4tgw_portraits/WarlordEra/Ma_qi.dds" 
+	}
+	spriteType = { 
+		name = "GFX_Portrait_CHI_warlord_Tang_jiayo" 
+		texturefile = "gfx/hoi4tgw_portraits/WarlordEra/Tang_jiayo.dds" 
+	}
+	spriteType = { 
+		name = "GFX_Portrait_CHI_warlord_Xiong_kewu" 
+		texturefile = "gfx/hoi4tgw_portraits/WarlordEra/Xiong_kewu.dds" 
+	}
+	spriteType = { 
+		name = "GFX_Portrait_CHI_warlord_Yan_Xishan" 
+		texturefile = "gfx/hoi4tgw_portraits/WarlordEra/Yan_Xishan.dds" 
+	}
+	spriteType = { 
+		name = "GFX_Portrait_CHI_warlord_Yang_tseng_hsin" 
+		texturefile = "gfx/hoi4tgw_portraits/WarlordEra/Yang_tseng_hsin.dds" 
+	}
+	spriteType = { 
+		name = "GFX_Portrait_CHI_warlord_Zhang_zhongchang" 
+		texturefile = "gfx/hoi4tgw_portraits/WarlordEra/Zhang_zhongchang.dds" 
+	}
 }

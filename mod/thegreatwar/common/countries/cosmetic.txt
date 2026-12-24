@@ -738,3 +738,8 @@ HSR_GREATER_HUNGARY = {
 	color = { 126 0 0 }
 	color_ui = { 200 60 60 }
 }
+
+CHI_warlord_kuomintang = {
+	color = { 40 40 140 }
+	color_ui = { 40 40 140 }
+}

@@ -83,3 +83,207 @@ country_event = {
 		}
 	}
 }
+
+#Choice of Capital City
+country_event = {
+	id = int_warlords.3
+	title = int_warlords.3.t
+	desc = int_warlords.3.d
+	picture = GFX_report_event_china_infiltration
+
+	is_triggered_only = yes
+
+	option = {
+		name = int_warlords.3.a
+		ai_chance = {
+			base = 33
+		}
+		set_capital = {
+			state = 608
+		}
+	}
+
+	option = {
+		name = int_warlords.3.b
+		ai_chance = {
+			base = 34
+		}
+		set_capital = {
+			state = 1035
+		}
+	}
+	
+	option = {
+		name = int_warlords.3.c
+		ai_chance = {
+			base = 33
+		}
+	}
+}
+
+#Asking MON, TIB or TAN to be Annexed Back
+country_event = {
+	id = int_warlords.4
+	title = int_warlords.4.t
+	desc = int_warlords.4.d
+	picture = GFX_report_event_china_infiltration
+
+	is_triggered_only = yes
+
+	#Accept to be Annexed
+	option = {
+		name = int_warlords.4.a
+		ai_chance = {
+			base = 50
+		}
+		FROM = {
+			country_event = { id = int_warlords.5 hours = 23 }
+		}
+	}
+	
+	#Reject to be Annexed
+	option = {
+		name = int_warlords.4.b
+		ai_chance = {
+			base = 50
+		}
+		FROM = {
+			country_event = { id = int_warlords.6 hours = 23 }
+		}
+	}
+}
+
+#Offer Accepted
+country_event = {
+	id = int_warlords.5
+	title = int_warlords.5.t
+	desc = int_warlords.5.d
+	picture = GFX_report_event_china_infiltration
+
+	is_triggered_only = yes
+
+	option = {
+		name = int_warlords.5.a
+		ai_chance = {
+			base = 100
+		}
+		annex_country = {
+			target = FROM
+			transfer_troops = no
+		}
+	}
+}
+
+#Offer Rejected
+country_event = {
+	id = int_warlords.6
+	title = int_warlords.6.t
+	desc = int_warlords.6.d
+	picture = GFX_report_event_china_infiltration
+
+	is_triggered_only = yes
+
+	#Declare war on FROM
+	option = {
+		name = int_warlords.6.a
+		ai_chance = {
+			base = 70
+		}
+		declare_war_on = {
+			target = FROM
+			type = annex_everything
+		}
+	}
+	
+	#NOT declare war
+	option = {
+		name = int_warlords.6.a
+		ai_chance = {
+			base = 30
+		}
+		add_political_power = -50
+		add_war_support = -0.1
+	}
+}
+
+#Assasination of OVERLORDS leader
+country_event = {
+	id = int_warlords.7
+	title = int_warlords.7.t
+	desc = int_warlords.7.d
+	picture = GFX_report_event_china_infiltration
+
+	is_triggered_only = yes
+
+	#Warlord Survives
+	option = {
+		name = int_warlords.7.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				add = -50
+				FROM = {
+				    check_variable = { var = CHI_warlord_assasination_support_var value = 100 compare = greater_than_or_equals }
+				}
+			}
+		}
+		set_autonomy = {
+		    target = FROM
+		    autonomy_state = autonomy_free
+		}
+		declare_war_on = {
+			target = FROM
+			type = annex_everything
+		}
+	}
+	
+	#Warlord Dies
+	option = {
+		name = int_warlords.4.b
+		ai_chance = {
+			base = 50
+			modifier = {
+				add = 5
+				FROM = {
+				    check_variable = { var = CHI_warlord_assasination_support_var value = 55 compare = greater_than_or_equals }
+				}
+			}
+			modifier = {
+				add = 10
+				FROM = {
+				    check_variable = { var = CHI_warlord_assasination_support_var value = 65 compare = greater_than_or_equals }
+				}
+			}
+			modifier = {
+				add = 15
+				FROM = {
+				    check_variable = { var = CHI_warlord_assasination_support_var value = 75 compare = greater_than_or_equals }
+				}
+			}
+			modifier = {
+				add = 20
+				FROM = {
+				    check_variable = { var = CHI_warlord_assasination_support_var value = 85 compare = greater_than_or_equals }
+				}
+			}
+			modifier = {
+				add = 30
+				FROM = {
+				    check_variable = { var = CHI_warlord_assasination_support_var value = 90 compare = greater_than_or_equals }
+				}
+			}
+			modifier = {
+				add = 50
+				FROM = {
+				    check_variable = { var = CHI_warlord_assasination_support_var value = 100 compare = greater_than_or_equals }
+				}
+			}
+		}
+		FROM = {
+			annex_country = {
+			    target = ROOT
+			    transfer_troops = yes
+		    }
+		}
+	}
+}
