@@ -18,6 +18,12 @@ foreign_affairs = {
 			73 664 76 45
 		}
 
+		target_trigger = {
+			FROM = {
+				is_controlled_by = ROOT
+			}
+		}
+
 		on_map_mode = map_and_decisions_view
 
 		custom_cost_trigger = {
@@ -66,6 +72,12 @@ foreign_affairs = {
 
 		targets = {
 			83 764
+		}
+
+		target_trigger = {
+			FROM = {
+				is_controlled_by = ROOT
+			}
 		}
 
 		on_map_mode = map_and_decisions_view
