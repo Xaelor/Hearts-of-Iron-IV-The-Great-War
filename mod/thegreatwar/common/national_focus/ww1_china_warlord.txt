@@ -17,10 +17,7 @@
 				tag = SND
 				tag = GSM
 				tag = SIC
-				tag = CPM
-				tag = FEC
 				tag = GZC
-				tag = ZHC
 			}
 		}
 	}
@@ -145,6 +142,16 @@
 		completion_reward = {
 		    add_ideas = {
 			    CHI_three_princpals_ns
+			}
+			hidden_effect = {
+				create_country_leader={ 
+	                name = "Sun Yat-sen"
+	                picture="gfx/hoi4tgw_portraits/WarlordEra/Sun_Yat_sen.dds" 
+	                expire="1935.1.1" 
+	                ideology=liberalism
+	                traits = { 
+	                } 
+                }
 			}
 		}
 	}
@@ -918,6 +925,7 @@
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			unlock_decision_category_tooltip = CHI_warlord_gave_concessions_to_great_powers_dec_cat
 		}
 	}
 
@@ -1198,7 +1206,7 @@
 	focus = {
 		id = CHI_industrial_research_projects
 		text = CHI_sea_industrial_research_projects
-		icon = GFX_focus_generic_industrialists
+		icon = GFX_focus_generic_industrial_experts
 		x = 0
 		y = 1
 

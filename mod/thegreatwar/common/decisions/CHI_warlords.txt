@@ -2,7 +2,7 @@ foreign_affairs = {
 
 	CHI_warlord_collapse_of_the_cpm = {
 
-		icon = GFX_decisions_generic_infiltration
+		icon = GFX_decision_infiltrate_state
 		
 		allowed = {
 			original_tag = CPM
@@ -19,7 +19,10 @@ foreign_affairs = {
 		}
 		
 		cancel_trigger = {
-		    has_global_flag = CHI_warlord_cpm_saved_gflg
+		    custom_trigger_tooltip = {
+				tooltip = CHI_warlord_supplies_for_the_cpm_tt
+				has_global_flag = CHI_warlord_cpm_saved_gflg
+			}
 		}
 
 		is_good = no
@@ -43,7 +46,7 @@ CHI_warlord_retake_lost_lands_dec_cat = {
 
 	CHI_warlord_retake_lost_lands_TIB = {
 
-		icon = GFX_decision_generic_political_discourse
+		icon = GFX_decision_infiltrate_state
 
 		priority = 10
 
@@ -98,7 +101,7 @@ CHI_warlord_retake_lost_lands_dec_cat = {
 	
 	CHI_warlord_retake_lost_lands_MON = {
 
-		icon = GFX_decision_generic_political_discourse
+		icon = GFX_decision_infiltrate_state
 
 		priority = 10
 
@@ -153,7 +156,7 @@ CHI_warlord_retake_lost_lands_dec_cat = {
 	
 	CHI_warlord_retake_lost_lands_TAN = {
 
-		icon = GFX_decision_generic_political_discourse
+		icon = GFX_decision_infiltrate_state
 
 		priority = 10
 
@@ -210,7 +213,7 @@ CHI_warlord_retake_lost_lands_dec_cat = {
 CHI_warlord_recruit_foreign_mercenaries_dec_cat = {
 	CHI_warlord_recruit_foreign_mercenaries_dec = {
 
-		icon = GFX_decision_generic_political_discourse
+		icon = GFX_decision_generic_reorganize_irregulars
 
 		priority = 10
 
@@ -313,7 +316,7 @@ CHI_warlord_assasinate_warlord_leader_dec_cat = {
 
 	CHI_warlord_gather_support_for_assasination_dec = {
 
-		icon = GFX_decision_generic_political_discourse
+		icon = GFX_decision_SWI_support_humanitarian_efforts
 
 		priority = 10
 
@@ -370,7 +373,7 @@ CHI_warlord_assasinate_warlord_leader_dec_cat = {
 	
 	CHI_warlord_bribe_overlords_advisors_dec = {
 
-		icon = GFX_decision_generic_political_discourse
+		icon = GFX_decision_generic_fundraising
 
 		priority = 10
 
@@ -427,7 +430,7 @@ CHI_warlord_assasinate_warlord_leader_dec_cat = {
 	
 	CHI_warlord_bribe_overlords_guards_dec = {
 
-		icon = GFX_decision_generic_political_discourse
+		icon = GFX_decision_generic_army_support
 
 		priority = 10
 
@@ -484,7 +487,7 @@ CHI_warlord_assasinate_warlord_leader_dec_cat = {
 	
 	CHI_warlord_assasinate_warlord_leader_dec = {
 
-		icon = GFX_decision_generic_political_discourse
+		icon = GFX_decision_generic_assassination
 
 		priority = 10
 
@@ -536,7 +539,7 @@ CHI_warlord_assasinate_warlord_leader_dec_cat = {
 CHI_warlord_gave_concessions_to_great_powers_dec_cat = {
 	CHI_warlord_gave_concessions_to_great_powers_JAP = {
 
-		icon = GFX_decision_generic_political_discourse
+		icon = GFX_decision_eng_trade_unions_support
 
 		priority = 10
 
@@ -625,7 +628,7 @@ CHI_warlord_gave_concessions_to_great_powers_dec_cat = {
 	
 	CHI_warlord_gave_concessions_to_great_powers_SOV = {
 
-		icon = GFX_decision_generic_political_discourse
+		icon = GFX_decision_eng_trade_unions_support
 
 		priority = 10
 
@@ -712,7 +715,7 @@ CHI_warlord_gave_concessions_to_great_powers_dec_cat = {
 	
 	CHI_warlord_gave_concessions_to_great_powers_ENG = {
 
-		icon = GFX_decision_generic_political_discourse
+		icon = GFX_decision_eng_trade_unions_support
 
 		priority = 10
 

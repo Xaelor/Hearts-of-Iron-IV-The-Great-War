@@ -1,6 +1,6 @@
 #Retake Lost Lands Decision Category
 CHI_warlord_retake_lost_lands_dec_cat = {
-	icon = generic_political_actions
+	icon = GFX_decision_category_border_war
 	priority = 30
 	allowed = {
 	    OR = {
@@ -24,7 +24,7 @@ CHI_warlord_retake_lost_lands_dec_cat = {
 
 #Foreign Mercenaries Decisions
 CHI_warlord_recruit_foreign_mercenaries_dec_cat = {
-	icon = generic_political_actions
+	icon = GFX_decision_category_generic_arms_trade
 	priority = 30
 	allowed = {
 	    OR = {
@@ -48,7 +48,7 @@ CHI_warlord_recruit_foreign_mercenaries_dec_cat = {
 
 #Warlord Leader Assasination Decisions
 CHI_warlord_assasinate_warlord_leader_dec_cat = {
-	icon = generic_political_actions
+	icon = GFX_decision_category_spr_political_assassination
 	priority = 30
 	allowed = {
 	    OR = {
@@ -72,7 +72,7 @@ CHI_warlord_assasinate_warlord_leader_dec_cat = {
 
 #Gave Concessions to Great Powers Decisions
 CHI_warlord_gave_concessions_to_great_powers_dec_cat = {
-	icon = generic_political_actions
+	icon = GFX_decision_category_eng_concessions_to_the_trade_unions
 	priority = 30
 	allowed = {
 	    OR = {
