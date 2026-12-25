@@ -10,7 +10,10 @@ foreign_affairs = {
 		visible = {
 			foreign_affairs_second_smuta_visible = yes
 		}
-		cancel_if_not_visible = no
+
+		available = {
+			has_template = "Népőrség"
+		}
 
 		state_target = yes
 
@@ -46,6 +49,7 @@ foreign_affairs = {
 			}
 		}
 
+
 		ai_will_do = {
 			base = 1
 
@@ -54,7 +58,7 @@ foreign_affairs = {
 				command_power > 49
 			}
 		}
-	} 
+	}
 
 	HSR_nationalize_state_FROM = {
 		icon = GFX_decision_generic_construct_civilian
@@ -66,7 +70,6 @@ foreign_affairs = {
 		visible = {
 			foreign_affairs_second_smuta_visible = yes
 		}
-		cancel_if_not_visible = no
 
 		state_target = yes
 
@@ -82,16 +85,12 @@ foreign_affairs = {
 
 		on_map_mode = map_and_decisions_view
 
-		target_root_trigger = {
-			controls_state = FROM
-			has_equipment = {
-				infantry_equipment > 99
-			}
-		}
-
 		custom_cost_trigger = {
 			command_power > 14
 			has_political_power > 14
+			has_equipment = {
+				infantry_equipment > 99
+			}
 		}
 
 		custom_cost_text = decision_cost_CP_15_pp_15
@@ -114,29 +113,4 @@ foreign_affairs = {
 			base = 100
 		}
 	}
-}
-
-political_actions = {
-
-	HSR_hire_vilmos_bohm = {
-		icon = GFX_decision_generic_political_discourse
-
-		allowed = {
-			original_tag = HSR
-		}
-
-		cost = 15
-
-		fire_only_once = yes
-
-		complete_effect = {
-			set_country_flag = HSR_hire_vilmos_bohm_flag
-			activate_advisor = HSR_vilmos_bohm
-		}
-
-		ai_will_do = {
-			base = 1
-		}
-	}
-
 }

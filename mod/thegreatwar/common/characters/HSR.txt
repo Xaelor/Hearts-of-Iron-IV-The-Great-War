@@ -376,7 +376,7 @@ characters = {
 	name = HSR_jeno_tombor
 	portraits = {
 		civilian = {
-			small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_jeno_tombor_small.dds"
+			small = "gfx/hoi4tgw_portraits/HSR/army_generals/HSR_jeno_tombor_small.dds"
 		}
 	}
 	advisor = {
@@ -398,7 +398,7 @@ characters = {
 		name = HSR_ferenc_munnich
 		portraits = {
 			army = {
-				small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_ferenc_munnich_small.dds"
+				small = "gfx/hoi4tgw_portraits/HSR/army_generals/HSR_ferenc_munnich_small.dds"
 			}
 		}
 		advisor = {
@@ -416,7 +416,7 @@ HSR_rezso_fiedler = {
     name = HSR_rezso_fiedler
     portraits = {
         army = {
-            small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_rezso_fiedler_small.dds"
+            small = "gfx/hoi4tgw_portraits/HSR/army_generals/HSR_rezso_fiedler_small.dds"
         }
     }
     advisor = {
@@ -436,7 +436,7 @@ HSR_denes_deak_horvath = {
 		name = HSR_denes_deak_horvath
 		portraits = {
 			army = {
-				large = "gfx/hoi4tgw_portraits/HSR/generals/HSR_Denes_Deak_Horvath.dds"
+				large = "gfx/hoi4tgw_portraits/HSR/army_generals/HSR_denes_deak_horvath.dds"
 			}
 		}
 		corps_commander = {
@@ -452,7 +452,7 @@ HSR_denes_deak_horvath = {
 		name = HSR_otto_steinbruck
 		portraits = {
 			army = {
-				small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_otto_steinbruck_small.dds"
+				small = "gfx/hoi4tgw_portraits/HSR/army_generals/HSR_otto_steinbruck_small.dds"
 			}
 		}
 		advisor = {
@@ -466,7 +466,7 @@ HSR_denes_deak_horvath = {
 		name = HSR_teofil_haszala
 		portraits = {
 			army = {
-				small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_teofil_haszala_small.dds"
+				small = "gfx/hoi4tgw_portraits/HSR/army_generals/HSR_teofil_haszala_small.dds"
 			}
 		}
 		advisor = {
@@ -480,7 +480,7 @@ HSR_denes_deak_horvath = {
 		name = HSR_kalman_szakall
 		portraits = {
 			army = {
-				small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_kalman_szakall_small.dds"
+				small = "gfx/hoi4tgw_portraits/HSR/army_generals/HSR_kalman_szakall_small.dds"
 			}
 		}
 		corps_commander = {
@@ -518,7 +518,7 @@ HSR_denes_deak_horvath = {
 		name = HSR_otto_ferjentsik
 		portraits = {
 			army = {
-				small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_otto_ferjentsik_small.dds"
+				small = "gfx/hoi4tgw_portraits/HSR/army_generals/HSR_otto_ferjentsik_small.dds"
 			}
 		}
 		advisor = {
@@ -538,7 +538,7 @@ HSR_denes_deak_horvath = {
         name = HSR_jozsef_steiner
         portraits = {
             army = {
-                small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_teofil_haszala_small.dds"
+                small = "gfx/hoi4tgw_portraits/HSR/army_generals/HSR_teofil_haszala_small.dds"
             }
         }
         advisor = {
