@@ -250,7 +250,6 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;adjacency_rule_name;Comment
 10231;12995;impassable;-1;-1;-1;-1;-1;;Kokoda Track
 13401;13396;sea;436;-1;-1;-1;-1;;Aceh-Islands
 1428;13395;sea;812;-1;-1;-1;-1;;Padang-Islands
-
 13460;4993;impassable;-1;-1;-1;-1;-1;;Hajar Mtns
 13460;10760;impassable;-1;-1;-1;-1;-1;;Hajar Mtns
 13421;10760;impassable;-1;-1;-1;-1;-1;;Hajar Mtns

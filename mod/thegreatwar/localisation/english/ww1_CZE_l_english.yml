@@ -1,9 +1,9 @@
 ﻿l_english:
-#Ideas
+ #Ideas
  CZE_newbornarmy: "Newborn Army"
-#decisions 
-CZE_surrender: "Negotiate peace talks with Soviet Hungary"
-#country
-CZE_czech_republic: "Czech Republic"
-CZE_czech_republic_DEF: "the Czech Republic"
-CZE_czech_republic_ADJ: "Czech"
+ #decisions
+ CZE_surrender: "Negotiate peace talks with Soviet Hungary"
+ #country
+ CZE_czech_republic: "Czech Republic"
+ CZE_czech_republic_DEF: "the Czech Republic"
+ CZE_czech_republic_ADJ: "Czech"
