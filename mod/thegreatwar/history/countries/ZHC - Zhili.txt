@@ -1,25 +1,25 @@
-﻿capital = 1035
+﻿capital = 1035 #Nanjing
+
+set_popularities = {
+    neutrality = 100
+}
+
+set_politics = {
+    ruling_party = neutrality
+    last_election = "1910.1.1"
+    elections_allowed = no
+}
+
+create_country_leader={ 
+    name = ZHC_Feng_Guozhang 
+    picture="gfx/hoi4tgw_portraits/WarlordEra/Feng_Guozhang.dds" 
+    expire="1935.1.1" 
+    ideology=despotism 
+    traits = { 
+    } 
+}
 
 add_ideas = {
 	CHI_warlord_state_idea
 	CHI_warlord_looting_idea
-}
-
-# Zhili Clique (Feng Guozhang)
-1919.1.1 = {
-
-	set_politics = {
-	    ruling_party = neutrality
-	    last_election = "1910.1.1"
-	    elections_allowed = no
-	}
-
-	create_country_leader={ 
-	    name = ZHC_Feng_Guozhang 
-	    picture="gfx/hoi4tgw_portraits/WarlordEra/Feng_Guozhang.dds" 
-	    expire="1935.1.1" 
-	    ideology=despotism 
-	    traits = { 
-	    } 
-	}
 }

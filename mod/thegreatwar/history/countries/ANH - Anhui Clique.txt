@@ -241,7 +241,5 @@ set_popularities = {
 1919.1.1 = {
 	set_cosmetic_tag = CHI_Beiyang
 	promote_character = CHI_duan_qirui
-	puppet = FEC	# Fengtian Clique (Zhang Zuolin)
-	puppet = ZHC	# Zhili Clique (Feng Guozhang)
 	oob = "CHI_1919"
 }

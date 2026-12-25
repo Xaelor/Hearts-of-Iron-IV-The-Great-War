@@ -10,12 +10,12 @@ state = {
 
 	history = {
 		owner = RUS
-		#add_core_of = KAZ
-		buildings = {
-			infrastructure = 2
-
-		}
 		add_core_of = RUS
+		add_core_of = KAZ
+		
+		buildings = {
+			infrastructure = 1
+		}
 		victory_points = {
 			7708 1
 		}
@@ -26,7 +26,6 @@ state = {
 
 		1936.1.1 = {
 			owner = SOV
-			controller = SOV
 		}
 	}
 
@@ -35,6 +34,5 @@ state = {
 	}
 	manpower = 230210
 	buildings_max_level_factor = 1.000
-
 	local_supplies = 1.0 
 }

@@ -27,8 +27,6 @@ on_actions = {
 						TUR_german_training_ns
 					}
 					
-					add_political_power = -700
-					
 					remove_state_claim = 659
 					remove_state_claim = 658
 					remove_state_claim = 656
@@ -69,16 +67,21 @@ on_actions = {
 				}
 				every_state = {
 					limit = {
-						OR = {
-							region = 38
-							region = 22
-							region = 21
-							region = 27
-							region = 26
-							region = 24
-						}
+						is_core_of = AUH
 					}
 					remove_core_of = AUH
+				}
+			}
+		}
+		
+		#Removing the Arunachal Pradesh Claim for RAJ
+		effect = {
+			IF = {
+				limit = {
+					date > 1919.1.1
+				}
+				RAJ = {
+					remove_state_claim = 434
 				}
 			}
 		}
@@ -521,31 +524,6 @@ on_actions = {
 			}
 		}
 
-		# Turkish Civil War End
-		effect = {
-			if = {
-				limit = {
-					ROOT = {
-						OR = {
-							original_tag = TUR
-							original_tag = TUK
-						}
-					}
-					FROM = {
-						OR = {
-							original_tag = TUR
-							original_tag = TUK
-						}
-					}
-				}
-				ROOT = {
-					annex_country = {
-						target = FROM
-					}
-				}
-			}
-		}
-
 		# French Invasion of Syria End
 		effect = {
 			if = {
@@ -679,7 +657,7 @@ on_actions = {
 		}
 	}
 
-	on_monthly = {
+	on_monthly_FIN = {
 
 		# The Finish Civil War
 		effect = {
@@ -704,6 +682,64 @@ on_actions = {
 				news_event = {
 					id = ww1_finland.1
 					hours = 12
+				}
+			}
+		}
+	}
+	
+	on_monthly_POL = {
+
+		# Polish Annexation of Gdynia
+		effect = {
+			if = {
+				limit = {
+					POL = {
+						has_global_flag = kis_treaty_of_versailles
+						date > 1919.12.1
+						GER = {
+							exists = yes
+							controls_state = 807
+						}
+						exists = yes
+						is_subject = no
+					}
+				}
+				POL = {
+					transfer_state = 807
+					set_autonomy = {
+						target = DNZ
+						autonomy_state = autonomy_ww1_integrated_protectorate
+					}
+				}
+				807 = {
+					set_demilitarized_zone = no
+				}
+			}
+		}
+		
+		# Polish Annexation of Katowice
+		effect = {
+			if = {
+				limit = {
+					POL = {
+						has_global_flag = kis_treaty_of_versailles
+						date > 1921.7.1
+						GER = {
+							exists = yes
+							controls_state = 762
+						}
+						exists = yes
+						is_subject = no
+					}
+				}
+				POL = {
+					transfer_state = 762
+				}
+				762 = {
+					set_demilitarized_zone = no
+				}
+				67 = {
+					set_demilitarized_zone = no
 				}
 			}
 		}

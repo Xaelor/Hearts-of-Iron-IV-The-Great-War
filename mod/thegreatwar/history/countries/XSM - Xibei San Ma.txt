@@ -1,4 +1,5 @@
-﻿capital = 754
+﻿capital = 754 #Xining
+recruit_character = CHI_warlord_Ma_qi
 
 set_politics = {
 	ruling_party = neutrality

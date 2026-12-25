@@ -1,4 +1,5 @@
-﻿capital = 613
+﻿capital = 613 #Guizhou
+recruit_character = CHI_warlord_Liu_xianshi
 
 set_politics = {
 	ruling_party = neutrality
@@ -8,15 +9,6 @@ set_politics = {
 }
 set_popularities = {
 	neutrality = 100
-}
-
-create_country_leader={ 
-	name = "Liu Xianshi"
-	picture="gfx/hoi4tgw_portraits/WarlordEra/Liu_xianshi.dds" 
-	expire="1935.1.1" 
-	ideology=despotism 
-	traits = { 
-	} 
 }
 
 add_ideas = {

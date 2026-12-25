@@ -174,7 +174,7 @@ recruit_character = TUR_hasan_saka
 recruit_character = TUR_mehemmed_naby
 recruit_character = TUR_mehmed_talat
 recruit_character = TUR_ethem_nejat
-recruit_character = TUR_ahmed_cemal
+recruit_character = TUR_Djemal
 recruit_character = TUR_mehmet_nazim
 recruit_character = TUR_huseyin_rauf
 recruit_character = TUR_huseyin_hilmi
@@ -315,6 +315,11 @@ set_technology = {
 		character = TUR_mustafa_kemal
 		name = TUR_mustafa_kemal_pasa
 	}
+	
+	set_truce = {
+        target = BUL
+        days = 1000
+    }
 
 	oob = "TUR_1914"
 
@@ -479,6 +484,8 @@ set_technology = {
 		TUR_Mehmed_VI_ns
 	    ww1_shame_of_defeat
 	}
+	
+	set_political_power = -200
 	
 	set_truce = {
         target = BUL

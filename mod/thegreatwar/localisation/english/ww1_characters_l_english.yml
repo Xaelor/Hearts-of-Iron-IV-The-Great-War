@@ -222,9 +222,7 @@
  CHI_sun_yat_sen:0 "Sun Yat-sen"
  CHI_aisin_gioro_puyi:0 "Aisin-Gioro Puyi"
  CHI_cao_kun:0 "Cao Kun"
- CHI_zhang_zuolin:0 "Zhang ZuoLin"
  CHI_wu_peifu:0 "Wu PeiFu"
- CHI_feng_guozhang:0 "Feng GuoZhang"
  CHI_li_yuanhong:0 "Li YuanHong"
  CHI_yuan_shikai:0 "Yuan ShiKai"
  CHI_duan_qirui:0 "Duan Qirui"
@@ -1186,6 +1184,19 @@
  VEN_cipriano_castro:0 "Cipriano Castro"
  VEN_victorino_marquez_bustillos:0 "Victorino Marquez Bustillos"
  VEN_juan_vicente_gomez:0 "Juan Vicente Gómez"
+ # Warlords
+ CHI_feng_guozhang:0 "Feng GuoZhang"
+ CHI_zhang_zuolin:0 "Zhang ZuoLin"
+ CHI_warlord_Chen_shufan:0 "Chen Shufan"
+ CHI_warlord_Ma_fuxiang:0 "Ma Fuxiang"
+ CHI_warlord_Lu_rongting:0 "Lu Rongting"
+ CHI_warlord_Liu_xianshi:0 "Liu Xianshi"
+ CHI_warlord_Ma_qi:0 "Ma Qi"
+ CHI_warlord_Tang_jiayo:0 "Tang Jiayo"
+ CHI_warlord_Xiong_kewu:0 "Xiong Kewu"
+ CHI_warlord_Yan_Xishan:0 "Yan Xishan"
+ CHI_warlord_Yang_tseng_hsin:0 "Yang Tseng-hsin"
+ CHI_warlord_Zhang_zhongchang:0 "Zhang Zhongchang"
 
  # Added localisation "create_country_leader" from history/countries
 

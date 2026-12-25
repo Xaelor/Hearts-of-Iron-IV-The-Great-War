@@ -26,7 +26,6 @@ state={
 		
 		1919.1.1 = {
 		    owner = RAJ
-			remove_state_claim = RAJ
 		    add_core_of = RAJ
 		}
 

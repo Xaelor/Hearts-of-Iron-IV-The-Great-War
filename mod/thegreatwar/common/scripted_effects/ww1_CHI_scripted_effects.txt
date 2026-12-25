@@ -5,35 +5,32 @@ warlord_rule_all_parties = {
 				tag = SHX
 			}
 			add_country_leader_role = {
-				character = SHX_yan_xishan
+				character = CHI_warlord_Yan_Xishan
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = anti_revisionism
 					traits = {
-						SHX_model_governor
 					}
 				}
 				promote_leader = yes				
 			}			
 			add_country_leader_role = {
-				character = SHX_yan_xishan
+				character = CHI_warlord_Yan_Xishan
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = socialism
 					traits = {
-						SHX_model_governor
 					}
 				}
 				promote_leader = yes				
 				
 			}	
 			add_country_leader_role = {
-				character = SHX_yan_xishan
+				character = CHI_warlord_Yan_Xishan
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = rexism
 					traits = {
-						SHX_model_governor
 					}
 				}
 				promote_leader = yes				
@@ -41,38 +38,35 @@ warlord_rule_all_parties = {
 		}
 		if = {
 			limit = {
-				tag = HBC
+				tag = GZC
 			}
 			add_country_leader_role = {
-				character = CHI_song_zheyuan
+				character = CHI_warlord_Liu_xianshi
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = anti_revisionism
 					traits = {
-						CHI_the_northern_bastion_trait
 					}
 				}
 				promote_leader = yes				
 			}			
 			add_country_leader_role = {
-				character = CHI_song_zheyuan
+				character = CHI_warlord_Liu_xianshi
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = socialism
 					traits = {
-						CHI_the_northern_bastion_trait
 					}
 				}
 				promote_leader = yes				
 				
 			}	
 			add_country_leader_role = {
-				character = CHI_song_zheyuan
+				character = CHI_warlord_Liu_xianshi
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = rexism
 					traits = {
-						CHI_the_northern_bastion_trait
 					}
 				}
 				promote_leader = yes				
@@ -83,34 +77,31 @@ warlord_rule_all_parties = {
 				tag = GXC
 			}
 			add_country_leader_role = {
-			character = GXC_li_zongren
+			character = CHI_warlord_Lu_rongting
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = anti_revisionism
 					traits = {
-						GXC_fierce_leader
 					}
 				}
 				promote_leader = yes				
 			}
 			add_country_leader_role = {
-				character = GXC_li_zongren
+				character = CHI_warlord_Lu_rongting
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = socialism
 					traits = {
-						GXC_fierce_leader
 					}
 				}
 				promote_leader = yes				
 			}		
 			add_country_leader_role = {
-				character = GXC_li_zongren
+				character = CHI_warlord_Lu_rongting
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = rexism
 					traits = {
-						GXC_fierce_leader
 					}
 				}
 				promote_leader = yes				
@@ -121,34 +112,31 @@ warlord_rule_all_parties = {
 				tag = YUN
 			}
 			add_country_leader_role = {
-			character = YUN_long_yun
+			character = CHI_warlord_Tang_jiayo
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = anti_revisionism
 					traits = {
-						YUN_king_of_yunnan
 					}
 				}
 				promote_leader = yes				
 			}
 			add_country_leader_role = {
-				character = YUN_long_yun
+				character = CHI_warlord_Tang_jiayo
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = socialism
 					traits = {
-						YUN_king_of_yunnan
 					}
 				}
 				promote_leader = yes
 			}
 			add_country_leader_role = {
-				character = YUN_long_yun
+				character = CHI_warlord_Tang_jiayo
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = rexism
 					traits = {
-						YUN_king_of_yunnan
 					}
 				}
 				promote_leader = yes
@@ -157,121 +145,33 @@ warlord_rule_all_parties = {
 		if = {
 			limit = {
 				tag = XSM
-				has_dlc = "No Compromise, No Surrender"
-				NOT = {
-					has_completed_focus = XSM_send_ma_lin_on_hajj
-				}
 			}
 			add_country_leader_role = {
-				character = QHM_ma_lin
+				character = CHI_warlord_Ma_qi
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = anti_revisionism
 					traits = {
-						XSM_devout_leader
 					}
 				}
 				promote_leader = yes				
 			}
 			add_country_leader_role = {
-				character = QHM_ma_lin
+				character = CHI_warlord_Ma_qi
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = socialism
 					traits = {
-						XSM_devout_leader
 					}
 				}
 				promote_leader = yes	
 			}
 			add_country_leader_role = {
-				character = QHM_ma_lin
+				character = CHI_warlord_Ma_qi
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = rexism
 					traits = {
-						XSM_devout_leader
-					}
-				}
-				promote_leader = yes				
-			}
-		}
-		else_if = {
-			limit = {
-				tag = XSM
-				has_dlc = "No Compromise, No Surrender"
-				has_completed_focus = XSM_send_ma_lin_on_hajj
-			}
-			add_country_leader_role = {
-				character = XSM_ma_bufang
-				country_leader = {
-					expire = "1965.1.1"
-					ideology = anti_revisionism
-					traits = {
-						#
-					}
-				}
-				promote_leader = yes				
-			}
-			add_country_leader_role = {
-				character = XSM_ma_bufang
-				country_leader = {
-					expire = "1965.1.1"
-					ideology = socialism
-					traits = {
-						#
-					}
-				}
-				promote_leader = yes	
-			}
-			add_country_leader_role = {
-				character = XSM_ma_bufang
-				country_leader = {
-					expire = "1965.1.1"
-					ideology = rexism
-					traits = {
-						#
-					}
-				}
-				promote_leader = yes				
-			}
-		}
-		else_if = {
-			limit = {
-				tag = XSM
-				NOT = {
-					has_dlc = "No Compromise, No Surrender"
-				}
-			}
-			add_country_leader_role = {
-				character = XSM_ma_bufang
-				country_leader = {
-					expire = "1965.1.1"
-					ideology = anti_revisionism
-					traits = {
-						#
-					}
-				}
-				promote_leader = yes				
-			}
-			add_country_leader_role = {
-				character = XSM_ma_bufang
-				country_leader = {
-					expire = "1965.1.1"
-					ideology = socialism
-					traits = {
-						#
-					}
-				}
-				promote_leader = yes	
-			}
-			add_country_leader_role = {
-				character = XSM_ma_bufang
-				country_leader = {
-					expire = "1965.1.1"
-					ideology = rexism
-					traits = {
-						#
 					}
 				}
 				promote_leader = yes				
@@ -282,34 +182,31 @@ warlord_rule_all_parties = {
 				tag = SIK
 			}
 			add_country_leader_role = {
-				character = SIK_sheng_shicai
+				character = CHI_warlord_Yang_tseng_hsin
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = despotism
 					traits = {
-						SIK_duban
 					}
 				}
 				promote_leader = yes
 			}
 			add_country_leader_role = {
-				character = SIK_sheng_shicai
+				character = CHI_warlord_Yang_tseng_hsin
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = socialism
 					traits = {
-						SIK_duban
 					}
 				}
 				promote_leader = yes
 			}
 			add_country_leader_role = {
-				character = SIK_sheng_shicai
+				character = CHI_warlord_Yang_tseng_hsin
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = rexism
 					traits = {
-						SIK_duban
 					}
 				}
 				promote_leader = yes
@@ -320,117 +217,32 @@ warlord_rule_all_parties = {
 				tag = GSM
 			}
 			add_country_leader_role = {
-				character = XSM_ma_buqing
+				character = CHI_warlord_Ma_fuxiang
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = anti_revisionism
 					traits = {
-						GSM_staunch_anti_communist
 					}
 				}
 				promote_leader = yes				
 			}			
 			add_country_leader_role = {
-				character = XSM_ma_buqing
+				character = CHI_warlord_Ma_fuxiang
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = socialism
 					traits = {
-						GSM_staunch_anti_communist
 					}
 				}
 				promote_leader = yes				
 				
 			}	
 			add_country_leader_role = {
-				character = XSM_ma_buqing
+				character = CHI_warlord_Ma_fuxiang
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = rexism
 					traits = {
-						GSM_staunch_anti_communist
-					}
-				}
-				promote_leader = yes				
-			}
-		}
-		if = {
-			limit = {
-				tag = KHM
-				NOT = {
-					has_completed_focus = KHM_shizangs_coup
-				}
-			}
-			add_country_leader_role = {
-				character = KHM_ma_hushan
-				country_leader = {
-					expire = "1965.1.1"
-					ideology = anti_revisionism
-					traits = {
-						KHM_padishah
-					}
-				}
-				promote_leader = yes				
-			}			
-			add_country_leader_role = {
-				character = KHM_ma_hushan
-				country_leader = {
-					expire = "1965.1.1"
-					ideology = socialism
-					traits = {
-						KHM_padishah
-					}
-				}
-				promote_leader = yes				
-				
-			}	
-			add_country_leader_role = {
-				character = KHM_ma_hushan
-				country_leader = {
-					expire = "1965.1.1"
-					ideology = rexism
-					traits = {
-						KHM_padishah
-					}
-				}
-				promote_leader = yes				
-			}
-		}
-		else_if = {
-			limit = {
-				tag = KHM
-				has_completed_focus = KHM_shizangs_coup
-			}
-			add_country_leader_role = {
-				character = KHM_mahmut_muhiti
-				country_leader = {
-					expire = "1965.1.1"
-					ideology = anti_revisionism
-					traits = {
-						KHM_emir_of_khotan
-					}
-				}
-				promote_leader = yes				
-			}			
-			add_country_leader_role = {
-				character = KHM_mahmut_muhiti
-				country_leader = {
-					expire = "1965.1.1"
-					ideology = socialism
-					traits = {
-						KHM_emir_of_khotan
-					}
-				}
-				promote_leader = yes				
-				
-			}	
-			add_country_leader_role = {
-				character = KHM_mahmut_muhiti
-				country_leader = {
-					expire = "1965.1.1"
-					ideology = rexism
-					traits = {
-						KHM_emir_of_khotan
 					}
 				}
 				promote_leader = yes				
@@ -441,74 +253,32 @@ warlord_rule_all_parties = {
 				tag = SND
 			}
 			add_country_leader_role = {
-				character = SND_han_fuju
+				character = CHI_warlord_Zhang_zhongchang
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = anti_revisionism
 					traits = {
-						SND_unreliable_opportunist
 					}
 				}
 				promote_leader = yes				
 			}			
 			add_country_leader_role = {
-				character = SND_han_fuju
+				character = CHI_warlord_Zhang_zhongchang
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = socialism
 					traits = {
-						SND_unreliable_opportunist
 					}
 				}
 				promote_leader = yes				
 				
 			}	
 			add_country_leader_role = {
-				character = SND_han_fuju
+				character = CHI_warlord_Zhang_zhongchang
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = rexism
 					traits = {
-						SND_unreliable_opportunist
-					}
-				}
-				promote_leader = yes				
-			}
-		}
-		if = {
-			limit = {
-				tag = GDC
-			}
-			add_country_leader_role = {
-				character = GXC_chen_jitang
-				country_leader = {
-					expire = "1965.1.1"
-					ideology = anti_revisionism
-					traits = {
-						GDC_king_of_the_southern_skies
-					}
-				}
-				promote_leader = yes				
-			}			
-			add_country_leader_role = {
-				character = GXC_chen_jitang
-				country_leader = {
-					expire = "1965.1.1"
-					ideology = socialism
-					traits = {
-						GDC_king_of_the_southern_skies
-					}
-				}
-				promote_leader = yes				
-				
-			}	
-			add_country_leader_role = {
-				character = GXC_chen_jitang
-				country_leader = {
-					expire = "1965.1.1"
-					ideology = rexism
-					traits = {
-						GDC_king_of_the_southern_skies
 					}
 				}
 				promote_leader = yes				
@@ -517,80 +287,34 @@ warlord_rule_all_parties = {
 		if = {
 			limit = {
 				tag = SIC
-				has_character = SIC_liu_xiang
 			}
 			add_country_leader_role = {
-				character = SIC_liu_xiang
+				character = CHI_warlord_Xiong_kewu
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = anti_revisionism
 					traits = {
-						SIC_reckless_commander
 					}
 				}
 				promote_leader = yes				
 			}			
 			add_country_leader_role = {
-				character = SIC_liu_xiang
+				character = CHI_warlord_Xiong_kewu
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = socialism
 					traits = {
-						SIC_reckless_commander
 					}
 				}
 				promote_leader = yes				
 				
 			}	
 			add_country_leader_role = {
-				character = SIC_liu_xiang
+				character = CHI_warlord_Xiong_kewu
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = rexism
 					traits = {
-						SIC_reckless_commander
-					}
-				}
-				promote_leader = yes				
-			}
-		}
-		else_if = {
-			limit = {
-				tag = SIC
-				NOT = {
-					has_character = SIC_liu_xiang
-				}
-			}
-			add_country_leader_role = {
-				character = SIC_yang_sen
-				country_leader = {
-					expire = "1965.1.1"
-					ideology = anti_revisionism
-					traits = {
-						CHI_taoist_devotee_trait
-					}
-				}
-				promote_leader = yes				
-			}			
-			add_country_leader_role = {
-				character = SIC_yang_sen
-				country_leader = {
-					expire = "1965.1.1"
-					ideology = socialism
-					traits = {
-						CHI_taoist_devotee_trait
-					}
-				}
-				promote_leader = yes				
-				
-			}	
-			add_country_leader_role = {
-				character = SIC_yang_sen
-				country_leader = {
-					expire = "1965.1.1"
-					ideology = rexism
-					traits = {
-						CHI_taoist_devotee_trait
 					}
 				}
 				promote_leader = yes				
@@ -601,113 +325,32 @@ warlord_rule_all_parties = {
 				tag = XIC
 			}
 			add_country_leader_role = {
-				character = CHI_zhang_xueliang
+				character = CHI_warlord_Chen_shufan
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = anti_revisionism
 					traits = {
-						XIC_young_marshall
 					}
 				}
 				promote_leader = yes				
 			}			
 			add_country_leader_role = {
-				character = CHI_zhang_xueliang
+				character = CHI_warlord_Chen_shufan
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = socialism
 					traits = {
-						XIC_young_marshall
 					}
 				}
 				promote_leader = yes				
 				
 			}	
 			add_country_leader_role = {
-				character = CHI_zhang_xueliang
+				character = CHI_warlord_Chen_shufan
 				country_leader = {
 					expire = "1965.1.1"
 					ideology = rexism
 					traits = {
-						XIC_young_marshall
-					}
-				}
-				promote_leader = yes				
-			}
-		}
-		if = {
-			limit = {
-				tag = NXM
-			}
-			add_country_leader_role = {
-				character = XSM_ma_hongkui
-				country_leader = {
-					expire = "1965.1.1"
-					ideology = anti_revisionism
-					traits = {
-						NXM_king_of_ningxia
-					}
-				}
-				promote_leader = yes				
-			}			
-			add_country_leader_role = {
-				character = XSM_ma_hongkui
-				country_leader = {
-					expire = "1965.1.1"
-					ideology = socialism
-					traits = {
-						NXM_king_of_ningxia
-					}
-				}
-				promote_leader = yes				
-				
-			}	
-			add_country_leader_role = {
-				character = XSM_ma_hongkui
-				country_leader = {
-					expire = "1965.1.1"
-					ideology = rexism
-					traits = {
-						NXM_king_of_ningxia
-					}
-				}
-				promote_leader = yes				
-			}
-		}
-		if = {
-			limit = {
-				tag = KUM
-			}
-			add_country_leader_role = {
-				character = KUM_yulbars_khan
-				country_leader = {
-					expire = "1965.1.1"
-					ideology = anti_revisionism
-					traits = {
-						KUM_wild_horse
-					}
-				}
-				promote_leader = yes				
-			}			
-			add_country_leader_role = {
-				character = KUM_yulbars_khan
-				country_leader = {
-					expire = "1965.1.1"
-					ideology = socialism
-					traits = {
-						KUM_wild_horse
-					}
-				}
-				promote_leader = yes				
-				
-			}	
-			add_country_leader_role = {
-				character = KUM_yulbars_khan
-				country_leader = {
-					expire = "1965.1.1"
-					ideology = rexism
-					traits = {
-						KUM_wild_horse
 					}
 				}
 				promote_leader = yes				

@@ -260,9 +260,32 @@ ideas = {
 			}
 		}
 		
+		CHI_warlord_northern_expedition_ns = {
+
+			picture = CHI_baojia_system
+
+			removal_cost = -1
+
+			allowed = {
+				original_tag = CHI
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+			
+			modifier = {
+				conscription_factor = 0.1
+				weekly_manpower = 600
+				army_attack_factor = 0.15
+				army_defence_factor = 0.15
+			}
+
+		}
+		
 		CHI_warlord_unification_war_ns = {
 
-			picture = CHI_three_principles_of_the_people 
+			picture = jap_intervene_in_china
 
 			removal_cost = -1
 
@@ -293,7 +316,7 @@ ideas = {
 		
 		CHI_warlord_concessions_1_ns = {
 
-			picture = CHI_three_principles_of_the_people 
+			picture = HUN_treaty_of_triannon 
 
 			removal_cost = -1
 
@@ -326,8 +349,10 @@ ideas = {
 		}
 		
 		CHI_warlord_concessions_2_ns = {
+		
+			name = CHI_warlord_concessions_1_ns
 
-			picture = CHI_three_principles_of_the_people 
+			picture = HUN_treaty_of_triannon 
 
 			removal_cost = -1
 
@@ -360,8 +385,10 @@ ideas = {
 		}
 		
 		CHI_warlord_concessions_3_ns = {
+		
+			name = CHI_warlord_concessions_1_ns
 
-			picture = CHI_three_principles_of_the_people 
+			picture = HUN_treaty_of_triannon
 
 			removal_cost = -1
 

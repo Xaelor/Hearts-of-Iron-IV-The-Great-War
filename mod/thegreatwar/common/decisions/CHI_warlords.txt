@@ -338,9 +338,11 @@ CHI_warlord_assasinate_warlord_leader_dec_cat = {
 
 		visible = {
 			has_completed_focus = CHI_warlord_assasinate_warlord_leader
+			check_variable = { var = CHI_warlord_assasination_support_var value = 100 compare = less_than }
 		}
 
 		available = {
+			is_puppet = yes
 			check_variable = { var = CHI_warlord_assasination_support_var value = 100 compare = less_than }
 		}
 
@@ -395,9 +397,11 @@ CHI_warlord_assasinate_warlord_leader_dec_cat = {
 
 		visible = {
 			has_completed_focus = CHI_warlord_assasinate_warlord_leader
+			check_variable = { var = CHI_warlord_assasination_support_var value = 100 compare = less_than }
 		}
 
 		available = {
+			is_puppet = yes
 			check_variable = { var = CHI_warlord_assasination_support_var value = 100 compare = less_than }
 		}
 
@@ -452,9 +456,11 @@ CHI_warlord_assasinate_warlord_leader_dec_cat = {
 
 		visible = {
 			has_completed_focus = CHI_warlord_assasinate_warlord_leader
+			check_variable = { var = CHI_warlord_assasination_support_var value = 100 compare = less_than }
 		}
 
 		available = {
+			is_puppet = yes
 			check_variable = { var = CHI_warlord_assasination_support_var value = 100 compare = less_than }
 		}
 
@@ -509,9 +515,11 @@ CHI_warlord_assasinate_warlord_leader_dec_cat = {
 
 		visible = {
 			has_completed_focus = CHI_warlord_assasinate_warlord_leader
+			check_variable = { var = CHI_warlord_assasination_support_var value = 100 compare = less_than }
 		}
 
 		available = {
+			is_puppet = yes
 			check_variable = { var = CHI_warlord_assasination_support_var value = 50 compare = greater_than_or_equals }
 		}
 
@@ -560,6 +568,9 @@ CHI_warlord_gave_concessions_to_great_powers_dec_cat = {
 		}
 
 		visible = {
+			JAP = {
+				exists = yes
+			}
 			has_completed_focus = CHI_warlord_give_concessions
 		}
 
@@ -567,6 +578,9 @@ CHI_warlord_gave_concessions_to_great_powers_dec_cat = {
 			JAP = {
 				exists = yes
 				is_puppet = no
+				NOT = {
+					has_war_with = ROOT
+				}
 			}
 		}
 
@@ -649,6 +663,9 @@ CHI_warlord_gave_concessions_to_great_powers_dec_cat = {
 		}
 
 		visible = {
+			SOV = {
+				exists = yes
+			}
 			has_completed_focus = CHI_warlord_give_concessions
 		}
 
@@ -656,6 +673,9 @@ CHI_warlord_gave_concessions_to_great_powers_dec_cat = {
 			SOV = {
 				exists = yes
 				is_puppet = no
+				NOT = {
+					has_war_with = ROOT
+				}
 			}
 		}
 
@@ -736,6 +756,9 @@ CHI_warlord_gave_concessions_to_great_powers_dec_cat = {
 		}
 
 		visible = {
+			ENG = {
+				exists = yes
+			}
 			has_completed_focus = CHI_warlord_give_concessions
 		}
 
@@ -743,6 +766,9 @@ CHI_warlord_gave_concessions_to_great_powers_dec_cat = {
 			ENG = {
 				exists = yes
 				is_puppet = no
+				NOT = {
+					has_war_with = ROOT
+				}
 			}
 		}
 

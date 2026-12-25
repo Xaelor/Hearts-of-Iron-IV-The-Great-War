@@ -1312,3 +1312,7 @@ KUM = {
 	color = rgb { 255 230 128 }
 	color_ui = rgb { 153 122 0 }	
 }
+KAZ = {
+	color = rgb { 45 141 147 }
+	color_ui = rgb { 45 141 147 }	
+}
