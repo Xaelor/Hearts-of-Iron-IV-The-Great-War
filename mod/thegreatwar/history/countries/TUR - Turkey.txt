@@ -315,11 +315,6 @@ set_technology = {
 		character = TUR_mustafa_kemal
 		name = TUR_mustafa_kemal_pasa
 	}
-	
-	set_truce = {
-        target = BUL
-        days = 1000
-    }
 
 	oob = "TUR_1914"
 
@@ -486,11 +481,6 @@ set_technology = {
 	}
 	
 	set_political_power = -200
-	
-	set_truce = {
-        target = BUL
-        days = 1000
-    }
 
 	set_country_flag = said_halim_pasha_has_resigned_cflg
 

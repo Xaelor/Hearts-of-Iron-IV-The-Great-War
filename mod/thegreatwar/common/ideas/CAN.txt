@@ -549,7 +549,7 @@ ideas = {
 		}
 		CAN_broken_infrastructure = {
 		
-			picture = usa_great_depression_3
+			picture = generic_build_infrastructure
 		
 			allowed = {
 				always = no
@@ -584,7 +584,7 @@ ideas = {
 		}
 		CAN_broken_infrastructure1 = {
 		
-			picture = usa_great_depression_2
+			picture = generic_build_infrastructure
 		
 			allowed = {
 				always = no
@@ -601,7 +601,7 @@ ideas = {
 		}
 		CAN_broken_infrastructure2 = {
 			
-			picture = usa_great_depression
+			picture = generic_build_infrastructure
 			
 			allowed = {
 				always = no

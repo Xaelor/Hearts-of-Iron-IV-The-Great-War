@@ -8,6 +8,7 @@ state = {
 	history={
 		owner=RUS
 		add_core_of=RUS
+		add_core_of = KAZ #At the time Kirghiz people made a majority at the Alash Party (aka Kazakhstan) so they have it as a core
 		add_core_of = BUK
 
 		buildings={

@@ -12,11 +12,12 @@ characters = {
 			id = -1
 		}
 	}
+	#This guy is the son of the first leader and not the same guy!
 	KUW_Salem_Mubarak_Al_Sabah = {
 		name = KUW_Salem_Mubarak_Al_Sabah
 		portraits = {
 			civilian = {
-				large = GFX_Portrait_KUW_Salem_Mubarak_Al_Sabah
+				large = GFX_Portrait_KUW_salem_mubarak_al_sabah
 			}
 		}
 		country_leader = {

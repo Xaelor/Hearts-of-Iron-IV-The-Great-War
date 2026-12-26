@@ -34,11 +34,6 @@
  GER_kaiserreich_fascism:0 "German Empire"
  GER_kaiserreich_communism:0 "German Empire"
  
- TUR_WAR_neutrality:0 "Turkish National Movement"
- TUR_WAR_fascism:0 "Turkish National Movement"
- TUR_WAR_communism:0 "Turkish National Movement"
- TUR_WAR_democratic:0 "Turkish National Movement"
- 
  CZE_czechoslovakia_neutrality:0 "Kingdom of Bohemia Moravia and Slovakia"
  CZE_czechoslovakia_neutrality_DEF:0 "the Kingdom of Bohemia Moravia and Slovakia"
  CZE_czechoslovakia_fascism:0 "Czechoslovak State"

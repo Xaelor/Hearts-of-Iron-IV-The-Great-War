@@ -1,0 +1,288 @@
+﻿division_template = {
+	name = "Juntuán"				
+	division_names_group = CHI_INF_01
+	template_counter = 118
+	regiments = {
+		infantry = { x = 0 y = 0 }	
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+}
+division_template = {
+	name = "Sanjiao Jun"
+	division_names_group = CHI_INF_01
+	template_counter = 119
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+	}
+}
+
+
+### OOB ###
+units = {
+
+	### Provincial Forces - Divisions ###
+	division = {
+		name = "133rd Division"
+		location = 7948
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "134th Division"
+		location = 7948
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "135th Division"
+		location = 7948
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "145th Division" 
+		location = 6999 
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "146th Division" 
+		location = 6999 
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "162nd Division" 
+		location = 6999 
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "13th Independent Brigade" 
+		location = 6999 
+		division_template = "Juntuán"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "14th Independent Brigade" 
+		location = 6999 
+		division_template = "Juntuán"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "144th Division" 
+		location = 4925 
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "148th Division" 
+		location = 4925 
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "10th Provisional Brigade" 
+		location = 4925 
+		division_template = "Juntuán"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "1st Division"
+		location = 6999
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "2nd Division" 
+		location = 6999
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "3rd Division"
+		location = 6999
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "20th Division" 
+		location = 4375
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "149th Division" 
+		location = 12141 
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "150th Division"
+		location = 12141 
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "163rd Division" 
+		location = 12141 
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "1st Division" 
+		location = 1367 
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "2nd Division"
+		location = 1367 
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "3rd Division" 
+		location = 1367 
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "Training Division" 
+		location = 6999 
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "Model Division" 
+		location = 6999
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "1st Independent Division" 
+		location = 10903 
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "144th Independent Division" 
+		location = 10903 
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "11th Independent Brigade" 
+		location = 9966 
+		division_template = "Juntuán"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "12th Independent Brigade" 
+		location = 9966 
+		division_template = "Juntuán"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "16th Independent Brigade" 
+		location = 11865 
+		division_template = "Juntuán"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "17th Independent Brigade" 
+		location = 11865
+		division_template = "Juntuán"		
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "Special Forces Headquarters" 
+		location = 6999 
+		division_template = "Sanjiao Jun"	
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "New 6th Division" 
+		location = 11972 
+		division_template = "Sanjiao Jun"	
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "New 23rd Division" 
+		location = 11972 
+		division_template = "Sanjiao Jun"	
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "136th Division" 
+		location = 4999 
+		division_template = "Sanjiao Jun"	
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "137th Division" 
+		location = 4999 
+		division_template = "Sanjiao Jun"	
+		start_equipment_factor = 0.1
+	}
+	
+	division = {
+		name = "138th Division" 
+		location = 12724 
+		division_template = "Sanjiao Jun"	
+		start_equipment_factor = 0.1
+	}
+}
+
+### STARTING PRODUCTION ###
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_0
+			creator = "SHX"
+		}
+		requested_factories = 1
+		progress = 0.78
+		efficiency = 100
+	}
+}

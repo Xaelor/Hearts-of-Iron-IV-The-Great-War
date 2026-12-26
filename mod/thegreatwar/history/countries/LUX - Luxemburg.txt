@@ -183,5 +183,9 @@ recruit_character = LUX_aloys_kaiser
 		expire = "1935.1.1" 
 		ideology = liberalism 
 		traits = {}
+	}
+
+	add_ideas = {
+		ww1_victoror_of_the_great_war
 	}	
 }

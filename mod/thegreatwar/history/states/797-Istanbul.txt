@@ -1,23 +1,20 @@
 state={
 	id=797
 	name="STATE_797"
-	provinces={
-		849 922 3879 6895 9833 11829 
-	}
-	manpower = 1042276
-	
-	state_category = city
 
 	history= {
 		owner = TUR
+		add_core_of = TUR
+		
 		victory_points = {
 			9833 30
 		}
 		victory_points = {
 			849 3
 		}
+		
 		buildings = {
-			infrastructure = 3 #was: 5
+			infrastructure = 3
 			industrial_complex = 2
 			arms_factory = 2
 			dockyard = 1 # Taşkızak Naval Shipyard
@@ -31,10 +28,9 @@ state={
                 }
 			}
 		}
-		add_core_of = TUR
-
+		
 		1919.1.1 = {
-			add_core_of = TUK
+			add_claim_by = GRE
 		}
 
 		1922.1.1 = {
@@ -51,6 +47,11 @@ state={
 			set_demilitarized_zone = no
 		}
 	}
-
+	
+	provinces={
+		849 922 3879 6895 9833 11829 
+	}
+	manpower = 1042276
+	state_category = city
 	local_supplies=8.0 
 }

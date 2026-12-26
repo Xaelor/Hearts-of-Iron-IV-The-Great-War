@@ -38,6 +38,7 @@ state = {
 
 		1919.1.1 = {
 			owner = JAP
+			add_core_of = SND
 			buildings = {
 				air_base = 1
 			}
@@ -45,8 +46,6 @@ state = {
 
 		1936.1.1 = {
 			owner = SND
-			controller = SND
-			add_core_of = SND
 		}
 
 		1938.10.25 = {

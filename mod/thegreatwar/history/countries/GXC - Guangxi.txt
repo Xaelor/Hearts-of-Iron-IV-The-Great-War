@@ -15,3 +15,19 @@ add_ideas = {
 	CHI_warlord_state_idea
 	CHI_warlord_looting_idea
 }
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	
+	light_field_gun1 = 1
+	heavy_field_gun1 = 1
+	
+	construction1 = 1
+}
+
+set_stability = 0.55
+set_war_support = 0.3
+
+oob = "GXC_1919"

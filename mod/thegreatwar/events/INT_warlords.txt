@@ -19,6 +19,7 @@ country_event = {
 				is_historical_focus_on = no
 			}
 		}
+		dismantle_faction = yes
 		GXC = {
 			annex_country = {
 				target = CPM
@@ -36,6 +37,7 @@ country_event = {
 				is_historical_focus_on = no
 			}
 		}
+		dismantle_faction = yes
 		GXC = {
 			declare_war_on = {
 				target = CPM

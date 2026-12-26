@@ -19,6 +19,9 @@ state = {
 			4704 2 # Hami
 		}
 
+		1919.1.1 = {
+			add_core_of = SIK
+		}
 	}
 
 	local_supplies = 0.0 
