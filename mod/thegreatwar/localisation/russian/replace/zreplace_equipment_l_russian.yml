@@ -28,7 +28,6 @@
  JET_ENGINES_SPECIAL:0 "Для создания реактивной авиации требуется разработать реактивный двигатель. Этот проект необходим для исследования усовершенствованных самолетов."
  jet_engines_desc:0 "Реактивный двигатель, ставший технологическим прорывом для авиации, позволяет создавать принципиально новое поколение самолетов."
  convoy_1:0 "Конвой"
- motorized_equipment:0 "Автотранспорт"
  motorized_equipment_desc:0 "Машины и прочая техника для транспортировки войск на поле боя и обратно."
  motorized_equipment_1:0 "Автотранспорт"
  motorized_equipment_1_desc:0 "Автотранспорт - первый шаг на пути к механизации армии. Гражданские грузовики легко адаптируются к военным нуждам: перевозят солдат, тянут пушки и доставляют снабжение. Это заметно повышает стратегическую мобильность пехотных частей, которым в противном случае пришлось бы двигаться маршем."
@@ -39,7 +38,6 @@
  support_equipment_1_desc:0 "Радиостанции, машины, понтоны и прочее дополнительное армейское снаряжение."
  EQUIPMENT_DESIGNER_DESC:0 "Разработка: $DESIGNER|Y$"
  EQUIPMENT_ARMOR:0 "Бронетехника"
- EQUIPMENT_MOTORIZED:0 "Автотранспорт"
  EQUIPMENT_MECHANIZED:0 "Бронетранспорт"
  EQUIPMENT_INFANTRY:0 "Пехота"
  EQUIPMENT_CAPITAL_SHIP:0 "Крупный корабль"
@@ -90,8 +88,6 @@
  GER_gw_tank_equipment:0 "Leichttraktor"
  GER_gw_tank_equipment_short:0 "Leichttraktor"
  GER_gw_tank_equipment_desc:0 "«Leichttraktor» («лёгкий трактор») был экспериментальной немецкой разработкой. После Первой мировой войны Версальский договор ограничивал военное развитие Германии, поэтому разработка бронетехники и артиллерии шла в секрете."
- ENG_gw_tank_equipment:0 "FT-17"
- ENG_gw_tank_equipment_short:0 "FT-17"
  SWE_gw_tank_equipment:0 "Stridsvagn m/21"
  SWE_gw_tank_equipment_short:0 "Strv m/21"
  SOV_gw_tank_equipment:0 "T-18"
@@ -166,7 +162,7 @@
  GER_light_tank_artillery_equipment_3:0 "Waffentrager Leopard"
  GER_light_tank_artillery_equipment_3_short:0 "WT Leopard"
  GER_light_tank_artillery_equipment_3_desc:0 "Waffentrager Leopard - проект самоходной артиллерийской установки на шасси экспериментального легкого танка VK1602 «Леопард»."
- 
+
  SOV_light_tank_artillery_equipment_1:0 "СУ-76-26"
  SOV_light_tank_artillery_equipment_1_short:0 "СУ-76-26"
  #SOV_light_tank_artillery_equipment_1_desc
@@ -176,7 +172,7 @@
  SOV_light_tank_artillery_equipment_3:0 "СУ-76"
  SOV_light_tank_artillery_equipment_3_short:0 "СУ-76"
  #SOV_light_tank_artillery_equipment_3_desc
- 
+
  ENG_light_tank_equipment_3:0 "«Валентайн»"
  ENG_light_tank_equipment_3_short:0 "«Валентайн»"
  USA_light_tank_equipment_3:0 "«Чаффи»"
@@ -677,20 +673,14 @@
  rocket_artillery_equipment_1_short:0 "Ракетная артиллерия"
  rocket_artillery_equipment_1_desc:0 "Реактивная артиллерия менее точна и скорострельна, чем традиционные орудия, однако недостатки окупаются эффектом от одновременного попадания нескольких ракет в цель."
  infantry_equipment:0 "Пехотное снаряжение"
- infantry_equipment_short:0 "Пехотное снар."
  infantry_equipment_desc:0 "Индивидуальное и коллективное стрелковое оружие, а также прочие элементы экипировки пехотинца."
- infantry_equipment_0:0 "Базовое пехотное снаряжение"
- infantry_equipment_0_short:0 "Базовое снаряж."
- infantry_equipment_0_desc:0 "Базовое снаряжение пехоты, разработанное до и во время Великой войны."
  infantry_equipment_1:0 "Пехотное снаряжение I"
  infantry_equipment_1_short:0 "Оружие I"
  infantry_equipment_1_desc:0 "Индивидуальное и коллективное стрелковое оружие, а также прочие элементы экипировки пехотинца."
  infantry_equipment_2:0 "Пехотное снаряжение II"
  infantry_equipment_2_short:0 "Оружие II"
- infantry_equipment_2_desc:0 "Индивидуальное и коллективное стрелковое оружие, а также прочие элементы экипировки пехотинца. Включает большое количество пистолетов-пулемётов и противотанковых ружей."
  infantry_equipment_3:0 "Пехотное снаряжение III"
  infantry_equipment_3_short:0 "Оружие III"
- infantry_equipment_3_desc:0 "Индивидуальное и коллективное стрелковое оружие, а также прочие элементы экипировки пехотинца. Включает штурмовые винтовки и противотанковые гранатометы."
  tank_armor_upgrade:0 "Броня"
  tank_armor_upgrade_desc:0 "Броня, которую не может пробить противник, - полезное преимущество для того, кто готов смириться с потерей скорости."
  tank_gun_upgrade:0 "Главное орудие"
@@ -811,31 +801,5 @@
  USA_motorized_rocket_equipment:0 "Т27 «Ксилофон»"
  USA_motorized_rocket_equipment_1:0 "Т27 «Ксилофон»"
  USA_motorized_rocket_equipment_1_short:0 "«Ксилофон»"
- 
- infantry_ww1_mortar1:0 "Окопный миномёт I"
- infantry_ww1_mortar1_short:0 "Окопный миномёт I"
- infantry_ww1_mortar1_desc:0 "Миномёт Стокса был британским окопным миномётом, изобретенным сэром Уилфредом Стоксом, который выпускался англичанами, европейскими странами и США в течение последней половины Первой мировой войны."
- 
- infantry_ww1_mortar2:0 "Окопный миномёт II"
- infantry_ww1_mortar2_short:0 "Окопный миномёт II"
- infantry_ww1_mortar2_desc:0 "Миномёт Стокса был британским окопным миномётом, изобретенным сэром Уилфредом Стоксом, который выпускался англичанами, европейскими странами и США в течение последней половины Первой мировой войны."
- 
- infantry_ww1_mortar3:0 "Окопный миномёт III"
- infantry_ww1_mortar3_short:0 "Окопный миномёт III"
- infantry_ww1_mortar3_desc:0 "Миномёт Стокса был британским окопным миномётом, изобретенным сэром Уилфредом Стоксом, который выпускался англичанами, европейскими странами и США в течение последней половины Первой мировой войны."
- 
- infantry_ww1_machinegun1:0 "Ранний лёгкий пулемёт"
- infantry_ww1_machinegun1_short:0 "Ранний лёгкий пулемёт"
- infantry_ww1_machinegun1_desc:0 "Лёгкий пулемёт (LMG) - это пулемёт, предназначенный для использования одним солдатом с помощником или без него."
- 
- infantry_ww1_machinegun2:0 "Усовершенствованный ручной пулемёт"
- infantry_ww1_machinegun2_short:0 "Усовершенствованный ручной пулемёт"
- infantry_ww1_machinegun2_desc:0 "Лёгкий пулемёт (LMG) - это пулемёт, предназначенный для использования одним солдатом с помощником или без него."
- 
- infantry_ww1_machinegun3:0 "Расширенный лёгкий пулемёт"
- infantry_ww1_machinegun3_short:0 "Расширенный лёгкий пулемёт"
- infantry_ww1_machinegun3_desc:0 "Лёгкий пулемёт (LMG) - это пулемёт, предназначенный для использования одним солдатом с помощником или без него."
- 
- infantry_ww1_machinegun4:0 "Современный лёгкий пулемёт"
- infantry_ww1_machinegun4_short:0 "Современный лёгкий пулемёт"
- infantry_ww1_machinegun4_desc:0 "Лёгкий пулемёт (LMG) - это пулемёт, предназначенный для использования одним солдатом с помощником или без него."
+
+
