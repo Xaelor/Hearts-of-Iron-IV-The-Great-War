@@ -445,7 +445,7 @@ country_event = {
 			SER = {
 				transfer_state = 764
 			}
-			MMT = {
+			MNT = {
 				transfer_state = 1107
 			}
 			AUH = {

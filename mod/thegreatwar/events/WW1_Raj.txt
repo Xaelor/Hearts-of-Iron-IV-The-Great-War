@@ -182,11 +182,11 @@ country_event = {
 		name = ww1_raj.5.a	#Gave Burma and Muslim States Autonomy
 		trigger = { owns_state = 440 }
 		every_owned_state = {
-			limit = { is_core_of = BUR }
-			BUR = { transfer_state = PREV }
+			limit = { is_core_of = BRM }
+			BRM = { transfer_state = PREV }
 		}
 		set_autonomy = {
-			target = BUR
+			target = BRM
 			autonomy_state = autonomy_ww1_protectorate
 		}
 		PAK = {
