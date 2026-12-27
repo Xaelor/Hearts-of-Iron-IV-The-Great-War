@@ -32,3 +32,12 @@ set_war_support = 0.3
 recruit_character = CHI_warlord_Chen_shufan
 
 oob = "XIC_1919"
+
+create_field_marshal = {
+	name = CHI_warlord_Chen_shufan
+	id = -1
+	portrait_path = "gfx/hoi4tgw_portraits/WarlordEra/Chen_shufan.dds"
+	traits = {
+	}
+	skill = 2
+}

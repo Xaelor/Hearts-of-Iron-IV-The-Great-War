@@ -32,3 +32,12 @@ set_war_support = 0.3
 recruit_character = CHI_warlord_Zhang_zhongchang
 
 oob = "SND_1919"
+
+create_field_marshal = {
+	name = CHI_warlord_Zhang_zhongchang
+	id = -1
+	portrait_path = "gfx/hoi4tgw_portraits/WarlordEra/Zhang_zhongchang.dds"
+	traits = {
+	}
+	skill = 2
+}

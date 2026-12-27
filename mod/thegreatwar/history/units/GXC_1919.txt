@@ -95,14 +95,14 @@ units = {
 	
 	division = {
 		name = "1st Division" 
-		location = 1047 
+		location = 1597
 		division_template = "Sanjiao Jun"		
 		start_equipment_factor = 0.2
 	}
 	
 	division = {
 		name = "2nd Division" 
-		location = 1047 
+		location = 1597 
 		division_template = "Sanjiao Jun"		
 		start_equipment_factor = 0.2
 	}
@@ -123,14 +123,14 @@ units = {
 	
 	division = {
 		name = "7th Division" 
-		location = 1047 
+		location = 10459
 		division_template = "Sanjiao Jun"		
 		start_equipment_factor = 0.2
 	}
 	
 	division = {
 		name = "8th Division" 
-		location = 1047 
+		location = 10459
 		division_template = "Sanjiao Jun"		
 		start_equipment_factor = 0.2
 	}
@@ -144,21 +144,21 @@ units = {
 	
 	division = {
 		name = "2nd Independent Division" 
-		location = 12077 
+		location = 9997
 		division_template = "Sanjiao Jun"		
 		start_equipment_factor = 0.2
 	}
 	
 	division = {
 		name = "Training Division" 
-		location = 1047 
+		location = 10459
 		division_template = "Sanjiao Jun"		
 		start_equipment_factor = 0.2
 	}
 	
 	division = {
 		name = "Independent Guards Brigade" 
-		location = 1047 
+		location = 7108
 		division_template = "Juntuán"		
 		start_equipment_factor = 0.2
 	}
@@ -186,7 +186,7 @@ units = {
 	
 	division = {
 		name = "4th Independent Brigade" 
-		location = 12077 
+		location = 9997
 		division_template = "Juntuán"		
 		start_equipment_factor = 0.2
 	}

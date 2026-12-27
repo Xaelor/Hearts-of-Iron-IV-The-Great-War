@@ -31,3 +31,5 @@ set_stability = 0.55
 set_war_support = 0.3
 
 oob = "XSM_1919"
+
+#They dont have a warlord general because the starting general doesnt have a military history

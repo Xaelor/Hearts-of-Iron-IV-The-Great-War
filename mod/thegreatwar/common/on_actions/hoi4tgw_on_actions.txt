@@ -435,6 +435,33 @@ on_actions = {
 				}
 			}
 		}
+		
+		# French Invasion of Syria End
+		effect = {
+			if = {
+				limit = {
+					original_tag = FRA
+					FROM = {
+						original_tag = SYR
+					}
+				}
+				ENG = {
+					transfer_state = 455
+				}
+				FRA = {
+					annex_country = {
+						target = SYR
+						transfer_troops = no
+					}
+				}
+				JBS = {
+					country_event = {
+						days = 1
+						id = int_france.3
+					}
+				}
+			}
+		}
 	}
 
 	on_war_relation_added = {
@@ -578,31 +605,6 @@ on_actions = {
 			}
 		}
 
-		# French Invasion of Syria End
-		effect = {
-			if = {
-				limit = {
-					tag = FRA
-					FROM = {
-						tag = SYR
-					}
-				}
-				ENG = {
-					transfer_state = 455
-				}
-				annex_country = {
-					target = ROOT
-					transfer_troops = no
-				}
-				JBS = {
-					country_event = {
-						days = 1
-						id = int_france.3
-					}
-				}
-			}
-		}
-
 		# Great War End - No Scripted Deal
 		effect = {
 			if = {
@@ -725,9 +727,6 @@ on_actions = {
 						SOV = {
 							exists = yes
 						}
-						not = {
-							has_global_flag = kis_treaty_of_versailles
-						}
 						exists = yes
 						is_subject = no
 					}
@@ -747,13 +746,13 @@ on_actions = {
 		effect = {
 			if = {
 				limit = {
+					GER = {
+						exists = yes
+						controls_state = 807
+					}
 					POL = {
 						has_global_flag = kis_treaty_of_versailles
 						date > 1919.12.1
-						GER = {
-							exists = yes
-							controls_state = 807
-						}
 						exists = yes
 						is_subject = no
 					}
@@ -775,13 +774,13 @@ on_actions = {
 		effect = {
 			if = {
 				limit = {
+					GER = {
+						exists = yes
+						controls_state = 762
+					}
 					POL = {
 						has_global_flag = kis_treaty_of_versailles
 						date > 1921.7.1
-						GER = {
-							exists = yes
-							controls_state = 762
-						}
 						exists = yes
 						is_subject = no
 					}

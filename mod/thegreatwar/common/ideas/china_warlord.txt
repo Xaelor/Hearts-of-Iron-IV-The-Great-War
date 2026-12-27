@@ -129,7 +129,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = CHI_warlord
+			picture = generic_pp_unity_bonus
 
 			allowed = {  }
 
@@ -150,7 +150,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = CHI_warlord
+			picture = generic_manpower_bonus
 
 			allowed = {  }
 
@@ -169,7 +169,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = CHI_warlord
+			picture = generic_war_preparation
 
 			allowed = {  }
 
@@ -188,7 +188,7 @@ ideas = {
 				always = yes
 			}
 
-			picture = CHI_warlord
+			picture = chi_army_corruption3
 
 			allowed = {  }
 

@@ -5,7 +5,10 @@ foreign_affairs = {
 		icon = GFX_decision_infiltrate_state
 		
 		allowed = {
-			original_tag = CPM
+			OR = {
+				original_tag = CPM
+				original_tag = GXC
+			}
 		}
 
 		activation = {
@@ -36,7 +39,9 @@ foreign_affairs = {
 		fire_only_once = yes
 
 		timeout_effect = {
-			country_event = int_warlords.1
+			CPM = {
+				country_event = int_warlords.1
+			}
 		}
 	}
 

@@ -188,6 +188,19 @@ country_event = {
 				transfer_state = 352
 			}
 		}
+		hidden_effect = {
+			every_core_state = {
+				limit = {
+					is_owned_by = TUK
+				}
+				teleport_armies = {
+					limit = {
+						original_tag = TUR
+					}
+					to_state = 49 
+				}
+			}
+		}
 	}
 
 	option = {
@@ -264,6 +277,19 @@ country_event = {
 				transfer_state = 353
 				transfer_state = 800
 				transfer_state = 352
+			}
+		}
+		hidden_effect = {
+			every_core_state = {
+				limit = {
+					is_owned_by = TUK
+				}
+				teleport_armies = {
+					limit = {
+						original_tag = TUR
+					}
+					to_state = 49 
+				}
 			}
 		}
 	}

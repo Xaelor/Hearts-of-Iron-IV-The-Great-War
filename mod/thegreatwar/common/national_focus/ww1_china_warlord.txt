@@ -69,11 +69,13 @@
 		}
 
 		available = {
-
+			CPM = {
+				exists = yes
+			}
 		}
 
 		bypass = {
-
+			is_in_faction_with = CPM
 		}
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -107,7 +109,7 @@
 		}
 
 		bypass = {
-
+			is_in_faction_with = CPM
 		}
 
 		search_filters = { FOCUS_FILTER_POLITICAL }

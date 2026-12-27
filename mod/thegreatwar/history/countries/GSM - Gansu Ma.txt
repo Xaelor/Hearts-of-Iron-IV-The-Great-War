@@ -32,3 +32,12 @@ set_stability = 0.55
 set_war_support = 0.3
 
 oob = "GSM_1919"
+
+create_field_marshal = {
+	name = CHI_warlord_Ma_fuxiang
+	id = -1
+	portrait_path = "gfx/hoi4tgw_portraits/WarlordEra/Ma_fuxiang.dds"
+	traits = {
+	}
+	skill = 2
+}

@@ -520,7 +520,6 @@ set_technology = {
 	complete_national_focus = TUR_ww1_berlin_baghdad_railway
 	complete_national_focus = TUR_ww1_secret_german_ottoman_alliance
 	complete_national_focus = TUR_ww1_secret_attack_on_russian_ports
-	complete_national_focus = TUR_ww1_curtail_westernisation
 	complete_national_focus = TUR_ww1_sinai_campaign
 	complete_national_focus = TUR_ww1_ally_with_the_senussis
 	complete_national_focus = TUR_ww1_yemen_campaign

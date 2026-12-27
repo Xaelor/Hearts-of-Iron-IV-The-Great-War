@@ -484,6 +484,10 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 10
+			modifier = {
+				factor = 0
+				date > 1919.1.1
+			}
 		}
 		cost = 10
 		x = 15
@@ -4242,6 +4246,10 @@ focus_tree = {
 		}
 		ai_will_do = {
 			factor = 10
+			modifier = {
+				factor = 0
+				date > 1919.1.1
+			}
 		}
 		cost = 14
 		x = -1

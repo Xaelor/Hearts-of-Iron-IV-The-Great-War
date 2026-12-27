@@ -39,3 +39,12 @@ set_war_support = 0.3
 #}
 
 oob = "SIK_1919"
+
+create_field_marshal = {
+	name = CHI_warlord_CHI_warlord_Yang_tseng_hsin
+	id = -1
+	portrait_path = "gfx/hoi4tgw_portraits/WarlordEra/Yang_tseng_hsin.dds"
+	traits = {
+	}
+	skill = 2
+}
