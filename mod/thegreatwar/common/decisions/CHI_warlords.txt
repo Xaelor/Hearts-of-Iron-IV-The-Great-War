@@ -2,10 +2,13 @@ foreign_affairs = {
 
 	CHI_warlord_collapse_of_the_cpm = {
 
-		icon = GFX_decisions_generic_infiltration
+		icon = GFX_decision_infiltrate_state
 		
 		allowed = {
-			original_tag = CPM
+			OR = {
+				original_tag = CPM
+				original_tag = GXC
+			}
 		}
 
 		activation = {
@@ -19,7 +22,10 @@ foreign_affairs = {
 		}
 		
 		cancel_trigger = {
-		    has_global_flag = CHI_warlord_cpm_saved_gflg
+		    custom_trigger_tooltip = {
+				tooltip = CHI_warlord_supplies_for_the_cpm_tt
+				has_global_flag = CHI_warlord_cpm_saved_gflg
+			}
 		}
 
 		is_good = no
@@ -33,7 +39,9 @@ foreign_affairs = {
 		fire_only_once = yes
 
 		timeout_effect = {
-			country_event = int_warlords.1
+			CPM = {
+				country_event = int_warlords.1
+			}
 		}
 	}
 
@@ -43,7 +51,7 @@ CHI_warlord_retake_lost_lands_dec_cat = {
 
 	CHI_warlord_retake_lost_lands_TIB = {
 
-		icon = GFX_decision_generic_political_discourse
+		icon = GFX_decision_infiltrate_state
 
 		priority = 10
 
@@ -98,7 +106,7 @@ CHI_warlord_retake_lost_lands_dec_cat = {
 	
 	CHI_warlord_retake_lost_lands_MON = {
 
-		icon = GFX_decision_generic_political_discourse
+		icon = GFX_decision_infiltrate_state
 
 		priority = 10
 
@@ -153,7 +161,7 @@ CHI_warlord_retake_lost_lands_dec_cat = {
 	
 	CHI_warlord_retake_lost_lands_TAN = {
 
-		icon = GFX_decision_generic_political_discourse
+		icon = GFX_decision_infiltrate_state
 
 		priority = 10
 
@@ -210,7 +218,7 @@ CHI_warlord_retake_lost_lands_dec_cat = {
 CHI_warlord_recruit_foreign_mercenaries_dec_cat = {
 	CHI_warlord_recruit_foreign_mercenaries_dec = {
 
-		icon = GFX_decision_generic_political_discourse
+		icon = GFX_decision_generic_reorganize_irregulars
 
 		priority = 10
 
@@ -313,7 +321,7 @@ CHI_warlord_assasinate_warlord_leader_dec_cat = {
 
 	CHI_warlord_gather_support_for_assasination_dec = {
 
-		icon = GFX_decision_generic_political_discourse
+		icon = GFX_decision_SWI_support_humanitarian_efforts
 
 		priority = 10
 
@@ -335,9 +343,11 @@ CHI_warlord_assasinate_warlord_leader_dec_cat = {
 
 		visible = {
 			has_completed_focus = CHI_warlord_assasinate_warlord_leader
+			check_variable = { var = CHI_warlord_assasination_support_var value = 100 compare = less_than }
 		}
 
 		available = {
+			is_puppet = yes
 			check_variable = { var = CHI_warlord_assasination_support_var value = 100 compare = less_than }
 		}
 
@@ -370,7 +380,7 @@ CHI_warlord_assasinate_warlord_leader_dec_cat = {
 	
 	CHI_warlord_bribe_overlords_advisors_dec = {
 
-		icon = GFX_decision_generic_political_discourse
+		icon = GFX_decision_generic_fundraising
 
 		priority = 10
 
@@ -392,9 +402,11 @@ CHI_warlord_assasinate_warlord_leader_dec_cat = {
 
 		visible = {
 			has_completed_focus = CHI_warlord_assasinate_warlord_leader
+			check_variable = { var = CHI_warlord_assasination_support_var value = 100 compare = less_than }
 		}
 
 		available = {
+			is_puppet = yes
 			check_variable = { var = CHI_warlord_assasination_support_var value = 100 compare = less_than }
 		}
 
@@ -427,7 +439,7 @@ CHI_warlord_assasinate_warlord_leader_dec_cat = {
 	
 	CHI_warlord_bribe_overlords_guards_dec = {
 
-		icon = GFX_decision_generic_political_discourse
+		icon = GFX_decision_generic_army_support
 
 		priority = 10
 
@@ -449,9 +461,11 @@ CHI_warlord_assasinate_warlord_leader_dec_cat = {
 
 		visible = {
 			has_completed_focus = CHI_warlord_assasinate_warlord_leader
+			check_variable = { var = CHI_warlord_assasination_support_var value = 100 compare = less_than }
 		}
 
 		available = {
+			is_puppet = yes
 			check_variable = { var = CHI_warlord_assasination_support_var value = 100 compare = less_than }
 		}
 
@@ -484,7 +498,7 @@ CHI_warlord_assasinate_warlord_leader_dec_cat = {
 	
 	CHI_warlord_assasinate_warlord_leader_dec = {
 
-		icon = GFX_decision_generic_political_discourse
+		icon = GFX_decision_generic_assassination
 
 		priority = 10
 
@@ -506,9 +520,11 @@ CHI_warlord_assasinate_warlord_leader_dec_cat = {
 
 		visible = {
 			has_completed_focus = CHI_warlord_assasinate_warlord_leader
+			check_variable = { var = CHI_warlord_assasination_support_var value = 100 compare = less_than }
 		}
 
 		available = {
+			is_puppet = yes
 			check_variable = { var = CHI_warlord_assasination_support_var value = 50 compare = greater_than_or_equals }
 		}
 
@@ -536,7 +552,7 @@ CHI_warlord_assasinate_warlord_leader_dec_cat = {
 CHI_warlord_gave_concessions_to_great_powers_dec_cat = {
 	CHI_warlord_gave_concessions_to_great_powers_JAP = {
 
-		icon = GFX_decision_generic_political_discourse
+		icon = GFX_decision_eng_trade_unions_support
 
 		priority = 10
 
@@ -557,6 +573,9 @@ CHI_warlord_gave_concessions_to_great_powers_dec_cat = {
 		}
 
 		visible = {
+			JAP = {
+				exists = yes
+			}
 			has_completed_focus = CHI_warlord_give_concessions
 		}
 
@@ -564,6 +583,9 @@ CHI_warlord_gave_concessions_to_great_powers_dec_cat = {
 			JAP = {
 				exists = yes
 				is_puppet = no
+				NOT = {
+					has_war_with = ROOT
+				}
 			}
 		}
 
@@ -625,7 +647,7 @@ CHI_warlord_gave_concessions_to_great_powers_dec_cat = {
 	
 	CHI_warlord_gave_concessions_to_great_powers_SOV = {
 
-		icon = GFX_decision_generic_political_discourse
+		icon = GFX_decision_eng_trade_unions_support
 
 		priority = 10
 
@@ -646,6 +668,9 @@ CHI_warlord_gave_concessions_to_great_powers_dec_cat = {
 		}
 
 		visible = {
+			SOV = {
+				exists = yes
+			}
 			has_completed_focus = CHI_warlord_give_concessions
 		}
 
@@ -653,6 +678,9 @@ CHI_warlord_gave_concessions_to_great_powers_dec_cat = {
 			SOV = {
 				exists = yes
 				is_puppet = no
+				NOT = {
+					has_war_with = ROOT
+				}
 			}
 		}
 
@@ -712,7 +740,7 @@ CHI_warlord_gave_concessions_to_great_powers_dec_cat = {
 	
 	CHI_warlord_gave_concessions_to_great_powers_ENG = {
 
-		icon = GFX_decision_generic_political_discourse
+		icon = GFX_decision_eng_trade_unions_support
 
 		priority = 10
 
@@ -733,6 +761,9 @@ CHI_warlord_gave_concessions_to_great_powers_dec_cat = {
 		}
 
 		visible = {
+			ENG = {
+				exists = yes
+			}
 			has_completed_focus = CHI_warlord_give_concessions
 		}
 
@@ -740,6 +771,9 @@ CHI_warlord_gave_concessions_to_great_powers_dec_cat = {
 			ENG = {
 				exists = yes
 				is_puppet = no
+				NOT = {
+					has_war_with = ROOT
+				}
 			}
 		}
 

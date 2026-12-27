@@ -9,60 +9,32 @@ set_technology = {
 set_convoys = 1
 set_stability = 0.55
 
+recruit_character = KUW_mubarak_alsabah
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1910.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	democratic = 0
+	fascism = 0
+    communism = 0
+	neutrality = 100
+}
+
 add_ideas = {
 	ww1_sharia_law
 }
 
 1910.1.1 = {
-
-	set_politics = {
-		ruling_party = neutrality
-		last_election = "1910.1.1"
-	    election_frequency = 48
-	    elections_allowed = no
-	}
-	set_popularities = {
-		democratic = 0
-		fascism = 0
-	    communism = 0
-		neutrality = 100
-	}
-
-	recruit_character = KUW_mubarak_alsabah
 }
 
 1914.1.1 = {
-
-	set_politics = {
-		ruling_party = neutrality
-		last_election = "1910.1.1"
-	    election_frequency = 48
-	    elections_allowed = no
-	}
-	set_popularities = {
-		democratic = 0
-		fascism = 0
-	    communism = 0
-		neutrality = 100
-	}
-
-	recruit_character = KUW_mubarak_alsabah
 }
 
 1919.1.1 = {
-
-	set_politics = {
-		ruling_party = neutrality
-		last_election = "1910.1.1"
-	    election_frequency = 48
-	    elections_allowed = no
-	}
-	set_popularities = {
-		democratic = 0
-		fascism = 0
-	    communism = 0
-		neutrality = 100
-	}
-
+	retire_character = KUW_mubarak_alsabah
 	recruit_character = KUW_Salem_Mubarak_Al_Sabah
 }

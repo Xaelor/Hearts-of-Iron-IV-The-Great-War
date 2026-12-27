@@ -299,5 +299,9 @@ create_equipment_variant={ name="Dom Carlos I Class" type=light_cruiser_1890 par
 		fascism = 5
 		democratic = 75
 		communism = 5
-	}	
+	}
+
+	add_ideas = {
+		ww1_victoror_of_the_great_war
+	}
 }

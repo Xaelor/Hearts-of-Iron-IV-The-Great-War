@@ -563,7 +563,7 @@ recruit_character = GER_max_von_fischel # Also Advisor
 
 1919.1.1 = {
 	set_cosmetic_tag = GER_WEIMAR
-	set_political_power = 0
+	set_political_power = -200
 	oob = "GER_1919"
 
 	set_stability = 0.1

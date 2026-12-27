@@ -11,27 +11,34 @@ BUL_historical_plan = {
 
 	ai_national_focuses = {
 		### 1910 ###
-		BUL_ww1_diplomatic_effort
+		BUL_ww1_the_geshov_government
 		BUL_ww1_develop_the_country
 		BUL_ww1_reorganize_the_bulgarian_army
 		BUL_ww1_expand_our_railway_network
 		### 1911 ###
 		BUL_ww1_build_new_textile_mills
-		BUL_ww1_assert_position_west
 		BLL_balkan_politics
-		BUL_ww1_assert_position_east
 		BLL_anti_ottoman_policy
 		BUL_ww1_establish_the_markovo_industrial_park
 		BUL_ww1_doctrine_effort
 		### 1912 ###
 		BUL_ww1_develop_the_country
 		BUL_ww1_start_naval_armament
-		BUL_ww1_bulgaria_first
-		BUL_ww1_reinforce_ottoman_border
-		BUL_ww1_infrastructure_effort_2
-		BUL_ww1_production_effort_2
+		BUL_ww1_judicial_reforms
+		BUL_ww1_grant_tsar_diplomatic_powers
 		### 1913 ###
-		#Note: last focus is completed Jan 5 1913
+		BUL_second_balkan
+		BUL_second_balkan_defeat
+		BUL_revanchist_policy
+		BUL_ww1_improve_relations_with_germany
+		### 1914 ###
+		BUL_ww1_fund_higher_education
+		BUL_ww1_make_bulgaria_healthy
+		BUL_ww1_stabilize_the_lev
+		BUL_ww1_build_new_textile_mills
+		### 1915 ###
+		BUL_ww1_join_the_central_powers
+		#And after this focus do whatever you want, idk bulgarian history lol
 	}
 
 	#focus_factors = {

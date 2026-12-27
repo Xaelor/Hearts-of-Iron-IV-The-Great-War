@@ -7,7 +7,7 @@ state = {
 
 	history = {
 		owner = ITA
-		victory_points = { 9904 40 } #Rome
+		victory_points = { 9904 30 } #Rome
 		victory_points = { 11846 5 } #Anzio
 		victory_points = { 13413 1 } #Ostia
 		buildings = {

@@ -19,6 +19,7 @@ country_event = {
 				is_historical_focus_on = no
 			}
 		}
+		dismantle_faction = yes
 		GXC = {
 			annex_country = {
 				target = CPM
@@ -36,6 +37,7 @@ country_event = {
 				is_historical_focus_on = no
 			}
 		}
+		dismantle_faction = yes
 		GXC = {
 			declare_war_on = {
 				target = CPM
@@ -44,6 +46,12 @@ country_event = {
 					592
 				}
 			}
+		}
+		every_state = {
+			limit = {
+				is_core_of = GXC
+			}
+			add_core_of = CPM
 		}
 	}
 }
@@ -170,6 +178,45 @@ country_event = {
 		annex_country = {
 			target = FROM
 			transfer_troops = no
+		}
+		if = {
+			limit = {
+				FROM {
+					original_tag = TIB
+				}
+			}
+			every_state = {
+				limit = {
+					is_core_of = TIB
+				}
+			}
+			add_core_of = ROOT
+		}
+		else_if = {
+			limit = {
+				FROM {
+					original_tag = TAN
+				}
+			}
+			every_state = {
+				limit = {
+					is_core_of = TAN
+				}
+			}
+			add_core_of = ROOT
+		}
+		else_if = {
+			limit = {
+				FROM {
+					original_tag = MON
+				}
+			}
+			every_state = {
+				limit = {
+					is_core_of = MON
+				}
+			}
+			add_core_of = ROOT
 		}
 	}
 }

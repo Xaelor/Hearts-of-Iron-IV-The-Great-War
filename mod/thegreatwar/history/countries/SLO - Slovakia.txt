@@ -1,7 +1,5 @@
 ﻿capital = 70
 
-oob = "SLO_1910"
-
 set_technology = {
 
 	# Train
@@ -59,8 +57,6 @@ set_popularities = {
 set_stability = 0.70
 
 1914.1.1 = {
-
-	oob="SLO_1914"
 
 	set_technology = { 
 
@@ -136,7 +132,6 @@ set_stability = 0.70
 }
 
 1919.1.1 = {
-	oob = "SLO_1919"
 
 	declare_war_on = {
 		target = HUN

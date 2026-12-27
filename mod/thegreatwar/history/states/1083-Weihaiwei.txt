@@ -30,11 +30,13 @@ state = {
 		1912.2.12 = {
 			remove_core_of = QIN
 		}
+		
+		1919.1.1 = {
+			add_core_of = SND
+		}
 
 		1936.1.1 = {
 			owner = SND
-			controller = SND
-			add_core_of = SND
 		}
 
 		1938.10.25 = {

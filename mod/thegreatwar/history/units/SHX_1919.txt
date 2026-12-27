@@ -1,59 +1,132 @@
-###################################################################
-
-division_template = {
-	name = "Infantry Division"
+﻿division_template = {
+	name = "Juntuán"	 			
+	division_names_group = SHX_INF_01
+	template_counter = 118
 	regiments = {
 		infantry = { x = 0 y = 0 }
 		infantry = { x = 0 y = 1 }
-		infantry = { x = 1 y = 0 }
-		infantry = { x = 1 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
 	}
 }
-
 division_template = {
-	name = "Infantry Brigade"
-	regiments = {
-		infantry = { x = 0 y = 0 }
-		infantry = { x = 1 y = 0 }
-	}
-	priority = 0
-}
+	name = "Qibing Jun" 	
+	division_names_group = SHX_CAV_01
 
-division_template = {
-	name = "Cavalry Division"
 	regiments = {
 		cavalry = { x = 0 y = 0 }
 		cavalry = { x = 0 y = 1 }
 		cavalry = { x = 1 y = 0 }
 		cavalry = { x = 1 y = 1 }
+		cavalry = { x = 2 y = 0 }
+		cavalry = { x = 2 y = 1 }
+	}
+}
+division_template = {
+	name = "Sanjiao Jun" 
+	division_names_group = SHX_INF_01
+	template_counter = 119
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+        infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+        infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+	support = {
+        artillery = { x = 0 y = 0 }
 	}
 }
 
-###################################################################
 
-
+### OOB ###
 units = {
+	### Provincial Forces - Brigades ###
+	division = {
+		name = "70th Division" 
+		location = 4174 
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.2
+
+	}
+	division = {
+		name = "72nd Division" 
+		location = 4174 
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.2
+	}
+	division = {
+		name = "68th Division" 
+		location = 4174 
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.2
+	}
+	division = {
+		name = "69th Division" 
+		location = 4174 
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.2
+	}
+	division = {
+		name = "66th Division" 
+		location = 4538 
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.2
+	}
+	division = {
+		name = "71st Division" 
+		location = 4538 
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.2
+	}
+
+	division = {
+		name = "1st Independent Brigade" 
+		location = 1034 
+		division_template = "Juntuán"		
+		start_equipment_factor = 0.2
+	}
+	division = {
+		name = "2nd Independent Brigade" 
+		location = 1034
+		division_template = "Juntuán"		
+		start_equipment_factor = 0.2
+	}
+	division = {
+		name = "3rd Independent Brigade" 
+		location = 12432 
+		division_template = "Juntuán"		
+		start_equipment_factor = 0.2
+	}
+
+	division = {
+		name = "1st Cavalry Division," 
+		location = 1180 
+		division_template = "Qibing Jun"		
+		start_equipment_factor = 0.2
+	}
 	
 	division = {
-		division_name = { 
-			is_name_ordered = yes 
-			name_order = 1 
-		}
-		location = 6999
-		division_template = "Infantry Division"
-		start_experience_factor = 0.5
-		start_equipment_factor = 1
+		name = "2nd Cavalry Division" 
+		location = 1519 
+		division_template = "Qibing Jun"		
+		start_equipment_factor = 0.2
 	}
+}
 
-	division = {
-		division_name = { 
-			is_name_ordered = yes 
-			name_order = 1 
+### STARTING PRODUCTION ###
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_0
+			creator = "SHX"
 		}
-		location = 4925
-		division_template = "Infantry Brigade"
-		start_experience_factor = 0.5
-		start_equipment_factor = 1
+		requested_factories = 1
+		progress = 0.78
+		efficiency = 100
 	}
-
 }

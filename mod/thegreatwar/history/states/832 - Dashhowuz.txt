@@ -3,8 +3,9 @@ state = {
 	name = "STATE_832"
 
 	history = {
-	
 		owner = RUS
+		add_core_of = RUS
+		add_core_of = KHI
 		
 		victory_points = {
 			1493 1
@@ -12,11 +13,7 @@ state = {
 		
 		buildings = {
 			infrastructure = 1
-
 		}
-		
-		add_core_of = RUS
-		#add_core_of = TMS
 
 		1919.1.1 = {
 			add_core_of = SOV
@@ -24,7 +21,6 @@ state = {
 
 		1936.1.1 = {
 			owner = SOV
-			controller = SOV
 		}
 
 	}
@@ -35,7 +31,6 @@ state = {
 	manpower = 133065
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
-
 	local_supplies = 4.0 
 	
 }

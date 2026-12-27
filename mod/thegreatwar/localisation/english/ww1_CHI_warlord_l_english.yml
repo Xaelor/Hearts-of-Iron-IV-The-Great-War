@@ -4,6 +4,9 @@
  CHI_warlord_infantry_effort_ns: "Infantry Effort"
  CHI_warlord_brigade_specialization_ns: "Brigade Specialization"
  CHI_warlord_army_spirit_ns: "[ROOT.GetAdjective] Army"
+ CHI_warlord_northern_expedition_ns: "Northern Expedition"
+ CHI_warlord_unification_war_ns: "Chinese War of Unification"
+ CHI_warlord_concessions_1_ns: "Concessions to Forein Powers"
  #Focuses
  CHI_warlord_focus_on_infantry: "Focus on Infantry Regiments"
  CHI_warlord_align_with_kuomintang: "Align with the Kuomintang"
@@ -65,3 +68,7 @@
  CHI_warlord_bribe_overlords_advisors_dec: "Bribe Advisors"
  CHI_warlord_bribe_overlords_guards_dec: "Bribe the Warlords Personal Guard"
  CHI_warlord_assasinate_warlord_leader_dec: "Start the Assasination"
+ CHI_warlord_gave_concessions_to_great_powers_dec_cat: "Giving Concessions"
+ CHI_warlord_gave_concessions_to_great_powers_JAP: "Give Concessions to [JAP.GetName]"
+ CHI_warlord_gave_concessions_to_great_powers_SOV: "Give Concessions to [SOV.GetName]"
+ CHI_warlord_gave_concessions_to_great_powers_ENG: "Give Concessions to [ENG.GetName]"

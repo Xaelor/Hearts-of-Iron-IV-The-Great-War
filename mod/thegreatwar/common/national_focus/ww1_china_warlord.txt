@@ -17,10 +17,7 @@
 				tag = SND
 				tag = GSM
 				tag = SIC
-				tag = CPM
-				tag = FEC
 				tag = GZC
-				tag = ZHC
 			}
 		}
 	}
@@ -65,18 +62,20 @@
 		mutually_exclusive = { focus = CHI_warlord_align_with_fengtian focus = CHI_warlord_align_with_zhili focus = CHI_warlord_on_our_own }
 		prerequisite = { focus = CHI_secure_internal_politics }
 
-		cost = 5
+		cost = 3
 
 		ai_will_do = {
-			base = 20
+			base = 0
 		}
 
 		available = {
-
+			CPM = {
+				exists = yes
+			}
 		}
 
 		bypass = {
-
+			is_in_faction_with = CPM
 		}
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -99,15 +98,18 @@
 		cost = 5
 
 		ai_will_do = {
-			base = 20
+			base = 0
 		}
 
 		available = {
-
+			CPM = {
+				exists = yes
+				is_faction_leader = yes
+			}
 		}
 
 		bypass = {
-
+			is_in_faction_with = CPM
 		}
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -130,7 +132,7 @@
 		cost = 5
 
 		ai_will_do = {
-			base = 20
+			base = 0
 		}
 
 		available = {
@@ -161,7 +163,7 @@
 		cost = 5
 
 		ai_will_do = {
-			base = 20
+			base = 0
 		}
 
 		available = {
@@ -188,13 +190,18 @@
 		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_continue_authoritarianism focus = CHI_warlord_three_principles }
 
-		cost = 5
+		cost = 10
 
 		ai_will_do = {
-			base = 20
+			base = 0
 		}
 
 		available = {
+			is_in_faction_with = CPM
+			CPM = {
+				exists = yes
+				is_faction_leader = yes
+			}
 			has_political_power > 250
 			has_equipment = {
                 infantry_equipment_1 > 1999
@@ -234,10 +241,10 @@
 		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_help_guangzhou_government }
 
-		cost = 5
+		cost = 10
 
 		ai_will_do = {
-			base = 20
+			base = 0
 		}
 
 		available = {
@@ -262,6 +269,10 @@
 				target = FEC
 				type = annex_everything
 			}
+			add_timed_idea = {
+				idea = CHI_warlord_northern_expedition_ns
+				days = 90
+			}
 		}
 	}
 	
@@ -273,10 +284,10 @@
 		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_began_the_northern_expedition focus = CHI_warlord_began_the_unification_war }
 	
-		cost = 5
+		cost = 10
 	
 		ai_will_do = {
-			base = 20
+			base = 0
 		}
 	
 		available = {
@@ -323,10 +334,10 @@
 		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_send_ultimatoms }
 	
-		cost = 5
+		cost = 10
 	
 		ai_will_do = {
-			base = 20
+			base = 0
 		}
 	
 		available = {
@@ -343,6 +354,12 @@
 	
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			every_state = {
+				limit = {
+					is_core_of = CHI
+				}
+				add_core_of = ROOT
+			}
 		    every_other_country = {
 			    limit = {
 				    OR = {
@@ -374,7 +391,15 @@
 					}
 				}
 			}
-		    set_cosmetic_tag = CHI_warlord_kuomintang
+			if = {
+				limit = {
+					has_completed_focus = CHI_warlord_on_our_own
+				}
+				set_cosmetic_tag = CHI_warlord_generic_china
+			}
+			else = {
+				set_cosmetic_tag = CHI_warlord_kuomintang
+			}
 			country_event = {id = int_warlords.3 }
 		}
 	}
@@ -387,10 +412,10 @@
 		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_china_reunited focus = CHI_warlord_united_china }
 	
-		cost = 5
+		cost = 10
 	
 		ai_will_do = {
-			base = 20
+			base = 0
 		}
 	
 		available = {
@@ -419,7 +444,7 @@
 		cost = 5
 
 		ai_will_do = {
-			base = 20
+			base = 0
 		}
 
 		available = {
@@ -450,10 +475,10 @@
 		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_align_with_zhili }
 
-		cost = 5
+		cost = 10
 
 		ai_will_do = {
-			base = 20
+			base = 0
 		}
 
 		available = {
@@ -484,7 +509,7 @@
 		cost = 5
 
 		ai_will_do = {
-			base = 20
+			base = 0
 		}
 
 		available = {
@@ -518,7 +543,7 @@
 		cost = 5
 
 		ai_will_do = {
-			base = 20
+			base = 0
 		}
 
 		available = {
@@ -543,18 +568,22 @@
 		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_align_with_fengtian focus = CHI_warlord_align_with_zhili }
 
-		cost = 5
+		cost = 10
 
 		ai_will_do = {
-			base = 20
+			base = 0
 		}
 
 		available = {
-
+			CHI = {
+				exists = yes
+			}
 		}
 
 		bypass = {
-
+			CHI = {
+				exists = no
+			}
 		}
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -562,6 +591,14 @@
 			declare_war_on = {
 				target = CHI
 				type = annex_everything
+			}
+			hidden_effect = {
+				OVERLORD = {
+					declare_war_on = {
+						target = CHI
+						type = annex_everything
+					}
+				}
 			}
 		}
 	}
@@ -575,18 +612,22 @@
 		prerequisite = { focus = CHI_warlord_foreign_mercenaries }
 		prerequisite = { focus = CHI_warlord_attack_beiyang_government }
 
-		cost = 5
+		cost = 10
 
 		ai_will_do = {
-			base = 20
+			base = 0
 		}
 
 		available = {
-
+			FEC = {
+				exists = yes
+			}
 		}
 
 		bypass = {
-
+			FEC = {
+				exists = no
+			}
 		}
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -594,6 +635,14 @@
 			declare_war_on = {
 				target = ZHC
 				type = annex_everything
+			}
+			hidden_effect = {
+				OVERLORD = {
+					declare_war_on = {
+						target = ZHC
+						type = annex_everything
+					}
+				}
 			}
 		}
 	}
@@ -607,18 +656,22 @@
 		prerequisite = { focus = CHI_warlord_religious_schools }
 		prerequisite = { focus = CHI_warlord_attack_beiyang_government }
 
-		cost = 5
+		cost = 10
 
 		ai_will_do = {
-			base = 20
+			base = 0
 		}
 
 		available = {
-
+			ZHC = {
+				exists = yes
+			}
 		}
 
 		bypass = {
-
+			ZHC = {
+				exists = no
+			}
 		}
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -626,6 +679,14 @@
 			declare_war_on = {
 				target = FEC
 				type = annex_everything
+			}
+			hidden_effect = {
+				OVERLORD = {
+					declare_war_on = {
+						target = FEC
+						type = annex_everything
+					}
+				}
 			}
 		}
 	}
@@ -641,15 +702,15 @@
 		cost = 5
 
 		ai_will_do = {
-			base = 20
+			base = 0
 		}
 
 		available = {
-
+			is_puppet = yes
 		}
 
 		bypass = {
-
+			is_puppet = no
 		}
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -667,14 +728,14 @@
 		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_assasinate_warlord_leader }
 
-		cost = 5
+		cost = 7
 
 		ai_will_do = {
-			base = 20
+			base = 0
 		}
 
 		available = {
-
+			is_puppet = no
 		}
 
 		bypass = {
@@ -697,6 +758,7 @@
 						tag = SHX
 						tag = XIC
 						tag = SND
+						tag = CPM
 					}
 				    exists = yes
 					NOT = {
@@ -704,10 +766,12 @@
 						is_in_faction_with = ROOT
 					}
 				}
-				create_wargoal = {
-				    type = annex_everything
-				    target = PREV
-			    }
+				ROOT = {
+					create_wargoal = {
+				        type = annex_everything
+				        target = PREV
+			        }    
+				}
 			}
 		}
 	}
@@ -720,10 +784,10 @@
 		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_destroy_warlords }
 
-		cost = 5
+		cost = 10
 
 		ai_will_do = {
-			base = 20
+			base = 0
 		}
 
 		available = {
@@ -740,6 +804,12 @@
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			every_state = {
+				limit = {
+					is_core_of = CHI
+				}
+				add_core_of = ROOT
+			}
 			every_other_country = {
 			    limit = {
 				    OR = {
@@ -785,10 +855,10 @@
 		mutually_exclusive = { focus = CHI_warlord_align_with_fengtian focus = CHI_warlord_align_with_zhili focus = CHI_warlord_align_with_kuomintang }
 		prerequisite = { focus = CHI_secure_internal_politics }
 
-		cost = 5
+		cost = 3
 
 		ai_will_do = {
-			base = 20
+			base = 0
 		}
 
 		available = {
@@ -818,7 +888,7 @@
 		cost = 5
 
 		ai_will_do = {
-			base = 20
+			base = 0
 		}
 
 		available = {
@@ -843,10 +913,10 @@
 		relative_position_id = CHI_secure_internal_politics
 		prerequisite = { focus = CHI_warlord_personality_cult }
 
-		cost = 5
+		cost = 10
 
 		ai_will_do = {
-			base = 20
+			base = 0
 		}
 
 		available = {
@@ -873,8 +943,6 @@
 						tag = SHX
 						tag = XIC
 						tag = SND
-						tag = FEC
-						tag = ZHC
 						tag = CPM
 					}
 				    exists = yes
@@ -883,10 +951,12 @@
 						is_in_faction_with = ROOT
 					}
 				}
-				create_wargoal = {
-				    type = annex_everything
-				    target = PREV
-			    }
+				ROOT = {
+					create_wargoal = {
+				        type = annex_everything
+				        target = PREV
+			        }    
+				}
 			}
 			add_ideas = {
 				CHI_warlord_unification_war_ns
@@ -905,11 +975,21 @@
 		cost = 5
 
 		ai_will_do = {
-			base = 20
+			base = 0
 		}
 
 		available = {
-
+			OR = {
+				JAP = {
+					exists = yes
+				}
+				SOV = {
+					exists = yes
+				}
+				ENG = {
+					exists = yes
+				}
+			}
 		}
 
 		bypass = {
@@ -918,6 +998,7 @@
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
+			unlock_decision_category_tooltip = CHI_warlord_gave_concessions_to_great_powers_dec_cat
 		}
 	}
 
@@ -939,7 +1020,7 @@
 		}
 	
 		available = {
-	
+
 		}
 	
 		bypass = {
@@ -1198,7 +1279,7 @@
 	focus = {
 		id = CHI_industrial_research_projects
 		text = CHI_sea_industrial_research_projects
-		icon = GFX_focus_generic_industrialists
+		icon = GFX_focus_generic_industrial_experts
 		x = 0
 		y = 1
 

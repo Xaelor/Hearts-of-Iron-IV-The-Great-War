@@ -1,6 +1,22 @@
 on_actions = {
 
 	on_startup = {
+	
+		#Removing the Ottoman Wargoal on BUL for 1914 and 1919 Start Sates
+		effect = {
+			IF = {
+				limit = {
+					date > 1914.1.1
+				}
+				TUR = {
+					remove_wargoal = {
+						type = all
+						target = BUL
+					}
+				}
+			}
+		}
+		
 		#Changing the Ottoman Codes for 1919 Start Date
 		effect = {
 			IF = {
@@ -26,8 +42,6 @@ on_actions = {
 						TUR_turkish_refugees_ns
 						TUR_german_training_ns
 					}
-					
-					add_political_power = -700
 					
 					remove_state_claim = 659
 					remove_state_claim = 658
@@ -69,14 +83,7 @@ on_actions = {
 				}
 				every_state = {
 					limit = {
-						OR = {
-							region = 38
-							region = 22
-							region = 21
-							region = 27
-							region = 26
-							region = 24
-						}
+						is_core_of = AUH
 					}
 					remove_core_of = AUH
 				}
@@ -287,6 +294,7 @@ on_actions = {
 
 	on_capitulation_immediate = {
 		effect = {
+			#Xinhai Revolution (Qinq Victory)
 			if = {
 				limit = {
 					NOT = {
@@ -317,6 +325,8 @@ on_actions = {
 					remove_core_of = CHI
 				}
 			}
+			
+			#Xinhai Revolution (Rebel Victory)
 			if = {
 				limit = {
 					NOT = {
@@ -361,6 +371,7 @@ on_actions = {
 				news_event = { id = kis_news.119 hours = 6 }
 			}
 		}
+		
 		#Unlock focus when Ottomans Recapture Selanik From the Second Action Army
 		effect = {
 			if = {
@@ -375,6 +386,79 @@ on_actions = {
 						target = MAC
 					}
 					set_country_flag = TUR_beated_the_second_action_army_cflg
+				}
+			}
+		}
+		
+		#Turkish Civilwar (Rebel Victory)
+		effect = {
+			if = {
+				limit = {
+					original_tag = TUR
+					FROM = {
+						original_tag = TUK
+					}
+				}
+				TUK = {
+					annex_country = {
+						target = TUR
+					}
+					every_state = {
+						limit = {
+							is_core_of = TUR
+						}
+						remove_core_of = TUR
+					}
+				}
+			}
+		}
+		
+		#Turkish Civilwar (Ottoman Victory)
+		effect = {
+			if = {
+				limit = {
+					original_tag = TUK
+					FROM = {
+						original_tag = TUR
+					}
+				}
+				TUR = {
+					annex_country = {
+						target = TUK
+					}
+					every_state = {
+						limit = {
+							is_core_of = TUK
+						}
+						remove_core_of = TUK
+					}
+				}
+			}
+		}
+		
+		# French Invasion of Syria End
+		effect = {
+			if = {
+				limit = {
+					original_tag = FRA
+					FROM = {
+						original_tag = SYR
+					}
+				}
+				ENG = {
+					transfer_state = 455
+				}
+				FRA = {
+					annex_country = {
+						target = SYR
+						transfer_troops = no
+					}
+				}
+				JBS = {
+					country_event = {
+						days = 1
+						id = int_france.3
+					}
 				}
 			}
 		}
@@ -521,56 +605,6 @@ on_actions = {
 			}
 		}
 
-		# Turkish Civil War End
-		effect = {
-			if = {
-				limit = {
-					ROOT = {
-						OR = {
-							original_tag = TUR
-							original_tag = TUK
-						}
-					}
-					FROM = {
-						OR = {
-							original_tag = TUR
-							original_tag = TUK
-						}
-					}
-				}
-				ROOT = {
-					annex_country = {
-						target = FROM
-					}
-				}
-			}
-		}
-
-		# French Invasion of Syria End
-		effect = {
-			if = {
-				limit = {
-					tag = FRA
-					FROM = {
-						tag = SYR
-					}
-				}
-				ENG = {
-					transfer_state = 455
-				}
-				annex_country = {
-					target = ROOT
-					transfer_troops = no
-				}
-				JBS = {
-					country_event = {
-						days = 1
-						id = int_france.3
-					}
-				}
-			}
-		}
-
 		# Great War End - No Scripted Deal
 		effect = {
 			if = {
@@ -679,7 +713,7 @@ on_actions = {
 		}
 	}
 
-	on_monthly = {
+	on_monthly_FIN = {
 
 		# The Finish Civil War
 		effect = {
@@ -693,9 +727,6 @@ on_actions = {
 						SOV = {
 							exists = yes
 						}
-						not = {
-							has_global_flag = kis_treaty_of_versailles
-						}
 						exists = yes
 						is_subject = no
 					}
@@ -704,6 +735,64 @@ on_actions = {
 				news_event = {
 					id = ww1_finland.1
 					hours = 12
+				}
+			}
+		}
+	}
+	
+	on_monthly_POL = {
+
+		# Polish Annexation of Gdynia
+		effect = {
+			if = {
+				limit = {
+					GER = {
+						exists = yes
+						controls_state = 807
+					}
+					POL = {
+						has_global_flag = kis_treaty_of_versailles
+						date > 1919.12.1
+						exists = yes
+						is_subject = no
+					}
+				}
+				POL = {
+					transfer_state = 807
+					set_autonomy = {
+						target = DNZ
+						autonomy_state = autonomy_ww1_integrated_protectorate
+					}
+				}
+				807 = {
+					set_demilitarized_zone = no
+				}
+			}
+		}
+		
+		# Polish Annexation of Katowice
+		effect = {
+			if = {
+				limit = {
+					GER = {
+						exists = yes
+						controls_state = 762
+					}
+					POL = {
+						has_global_flag = kis_treaty_of_versailles
+						date > 1921.7.1
+						exists = yes
+						is_subject = no
+					}
+				}
+				POL = {
+					transfer_state = 762
+				}
+				762 = {
+					set_demilitarized_zone = no
+				}
+				67 = {
+					set_demilitarized_zone = no
 				}
 			}
 		}

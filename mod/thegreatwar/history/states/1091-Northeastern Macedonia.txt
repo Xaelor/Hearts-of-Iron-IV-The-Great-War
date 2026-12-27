@@ -13,19 +13,14 @@ state = {
 		add_core_of = SER
 		add_core_of = BUL
 
-		start_resistance = SER
-
 		1913.5.30 = {
 			owner = BUL
-			controller = BUL
 		}
 		1913.8.10 = {
 			owner = SER
-			controller = SER
 		}
 		1919.1.1 = {
 			owner = YUG
-			controller = YUG
 			add_core_of = YUG
 		}
 	}
@@ -36,6 +31,5 @@ state = {
 	manpower = 250000
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
-
 	local_supplies = 1.0 
 }

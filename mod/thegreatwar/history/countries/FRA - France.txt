@@ -715,6 +715,7 @@ create_equipment_variant = { name="Aventurier Class" type=destroyer_1910 parent_
 
 	complete_national_focus = FRA_interwar_PeaceAfterVersailles
 	complete_national_focus = FRA_interwar_allied_occupation_rhineland
+	complete_national_focus = FRA_interwar_france_interwantion_in_syria
 	#-------------------------------------------------------
 
 	set_technology = {

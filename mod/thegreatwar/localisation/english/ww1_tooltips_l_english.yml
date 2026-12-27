@@ -65,3 +65,4 @@
  modifier_warlord_assasination_support: "Assasination Support will increase by"
  CHI_warlord_assasination_tt: "$modifier_warlord_assasination_support$: %$RIGHT|+=0$."
  CHI_cpm_will_survive_tt: "§YConstitutional Protection Movement§! will not §Gcollapse§!"
+ CHI_warlord_supplies_for_the_cpm_tt: "§YConstitutional Protection Movement§! got supplies and funds."

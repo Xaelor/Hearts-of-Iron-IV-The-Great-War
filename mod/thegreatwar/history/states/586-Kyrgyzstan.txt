@@ -1,28 +1,29 @@
 state = {
 	id=586
 	name="STATE_586" #Alma Alta
-	local_supplies = 1.0
-	manpower=2563404
-	state_category=city
-	provinces={ 1591 1825 4224 7706 10603 10660 12583 12640 12658 13147 }
 	resources={
 		wood=0
 		chromium=68
 		steel=15
 		tungsten=0
-		}
+	}
+	
 	history={
-		victory_points={ 1591 3 }
+		victory_points={ 1591 5 }
 		owner=RUS
 		add_core_of=RUS
 
 		buildings={
-			infrastructure=2
-			industrial_complex=0
+			infrastructure = 2
 		}
 		1919.1.1 = {
             owner = SOV
             add_core_of = SOV
         }
 	}
+	
+	local_supplies = 1.0
+	manpower=2563404
+	state_category=city
+	provinces={ 1591 1825 4224 7706 10603 10660 12583 12640 12658 13147 }
 }

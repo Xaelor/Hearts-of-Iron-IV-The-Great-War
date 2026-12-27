@@ -325,7 +325,15 @@
  CPM_neutrality_party: "Kuomintang"
  CPM_communism_party: "CPC"
  CPM_communism_party_long: "Communist Party of China"
- CPM_democratic_party: "CDL"
- CPM_democratic_party_long: "China Democratic League"
+ CPM_democratic_party: "Kuomintang"
+ CPM_democratic_party_long: "Kuomintang"
  CPM_fascism_party: "BSS"
  CPM_fascism_party_long: "Blue Shirt Society"
+ 
+ MON_neutrality_party: "Boghd Khan"
+ MON_neutrality_party_long: "Boghd Khan"
+ 
+ KAZ_fascism_party: "Zhuze Ultşildiq"
+ KAZ_democratic_party: "Alash Party"
+ KAZ_communism_party: "Communist Party of Kazakhstan"
+ KAZ_neutrality_party: "Alash Party"

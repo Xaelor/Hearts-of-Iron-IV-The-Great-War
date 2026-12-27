@@ -1,15 +1,15 @@
 
 state={
 	id=352
-	name="STATE_352" # Van
-	manpower = 262095
-
-	state_category = rural
+	name="STATE_352" # Hakkari
 
 	history={
 		owner = TUR
+		add_core_of = TUR
+		add_core_of = KUR
+		
 		victory_points = {
-			12476 1 
+			12476 2 
 		}
 		victory_points = {
 			7530 1 
@@ -17,22 +17,17 @@ state={
 		victory_points = {
 			10497 1 
 		}
+		
 		buildings = {
 			infrastructure = 1
-		}
-
-		add_core_of = TUR
-		add_core_of = KUR
-
-		1919.1.1 = {
-			add_core_of = TUK
 		}
 	}
 
 	provinces={
 		864 1463 7530 10497 11739 12318 12476
 	}
-
+	manpower = 262095
+	state_category = rural
 	local_supplies=1.0 
 }
 

@@ -1,21 +1,16 @@
 state = {
 	id = 342
 	name = "STATE_342" # Antalya
-	local_supplies = 1.0
-	manpower = 362689
-	state_category = rural
-
-	provinces = { 1005 1119 9941 10122 11917 12013 12016 12096 }
-
 	resources = {
 		wood = 0
 		chromium = 0
 	}
 
 	history = {
-		victory_points = { 1005 1 }
 		owner = TUR
 		add_core_of = TUR
+		
+		victory_points = { 1005 3 }
 
 		buildings = {
 			infrastructure = 2
@@ -25,6 +20,12 @@ state = {
 
 		1919.1.1 = {
             owner = ITA
+			add_claim_by = GRE
         }
 	}
+	
+	local_supplies = 1.0
+	manpower = 362689
+	state_category = rural
+	provinces = { 1005 1119 9941 10122 11917 12013 12016 12096 }
 }

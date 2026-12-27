@@ -1,0 +1,120 @@
+﻿division_template = {
+	name = "Sanjiao Jun" 				
+	division_names_group = CHI_INF_01
+	template_counter = 119
+	regiments = {
+		infantry = { x = 0 y = 0 }	
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+	}
+}
+division_template = {
+	name = "Qibing Jun" 		
+	division_names_group = CHI_CAV_01
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 0 y = 1 }
+		cavalry = { x = 1 y = 0 }
+		cavalry = { x = 1 y = 1 }
+		cavalry = { x = 2 y = 0 }
+	}
+}
+
+
+### OOB ###
+units = {
+	### Provincial Forces ###
+	division = {
+		name = "113th Division"
+		location = 7418
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.2
+	}
+	
+	division = {
+		name = "114th Division" 
+		location = 7406
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.2
+	}
+	
+	division = {
+		name = "118th Division" 
+		location = 5092
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.2
+	}
+	
+	division = {
+		name = "110th Division" 
+		location = 8049
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.2
+	}
+	
+	division = {
+		name = "117th Division" 
+		location = 8049
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.2
+	}
+	
+	division = {
+		name = "39th Division"
+		location = 7418
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.2
+	}
+	
+	division = {
+		name = "17th Division"
+		location = 10257
+		division_template = "Sanjiao Jun"		
+		start_equipment_factor = 0.2
+	}
+	
+	division = {
+		name = "3rd Cavalry Division" 
+		location = 7301
+		division_template = "Qibing Jun"		
+		start_equipment_factor = 0.2
+	}
+	
+	division = {
+		name = "6th Cavalry Division" 
+		location = 7301 
+		division_template = "Qibing Jun"		
+		start_equipment_factor = 0.2
+	}
+	
+	division = {
+		name = "7th Cavalry Division" 
+		location = 2006
+		division_template = "Qibing Jun"		
+		start_equipment_factor = 0.2
+	}
+	
+	division = {
+		name = "10th Cavalry Division" 
+		location = 12536 
+		division_template = "Qibing Jun"		
+		start_equipment_factor = 0.2
+	}
+
+}
+
+### STARTING PRODUCTION ###
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_0
+			creator = "XIC"
+		}
+		requested_factories = 1
+		progress = 0.78
+		efficiency = 100
+	}
+}

@@ -9,6 +9,8 @@ state = {
 	
 	history={
 		victory_points={ 4174 5 }
+		victory_points={ 12432 1 }
+		victory_points={ 1180 1 }
 		
 		owner=QIN
 		add_core_of=QIN
