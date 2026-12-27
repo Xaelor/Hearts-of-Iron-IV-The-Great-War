@@ -345,67 +345,6 @@ country_event = {
 	}
 }
 
-
-country_event = {
-	id = int_communist_hungary.15
-	title = int_communist_hungary.15.t
-	desc = int_communist_hungary.15.d
-	picture = GFX_report_event_generic_read_write
-
-	fire_only_once = yes
-
-	trigger = {
-		tag = HSR
-		date > 1919.7.2
-	}
-
-	mean_time_to_happen = {
-		days = 1
-	}
-
-	option = {
-		name = int_communist_hungary.15.a
-
-		CZE = {
-			transfer_state = 71
-			transfer_state = 70
-			transfer_state = 664
-		}
-
-		white_peace = CZE
-
-		country_event = {
-			id = int_communist_hungary.13
-			days = 5
-		}
-
-	}
-	option = {
-		name = int_communist_hungary.15.b
-		add_political_power = 10
-	}
-}
-
-
-country_event = {
-	id = int_communist_hungary.13
-	title = int_communist_hungary.13.t
-	desc = int_communist_hungary.13.d
-	picture = GFX_report_event_generic_read_write
-
-	is_triggered_only = yes
-
-	option = {
-		name = int_communist_hungary.13.a
-
-		white_peace = ROM
-
-		annex_country = {
-			target = HUN
-			transfer_troops = yes
-		}
-	}
-}
 news_event = {
 	id = int_communist_hungary.14
 	title = int_communist_hungary.14.t
