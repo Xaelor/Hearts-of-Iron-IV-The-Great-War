@@ -1171,6 +1171,8 @@ spriteTypes = {
 	spriteType = { name = "GFX_idea_HSR_aurel_stromfeld" texturefile = "gfx/hoi4tgw_portraits/HSR/advisor/HSR_aurel_stromfeld.dds" }
 	spriteType = { name = "GFX_idea_HSR_jeno_landler" texturefile = "gfx/hoi4tgw_portraits/HSR/advisor/HSR_jeno_landler.dds" }
 	spriteType = { name = "GFX_idea_HSR_jozsef_cserny" texturefile = "gfx/hoi4tgw_portraits/HSR/advisor/HSR_jozsef_cserny.dds" }
+	spriteType = { name = "GFX_idea_HSR_kalman_szakall" texturefile = "gfx/hoi4tgw_portraits/HSR/advisor/HSR_kalman_szakall.dds" }
+	spriteType = { name = "GFX_idea_HSR_jozsef_pogany" texturefile = "gfx/hoi4tgw_portraits/HSR/advisor/HSR_jozsef_pogany.dds" }
 	spriteType = { name = "GFX_idea_HSR_tibor_szamuely" texturefile = "gfx/hoi4tgw_portraits/HSR/advisor/HSR_tibor_szamuely.dds" }
 	spriteType = { name = "GFX_idea_HSR_sandor_garbai" texturefile = "gfx/hoi4tgw_portraits/HSR/advisor/HSR_sandor_garbai.dds" }
 	spriteType = { name = "GFX_idea_HSR_dezso_bokanyi" texturefile = "gfx/hoi4tgw_portraits/HSR/advisor/HSR_dezso_bokanyi.dds" }
@@ -1179,6 +1181,13 @@ spriteTypes = {
 	spriteType = { name = "GFX_idea_HSR_jeno_varga" texturefile = "gfx/hoi4tgw_portraits/HSR/advisor/HSR_jeno_varga.dds" }
 	spriteType = { name = "GFX_idea_HSR_jozsef_haubrich" texturefile = "gfx/hoi4tgw_portraits/HSR/advisor/HSR_jozsef_haubrich.dds" }
 	spriteType = { name = "GFX_idea_HSR_ferenc_julier" texturefile = "gfx/hoi4tgw_portraits/HSR/advisor/HSR_ferenc_julier.dds" }
+	spriteType = { name = "GFX_idea_HSR_jeno_tombor" texturefile = "gfx/hoi4tgw_portraits/HSR/advisor/HSR_jeno_tombor.dds" }
+	spriteType = { name = "GFX_idea_HSR_ferenc_munnich" texturefile = "gfx/hoi4tgw_portraits/HSR/advisor/HSR_ferenc_munnich.dds" }
+	spriteType = { name = "GFX_idea_HSR_rezso_fiedler" texturefile = "gfx/hoi4tgw_portraits/HSR/advisor/HSR_rezso_fiedler.dds" }
+	spriteType = { name = "GFX_idea_HSR_otto_steinbruck" texturefile = "gfx/hoi4tgw_portraits/HSR/advisor/HSR_otto_steinbruck.dds" }
+	spriteType = { name = "GFX_idea_HSR_teofil_haszala" texturefile = "gfx/hoi4tgw_portraits/HSR/advisor/HSR_teofil_haszala.dds" }
+	spriteType = { name = "GFX_idea_HSR_otto_ferjentsik" texturefile = "gfx/hoi4tgw_portraits/HSR/advisor/HSR_otto_ferjentsik.dds" }
+	spriteType = { name = "GFX_idea_HSR_jozsef_steiner" texturefile = "gfx/hoi4tgw_portraits/HSR/advisor/HSR_jozsef_steiner.dds" }
 
 	spriteType = { name = "GFX_idea_ICL_hermann_jonasson" texturefile = "gfx/interface/ideas/idea_ICL_hermann_jonasson.dds" }
 	spriteType = { name = "GFX_idea_ICL_olafur_thors" texturefile = "gfx/interface/ideas/idea_ICL_olafur_thors.dds" }
