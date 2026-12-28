@@ -1,1 +1,5 @@
 ﻿capital = 1014 # Manama
+
+add_ideas = {
+	ww1_sharia_law
+}
