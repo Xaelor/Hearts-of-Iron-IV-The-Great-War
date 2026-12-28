@@ -1,9 +1,32 @@
 characters = {
-	HSR_bela_kun = {
-		name = HSR_bela_kun
+	HSR_vilmos_bohm = {
+		name = HSR_vilmos_bohm
 		portraits = {
 			civilian = {
-				large = "GFX_Portrait_HSR_bela_kun"
+				large = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_vilmos_bohm.dds"
+				small = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_vilmos_bohm_small.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = HSR_vilmos_bohm
+			allowed = {
+				original_tag = HSR
+			}
+			traits = {
+				war_industrialist
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	HSR_Bela_Kun = {
+		name = HSR_Bela_Kun
+		portraits = {
+			civilian = {
+				large = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_bela_kun.dds"
 			}
 		}
 		country_leader = {
@@ -15,45 +38,11 @@ characters = {
 			id = -1
 		}
 	}
-	HSR_vilmos_bohm = {
-		name = HSR_vilmos_bohm
-		portraits = {
-			civilian = {
-				large = "GFX_Portrait_HSR_vilmos_bohm"
-				small = "GFX_idea_HSR_vilmos_bohm"
-			}
-		}
-		advisor = {
-			slot = political_advisor
-			idea_token = HSR_vilmos_bohm
-			allowed = {
-				original_tag = HSR
-			}
-			available = {
-				has_country_flag = HSR_hire_vilmos_bohm_flag
-			}
-			traits = {
-				HSR_war_industrialist_bohm
-			}
-			cost = 150
-			ai_will_do = {
-				factor = 1
-			}
-		}
-		country_leader = {
-			ideology = leninism
-			traits = {
-				retired_officer
-			}
-			expire = "1935.1.1"
-			id = -1
-		}
-	}
 	HSR_mihaly_karolyi = {
 		name = HSR_mihaly_karolyi
 		portraits = {
 			civilian = {
-				large = "GFX_Portrait_HSR_mihaly_karolyi"
+				large = "gfx/hoi4tgw_portraits/HSR/country_leaders/HSR_mihaly_karolyi.dds"
 			}
 		}
 		country_leader = {
@@ -69,8 +58,8 @@ characters = {
 		name = HSR_aurel_stromfeld
 		portraits = {
 			army = {
-				large = "GFX_Portrait_HSR_aurel_stromfeld"
-				small = "GFX_idea_HSR_aurel_stromfeld"
+				large = "gfx/hoi4tgw_portraits/HSR/generals/HSR_aurel_stromfeld.dds"
+				small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_aurel_stromfeld_small.dds"
 			}
 		}
 		field_marshal = {
@@ -83,7 +72,7 @@ characters = {
 		}
 		advisor = {
 			slot = army_chief
-			idea_token = HSR_aurel_stromfeld
+			idea_token = HSR_aurel_stromfeld_army_chief
 			allowed = {
 				original_tag = HSR
 			}
@@ -97,504 +86,37 @@ characters = {
 		}
 	}
 	HSR_jeno_landler = {
-		name = HSR_jeno_landler
-		portraits = {
-			army = {
-				large = "GFX_Portrait_HSR_jeno_landler"
-				small = "GFX_idea_HSR_jeno_landler"
-			}
-		}
-		corps_commander = {
-			traits = { politically_connected offensive_doctrine }
-			skill = 2
-			attack_skill = 2
-			defense_skill = 2
-			planning_skill = 2
-			logistics_skill = 2
+	name = HSR_jeno_landler
+	portraits = {
+		army = {
+			large = "gfx/hoi4tgw_portraits/HSR/generals/HSR_jeno_landler.dds"
+			small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_jeno_landler_small.dds"
 		}
 	}
+	corps_commander = {
+		traits = { politically_connected offensive_doctrine }
+		skill = 3
+		attack_skill = 2
+		defense_skill = 1
+		planning_skill = 2
+		logistics_skill = 2
+	}
+}
 	HSR_jozsef_cserny = {
 		name = HSR_jozsef_cserny
 		portraits = {
 			army = {
-				large = "GFX_Portrait_HSR_jozsef_cserny"
-				small = "GFX_idea_HSR_jozsef_cserny"
-			}
-		}
-		corps_commander = {
-			traits = { brave }
-			skill = 2
-			attack_skill = 2
-			defense_skill = 1
-			planning_skill = 1
-			logistics_skill = 2
-		}
-	}
-	HSR_ferenc_szombathelyi = {
-		name = HSR_ferenc_szombathelyi
-		portraits = {
-			army = {
-				large = "GFX_Portrait_HSR_ferenc_szombathelyi"
+				large = "gfx/hoi4tgw_portraits/HSR/generals/HSR_jozsef_cserny.dds"
+				small = "gfx/hoi4tgw_portraits/HSR/generals/HSR_jozsef_cserny_small.dds"
 			}
 		}
 		corps_commander = {
 			traits = { }
 			skill = 2
 			attack_skill = 2
-			defense_skill = 2
-			planning_skill = 2
-			logistics_skill = 2
-		}
-	}
-	HSR_bela_vago = {
-		name = HSR_bela_vago
-		portraits = {
-			army = {
-				large = "GFX_Portrait_HSR_bela_vago"
-			}
-		}
-		corps_commander = {
-			traits = { politically_connected defensive_doctrine }
-			skill = 3
-			attack_skill = 3
-			defense_skill = 2
-			planning_skill = 1
-			logistics_skill = 2
-		}
-	}
-	HSR_henrik_werth = {
-		name = HSR_henrik_werth
-		portraits = {
-			army = {
-				large = "GFX_Portrait_HSR_henrik_werth"
-			}
-		}
-		corps_commander = {
-			traits = { organizer }
-			skill = 3
-			attack_skill = 2
-			defense_skill = 3
-			planning_skill = 4
-			logistics_skill = 2
-		}
-	}
-	HSR_jozsef_kerekes = {
-		name = HSR_jozsef_kerekes
-		portraits = {
-			army = {
-				large = "GFX_Portrait_HSR_jozsef_kerekes"
-			}
-		}
-		corps_commander = {
-			traits = { }
-			skill = 1
-			attack_skill = 1
-			defense_skill = 2
-			planning_skill = 1
-			logistics_skill = 1
-		}
-	}
-	HSR_denes_deak_horvath = {
-		name = HSR_denes_deak_horvath
-		portraits = {
-			army = {
-				large = "gfx/hoi4tgw_portraits/HSR/army_generals/HSR_denes_deak_horvath.dds"
-			}
-		}
-		corps_commander = {
-			traits = { career_officer infantry_officer }
-			skill = 1
-			attack_skill = 1
 			defense_skill = 1
 			planning_skill = 1
-			logistics_skill = 1
-		}
-	}
-	HSR_kalman_szakall = {
-		name = HSR_kalman_szakall
-		portraits = {
-			army = {
-				small = "GFX_idea_HSR_kalman_szakall"
-			}
-		}
-		corps_commander = {
-			traits = { unyielding_defender }
-			skill = 3
-			attack_skill = 1
-			defense_skill = 3
-			planning_skill = 2
-			logistics_skill = 1
-		}
-		advisor = {
-			slot = high_command
-			idea_token = HSR_kalman_szakall
-			ledger = army
-			allowed = {
-				original_tag = HSR
-			}
-			traits = {
-				army_commando_2
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
-	}
-	HSR_jozsef_pogany = {
-		name = HSR_jozsef_pogany
-		portraits = {
-			civilian = {
-				small = "GFX_idea_HSR_jozsef_pogany"
-			}
-		}
-		advisor = {
-			slot = political_advisor
-			idea_token = HSR_jozsef_pogany
-			allowed = {
-				original_tag = HSR
-			}
-			traits = {
-				popular_figurehead
-			}
-			ai_will_do = {
-				factor = 1
-			}
-		}
-	}
-	HSR_tibor_szamuely = {
-		name = HSR_tibor_szamuely
-		portraits = {
-			civilian = {
-				small = "GFX_idea_HSR_tibor_szamuely"
-			}
-		}
-		advisor = {
-			slot = political_advisor
-			idea_token = HSR_tibor_szamuely
-			allowed = {
-				original_tag = HSR
-			}
-			traits = {
-				prince_of_terror
-			}
-			cost = 150
-			ai_will_do = {
-				factor = 1
-			}
-		}
-	}
-	HSR_sandor_garbai = {
-		name = HSR_sandor_garbai
-		portraits = {
-			civilian = {
-				small = "GFX_idea_HSR_sandor_garbai"
-			}
-		}
-		advisor = {
-			slot = political_advisor
-			idea_token = HSR_sandor_garbai
-			allowed = {
-				original_tag = HSR
-			}
-			traits = {
-				silent_workhorse
-			}
-			cost = 150
-			ai_will_do = {
-				factor = 1
-			}
-		}
-	}
-	HSR_dezso_bokanyi = {
-		name = HSR_dezso_bokanyi
-		portraits = {
-			civilian = {
-				small = "GFX_idea_HSR_dezso_bokanyi"
-			}
-		}
-		advisor = {
-			slot = political_advisor
-			idea_token = HSR_dezso_bokanyi
-			allowed = {
-				original_tag = HSR
-			}
-			traits = {
-				editor
-			}
-			cost = 150
-			ai_will_do = {
-				factor = 1
-			}
-		}
-	}
-	HSR_matyas_rakosi = {
-		name = HSR_matyas_rakosi
-		portraits = {
-			civilian = {
-				small = "GFX_idea_HSR_matyas_rakosi"
-			}
-		}
-		advisor = {
-			slot = political_advisor
-			idea_token = HSR_matyas_rakosi
-			allowed = {
-				original_tag = HSR
-			}
-			traits = {
-				ideological_crusader
-			}
-			cost = 150
-			ai_will_do = {
-				factor = 1
-			}
-		}
-	}
-	HSR_bela_szanto = {
-		name = HSR_bela_szanto
-		portraits = {
-			civilian = {
-				small = "GFX_idea_HSR_bela_szanto"
-			}
-		}
-		advisor = {
-			slot = political_advisor
-			idea_token = HSR_bela_szanto
-			allowed = {
-				original_tag = HSR
-			}
-			traits = {
-				armaments_organizer
-			}
-			cost = 150
-			ai_will_do = {
-				factor = 1
-			}
-		}
-	}
-	HSR_jeno_varga = {
-		name = HSR_jeno_varga
-		portraits = {
-			civilian = {
-				small = "GFX_idea_HSR_jeno_varga"
-			}
-		}
-		advisor = {
-			slot = political_advisor
-			idea_token = HSR_jeno_varga
-			allowed = {
-				original_tag = HSR
-			}
-			traits = {
-				economist
-			}
-			cost = 150
-			ai_will_do = {
-				factor = 1
-			}
-		}
-	}
-	HSR_jozsef_haubrich = {
-		name = HSR_jozsef_haubrich
-		portraits = {
-			army = {
-				small = "GFX_idea_HSR_jozsef_haubrich"
-			}
-		}
-		advisor = {
-			slot = high_command
-			idea_token = HSR_jozsef_haubrich
-			ledger = army
-			allowed = {
-				original_tag = HSR
-			}
-			traits = {
-				army_infantry_1
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
-	}
-	HSR_ferenc_julier = {
-		name = HSR_ferenc_julier
-		portraits = {
-			army = {
-				small = "GFX_idea_HSR_ferenc_julier"
-			}
-		}
-		advisor = {
-			slot = army_chief
-			idea_token = HSR_ferenc_julier
-			allowed = {
-				original_tag = HSR
-			}
-			traits = {
-				army_chief_offensive_1
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 3
-			}
-		}
-	}
-	HSR_jeno_tombor = {
-		name = HSR_jeno_tombor
-		portraits = {
-			civilian = {
-				small = "GFX_idea_HSR_jeno_tombor"
-			}
-		}
-		advisor = {
-			slot = theorist
-			idea_token = HSR_jeno_tombor
-			ledger = army
-			allowed = {
-				original_tag = HSR
-			}
-			traits = {
-				military_theorist
-			}
-			ai_will_do = {
-				factor = 1
-			}
-		}
-	}
-	HSR_ferenc_munnich = {
-		name = HSR_ferenc_munnich
-		portraits = {
-			army = {
-				small = "GFX_idea_HSR_ferenc_munnich"
-			}
-		}
-		advisor = {
-			slot = high_command
-			idea_token = HSR_ferenc_munnich
-			ledger = army
-			allowed = {
-				original_tag = HSR
-			}
-			traits = {
-				army_regrouping_2
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
-	}
-	HSR_rezso_fiedler = {
-		name = HSR_rezso_fiedler
-		portraits = {
-			army = {
-				small = "GFX_idea_HSR_rezso_fiedler"
-			}
-		}
-		advisor = {
-			slot = high_command
-			idea_token = HSR_rezso_fiedler
-			ledger = army
-			allowed = {
-				original_tag = HSR
-			}
-			traits = {
-				army_logistics_2
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
-	}
-	HSR_otto_steinbruck = {
-		name = HSR_otto_steinbruck
-		portraits = {
-			army = {
-				small = "GFX_idea_HSR_otto_steinbruck"
-			}
-		}
-		advisor = {
-			slot = high_command
-			idea_token = HSR_otto_steinbruck
-			ledger = army
-			allowed = {
-				original_tag = HSR
-			}
-			traits = {
-				army_artillery_2
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
-	}
-	HSR_teofil_haszala = {
-		name = HSR_teofil_haszala
-		portraits = {
-			army = {
-				small = "GFX_idea_HSR_teofil_haszala"
-			}
-		}
-		advisor = {
-			slot = high_command
-			idea_token = HSR_otto_steinbruck
-			ledger = army
-			allowed = {
-				original_tag = HSR
-			}
-			traits = {
-				army_entrenchment_1
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
-	}
-	HSR_otto_ferjentsik = {
-		name = HSR_otto_ferjentsik
-		portraits = {
-			army = {
-				small = "GFX_idea_HSR_otto_ferjentsik"
-			}
-		}
-		advisor = {
-			slot = army_chief
-			idea_token = HSR_otto_ferjentsik
-			allowed = {
-				original_tag = HSR
-			}
-			traits = {
-				army_chief_defensive_1
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
-	}
-	HSR_jozsef_steiner = {
-		name = HSR_jozsef_steiner
-		portraits = {
-			army = {
-				small = "GFX_idea_HSR_jozsef_steiner"
-			}
-		}
-		advisor = {
-			slot = air_chief
-			idea_token = HSR_jozsef_steiner
-			allowed = {
-				original_tag = HSR
-			}
-			traits = {
-				air_chief_ground_support_2
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
+			logistics_skill = 2
 		}
 	}
 }
