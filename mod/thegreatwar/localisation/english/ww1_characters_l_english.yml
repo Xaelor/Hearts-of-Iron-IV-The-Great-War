@@ -401,6 +401,9 @@
  ETH_haimanot:0 "Haimanot"
  ETH_nessibu:0 "Nessibu"
  # FIN
+ FIN_pehr_evind_svinhufvud:0 "Pehr Evind Svinhufvud"
+ FIN_kaarlo_stahlberg:0 "Kaarlo Ståhlberg"
+ FIN_kullervo_manner:0 "Kullervo Manner"
  FIN_nikolai_mexmontan:0 "Nikolai Mexmontan"
  FIN_wilhelm_thesleff:0 "Wilhelm Thesleff"
  # FRA
@@ -1222,8 +1225,6 @@
  ETH_iyasu_v:0 "Iyasu V"
  FEC_Zhang_Zuolin:0 "Zhang Zuolin"
  FER_Anatoly_Pepelyayev:0 "Anatoly Pepelyayev"
- FIN_pehr_evind_svinhufvud:0 "Pehr Evind Svinhufvud"
- FIN_kaarlo_stahlberg:0 "Kaarlo Ståhlberg"
  FRA_raymond_poincare:0 "Raymond Poincaré"
  GER_Ernst_Thalmann:0 "Ernst Thälmann"
  GRE_constantine_i:0 "Constantine I"

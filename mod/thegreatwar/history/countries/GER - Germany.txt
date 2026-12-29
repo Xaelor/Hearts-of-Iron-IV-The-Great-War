@@ -569,14 +569,18 @@ recruit_character = GER_max_von_fischel # Also Advisor
 	set_stability = 0.1
 	set_war_support = 0.15
 
-	add_ideas = {
-		GER_interwar_spirit_BannedConscription
-	}
-
 	remove_ideas = {
 		German_staff_ww1
 		GER_ww1_North_German_Confederation
 		ww1_legacy_of_the_scramble_for_africa
+	}
+	
+	add_ideas = {
+		GER_interwar_spirit_BannedConscription
+	}
+	add_timed_idea = {
+		idea = ww1_shame_of_defeat
+		days = 180
 	}
 
 	set_politics = {

@@ -594,6 +594,7 @@ create_equipment_variant = { name="Aventurier Class" type=destroyer_1910 parent_
 	set_global_flag = kis_whitesvsreds
 	set_global_flag = kis_great_war_german_surrender
 	set_global_flag = kis_Rasputin_Murdered
+	set_global_flag = finnish_civil_war
 
 	SOV = {
 		set_country_flag = kis_secondrevoltsov
