@@ -1,28 +1,36 @@
 state = {
 	id=134
 	name="STATE_134"
-	local_supplies = 1.0 manpower = 667100
-	state_category=town
-	provinces= { 337 3396 9255 9303 9321 9369 11238 11287 11371 	}
 	resources={
 		wood=18
-		}
+	}
+	
 	history={
 		owner=ENG
 		add_core_of=IRE
 		add_core_of=ENG
+		
+		buildings={
+			infrastructure=2
+		}
+		
+		1919.1.1 = {
+			remove_core_of=ENG
+			
+			set_demilitarized_zone = yes
+			
+			start_resistance = yes
+			set_compliance = 10
+			set_resistance = 50
+			set_garrison_strength = 0.50
+		}
 		1936.1.1={ 
 			owner=IRE
-			add_core_of=IRE
-			buildings={
-				infrastructure=4
-				}
-			}
-		buildings={
-			infrastructure=4
-			}
-		1919.1.1 = {
-			set_border_war = yes 
-		}
 		}
 	}
+	
+	local_supplies = 1.0 
+	manpower = 667100
+	state_category=town
+	provinces= { 337 3396 9255 9303 9321 9369 11238 11287 11371 	}
+}

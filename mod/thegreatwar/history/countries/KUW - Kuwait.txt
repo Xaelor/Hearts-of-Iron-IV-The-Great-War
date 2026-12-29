@@ -35,6 +35,18 @@ add_ideas = {
 }
 
 1919.1.1 = {
+	retire_country_leader = yes
 	retire_character = KUW_mubarak_alsabah
 	recruit_character = KUW_Salem_Mubarak_Al_Sabah
+	KUW_Salem_Mubarak_Al_Sabah = {
+		add_country_leader_role = {
+		    promote_leader = yes
+		    country_leader = {
+		     	ideology = autocracy
+		     	expire = "1938.1.1.1"
+		     	traits = {
+				}
+		    }
+		}
+	}
 }

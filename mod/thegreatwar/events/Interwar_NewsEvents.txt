@@ -492,13 +492,25 @@ news_event = {
 	title = interwar_news.11.t
 	desc = interwar_news.11.d
 	picture = EVENT_hoi4tgw_interwar_irish_war_of_independence
+	
 	major = yes
 	is_triggered_only = yes
+	
 	trigger = {
+		date > 1920.7.28
+		ENG = {
+			controls_state = 113
+			controls_state = 134
+			controls_state = 135
+		}
 		NOT = {
 			has_global_flag = interwar_irish_war_of_independence
 		}
 	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	
 	immediate = {
 		set_global_flag = interwar_irish_war_of_independence
 		hidden_effect = {
@@ -512,6 +524,17 @@ news_event = {
 				declare_war_on = {
 					type = annex_everything
 					target = IRE
+				}
+			}
+			every_core_state = {
+				limit = {
+					is_owned_by = IRE
+				}
+				teleport_armies = {
+					limit = {
+						original_tag = ENG
+					}
+					to_state = 119
 				}
 			}
 		}

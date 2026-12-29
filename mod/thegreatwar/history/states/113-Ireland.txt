@@ -1,15 +1,13 @@
 state = {
 	id=113
 	name="STATE_113" # Leinster
-	local_supplies = 1.0 manpower = 1357600
-	state_category=city
-	provinces={ 285 303 369 3342 3359 7377 11293 11303 }
 	resources={
 		wood=0
 		coal=2
 		aluminium=10
 		steel=3
 	}
+	
 	history={
 		victory_points={ 11293 5 }
 		owner=ENG
@@ -17,13 +15,25 @@ state = {
 		add_core_of=ENG
 
 		buildings={
-			infrastructure=4
+			infrastructure=3
 			industrial_complex=2
 			11293={ naval_base=6 }
 		}
 
 		1919.1.1 = {
-			set_border_war = yes 
+			remove_core_of=ENG
+			
+			set_demilitarized_zone = yes
+			
+			start_resistance = yes
+			set_compliance = 10
+			set_resistance = 40
+			set_garrison_strength = 0.75
 		}
 	}
+	
+	local_supplies = 1.0 
+	manpower = 1357600
+	state_category=city
+	provinces={ 285 303 369 3342 3359 7377 11293 11303 }
 }

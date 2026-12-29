@@ -29,6 +29,20 @@ characters = {
 			id = -1
 		}
 	}
+	
+	FIN_kullervo_manner = {
+		name = FIN_kullervo_manner
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_FIN_kullervo_manner
+			}
+		}
+		country_leader = {
+			ideology = anti_revisionism
+			expire = "1935.1.1.1"
+			id = -1
+		}
+	}
 
 	FIN_nikolai_mexmontan = {
 		name = FIN_nikolai_mexmontan

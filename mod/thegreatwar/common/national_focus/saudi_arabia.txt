@@ -4,7 +4,11 @@ focus_tree = {
 		factor = 0
 		modifier = {
 			add = 10
-			tag = SAU
+			OR = {
+				tag = SAU
+				tag = ASR
+				tag = HJZ
+			}
 		}
 	}
 	default = no

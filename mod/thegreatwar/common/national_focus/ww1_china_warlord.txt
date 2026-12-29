@@ -204,7 +204,7 @@
 			}
 			has_political_power > 250
 			has_equipment = {
-                infantry_equipment_1 > 1999
+                infantry_equipment_1 > 999
             }
 		}
 
@@ -217,14 +217,14 @@
 			add_political_power = -250
 		    add_equipment_to_stockpile = {
 			    type = infantry_equipment
-			    amount = -2000
+			    amount = -1000
 		    }
 			custom_effect_tooltip = generic_skip_one_line_tt
 			CPM = {
 			    add_political_power = 250
 				add_equipment_to_stockpile = {
 			        type = infantry_equipment
-			        amount = 2000
+			        amount = 1000
 		        }
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt
@@ -944,6 +944,9 @@
 						tag = XIC
 						tag = SND
 						tag = CPM
+						tag = ZHC
+						tag = CHI
+						tag = FEC
 					}
 				    exists = yes
 					NOT = {

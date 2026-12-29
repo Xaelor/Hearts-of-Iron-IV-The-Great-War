@@ -316,7 +316,14 @@ spriteTypes = {
 	spriteType = { name = "GFX_Portrait_ETH_haimanot" texturefile = "gfx/hoi4tgw_portraits/ETH/army_generals/ETH_haimanot.dds" }
 	spriteType = { name = "GFX_Portrait_ETH_nessibu" texturefile = "gfx/hoi4tgw_portraits/ETH/army_generals/ETH_nessibu.dds" }
 	# FIN
-	spriteType = { name = "GFX_Portrait_FIN_pehr_evind_svinhufvud" texturefile = "gfx/hoi4tgw_portraits/FIN/country_leaders/FIN_pehr_evind_svinhufvud.dds" }
+	spriteType = { 
+		name = "GFX_Portrait_FIN_pehr_evind_svinhufvud" 
+		texturefile = "gfx/hoi4tgw_portraits/FIN/country_leaders/FIN_pehr_evind_svinhufvud.dds" 
+	}
+	spriteType = { 
+		name = "GFX_Portrait_FIN_kullervo_manner" 
+		texturefile = "gfx/hoi4tgw_portraits/FIN/country_leaders/FIN_kullervo_manner.dds" 
+	}
 	spriteType = { name = "GFX_Portrait_FIN_kaarlo_stahlberg" texturefile = "gfx/hoi4tgw_portraits/FIN/country_leaders/FIN_kaarlo_stahlberg.dds" }
 	spriteType = { name = "GFX_Portrait_FIN_nikolai_mexmontan" texturefile = "gfx/hoi4tgw_portraits/FIN/army_generals/FIN_nikolai_mexmontan.dds" }
 	spriteType = { name = "GFX_Portrait_FIN_wilhelm_thesleff" texturefile = "gfx/hoi4tgw_portraits/FIN/army_generals/FIN_wilhelm_thesleff.dds" }

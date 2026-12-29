@@ -1,6 +1,10 @@
 ﻿capital = 554
 oob = "SYR_1910"
 
+add_ideas = {
+	ww1_sharia_law
+}
+
 #Leader
 recruit_character = SYR_faisal_i
 

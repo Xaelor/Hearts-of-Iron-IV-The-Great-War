@@ -748,3 +748,8 @@ CHI_warlord_generic_china = {
 	color = rgb { 237 179 18 }
 	color_ui = rgb { 224 139 5 }
 }
+
+FIN_finnish_reds = {
+	color = rgb { 130 15 25 }
+	color_ui = rgb { 143 17 28 }
+}

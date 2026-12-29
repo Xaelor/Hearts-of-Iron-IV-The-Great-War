@@ -15,6 +15,7 @@ set_convoys = 30
 recruit_character = RUS_franz_albert_seyn #ARMY
 recruit_character = FIN_pehr_evind_svinhufvud
 recruit_character = FIN_kaarlo_stahlberg
+recruit_character = FIN_kullervo_manner
 
 # ARMY
 recruit_character = FIN_nikolai_mexmontan
@@ -100,7 +101,7 @@ set_cosmetic_tag = FIN_RUS_neutrality_subject
 	}
 
 	add_ideas = {
-
+		sisu
 	}
 }
 

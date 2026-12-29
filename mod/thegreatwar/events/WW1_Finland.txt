@@ -6,28 +6,55 @@ news_event = {
 	title = ww1_finland.1.t
 	desc = ww1_finland.1.d
 	picture = EVENT_hoi4tgw_finnish_civil_war
+	
 	major = yes
 	is_triggered_only = yes
+	
+	trigger = {
+		date > 1918.1.27
+		FIN = {
+			exists = yes
+			is_subject = no
+		}
+		NOT = {
+			has_global_flag = finnish_civil_war
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	
 	immediate = {
 		set_global_flag = finnish_civil_war
+		hidden_effect = {
+			FIN = {
+				start_civil_war = {
+					ruling_party = democratic
+					ideology = communism
+					size = 0.4
+					capital = 111 #Helsinki
+					states = {
+						111 #Helsinki
+						145
+						146
+						926
+						927
+						928
+						930
+					}
+				}
+			}
+			random_country = {
+			    limit = {
+			    	has_war_with = FIN
+			    	has_civil_war = yes
+			    }
+			    set_cosmetic_tag = FIN_finnish_reds
+		    }
+		}
 	}
 	option = {
 		name = ww1_finland.1.a
-		if = {
-			limit = {
-				tag = FIN
-			}
-			start_civil_war = {
-				keep_all_characters = yes
-				ruling_party = democratic
-				ideology = communism
-				size = 0.1
-				capital = 111
-				states = {
-					111
-				}
-			}
-		}
 	}
 }
 

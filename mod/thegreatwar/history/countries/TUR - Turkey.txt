@@ -477,7 +477,10 @@ set_technology = {
 		free_trade
 		
 		TUR_Mehmed_VI_ns
-	    ww1_shame_of_defeat
+	}
+	add_timed_idea = {
+		idea = ww1_shame_of_defeat
+		days = 180
 	}
 	
 	set_political_power = -200

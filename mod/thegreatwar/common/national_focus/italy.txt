@@ -4800,151 +4800,6 @@ focus_tree = {
 	}
 	################ INTERWAR START
 	focus = {
-		id = ITA_interwar_Treaty_of_SaintGermain		# Treaty of Saint-Germain-en-Laye
-		icon = GFX_goal_generic_intelligence_exchange
-		available = {
-			country_exists = AUS
-			ITA = {
-				controls_state = 39
-				controls_state = 850
-			}
-			is_subject = no
-			OR = {
-				has_global_flag = kis_treaty_of_versailles
-				date > 1920.1.1
-			}
-		}
-		x = 14
-		y = 8
-		cost = 5
-		ai_will_do = {
-			factor = 150
-		}
-		completion_reward = {
-			39 = {
-				set_demilitarized_zone = no
-			}
-			850 = {
-				set_demilitarized_zone = no
-			}
-		}
-	}
-	focus = {
-		id = ITA_interwar_postwar_refuse
-		mutually_exclusive = {
-			focus = ITA_interwar_postwar_accept
-		}
-		icon = GFX_goal_tfv_saf_anti_colonialist_crusade
-		available = {
-			OR = {
-				has_global_flag = kis_treaty_of_versailles
-				date > 1920.1.1
-			}
-		}
-		x = 16
-		y = 8
-		cost = 10
-		ai_will_do = {
-			factor = 500
-		}
-		completion_reward = {
-			remove_ideas = {
-				ww1_victoror_of_the_great_war
-			}
-			add_political_power = 50
-		}
-	}
-	focus = {
-		id = ITA_interwar_postwar_war_albania
-		prerequisite = {
-			focus = ITA_interwar_postwar_refuse
-		}
-		icon = GFX_focus_eng_move_to_secure_the_dominions
-		available = {
-			country_exists = ALB
-		}
-		x = 15
-		y = 9
-		cost = 10
-		ai_will_do = {
-			factor = 1
-		}
-		completion_reward = {
-			create_wargoal = {
-				type = annex_everything
-				target = ALB
-			}
-		}
-	}
-	focus = {
-		id = ITA_interwar_postwar_interventionTURKEY
-		prerequisite = {
-			focus = ITA_interwar_postwar_refuse
-		}
-		icon = GFX_goal_generic_territory_or_war
-		x = 11
-		y = 9
-		cost = 10
-		ai_will_do = {
-			factor = 0
-		}
-		available = {
-			OR = {
-				country_exists = TUR
-				country_exists = TUK
-			}
-		}
-		completion_reward = {
-			create_wargoal = {
-				type = take_state_focus
-				target = TUR
-				generator = {
-					797
-				}
-				expire = 0
-			}
-			create_wargoal = {
-				type = take_state_focus
-				target = TUK
-				generator = {
-					797
-				}
-				expire = 0
-			}
-		}
-	}
-	focus = {
-		id = ITA_interwar_postwar_interventionSOVIET
-		prerequisite = {
-			focus = ITA_interwar_postwar_refuse
-		}
-		icon = GFX_goal_generic_political_pressure
-		available = {
-			country_exists = SOV
-		}
-		x = 13
-		y = 9
-		cost = 10
-		ai_will_do = {
-			factor = 0
-		}
-		completion_reward = {
-			add_popularity = {
-				ideology = communism
-				popularity = -0.05
-			}
-			add_stability = -0.1
-			add_opinion_modifier = {
-				target = SOV
-				modifier = minor_sanctions
-			}
-			add_opinion_modifier = {
-				target = SOV
-				modifier = minor_sanctions_relations
-			}
-		}
-	}
-	focus = {
 		id = ITA_interwar_postwar_accept
 		mutually_exclusive = {
 			focus = ITA_interwar_postwar_refuse
@@ -4956,8 +4811,8 @@ focus_tree = {
 				date > 1920.1.1
 			}
 		}
-		x = 18
-		y = 8
+		x = 10
+		y = 10
 		cost = 10
 		ai_will_do = {
 			factor = 0
@@ -4985,8 +4840,66 @@ focus_tree = {
 			factor = 0
 		}
 		cost = 10
-		x = 19
-		y = 9
+		x = 11
+		y = 11
+	}
+	focus = {
+		id = ITA_interwar_Treaty_of_SaintGermain
+		icon = GFX_goal_generic_intelligence_exchange
+		prerequisite = {
+			focus = ITA_interwar_postwar_accept focus = ITA_interwar_postwar_refuse
+		}
+		available = {
+			country_exists = AUS
+			ITA = {
+				controls_state = 39
+				controls_state = 850
+			}
+			is_subject = no
+			OR = {
+				has_global_flag = kis_treaty_of_versailles
+				date > 1920.1.1
+			}
+		}
+		x = 9
+		y = 11
+		cost = 5
+		ai_will_do = {
+			factor = 150
+		}
+		completion_reward = {
+			39 = {
+				set_demilitarized_zone = no
+			}
+			850 = {
+				set_demilitarized_zone = no
+			}
+		}
+	}
+	focus = {
+		id = ITA_interwar_postwar_refuse
+		mutually_exclusive = {
+			focus = ITA_interwar_postwar_accept
+		}
+		icon = GFX_goal_tfv_saf_anti_colonialist_crusade
+		available = {
+			OR = {
+				has_global_flag = kis_treaty_of_versailles
+				date > 1920.1.1
+			}
+		}
+		x = 8
+		y = 10
+		cost = 10
+		ai_will_do = {
+			factor = 500
+		}
+		completion_reward = {
+			remove_ideas = {
+				ww1_victoror_of_the_great_war
+			}
+			add_political_power = 50
+		}
 	}
 	focus = {
 		id = ITA_interwar_FascistManifesto		# Fascist Manifesto
@@ -4994,8 +4907,8 @@ focus_tree = {
 		prerequisite = {
 			focus = ITA_interwar_postwar_refuse
 		}
-		x = 17
-		y = 9
+		x = 7
+		y = 11
 		available = {
 			date > 1920.1.1
 			has_war = no
@@ -5009,9 +4922,6 @@ focus_tree = {
 			add_ideas = {
 				nationalism
 			}
-			remove_ideas = {
-				ITA_ww1_Risorgimento
-			}
 			add_popularity = {
 				ideology = fascism
 				popularity = 0.05
@@ -5021,17 +4931,18 @@ focus_tree = {
 	# March on Rome
 	focus = {
 		id = ITA_interwar_march_on_rome
-		icon = GFX_focus_ger_assassinate_mussolini
+		icon = GFX_goal_generic_military_deal
 		prerequisite = {
 			focus = ITA_interwar_FascistManifesto
 		}
 		available = {
-			date > 1920.6.1
+			date > 1922.10.1
 			has_war = no
 			is_subject = no
+			fascism > 0.35
 		}
-		x = 24
-		y = 10
+		x = 7
+		y = 12
 		cost = 6
 		ai_will_do = {
 			factor = 200
@@ -5053,16 +4964,18 @@ focus_tree = {
 				name = ITA_interwar_march_on_rome
 				threat = 1
 			}
-			news_event = {
-				hours = 1
-				id = interwar_news.2
-			}
+			hidden_effect = {
+				news_event = {
+					hours = 1
+					id = interwar_news.2
+				}
+			}		
 		}
 	}
 	# Viva il Duce
 	focus = {
 		id = ITA_interwar_Viva_il_Duce
-		icon = GFX_goal_support_fascism
+		icon = GFX_focus_ITA_capo_supremo
 		prerequisite = {
 			focus = ITA_interwar_march_on_rome
 		}
@@ -5070,8 +4983,8 @@ focus_tree = {
 			has_government = fascism
 			is_subject = no
 		}
-		x = 26
-		y = 11
+		x = 7
+		y = 13
 		cost = 6
 		ai_will_do = {
 			factor = 20
@@ -5084,60 +4997,9 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = ITA_interwar_ZaraIsNotEnough		# Provincia di Zara
-		icon = GFX_goal_tfv_saf_anti_colonialist_crusade
-		prerequisite = {
-			focus = ITA_interwar_Viva_il_Duce
-		}
-		mutually_exclusive = {
-			focus = ITA_interwar_TreatyofRapallo
-		}
-		x = 25
-		y = 13
-		cost = 10
-		available = {
-			country_exists = YUG
-			YUG = {
-				owns_state = 163
-			}
-		}
-		completion_reward = {
-			create_wargoal = {
-				type = take_state_focus
-				target = YUG
-				generator = {
-					163
-				}				# Zadar
-			}
-		}
-		ai_will_do = {
-			factor = 0
-		}
-	}
-	# Treaty of Rapallo
-	focus = {
-		id = ITA_interwar_TreatyofRapallo
-		icon = GFX_goal_generic_forceful_treaty
-		prerequisite = {
-			focus = ITA_interwar_Viva_il_Duce
-		}
-		mutually_exclusive = {
-			focus = ITA_interwar_ZaraIsNotEnough
-		}
-		x = 27
-		y = 13
-		cost = 10
-		completion_reward = {
-			add_political_power = -50
-		}
-		ai_will_do = {
-			factor = 1
-		}
-	}
-	focus = {
 		id = ITA_interwar_AntiCommunism
 		prerequisite = {
-			focus = ITA_interwar_march_on_rome
+			focus = ITA_interwar_Viva_il_Duce
 		}
 		icon = GFX_goal_generic_propaganda
 		available = {
@@ -5154,8 +5016,39 @@ focus_tree = {
 			factor = 5
 		}
 		cost = 4
-		x = 22
-		y = 11
+		x = 5
+		y = 14
+	}
+	focus = {
+		id = ITA_interwar_postwar_interventionSOVIET
+		prerequisite = {
+			focus = ITA_interwar_AntiCommunism
+		}
+		icon = GFX_goal_generic_political_pressure
+		available = {
+			country_exists = SOV
+		}
+		x = 2
+		y = 15
+		cost = 10
+		ai_will_do = {
+			factor = 0
+		}
+		completion_reward = {
+			add_popularity = {
+				ideology = communism
+				popularity = -0.05
+			}
+			add_stability = -0.1
+			add_opinion_modifier = {
+				target = SOV
+				modifier = minor_sanctions
+			}
+			add_opinion_modifier = {
+				target = SOV
+				modifier = minor_sanctions_relations
+			}
+		}
 	}
 	focus = {
 		id = ITA_interwar_SupportFascismEspana
@@ -5180,33 +5073,64 @@ focus_tree = {
 			factor = 5
 		}
 		cost = 4
-		x = 21
-		y = 12
+		x = 4
+		y = 15
 	}
 	focus = {
 		id = ITA_interwar_CrushTheLabinRepublic
-		icon = GFX_focus_eng_expose_the_belly_of_the_bear
+		icon = GFX_focus_generic_strike_at_democracy1
 		prerequisite = {
 			focus = ITA_interwar_AntiCommunism
 		}
 		available = {
-			date > 1921.3.2			# The Labin Republic was proclaimed by miners from the Istrian city of Labin on March 2, 1921 during a mining strike
 			has_government = fascism
 			is_subject = no
+			# Minor History Fact: The Labin Republic was proclaimed by miners from the Istrian city of Labin on March 2, 1921 during a mining strike
 		}
 		completion_reward = {
 			add_stability = -0.03
 			add_popularity = {
 				ideology = communism
-				popularity = -0.06
+				popularity = -0.05
 			}
 		}
 		ai_will_do = {
 			factor = 5
 		}
 		cost = 4
-		x = 23
-		y = 12
+		x = 6
+		y = 15
+	}
+	focus = {
+		id = ITA_interwar_LeggiFascistissime
+		icon = GFX_goal_support_fascism
+		prerequisite = {
+			focus = ITA_interwar_CrushTheLabinRepublic
+		}
+		available = {
+			has_government = fascism
+			is_subject = no
+		}
+		completion_reward = {
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.05
+			}
+			add_popularity = {
+				ideology = democratic
+				popularity = -0.1
+			}
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = {
+				factor = 10
+				date > 1925.1.1
+			}
+		}
+		cost = 4
+		x = 6
+		y = 16
 	}
 	focus = {
 		id = ITA_interwar_BanCommunism
@@ -5222,52 +5146,42 @@ focus_tree = {
 		}
 		icon = GFX_focus_eng_liberate_the_home_of_marx
 		completion_reward = {
-			add_stability = -0.08
+			add_stability = -0.15
 			add_popularity = {
 				ideology = communism
-				popularity = -1
+				popularity = -0.2
 			}
 		}
 		ai_will_do = {
 			factor = 0
 		}
 		cost = 4
-		x = 23
-		y = 15
+		x = 6
+		y = 17
 	}
+	#Expansion Path
 	focus = {
-		id = ITA_interwar_LeggiFascistissime
-		icon = GFX_focus_generic_italy_first
+		id = ITA_interwar_dreams_of_italian_expansionism_nf
+		icon = GFX_focus_ITA_italian_irredentism
 		prerequisite = {
 			focus = ITA_interwar_Viva_il_Duce
 		}
-		available = {
-			date > 1925.1.1
-			has_government = fascism
-			is_subject = no
-		}
+		x = 11
+		y = 14
+		cost = 10
 		completion_reward = {
-			add_popularity = {
-				ideology = fascism
-				popularity = 0.07
-			}
-			add_popularity = {
-				ideology = democratic
-				popularity = -0.07
-			}
+			add_war_support = 0.1
+			add_political_power = 50
 		}
 		ai_will_do = {
 			factor = 5
 		}
-		cost = 4
-		x = 24
-		y = 14
 	}
 	focus = {
 		id = ITA_interwar_SpazioVitale
 		icon = GFX_goal_generic_position_armies
 		prerequisite = {
-			focus = ITA_interwar_LeggiFascistissime
+			focus = ITA_interwar_dreams_of_italian_expansionism_nf
 		}
 		available = {
 			has_government = fascism
@@ -5275,18 +5189,73 @@ focus_tree = {
 		}
 		completion_reward = {
 			add_state_claim = 1			#Corsica
-			add_state_claim = 44			#Central Albania
-			add_state_claim = 934			#Shokeder
-			add_state_claim = 805			#Northern Epirus
-			add_state_claim = 103			#Dalmatia
-			add_state_claim = 1108			#Charlestown
+			add_state_claim = 44		#Central Albania
+			add_state_claim = 934		#Shokeder
+			add_state_claim = 805		#Northern Epirus
+			add_state_claim = 103		#Dalmatia
+			add_state_claim = 1108		#Charlestown
 		}
 		ai_will_do = {
 			factor = 5
 		}
 		cost = 4
-		x = 25
+		x = 11
 		y = 15
+	}
+	focus = {
+		id = ITA_interwar_TreatyofRapallo
+		icon = GFX_goal_generic_forceful_treaty
+		prerequisite = {
+			focus = ITA_interwar_SpazioVitale
+		}
+		mutually_exclusive = {
+			focus = ITA_interwar_ZaraIsNotEnough
+		}
+		x = 8
+		y = 16
+		cost = 10
+		completion_reward = {
+			add_war_support = 0.03
+			add_political_power = -50
+			add_opinion_modifier = {
+				target = YUG
+				modifier = HOI4TGW_Opinion_improved_diplomatic_relations
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	focus = {
+		id = ITA_interwar_ZaraIsNotEnough
+		icon = GFX_goal_tfv_saf_anti_colonialist_crusade
+		prerequisite = {
+			focus = ITA_interwar_SpazioVitale
+		}
+		mutually_exclusive = {
+			focus = ITA_interwar_TreatyofRapallo
+		}
+		x = 10
+		y = 16
+		cost = 10
+		available = {
+			country_exists = YUG
+			YUG = {
+				owns_state = 163
+			}
+		}
+		completion_reward = {
+			create_wargoal = {
+				type = take_state_focus
+				target = YUG
+				generator = {
+					163
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
 	}
 	focus = {
 		id = ITA_interwar_CorfuIncident
@@ -5317,8 +5286,8 @@ focus_tree = {
 			factor = 5
 		}
 		cost = 4
-		x = 28
-		y = 14
+		x = 11
+		y = 17
 	}
 	focus = {
 		id = ITA_interwar_OccupationOfCorfu
@@ -5345,8 +5314,8 @@ focus_tree = {
 			factor = 5
 		}
 		cost = 4
-		x = 27
-		y = 15
+		x = 11
+		y = 18
 	}
 	focus = {
 		id = ITA_interwar_AttackGreece
@@ -5364,8 +5333,8 @@ focus_tree = {
 				owns_state = 1090
 			}
 		}
-		x = 26
-		y = 16
+		x = 10
+		y = 19
 		cost = 10
 		completion_reward = {
 			create_wargoal = {
@@ -5390,52 +5359,137 @@ focus_tree = {
 		mutually_exclusive = {
 			focus = ITA_interwar_AttackGreece
 		}
-		x = 28
-		y = 16
+		x = 12
+		y = 19
 		cost = 10
 		completion_reward = {
+			add_war_support = -0.03
 			add_political_power = -75
 		}
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	# Abyssinia Crisis
 	focus = {
 		id = ITA_interwar_abyssinia_crisis
 		icon = GFX_goal_generic_occupy_states_ongoing_war
+		prerequisite = {
+			focus = ITA_interwar_SpazioVitale
+		}
 		available = {
-			date > 1921.1.1
 			has_government = fascism
 			is_subject = no
+			ETH = {
+				exists = yes
+				is_subject = no
+			}
+			OR = {
+				controls_state = 550
+				controls_state = 559
+			}
 		}
 		bypass = {
-			AND = {
-				date > 1934.1.1
-				OR = {
-					is_in_faction_with = ETH
-					has_war_with = ETH
-					NOT = {
-						country_exists = ETH
-					}
+			OR = {
+				is_in_faction_with = ETH
+				has_war_with = ETH
+				NOT = {
+					country_exists = ETH
 				}
 			}
 		}
-		x = 8
-		y = 10
+		x = 12
+		y = 16
 		cost = 10
 		ai_will_do = {
-			factor = 200
+			factor = 0
+			modifier = {
+				factor = 1935.11.1
+				factor = 20
+			}
 		}
 		completion_reward = {
-			add_political_power = 100
-			add_popularity = {
-				ideology = fascism
-				popularity = 0.15
-			}
 			declare_war_on = {
 				type = annex_everything
 				target = ETH
+			}
+		}
+	}
+	focus = {
+		id = ITA_interwar_postwar_interventionTURKEY
+		prerequisite = {
+			focus = ITA_interwar_SpazioVitale
+		}
+		icon = GFX_goal_generic_territory_or_war
+		x = 14
+		y = 16
+		cost = 10
+		ai_will_do = {
+			factor = 0
+		}
+		available = {
+			OR = {
+				country_exists = TUR
+				country_exists = TUK
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = TUR
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = TUR
+				}
+			}
+			else_if = {
+				limit = {
+					country_exists = TUK
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = TUK
+				}
+			}
+			else_if = {
+				limit = {
+					country_exists = TUK
+					country_exists = TUR
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = TUK
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = TUR
+				}
+			}
+		}
+	}
+	focus = {
+		id = ITA_interwar_postwar_war_albania
+		prerequisite = {
+			focus = ITA_interwar_SpazioVitale
+		}
+		icon = GFX_focus_eng_move_to_secure_the_dominions
+		available = {
+			is_subject = no
+			ALB = {
+				exists = yes
+				is_subject = no
+			}
+		}
+		x = 16
+		y = 16
+		cost = 10
+		ai_will_do = {
+			factor = 1
+		}
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = ALB
 			}
 		}
 	}

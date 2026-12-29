@@ -301,7 +301,9 @@ if = {
 	    volunteer_only
 		civilian_economy
 		free_trade
-		
-	    ww1_shame_of_defeat
+	}
+	add_timed_idea = {
+		idea = ww1_shame_of_defeat
+		days = 180
 	}
 }
