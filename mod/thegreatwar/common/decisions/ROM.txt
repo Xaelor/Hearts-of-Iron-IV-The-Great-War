@@ -96,6 +96,15 @@ foreign_affairs = {
 		}
  
 		complete_effect = {
+			HSR = {
+		annex_country = {
+			target = HUN
+			transfer_troops = yes
+			}
+		puppet = TRA
+		add_state_core = 83
+		}
+	}
 	HSR = {
 		transfer_state = 83
 		transfer_state = 76
@@ -106,13 +115,6 @@ foreign_affairs = {
 	}
 	white_peace = HSR
 	white_peace = SLO
-	HSR = {
-		annex_country = {
-			target = HUN
-			transfer_troops = yes
-			}
-		puppet = TRA
-		}
-	}
+	
 }
 }

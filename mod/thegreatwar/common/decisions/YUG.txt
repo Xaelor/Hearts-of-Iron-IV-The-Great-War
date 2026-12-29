@@ -1,0 +1,48 @@
+foreign_affairs = {
+
+YUG_surrender_HSR = {
+	icon = GFX_decision_generic_form_nation
+
+	allowed = {
+		original_tag = YUG
+	}
+
+	visible = {
+		date > 1919.1.1
+		HSR = { exists = yes }
+	}
+
+	available = {
+		NOT = { controls_state = 107 }
+        NOT = { controls_state = 104 }
+	}
+
+	fire_only_once = yes
+
+	ai_will_do = {
+		factor = 100
+	}
+
+	complete_effect = {
+		HSR = {
+			transfer_state = 45
+			transfer_state = 764
+		}
+		SLV = {
+			transfer_state = 102
+			transfer_state = 853
+		}
+		CRO = {
+			transfer_state = 109
+			transfer_state = 103
+			transfer_state = 1108
+		}
+		white_peace = HSR
+		HSR = {
+            add_state_core = 764
+			puppet = CRO
+
+		}
+	}
+}
+}

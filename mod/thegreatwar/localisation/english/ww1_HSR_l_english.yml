@@ -138,6 +138,9 @@
  HSR_reinvent_our_doctrines_desc: ""
 #Decisions
  HSR_hire_vilmos_bohm: "Hire §Y$HSR_vilmos_bohm$§!"
+ YUG_surrender_HSR: "Negotiate peace with Soviet Hungary"
+ ROM_surrender_HSR: "Negotiate peace with Soviet Hungary"
+ 
 #Events
  int_communist_hungary.1.t: "Entente Demand for Burgenland"
  int_communist_hungary.1.d: "On 20 July 1919, representatives of the Entente Powers informed the Hungarian government of their demands concerning the western Hungarian territories. During the Paris Peace Conference of 1919, Britain, France, Italy and the United States discussed the new territorial order in Central Europe following the collapse of the Austro-Hungarian Monarchy. The Austrian government had laid claim to territories in western Hungary, particularly those inhabited by a significant German-speaking population. The victorious Allied Powers considered the transfer of these territories to Austria necessary for establishing the new border between the two countries. On 10 September 1919, Austria's new territorial arrangements would be formally established by the Treaty of Saint-Germain. The Entente now demands that Hungary accept the transfer of Burgenland to Austria. If we do not accept, we risk further isolation and potential military action."
