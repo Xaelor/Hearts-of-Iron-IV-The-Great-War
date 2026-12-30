@@ -470,6 +470,9 @@ focus_tree = {
 		icon = GFX_goal_generic_political_pressure
 		prerequisite = { focus = TUR_ww1_curtail_westernisation }
 		prerequisite = { focus = TUR_ww1_pan_turkic_schools }
+		available = {
+			has_character = TUR_ismail_enver
+		}
 		completion_reward = {
 			set_politics = {
 				ruling_party = fascism

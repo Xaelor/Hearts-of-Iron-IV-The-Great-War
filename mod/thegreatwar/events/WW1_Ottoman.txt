@@ -1377,10 +1377,11 @@ country_event = {
 	
 	trigger = {
 		tag = TUR
-		date > 1919.6.6
+		date > 1918.6.6
 		
 		NOT = {
 			has_country_flag = Mehmed_V_has_not_chosen
+			has_global_flag = TUR_Mehmed_the_V_dead_glfg
 		}
 	}
 
@@ -1390,6 +1391,7 @@ country_event = {
 		name = ww1_ottoman.60.a
 		ai_chance = { base = 100 }
 		hidden_effect = {
+			set_global_flag = TUR_Mehmed_the_V_dead_glfg
 			news_event = {
 				id = interwar_news.15
 				days = 1

@@ -91,7 +91,7 @@ ideas = {
 			}
 		}
 
-		TUK_abdulmejid_ii = {
+		TUK_abdulmejid_ii_ns = {
 
 			name = TUR_abdulmejid_ii
 

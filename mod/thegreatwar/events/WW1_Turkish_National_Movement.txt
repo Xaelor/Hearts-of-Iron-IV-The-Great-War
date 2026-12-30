@@ -121,6 +121,7 @@ country_event = {
 			transfer_state = 349
 			transfer_state = 355
 			transfer_state = 356
+			transfer_state = 353
 
 			add_state_core = 348
 			add_state_core = 798
@@ -144,7 +145,7 @@ country_event = {
 			add_state_core = 49
 			add_state_core = 345
 			add_state_core = 346
-			load_oob = "TUK_1919"
+		
 			declare_war_on = {
 				target = TUR
 				type = take_state
@@ -152,6 +153,7 @@ country_event = {
 					797
 				}
 			}
+			
             kill_country_leader = yes
 			remove_trait = {
 			    character = TUR_mustafa_kemal
@@ -165,13 +167,11 @@ country_event = {
 		        		ideology = autocracy
 		        		expire = "1938.1.1.1"
 		        		traits = {
+							TUR_ww1_national_hero
 						}
 		        	}
 		        }
 		    }
-			TUR_mustafa_kemal = {
-				add_country_leader_trait = TUR_ww1_national_hero
-			}
 			set_cosmetic_tag = TUR_WAR
 		}
 		if = {
@@ -191,6 +191,7 @@ country_event = {
 			}
 		}
 		hidden_effect = {
+			load_oob = "TUK_1919"
 			every_core_state = {
 				limit = {
 					is_owned_by = TUK
@@ -199,7 +200,7 @@ country_event = {
 					limit = {
 						original_tag = TUR
 					}
-					to_state = 49 
+					to_state = 343
 				}
 			}
 		}
@@ -214,6 +215,7 @@ country_event = {
 			transfer_state = 349
 			transfer_state = 355
 			transfer_state = 356
+			transfer_state = 353
 
 			add_state_core = 348
 			add_state_core = 798
@@ -237,7 +239,7 @@ country_event = {
 			add_state_core = 49
 			add_state_core = 345
 			add_state_core = 346
-			load_oob = "TUK_1919"
+			
 			declare_war_on = {
 				target = TUR
 				type = take_state
@@ -245,6 +247,7 @@ country_event = {
 					797
 				}
 			}
+			
             kill_country_leader = yes
 			remove_trait = {
 			    character = TUR_mustafa_kemal
@@ -282,6 +285,7 @@ country_event = {
 			}
 		}
 		hidden_effect = {
+			load_oob = "TUK_1919"
 			every_core_state = {
 				limit = {
 					is_owned_by = TUK
@@ -290,7 +294,7 @@ country_event = {
 					limit = {
 						original_tag = TUR
 					}
-					to_state = 49 
+					to_state = 343 
 				}
 			}
 		}

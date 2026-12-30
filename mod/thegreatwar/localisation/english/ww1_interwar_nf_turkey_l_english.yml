@@ -9,14 +9,14 @@
  TUK_interwar_AmasyaCircular:0 "Amasya Circular"
  TUK_interwar_AmasyaCircular_desc:0 "The unity and independence of the nation are in great danger. The circular we drafted in Amasya calls for the immediate independence of Turkey in order to save the fatherland!"
 
- TUK_interwar_SupportTheSultanate:0 "Pardon the Sultan"
- TUK_interwar_SupportTheSultanate_desc:0 "The Sultanate is not only the foundation of our nation; it is also our heritage. Challenging it in hopes of rapid modernization was a mistake… we must reaffirm our support for it."
+ Pardon_the_sultan:0 "Pardon the Sultan"
+ Pardon_the_sultan_desc:0 "The Sultanate is not only the foundation of our nation; it is also our heritage. Challenging it in hopes of rapid modernization was a mistake… we must reaffirm our support for it."
 
- TUK_interwar_DefendTheSultanate:0 "Legitimaze the Rule with the Sultan"
- TUK_interwar_DefendTheSultanate_desc:0 "There is now improved cooperation between the Sultan and the Turkish nation. If we continue to support it, we can strengthen our own government."
+ Legitimaze_the_sultanate:0 "Legitimaze the Rule with the Sultan"
+ Legitimaze_the_sultanate_desc:0 "There is now improved cooperation between the Sultan and the Turkish nation. If we continue to support it, we can strengthen our own government."
 
- TUK_interwar_EmbraceOttomanLegacy:0 "Crown Abdulmejid II as the New Sultan"
- TUK_interwar_EmbraceOttomanLegacy_desc:0 "Even if it's the times are tough for the Empire, we must not forget our glorious past. Let us give back to young people the pride of being Ottoman."
+ New_sultan:0 "Crown Abdulmejid II as the New Sultan"
+ New_sultan_desc:0 "Even if it's the times are tough for the Empire, we must not forget our glorious past. Let us give back to young people the pride of being Ottoman."
 
  TUK_interwar_MehmedVISultan:0 "Mehmed VI is the Sultan"
  TUK_interwar_MehmedVISultan_desc:0 "The rightful ruler of the Ottomans can only be Mehmed VI. He will ascend the throne... but if that is to happen, Mustafa Kemal must not live another day."
@@ -36,12 +36,6 @@
  TUK_interwar_ProclamationRepublicTurkey:0 "Proclaim a New Turkish State"
  TUK_interwar_ProclamationRepublicTurkey_desc:0 "The proclamation is ready, published, and will be declared before a massive crowd and the eyes of the world. Today, the Republic of Turkey is born!"
 
- TUK_interwar_push_for_misak_i_milli:0 "Push for Misak-ı Milli"
- TUK_interwar_push_for_misak_i_milli_desc:0 ""
-
- TUK_interwar_demand_thrace_and_the_agean_islands:0 "Demand Thrace and the Aegan Islands"
- TUK_interwar_demand_thrace_and_the_agean_islands_desc:0 ""
-
  TUK_interwar_ClaimtheBalkans:0 "Claim the Balkans"
  TUK_interwar_ClaimtheBalkans_desc:0 "Our presence in the Balkans demands proactive measures to secure our interests in the region. Let's assert our rightful claims and ensure stability in this pivotal area."
 
@@ -50,12 +44,6 @@
 
  TUK_interwar_FightItaly:0 "The Empire Strikes Back"
  TUK_interwar_FightItaly_desc:0 "The Italians have challenged us enough! Even though the former Sultanate no longer exists, we haven't forgotten their insults. It is time to prepare for the coming conflict with the Latins!"
-
- TUK_interwar_demand_syria:0 "Demand Syria"
- TUK_interwar_demand_syria_desc:0 ""
-
- TUK_interwar_demand_mosul_and_kirkuk:0 "Demand Musul and Kirkuk"
- TUK_interwar_demand_mosul_and_kirkuk_desc:0 ""
 
  TUK_interwar_ClaimtheOttomanLands:0 "Claim Ottoman Lands"
  TUK_interwar_ClaimtheOttomanLands_desc:0 "The Ottoman Empire may be gone, but we have not yet abandoned the lands it ruled for centuries! And we certainly won't let them fall into the hands of European vultures. Let us claim these territories for ourselves!"
@@ -93,12 +81,6 @@
  TUK_interwar_AntiCapitalism:0 "Anti-Capitalist Policies"
  TUK_interwar_AntiCapitalism_desc:0 "Excessive capitalism has ruined millions just so a minority of ultra-rich can grow richer. We must protect ourselves from this disease of the economy that is infecting more and more countries. Some Bolshevik intellectuals exiled in our country have already spoken out wisely on the matter."
 
- TUK_interwar_AntiUSA:0 "Criticize American Ambitions"
- TUK_interwar_AntiUSA_desc:0 "The Americans are growing ever more powerful, backed by their enormous industrial capacity. One day, they will threaten to dominate the whole world—unless someone stops them! We should not hesitate to take the opportunity to criticize their ambitions so they do not get the final word."
-
- TUK_interwar_WarUSA:0 "Confront the United States"
- TUK_interwar_WarUSA_desc:0 "The Americans are going too far in meddling in European affairs! Let us summon their ambassador and inform him that we reject the intrusion of American warships into our waters and the landing of troops. Boys, go home!"
-
  TUK_interwar_Socialism:0 "Embrace Socialism"
  TUK_interwar_Socialism_desc:0 "We need massive popular support to ensure the survival of our government and build a modern and powerful Turkey. The best way to achieve that is through socialism, which enjoys broad public support."
 
@@ -114,24 +96,6 @@
  TUK_interwar_Battle_of_Aydin:0 "Battle of Aydın"
  TUK_interwar_Battle_of_Aydin_desc:0 "The Greeks are concentrating more and more forces to capture Aydın, a coastal city. At least two regiments have been reported, and more are expected. We must send reinforcements to Commander Ali Efe to secure victory, or we will bitterly regret it."
 
- TUK_interwar_DealWithGreece:0 "Negotiate with the Greeks"
- TUK_interwar_DealWithGreece_desc:0 "A long war with the Greeks will exhaust us, even if we have no doubt that we would eventually win. It is better to negotiate with them so that we can focus on our true enemies for the time being."
-
- TUK_interwar_ShamefulCompromise:0 "Shameful Compromise"
- TUK_interwar_ShamefulCompromise_desc:0 "War is cruel, and as Brennus said so long ago: woe to the vanquished! We must make a painful compromise to end the conflict. It will be hard to justify, but who has a better solution?"
-
- TUK_interwar_AWorldatPeace:0 "A World at Peace"
- TUK_interwar_AWorldatPeace_desc:0 "It takes courage to go to war, but even more to put away the weapons. Stirring the powder keg again will bring us nothing but suffering, hatred, and death. We should base our foreign policy on dialogue and discussion."
-
- TUK_interwar_FriendENG:0 "Stop Challenging British Decisions"
- TUK_interwar_FriendENG_desc:0 "The British are proud, but they do not threaten our immediate regional interests, and we have defeated them sufficiently in the war to assert our authority. Ceasing to oppose their policies will be a welcome gesture of détente between our two nations."
-
- TUK_interwar_FriendFRA:0 "Cooperate with the French"
- TUK_interwar_FriendFRA_desc:0 "Cooperating with the French may seem dishonorable, but it may be the only way to save face. After all, they are likely to be better allies than the British, and the friendship between our two peoples goes back to their former king, Francis I..."
-
- TUK_interwar_FRARenaultFT:0 "Renault Tank Blueprint"
- TUK_interwar_FRARenaultFT_desc:0 "The French light tanks are a revolution. If we could get the blueprints for these tanks, we could develop our own light armor. We have formally requested a license to produce this excellent machine."
-
  TUK_interwar_AntiGreekPropaganda:0 "Anti-Greek Propaganda"
  TUK_interwar_AntiGreekPropaganda_desc:0 "Some Turks say Greece is the main enemy of our country. We should do everything we can to make all people think the same."
 
@@ -141,14 +105,8 @@
  TUK_interwar_SupportAntiColonial:0 "Support Anti-Colonial Aspirations"
  TUK_interwar_SupportAntiColonial_desc:0 "The great powers divide the world among themselves without considering the aspirations of the peoples—this must come to an end!"
 
- TUK_interwar_SupportEgypt:0 "Support Egyptian Separatists"
- TUK_interwar_SupportEgypt_desc:0 "The Egyptians no longer want the British deciding their future—we should encourage them!"
-
  TUK_interwar_MiddleEastRelations:0 "Establish new Relations in the Middle East"
  TUK_interwar_MiddleEastRelations_desc:0 "We will need allies in the times to come—good ones. Sending new delegations to the eastern emirates would be a first step in earning their favor."
-
- TUK_interwar_IranEnnemy:0 "Challenge the Shah"
- TUK_interwar_IranEnnemy_desc:0 "Our disagreement with our own sultan is still fresh, and it would be odd to cozy up to a neighboring monarch of the same kind. The Persian Shah is just another despot."
 
  TUK_interwar_IranFriend:0 "Make a Deal with the Shah"
  TUK_interwar_IranFriend_desc:0 "The Shah of Persia is a reasonable and responsible man. By opening talks, we can turn him into an ally in the future. There's no shortage of issues to discuss."
@@ -180,11 +138,20 @@
  TUK_interwar_Azerbaijan:0 "Recognize Azerbaijan"
  TUK_interwar_Azerbaijan_desc:0 "Do the Azerbaijanis want their freedom and independence? Then we should be the first to recognize them as a sovereign state. That way, they'll be more inclined to support us later."
 
- TUK_interwar_ProtectAzerbaijan:0 "Question of Azerbaijan"
- TUK_interwar_ProtectAzerbaijan_desc:0 "Azerbaijan, a newly independent Turkic state is just like us! But unlike us they are in no shape of defending themselves. We need to decide their fate for their good!"
+ Azeri_Question:0 "Question of Azerbaijan"
+ Azeri_Question_desc:0 "Azerbaijan,a newly independent Turkic state just like us!But unlike us they are in no shape of defending themselfs.We need to decide their fate for their good!"
  
- TUK_interwar_EaseTensions:0 "Ease Tensions"
- TUK_interwar_EaseTensions_desc:0 "The Bolsheviks are brutal and unstable. We must seek reconciliation north of Turkey, for war could erupt much faster than expected!"
+ Take_batum:0 "Take Batum from the Georgians"
+ Take_batum_desc:0 ""
+ 
+ Ultimatom_for_balkans:0 "Ultimatom for Thrace and the Aegan Islands"
+ Ultimatom_for_balkans_desc:0 ""
+ 
+ Treaty_of_kars:0 "Treaty of Kars"
+ Treaty_of_kars_desc:0 ""
+ 
+ Strike_a_deal_for_dodecanese:0 "Strike a Deal for Dodecanese"
+ Strike_a_deal_for_dodecanese_desc:0 ""
 
  TUK_interwar_RaiseTensions:0 "Raise Tensions"
  TUK_interwar_RaiseTensions_desc:0 "The Reds wreak havoc in the north, along with every bandit, separatist, militant, and thief the region has to offer! We must reinforce our military presence and threaten immediate retaliation against any who disturb the peace."
@@ -219,9 +186,6 @@
  TUK_interwar_RefuseTheDismembermentOfTheEmpire:0 "Reject the Dismemberment"
  TUK_interwar_RefuseTheDismembermentOfTheEmpire_desc:0 "Why should we accept this unjust settlement of the last world conflict that led to the partitioning of our country? Especially since we had dealt a severe blow to the Entente on our own shores. Let us refuse this dismemberment and reunite our homeland!"
 
- TUK_interwar_treaty_of_ankara:0 "Treaty of Ankara"
- TUK_interwar_treaty_of_ankara_desc:0 ""
-
  TUK_interwar_AntiBritish:0 "Expel the British"
  TUK_interwar_AntiBritish_desc:0 "The British have no business in Mosul, and they need to know it."
 
@@ -245,9 +209,6 @@
 
  TUK_interwar_FightTheBolsheviks:0 "Fight the Bolsheviks"
  TUK_interwar_FightTheBolsheviks_desc:0 "We cannot face the future calmly knowing the Bolsheviks are at our borders, waiting for a sign to invade and establish their so-called revolution! It will be a long and costly war, but a necessary one."
-
- TUK_interwar_sign_the_treaty_of_kars:0 "Sign the Treaty of Kars"
- TUK_interwar_sign_the_treaty_of_kars_desc:0 ""
 
  TUK_interwar_InfiltreGreece:0 "Covert Operations in Greek Occupied Lands"
  TUK_interwar_InfiltreGreece_desc:0 "We have much support in areas currently occupied by the Greeks. We must build a strong network there, from which we could sabotage their weapons and ammunition depots."
@@ -335,9 +296,15 @@
 
  TUK_interwar_Marines:0 "Amphibious Warfare"
  TUK_interwar_Marines_desc:0 "The experience at Gallipoli taught us that landing an infantry corps on a coast to open a new front is both risky and exhausting. It requires specialized training, appropriate equipment, and above all, seamless logistical support. Let's form a commission to study this challenge."
-
- TUK_interwar_ANewSultanForTheEmpire:0 "A New Sultan for the Empire"
- TUK_interwar_ANewSultanForTheEmpire_desc:0 ""
-
- TUK_interwar_DestroyTheSultanate:0 "Accusing Mehmed V Reşad of Treason"
- TUK_interwar_DestroyTheSultanate_desc:0 "The Sultan is accused of treason against the Ottoman Empire and betraying his own people."
+ 
+ TUK_demand_syria_nf:0 "Demand Northern Syria"
+ TUK_demand_syria_nf_desc:0 ""
+ 
+ TUK_demand_mosul_nf:0 "Demand Musul"
+ TUK_demand_mosul_nf_desc:0 ""
+ 
+ TUK_for_greater_turkey_nf:0 "Strive for Greater Turkey"
+ TUK_for_greater_turkey_nf_desc:0 ""
+ 
+ TUK_treaty_of_ankara_nf:0 "Treaty of Ankara"
+ TUK_treaty_of_ankara_nf_desc:0 ""
