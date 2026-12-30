@@ -33,3 +33,9 @@
  POR_ww1_iberian_union_wargoal_desc: "Наши товарищи-рабочие в Испании страдают, мы должны освободить их от угнетателей"
  POR_ww1_iberian_union_formation: "Иберийский союз"
  POR_ww1_iberian_union_formation_desc: "Создание Иберийского союза объединит всю Иберию против капиталистического угнетения"
+
+ POR_unstable_monarchy: "Нестабильная монархия"
+ POR_unstable_republic: "Нестабильная республика"
+ POR_portuguese_empire_ns: "Португальская империя"
+ POR_ww1_reintegrate_brazil: "Создать Португальскую империю"
+ POR_ww1_reintegrate_brazil_desc: ""

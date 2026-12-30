@@ -37,221 +37,13 @@
 
 
  #HOI4 TGW
- ww1_fighter_equipment_1:0 "Самолёт-разведчик"
- ww1_fighter_equipment_1_desc:0 "Термин разведчик, как описание класса военных самолётов, вошел в обиход незадолго до Первой Мировой Войны, и первоначально называют быстрый (для своего времени), свет (обычно один-сидит) безоружный разведывательный самолёт."
-
- ww1_fighter_equipment_1b:0 "Ранний истребитель I"
- ww1_fighter_equipment_1b_desc:0 "Первая мировая война была первым крупным конфликтом с участием авиации."
-
- ww1_fighter_equipment_2:0 "Ранний истребитель II"
- ww1_fighter_equipment_2_desc:0 "Первая мировая война была первым крупным конфликтом с участием авиации."
-
- ww1_fighter_equipment_2b:0 "Триплан"
- ww1_fighter_equipment_2b_desc:0 "Триплан — разновидность самолёта, конструкция которого характеризуется наличием трёх крыльев — трёх поверхностей для создания подъёмной силы. Как правило, крылья расположены друг над другом, при этом такой самолёт называют поперечным трипланом."
-
- ww1_fighter_equipment_3:0 "Ранний истребитель III"
- ww1_fighter_equipment_3_desc:0 "Первая мировая война была первым крупным конфликтом с участием авиации."
-
- ww1_fighter_equipment_4:0 "Ранний истребитель IV"
- ww1_fighter_equipment_4_desc:0 "Первая мировая война была первым крупным конфликтом с участием авиации."
-
- ww1_fighter_equipment_5:0 "Ранний истребитель V"
- ww1_fighter_equipment_5_desc:0 "Период между окончанием Первой мировой войны и началом Второй мировой войны характеризовался постепенным переходом от медленных бипланов, состоящих из дерева и ткани, к быстрым обтекаемым монопланам, которые произвели революцию как в коммерческой, так и в военной авиации."
- 
- ww1_fighter_equipment_6:0 "Ранний истребитель VI"
- ww1_fighter_equipment_6_desc:0 "Период между окончанием Первой мировой войны и началом Второй мировой войны характеризовался постепенным переходом от медленных бипланов, состоящих из дерева и ткани, к быстрым обтекаемым монопланам, которые произвели революцию как в коммерческой, так и в военной авиации."
-
- ww1_seaplane_equipment_1:0 "Гидросамолёт I"
- ww1_seaplane_equipment_1_desc:0 "Термин "гидросамолёт" применяется для описания двух типов воздушно-водной техники: гидросамолёт и летающая лодка."
-
- ww1_seaplane_equipment_2:0 "Гидросамолёт II"
- ww1_seaplane_equipment_2_desc:0 "Термин "гидросамолёт" применяется для описания двух типов воздушно-водной техники: гидросамолёт и летающая лодка."
 
 
- TUR_ww1_fighter_equipment_2:0 "Халберштат  D.II"
- TUR_ww1_fighter_equipment_2_short:0 "Халберштат  D.II"
-
-
- AUH_ww1_fighter_equipment_1:0 "Ганза-Бранденбург B.I"
- AUH_ww1_fighter_equipment_1_short:0 "ГБ B.I"
- AUH_ww1_fighter_equipment_1_desc:0 "Ганза-Бранденбург B.I. был безоружным разведывательным бипланом Первой мировой войны, который служил авиационной поддержкой в воздухе."
-
- AUH_ww1_fighter_equipment_1b:0 "Ганза-Бранденбург C.I"
- AUH_ww1_fighter_equipment_1b_short:0 "ГБ C.I"
- AUH_ww1_fighter_equipment_1b_desc:0 "Ганза-Бранденбург C.I, также известный как Type LDD, был двухместным вооруженным одномоторным разведывательным бипланом, разработанным Эрнстом Хейнкелем, который работал в то время на немецкую компанию. C.I имел сходство с ранним B.I."
-
- AUH_ww1_fighter_equipment_2:0 "Авиатик (Berg) D.I"
- AUH_ww1_fighter_equipment_2_short:0 "Авиатик D.I"
- AUH_ww1_fighter_equipment_2_desc:0 "Авиатик D.I был первым местным истребителем австро-венгерских ВВС."
-
- AUH_ww1_fighter_equipment_2b:0 "Ллойд 40.15"
- AUH_ww1_fighter_equipment_2b_short:0 "Ллойд 40.15"
- AUH_ww1_fighter_equipment_2b_desc:0 "Ллойд 40.15 был экспериментальным трипланским истребителем, который был спроектирован и построен в Австро-Венгрии во время Первой мировой войны."
-
- AUH_ww1_fighter_equipment_3:0 "Феникс D.I"
- AUH_ww1_fighter_equipment_3_short:0 "Феникс D.I"
- AUH_ww1_fighter_equipment_3_desc:0 "Феникс D.I был австро-венгерским истребителем первой мировой войны, построенным Фениксом Флугзюг-Верке, протипом послужил Ганза-Бранденбург D.I."
-
- AUH_ww1_fighter_equipment_4:0 "Феникс D.III"
- AUH_ww1_fighter_equipment_4_short:0 "Феникс D.III"
- AUH_ww1_fighter_equipment_4_desc:0 "После усовершенствования Феникс D.I появилась новая модель Феникс D.II. Были установлены сбалансированные элеваторы и элероны. В дальнейшем Феникс D.III получил более мощный 230-сильный (172 кВт) двигатель Hiero."
-
- AUH_ww1_bomber_equipment_1:0 "Ганза-Бранденбург G.I"
- AUH_ww1_bomber_equipment_1_short:0 "ГБ G.I"
- AUH_ww1_bomber_equipment_1_desc:0 "Ганза-Бранденбург G.I. был бомбардировщиком, используемым для поддержки австро-венгерского авиационного корпуса в Первой мировой войне. Это был обычно большой трехместный биплан с крыльями слегка увеличенного размера. Пилот и бомбардир сидели в большой открытой кабине на носу самолёта, во второй открытой кабине за крыльями был стрелок."
-
-
- GER_ww1_seaplane_equipment_1:0 "Альбатрос W.4"
- GER_ww1_seaplane_equipment_1_desc:0 "Альбатрос W.4 был немецким гидросамолётом на базе истребителя Альбатрос D.I с новыми крыльями и хвостовыми крылом большего размера, чем  у D.I. Сто восемнадцать экземпляров (включая три прототипа) были выпущено в период с июня 1916 года по декабрь 1917 года. Самолёты действовали в Северном море и балтийских регионах, а затем служили учебными самолётами."
-
- GER_ww1_seaplane_equipment_2:0 "Альбатрос W.8"
- GER_ww1_seaplane_equipment_2_desc:0 "Альбатрос W.8 был немецким гидросамолётом во время Первой мировой войны. Он патрулировал моря с начала 1918 года. Фюзеляж самолёта был сделан из дерева, как и большинство конструкций самолётов того периода. На W.8 был установлен восьмицилиндровый двигатель Benz IIIb с водяным охлаждением, оснащенный фиксированным двухлопастным деревянным винтом."
-
- GER_ww1_fighter_equipment_1:0 "Фоккер M.5"
- GER_ww1_fighter_equipment_1_short:0 "Фоккер M.5"
- GER_ww1_fighter_equipment_1_desc:0 "Фоккер M.5 был невооруженным одноместным самолётом. Он служил легким разведывательным самолётом и был прототипом для первого успешного немецкого истребителя Фоккер "Эйндеккер"."
-
- GER_ww1_fighter_equipment_1b:0 "Фоккер Эйндеккер"
- GER_ww1_fighter_equipment_1b_short:0 "Фоккер Эйндеккер"
- GER_ww1_fighter_equipment_1b_desc:0 "Разработанный в апреле 1915 года Эйндеккер («Моноплан») был первым специально построенным немецким истребителем и первым самолётом, оснащенным синхронизатором, позволяя пилоту стрелять из пулемета прямо по курсу без опасности повредить пулями лопасти."
-
- GER_ww1_fighter_equipment_2:0 "Альбатрос D.III"
- GER_ww1_fighter_equipment_2_short:0 "Альбатрос D.III"
- GER_ww1_fighter_equipment_2_desc:0 "Альбатрос D.III вошел в эскадрилью в декабре 1916 года, и его сразу же полюбили немецкие летчики за его маневренность и скорость набора высоты."
-
- GER_ww1_fighter_equipment_2b:0 "Фоккер Dr.I"
- GER_ww1_fighter_equipment_2b_short:0 "Фоккер Dr.I"
- GER_ww1_fighter_equipment_2b_desc:0 "Фоккер Dr.I (Драйдеккер, «триплан» на немецком языке) был истребителем Первой мировой войны, построенным Фоккером-Флугзюгверке. Он прославился как самолёт, в котором Манфред фон Рихтгофен одержал свои последние 19 побед и в котором он был убит 21 апреля 1918 года."
-
- GER_ww1_fighter_equipment_3:0 "Фоккер D.VII"
- GER_ww1_fighter_equipment_3_short:0 "Фоккер D.VII"
- GER_ww1_fighter_equipment_3_desc:0 "Когда Фоккер D.VII появился на западном фронте, пилоты союзников сначала недооценили новый истребитель из-за его квадратного, неуклюжего вида, но быстро изменили свое мнение. У модели оказалось много важных преимуществ. В отличие от Альбатроса, Фоккер D.VII мог пикировать, не опасаясь структурного отказа. D.VII также был отмечен своей высокой маневренностью и способностью подниматься под большими углами атаки, а также удивительно послушным упралением."
-
- GER_ww1_fighter_equipment_4:0 "Арадо Ar 64"
- GER_ww1_fighter_equipment_4_short:0 "Ar 64"
- GER_ww1_fighter_equipment_4_desc:0 "Арадо Ar 64 был одноместным биплан-истребителем, разработанным в конце 1920-х годов. Это был один из первых истребителей, после того, как Германия отказалась от ограничений Версальского договора и начала перевооружение."
-
- GER_ww1_bomber_equipment_1:0 "АЕГ G.II"
- GER_ww1_bomber_equipment_1_short:0 "АЕГ G.II"
- GER_ww1_bomber_equipment_1_desc:0 "АЕГ G.II был немецким биплан-бомбардировщиком с более мощным двигателем. Обычно G.II был вооружен тремя пулеметами и бомбами по 200 кг. У бомбардировщика были проблемы с устойчивостью, поэтому многие G.II были оснащены дополнительными вертикальными хвостовыми крыльями."
-
- GER_ww1_bomber_equipment_2:0 "Гота G.V"
- GER_ww1_bomber_equipment_2_short:0 "Гота G.V"
- GER_ww1_bomber_equipment_2_desc:0 "Гота G.V был тяжёлым бомбардировщиком, используемым Luftstreitkräfte (имперскими ВВС Германии) во время Первой мировой войны. Разработанный для дальнеших улучшений, Гота G.V использовался в основном как ночной бомбардировщик."
-
- GER_ww1_bomber_equipment_3:0 "Дорнье Do 11"
- GER_ww1_bomber_equipment_3_short:0 "Do 11"
  GER_ww1_bomber_equipment_3_desc:0 "Дорнье Do 11 был немецким средним бомбардировщиком, разработанным в тайне в начале 1930-х годов. Первоначально он назывался Дорнье F."
 
- ENG_ww1_zeppelin_equipment_1:0 "Sea Scout-class Blimp"
- ENG_ww1_zeppelin_equipment_1_short:0 "SS class Blimp"
- ENG_ww1_zeppelin_equipment_2:0 "North Sea-class Blimp"
- ENG_ww1_zeppelin_equipment_2_short:0 "NS class Blimp"
-
- FRA_ww1_zeppelin_equipment_1:0 "Дирижабль Астра-Торрес"
- FRA_ww1_zeppelin_equipment_2:0 "Дирижабль Шписс"
-
- GER_ww1_zeppelin_equipment_1:0 "Цеппелин класса M"
- GER_ww1_zeppelin_equipment_2:0 "Цеппелин класса V"
-
- ITA_ww1_zeppelin_equipment_1:0 "Дирижабль класса M"
- ITA_ww1_zeppelin_equipment_2:0 "Дирижабль F3"
-
- RUS_ww1_fighter_equipment_2:0 "Сикорский С-16"
- RUS_ww1_fighter_equipment_2_short:0 "Сикорский С-16"
- RUS_ww1_fighter_equipment_2_desc:0 "Одним из наиболее удачных машин Сикорского стал легкий истребитель С-16, выпущенный серией всего в 34 экземпляра. Первый самолёт серии был готов в январе 1915 года. Самолёт построили (как и все другие машины Сикорского) на РБВЗ в Санкт-Петербурге. Самолёт С-16 представлял собой легкий истребитель сопровождения, предназначенный для прикрытия тяжёлых бомбардировщиков."
-
- RUS_ww1_bomber_equipment_1:0 "С-22 Илья Муромец"
- RUS_ww1_bomber_equipment_1_short:0 "С-22 Илья Муромец"
- RUS_ww1_bomber_equipment_1_desc:0 "Илья Муромец (С-22 Илья Муромец) — общее название нескольких серий четырёхмоторных цельнодеревянных бипланов, выпускавшихся в Российской империи на Русско-Балтийском вагонном заводе в течение 1914—1919 годов. На самолёте поставлен ряд рекордов грузоподъёмности, числа пассажиров, времени и максимальной высоты полёта. Является в истории первым серийным многомоторным бомбардировщиком."
-
- FRA_ww1_fighter_equipment_1:0 "Моран-Саульер Тип L"
- FRA_ww1_fighter_equipment_1_short:0 "М.С. Тип L"
-
- FRA_ww1_fighter_equipment_1b:0 "Моран-Саульни Тип LA"
- FRA_ww1_fighter_equipment_1b_short:0 "М.С.Тип LA"
-
- FRA_ww1_fighter_equipment_2:0 "Ньюпор 11"
- FRA_ww1_fighter_equipment_2_short:0 "Ньюпор 11"
-
- FRA_ww1_fighter_equipment_2b:0 "Ньюпор триплан"
- FRA_ww1_fighter_equipment_2b_short:0 "Ньюпор триплан"
-
- FRA_ww1_fighter_equipment_3:0 "СПАД S.XIII"
- FRA_ww1_fighter_equipment_3_short:0 "СПАД S.XIII"
-
- FRA_ww1_fighter_equipment_4:0 "Ньюпор-Делаж NiD 42"
- FRA_ww1_fighter_equipment_4_short:0 "NiD 42"
-
-
- FRA_ww1_bomber_equipment_1:0 "Гаудрон G.4"
- FRA_ww1_bomber_equipment_1_short:0 "Гаудрон G.4"
-
- FRA_ww1_bomber_equipment_2:0 "Бреге XIV"
- FRA_ww1_bomber_equipment_2_short:0 "Бреге XIV"
-
- FRA_ww1_bomber_equipment_3:0 "Лиоре и Оливье LeO 20"
- FRA_ww1_bomber_equipment_3_short:0 "LeO 20"
-
-
- ITA_ww1_fighter_equipment_3:0 "Фиат R.2"
- ITA_ww1_fighter_equipment_3_short:0 "R.2"
-
- ITA_ww1_fighter_equipment_4:0 "Фиат CR.1"
- ITA_ww1_fighter_equipment_4_short:0 "CR.1"
-
- ITA_ww1_bomber_equipment_1:0 "Капрони Ca.1"
- ITA_ww1_bomber_equipment_1_short:0 "Капрони Ca.1"
-
- ITA_ww1_bomber_equipment_2:0 "Капрони Ca.3"
- ITA_ww1_bomber_equipment_2_short:0 "Капрони Ca.3"
-
- ITA_ww1_bomber_equipment_2:0 "Капрони Ca.5"
- ITA_ww1_bomber_equipment_2_short:0 "Капрони Ca.5"
-
- ENG_ww1_fighter_equipment_1b:0 "Аирко D.H.2"
- ENG_ww1_fighter_equipment_1b_short:0 "D.H.2"
-
- ENG_ww1_fighter_equipment_2:0 "Софит ПАП"
- ENG_ww1_fighter_equipment_2_short:0 "Софит ПАП"
-
- ENG_ww1_fighter_equipment_2b:0 "Софит триплан"
- ENG_ww1_fighter_equipment_2b_short:0 "Софит триплан"
-
- ENG_ww1_fighter_equipment_3:0 "Софит Камель"
- ENG_ww1_fighter_equipment_3_short:0 "Софит Камель"
-
- ENG_ww1_fighter_equipment_4:0 "Бристоль Бульдог"
- ENG_ww1_fighter_equipment_4_short:0 "Бульдог"
-
- ENG_ww1_bomber_equipment_1:0 "Хэндли Пейдж HP.12"
- ENG_ww1_bomber_equipment_1_short:0 "HP.12"
-
- ENG_ww1_bomber_equipment_2:0 "Аирко D.H.4"
- ENG_ww1_bomber_equipment_2_short:0 "D.H.4"
-
- ENG_ww1_bomber_equipment_3:0 "Виккерс Вирджиния"
- ENG_ww1_bomber_equipment_3_short:0 "Вирджиния"
-
- ENG_ww1_seaplane_equipment_1:0 "Софит Бэйби"
- ENG_ww1_seaplane_equipment_1_desc:0 "Софит Бэйби был использован в качестве разведывательно-бомбардировочного гидросамолёта. Многие Софит Бэйби были прикреплены к прибрежным воздушным станциям РНАС, расположенным в Англии и Шотландии, и станциях РНАС в Египте, Греции и Италии."
-
-
- ENG_ww1_seaplane_equipment_2:0 "Фэйри Хэмбли Бэйби"
- ENG_ww1_seaplane_equipment_2_short:0 "Хэмбли Бэйби"
- ENG_ww1_seaplane_equipment_2_desc:0 "Фэйри Авиэйшен построила ряд плавучих самолётов Софит Бэйби на своих заводах Хэмбли. 23 октября 1916 года Софит Бэйби номер 8134 был отправлен на ремонтные работы, где была возможность переделать самолёт, чтобы включить ряд модификаций. Самым значительным был Фэйри Патент Камбер Геар, который был формой задней кромки, используемой для увеличения подъема."
-
-
- AUH_ww1_seaplane_equipment_1:0 "Лохнер E"
- AUH_ww1_seaplane_equipment_2:0 "Лохнер L"
-
-
- ITA_ww1_seaplane_equipment_1:0 "Мачхи L.1"
- ITA_ww1_seaplane_equipment_1:0 "Мачхи M.3"
 
  fighter_equipment_0:0 "Ранний истребитель V"
- fighter_equipment_0_short:0 "Ранний истребитель V"
- 
+
  #HOI4 TGW End
  fighter_equipment_0_desc:0 "Несмотря на то, что истребители претерпели множество изменений в годы Великой войны, конструкция самолёта-биплана устарела. Мы должны начать переносить гражданские технологические достижения в военную сферу."
  fighter_equipment_1:0 "Истребитель I"
@@ -299,9 +91,6 @@
  tac_bomber_equipment_3_short:0 "Такт. бомбардировщик III"
  tac_bomber_equipment_3_desc:0 "Взяв лучшие решения от современных истребителей и новейшие материалы, мы сможем создать двухмоторный бомбардировщик, который превзойдет по скорости и эффективности все предыдущие образцы."
  transport_plane_equipment:0 "Транспортный самолёт"
- transport_plane_equipment_1:0 "Транспортный самолёт I"
- transport_plane_equipment_1_short:0 "Транспортный самолёт"
- transport_plane_equipment_1_desc:0 "§LСамолёты, доставляющие десант к месту высадки.§!"
  nav_bomber_equipment:0 "Палубный бомбардировщик"
  cv_nav_bomber_equipment:0 "Палубный бомбардировщик"
  nav_bomber_equipment_1:0 "Морской бомбардировщик I"
@@ -378,7 +167,7 @@
  rocket_suicide_equipment_1:0 "Камикадзе"
  rocket_suicide_equipment_1_short:0 "Камикадзе"
  rocket_suicide_equipment_1_desc:0 "Держитесь крепче!"
- 
+
  JAP_rocket_suicide_equipment_1:0 "Йокосука MXY7 «Ока»"
  JAP_rocket_suicide_equipment_1_short:0 "«Ока»"
  JAP_rocket_suicide_equipment_1_desc:0 "Йокосука MXY7 «Ока» — противолодочный реактивный самолёт-камикадзе специального назначения, который использовался Японией ближе к концу Второй мировой войны."
@@ -1198,66 +987,66 @@
  AST_CAS_equipment_2_short:0 "CAC «Вумера»"
  AST_CAS_equipment_3:0 "Бристоль «Бофайтер» Mark 21"
  AST_CAS_equipment_3_short:0 "«Бофайтер» Mk 21"
- 
+
  AST_jet_fighter_equipment_2:0 "CAC «Сэйбр»"
  AST_jet_fighter_equipment_2_short:0 "CAC «Сэйбр»"
- 
+
  #Argentina
- 
+
  ARG_heavy_fighter_equipment_3:0 "I.Ae 30 «Нянку» P1"
  ARG_heavy_fighter_equipment_3_short:0 "«Нянку» P1"
- 
+
  ARG_fighter_equipment_0:0 "FMA D.21"
  ARG_fighter_equipment_0_short:0 "D.21"
  ARG_fighter_equipment_2:0 "FMA «Хоук» 75O"
  ARG_fighter_equipment_2_short:0 "«Хоук» 75O"
- 
+
  ARG_CAS_equipment_2:0 "I.Ae 22 DL"
  ARG_CAS_equipment_2_short:0 "I.Ae 22 DL"
  ARG_CAS_equipment_3:0 "I.Ae 30 «Нянку» P2"
  ARG_CAS_equipment_3_short:0 "«Нянку» P2"
- 
+
  ARG_tac_bomber_equipment_0:0 "FMA AeMB.1"
  ARG_tac_bomber_equipment_0_short:0 "FMA AeMB.1"
  ARG_tac_bomber_equipment_1:0 "FMA AeMB.2"
  ARG_tac_bomber_equipment_1_short:0 "FMA AeMB.2"
  ARG_tac_bomber_equipment_3:0 "I.Ae 24 «Калькин»"
  ARG_tac_bomber_equipment_3_short:0 "«Калькин»"
- 
+
  ARG_jet_fighter_equipment_1:0 "FMA I.Ae. 27 «Пульки I»"
  ARG_jet_fighter_equipment_1_short:0 "«Пульки I»"
  ARG_jet_fighter_equipment_2:0 "FMA I.Ae. 27 «Пульки II»"
  ARG_jet_fighter_equipment_2_short:0 "«Пульки II»"
- 
+
  #Belgium
- 
+
  BEL_fighter_equipment_0:0 "Авьон-Фэйри «Файрфлай»"
  BEL_fighter_equipment_0_short:0 "«Файрфлай»"
  BEL_fighter_equipment_1:0 "Авьон-Фэйри «Фантом»"
  BEL_fighter_equipment_1_short:0 "«Фантом»"
  BEL_fighter_equipment_2:0 "Ренар R.36"
  BEL_fighter_equipment_2_short:0 "R.36"
- 
+
  BEL_CAS_equipment_1:0 "Авьон-Фэйри «Баттл»"
  BEL_CAS_equipment_1_short:0 "«Баттл»"
  BEL_CAS_equipment_2:0 "SABCA S.47"
  BEL_CAS_equipment_2_short:0 "S.47"
- 
+
  BEL_tac_bomber_equipment_1:0 "LACAB GR.8"
  BEL_tac_bomber_equipment_1_short:0 "GR.8"
  BEL_tac_bomber_equipment_2:0 "Ренар-PZL 37"
  BEL_tac_bomber_equipment_2_short:0 "R-PZL 37"
- 
+
  BEL_jet_fighter_equipment_2:0 "SABCA «Хантер»"
  BEL_jet_fighter_equipment_2_short:0 "«Хантер»"
- 
+
  # canadian
- 
+
  CAN_jet_fighter_equipment_1:0 "Де Хэвилленд «Вампир»"
  CAN_jet_fighter_equipment_1_short:0 "«Вампир»"
  CAN_jet_fighter_equipment_2:0 "CL 100 «Кэнак»"
  CAN_jet_fighter_equipment_2_short:0 "CL 100 «Кэнак»"
- 
+
  #Czech 
  CZE_CAS_equipment_1:0 "Аэро A.101"
  CZE_CAS_equipment_1_short:0 "Аэро A.101"
@@ -1276,16 +1065,16 @@
  CZE_tac_bomber_equipment_2_short:0 "Летов Š-50"
  CZE_tac_bomber_equipment_3:0 "Аэро A.300"
  CZE_tac_bomber_equipment_3_short:0 "Аэро A.300"
- 
+
  CZE_jet_fighter_equipment_1:0 "Авиа S-92"
  CZE_jet_fighter_equipment_1_short:0 "S-92"
- 
+
  #Romania
  ROM_CAS_equipment_1:0 "IAR 37"
  ROM_CAS_equipment_1_short:0 "IAR 37"
  ROM_CAS_equipment_3:0 "IAR 471"
  ROM_CAS_equipment_3_short:0 "IAR 471"
- 
+
  ROM_fighter_equipment_0:0 "IAR 14"
  ROM_fighter_equipment_0_short:0 "IAR 14"
  ROM_fighter_equipment_1:0 "IAR P.24E"
@@ -1294,7 +1083,7 @@
  ROM_fighter_equipment_2_short:0 "IAR 80"
  ROM_fighter_equipment_3:0 "IAR 109G"
  ROM_fighter_equipment_3_short:0 "IAR 109G"
- 
+
  ROM_tac_bomber_equipment_0:0 "IAR Потез 25TOE"
  ROM_tac_bomber_equipment_0_short:0 "IAR Потез 25TOE"
  ROM_tac_bomber_equipment_1:0 "IAR PZL 37 Łoś"
@@ -1303,7 +1092,7 @@
  ROM_tac_bomber_equipment_2_short:0 "Потез 633"
  ROM_tac_bomber_equipment_3:0 "IAR 79"
  ROM_tac_bomber_equipment_3_short:0 "IAR 79"
- 
+
  ROM_nav_bomber_equipment_1:0 "Савойя-Маркетти S.55"
  ROM_nav_bomber_equipment_1_short:0 "СМ.S.55"
  ROM_nav_bomber_equipment_2:0 "Хейнкель He.114B"
@@ -1337,7 +1126,7 @@
  HOL_tac_bomber_equipment_2_short:0 "Фоккер T.IX"
 
  #Finland
- 
+
  FIN_fighter_equipment_0:0 "Глостер «Кукко»"
  FIN_fighter_equipment_0_short:0 "«Кукко»"
  FIN_fighter_equipment_1:0 "VL «Мюрскю»"
@@ -1346,34 +1135,34 @@
  FIN_fighter_equipment_2_short:0 "VL «Хуму»"
  FIN_fighter_equipment_3:0 "VL «Пёрремюрскю»"
  FIN_fighter_equipment_3_short:0 "VL «Пёрремюрскю»"
- 
+
  FIN_nav_bomber_equipment_1:0 "VL «Котка»"
  FIN_nav_bomber_equipment_1_short:0 "VL «Котка»"
- 
+
  FIN_CAS_equipment_1:0 "Фоккер-VL C.X"
  FIN_CAS_equipment_1_short:0 "Фоккер-VL C.X"
- 
+
  FIN_tac_bomber_equipment_1:0 "Бристоль-VL «Бленхейм»"
  FIN_tac_bomber_equipment_1_short:0 "«Бленхейм»"
- 
+
  #Norway
- 
+
  NOR_fighter_equipment_0:0 "F.F. 7 «Хаук»"
  NOR_fighter_equipment_0_short:0 "«Хаук»"
- 
+
  NOR_nav_bomber_equipment_1:0 "M.F. 11"
  NOR_nav_bomber_equipment_1_short:0 "M.F. 11"
- 
+
  NOR_tac_bomber_equipment_0:0 "Кьеллер-Фоккер C.V"
  NOR_tac_bomber_equipment_0_short:0 "К.-Ф. C.V"
- 
+
  #Hungary
  HUN_heavy_fighter_equipment_2:0 "DRR Me 201Ca-1"
  HUN_heavy_fighter_equipment_2_short:0 "Me 210Ca-1"
- 
+
  HUN_CAS_equipment_1:0 "Вайсс WM-21 «Шолиом»"
  HUN_CAS_equipment_1_short:0 "WM-21"
- 
+
  HUN_fighter_equipment_0:0 "AVIS III"
  HUN_fighter_equipment_0_short:0 "AVIS III"
  HUN_fighter_equipment_2:0 "Вайсс WM-23 «Эзуштнил»"
@@ -1385,7 +1174,7 @@
 
  RAJ_fighter_equipment_0:0 "Хоукер «Харт»"
  RAJ_fighter_equipment_0_short:0 "«Харт»"
- 
+
  RAJ_fighter_equipment_1:0 "Хоукер «Демон»"
  RAJ_fighter_equipment_1_short:0 "«Демон»"
 
@@ -1394,7 +1183,7 @@
  #Spain
  SPA_fighter_equipment_2:0 "Испано-Авиасьон HA-1112"
  SPA_fighter_equipment_2_short:0 "HA-1112"
- 
+
  #Sweden 
 
  SWE_CAS_equipment_1:0 "SAAB Нортроп A-17 8A-1"
@@ -1430,14 +1219,14 @@
  SWE_fighter_equipment_2_short:0 "Re. 2000 J12"
  SWE_fighter_equipment_3:0 "SAAB J21"
  SWE_fighter_equipment_3_short:0 "SAAB J21"
- 
+
  #switzerland
- 
+
  SWI_tac_bomber_equipment_0:0 "K+W Тун Фоккер C.V.-E"
  SWI_tac_bomber_equipment_0_short:0 "K+W C.V.-E"
- 
+
  # Turkish planes, all fictional, licence, or fictional licence builds
- 
+
  TUR_fighter_equipment_0:0 "TamTAS «Хок»"
  TUR_fighter_equipment_0_short:0 "TamTAS «Хок»"
  TUR_fighter_equipment_1:0 "TamTAS «Харрикейн»"
@@ -1446,7 +1235,7 @@
  TUR_fighter_equipment_2_short:0 "THK Fw 190"
  TUR_fighter_equipment_3:0 "THK P47"
  TUR_fighter_equipment_3_short:0 "THK P47"
- 
+
  TUR_tac_bomber_equipment_0:0 "TamTAS Ju A-20"
  TUR_tac_bomber_equipment_0_short:0 "A-20"
  TUR_tac_bomber_equipment_1:0 "TamTAS «Бленхейм»"
@@ -1455,7 +1244,7 @@
  TUR_tac_bomber_equipment_2_short:0 "THK «Балтимор»"
  TUR_tac_bomber_equipment_3:0 "THK «Инвейдер»"
  TUR_tac_bomber_equipment_3_short:0 "THK «Инвейдер»"
- 
+
  #chinese planes
  CHI_fighter_equipment_0:0 "Лючжоу Кванси Тип 3"
  CHI_fighter_equipment_0_short:0 "Тип 3"
@@ -1463,10 +1252,10 @@
  CHI_fighter_equipment_1_short:0 "«Хоук»"
  CHI_fighter_equipment_2:0 "Чу X-P0"
  CHI_fighter_equipment_2_short:0 "X-P0"
- 
+
  CHI_CAS_equipment_1:0 "CAMCO Вулти V-11"
  CHI_CAS_equipment_1_short:0 "Вулти V-11"
- 
+
  #yugoslavian planes
  YUG_fighter_equipment_0:0 "Авиа-Икарус BH-33"
  YUG_fighter_equipment_0_short:0 "BH-33"
@@ -1476,36 +1265,23 @@
  YUG_fighter_equipment_2_short:0 "IK-3"
  YUG_fighter_equipment_3:0 "Икарус S-49"
  YUG_fighter_equipment_3_short:0 "S-49"
- 
+
  YUG_heavy_fighter_equipment_1:0 "Рогожарски IK-5"
  YUG_heavy_fighter_equipment_1_short:0 "IK-5"
  YUG_heavy_fighter_equipment_2:0 "Рогожарски R-313"
  YUG_heavy_fighter_equipment_2_short:0 "R-313"
- 
+
  YUG_CAS_equipment_1:0 "Икарус «Оркан»"
  YUG_CAS_equipment_1_short:0 "Икарус «Оркан»"
- 
+
  YUG_tac_bomber_equipment_0:0 "DFA-Бреге Br. 19 A2"
  YUG_tac_bomber_equipment_0_short:0 "Br. 19 A2"
  YUG_tac_bomber_equipment_1:0 "DFA-Дорнье Do-17Ka "
  YUG_tac_bomber_equipment_1_short:0 "Do-17 Ka"
  YUG_tac_bomber_equipment_2:0 "DFA-Бристоль «Бленхейм»"
  YUG_tac_bomber_equipment_2_short:0 "«Бленхейм»"
- 
+
  YUG_nav_bomber_equipment_1:0 "Рогожарски SIM-XIV-H"
  YUG_nav_bomber_equipment_1_short:0 "SIM-XIV-H"
 
- ww1_zeppelin_equipment_1:0 "Дирижабль I"
- ww1_zeppelin_equipment_1_desc:0 "Дирижабль — летательный аппарат легче воздуха, представляющий собой комбинацию аэростата с силовой установкой (обычно это двигатель внутреннего сгорания с воздушным винтом) и системой управления ориентацией (рули управления), благодаря чему дирижабль может двигаться в любом направлении независимо от направления воздушных потоков."
 
- ww1_zeppelin_equipment_2:0 "Дирижабль II"
- ww1_zeppelin_equipment_2_desc:0 "Дирижабль — летательный аппарат легче воздуха, представляющий собой комбинацию аэростата с силовой установкой (обычно это двигатель внутреннего сгорания с воздушным винтом) и системой управления ориентацией (рули управления), благодаря чему дирижабль может двигаться в любом направлении независимо от направления воздушных потоков."
-
- ww1_bomber_equipment_1:0 "Ранний бомбардировщик I"
- ww1_bomber_equipment_1_desc:0 "Ранний бомбардировщик"
- ww1_bomber_equipment_2:0 "Ранний бомбардировщик II"
- ww1_bomber_equipment_2_desc:0 "Ранний бомбардировщик"
- ww1_bomber_equipment_3:0 "Ранний бомбардировщик III"
- ww1_bomber_equipment_3_desc:0 "Ранний бомбардировщик"
- ww1_bomber_equipment_4:0 "Ранний бомбардировщик IV"
- ww1_bomber_equipment_4_desc:0 "Межвоенный период был золотым веком для авиации, и многие бомбардировщики были разработаны и использовались именно в период между Первой и Второй мировыми войнами."
